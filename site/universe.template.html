@@ -436,7 +436,7 @@ footer .bmc svg { width: 16px; height: 16px; flex: none; }
   <nav aria-label="Views">
     <a href="#about" data-view="about">About</a>
     <span class="navgroup" id="introgroup"><a href="#principle" data-group="intro">Introductions</a><button class="navcaret" id="introcaret" aria-haspopup="true" aria-expanded="false" aria-controls="intromenu" aria-label="The introductions: The Transport Principle, Why Geometric Algebra, The Singularity"><svg viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></span>
-    <span class="navgroup" id="graphgroup"><a href="#universe" data-view="universe">Physics Graph</a><button class="navcaret" id="graphcaret" aria-haspopup="true" aria-expanded="false" aria-controls="graphmenu" aria-label="More of the Physics Graph: documents, the record, open problems"><svg viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></span>
+    <span class="navgroup" id="graphgroup"><a href="#physics-graph" data-view="universe">Physics Graph</a><button class="navcaret" id="graphcaret" aria-haspopup="true" aria-expanded="false" aria-controls="graphmenu" aria-label="More of the Physics Graph: documents, the record, open problems"><svg viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></span>
     <a href="#contribute" data-view="contribute">Explore with AI</a>
   </nav>
   <div class="stats" id="stats"></div>
@@ -449,10 +449,10 @@ footer .bmc svg { width: 16px; height: 16px; flex: none; }
   <a href="#principle" data-view="principle">The Transport Principle<small>dividing by zero, from a line to spacetime</small></a>
   <a href="#ga" data-view="ga">Why Geometric Algebra<small>one product, and a ladder from a distinction to the numbers</small></a>
   <a href="#singularity" data-view="singularity">The Singularity<small>a fall into a black hole, and the Transport Papers in seven parts</small></a>
-  <div class="navver">Short illustrated introductions for a general audience. The full results, with their proofs, are in the <a class="navrel" href="#universe">Physics Graph</a>.</div>
+  <div class="navver">Short illustrated introductions for a general audience. The full results, with their proofs, are in the <a class="navrel" href="#physics-graph">Physics Graph</a>.</div>
 </div>
 <div class="navmenu" id="graphmenu" aria-label="The Physics Graph" hidden>
-  <a href="#universe" data-view="universe">The graph<small>every result and how they connect</small></a>
+  <a href="#physics-graph" data-view="universe">The graph<small>every result and how they connect</small></a>
   <a href="#documents" data-view="documents">Documents<small>the papers and guides, written from the graph</small></a>
   <a href="#record" data-view="record">The record<small>what has been checked, and by what</small></a>
   <a href="#problems" data-view="problems">Open problems<small>what the papers leave open</small></a>
@@ -520,7 +520,7 @@ footer .bmc svg { width: 16px; height: 16px; flex: none; }
     <div class="eyebrow">About</div><h2>What this site is</h2>
     <p>Zero Divisors presents a mathematical physics research programme written in the language of Clifford&rsquo;s geometric algebra. This is the algebra of directions, in which directions can be multiplied and in which the number systems of physics become parts of a single algebra.</p>
     <p>At its core are new theorems about division by zero (e.g. by a null vector). Where an element has no inverse, the theorems treat it not as a dead end but as a signpost to a larger algebra in which the division can be carried out. These theorems are then applied to gravitational singularities, to quantum theory, and to the particles and forces of the Standard Model. The work lands on many known theories and results, whilst offering a fresh perspective and new ideas.</p>
-    <p>The <a href="#universe">Physics Graph</a> holds every result once: its statement, its proof, what it rests on, and, where it has one, the machine check that verifies it. Follow any result down through everything beneath it. Humans can explore it visually, and AI agents can navigate it through a set of tools (<a href="#contribute">Explore with AI</a>). For example, use your AI to ask where the mathematics is strongest and where the physics is more speculative. Then ask follow-up questions to explore a particular subject or theme further.</p>
+    <p>The <a href="#physics-graph">Physics Graph</a> holds every result once: its statement, its proof, what it rests on, and, where it has one, the machine check that verifies it. Follow any result down through everything beneath it. Humans can explore it visually, and AI agents can navigate it through a set of tools (<a href="#contribute">Explore with AI</a>). For example, use your AI to ask where the mathematics is strongest and where the physics is more speculative. Then ask follow-up questions to explore a particular subject or theme further.</p>
     <p>The graph is <a href="#" class="repolink">open source</a>: anyone with an <a href="https://orcid.org" target="_blank" rel="noopener">ORCID iD</a> can propose a new result or a correction through a pull request. Each pull request is checked before it is accepted, including that the ORCID record of the person submitting it lists their GitHub account, and the result is credited to its author by name and ORCID iD; work done by an AI alone is credited to the model and to the person who submits it. <b>Coming soon:</b> qualified physicists and mathematicians will be able to endorse or challenge individual results under their own name, each review signed through ORCID so that it cannot be altered or quietly removed.</p>
     <p>New here? The <a href="#principle">Introductions</a> are three short, illustrated presentations for a general audience.</p>
     <h3>How the work came to be</h3>
@@ -1602,7 +1602,7 @@ document.addEventListener("click", ev => {
   if (tg) { ev.preventDefault(); lightTag(tg.dataset.tag); return; }
   const a = ev.target.closest("[data-id], [data-note], [data-q]");
   if (!a) return;
-  const toUniverse = () => { if (!document.getElementById("universeview").classList.contains("on")) location.hash = "#universe"; };
+  const toUniverse = () => { if (!document.getElementById("universeview").classList.contains("on")) location.hash = "#physics-graph"; };
   if (a.dataset.id && byId.has(a.dataset.id)) { ev.preventDefault(); toUniverse(); select(a.dataset.id, true); }
   else if (a.dataset.q && byQ.has(a.dataset.q)) { ev.preventDefault(); toUniverse(); showQuantity(a.dataset.q); }
   else if (a.dataset.note && NOTES[a.dataset.note]) { ev.preventDefault(); toUniverse(); openNote(a.dataset.note); }
@@ -3051,7 +3051,10 @@ function route() {
   const rl = h.match(/^releases\/(v\d+\.\d+\.\d+|unreleased)$/);
   if (rl) { showView("releases"); const t = document.getElementById("rel-" + rl[1]); if (t) t.scrollIntoView({ block: "start" }); return; }
   if (h.startsWith("op.")) { opTab = "curated"; opSel = h; Object.keys(opFilter).forEach(k => opFilter[k] = ""); showView("problems"); renderProblems(); return; }
-  showView(["ga", "principle", "singularity", "universe", "documents", "record", "problems", "releases", "contribute", "about"].includes(h) ? h : (h ? "universe" : "principle"));
+  // the graph's address is #physics-graph; #universe, its address until v1.0.0, still opens it
+  if (h === "universe") { history.replaceState(null, "", "#physics-graph"); showView("universe"); return; }
+  if (h === "physics-graph") { showView("universe"); return; }
+  showView(["ga", "principle", "singularity", "documents", "record", "problems", "releases", "contribute", "about"].includes(h) ? h : (h ? "universe" : "principle"));
 }
 window.addEventListener("hashchange", route);
 $id("menubtn").addEventListener("click", () => { const open = document.body.classList.toggle("navopen"); $id("menubtn").setAttribute("aria-expanded", String(open));
