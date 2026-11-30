@@ -1,0 +1,22 @@
+synthesis.bound-on-derivatives-as-a-low-energy-statement-first-order-family-and-its-logarithms
+  check_local_conserved_first_order_operators_are_spanned_by_two_families: 2 of 8 sampled perturbations survive (48 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 371 col 22: 2 -> 3   for p in NONNULL[:2]:
+   *survives  line 405 col 36: 0 -> 1   ok = ok and commutant_dimension(0) == (6, 3, 2) and commutant_dimension(3) == (6, 3, 2)
+  check_exchange_of_every_member_has_einsteins_pole: 1 of 8 sampled perturbations survive (53 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 442 col 37: 1 -> 2   for x in (F(1, 10), F(-1, 10), F(1, 100), F(-1, 100)):
+  check_signs_of_the_massive_modes: 1 of 8 sampled perturbations survive (56 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 480 col 51: 4 -> 5   ok = ok and [-F(1, 6) * x for x in residues([F(4)])] == [F(-1, 6), F(1, 6)]
+  check_two_curvature_squares_at_first_order: 2 of 8 sampled perturbations survive (27 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 507 col 22: 2 -> 3   for p in NONNULL[:2]:
+   *survives  line 517 col 33: 2 -> 3   cW, cR = F(1, 5), F(-2, 7)
+  check_logarithmic_weights_of_the_stored_content_and_the_long_range_coefficient: 0 of 8 sampled perturbations survive (130 literals; 8 killed by an exception, not an assert) ok
+  check_scaling_of_the_four_stored_models_with_the_momentum: 3 of 8 sampled perturbations survive (51 literals; 5 killed by an exception, not an assert) ok
+   *survives  line 581 col 15: 1 -> 2   T0 = dyad([1, 0, 0, 0])
+   *survives  line 583 col 14: 12 -> 13   mu = F(1, 12)
+   *survives  line 603 col 53: 1 -> 2   (k1, (m1, m2)), (k2, (n1, n2)) = NULLS[0], NULLS[1]
+  check_sign_of_the_model_c_coefficient_against_the_free_anomaly_coefficient: 4 of 8 sampled perturbations survive (52 literals; 4 killed by an exception, not an assert) ok
+   *survives  line 626 col 23: 1 -> 2   cosine, fact = [], 1
+   *survives  line 639 col 26: 3 -> 4   for p in NONNULL[:3]:
+   *survives  line 654 col 28: 0 -> 1   ok = ok and mapvec(Sm, (0, 1, 0, 0)) == [0, 3, 0, 0] and mapvec(Sm, (0, 0, 0, 1)) == [0, 0, 0, 3]
+   *survives  line 654 col 73: 0 -> 1   ok = ok and mapvec(Sm, (0, 1, 0, 0)) == [0, 3, 0, 0] and mapvec(Sm, (0, 0, 0, 1)) == [0, 0, 0, 3]
+mutants exit 0

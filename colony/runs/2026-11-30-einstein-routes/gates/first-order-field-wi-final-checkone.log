@@ -1,0 +1,10 @@
+synthesis.first-order-field-with-one-scalar-mixing-in-two-frames (version 1): The first-order field mixed with one scalar: one line of mixings and two frames
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_mixings_of_a_scalar_with_the_field_form_one_line
+  pass  check.py::check_system_is_symmetric_conserved_and_keeps_the_two_free_directions
+  pass  check.py::check_change_of_frame_removes_the_mixing_and_the_exchange
+  pass  check.py::check_without_a_mass_the_first_frame_is_the_stored_scalar_admixture
+  pass  check.py::check_with_a_mass_the_first_frame_is_a_fourth_order_equation
+  pass  check.py::check_velocities_of_the_field_and_the_scalar_are_mixed_in_the_first_frame
+  pass  check.py::check_scalar_part_at_the_conformal_value_is_unchanged_by_a_change_of_scale
+all 7 checks passed

@@ -1,0 +1,8 @@
+order-zero part is a divergence: True
+order-one part has a term linear in h (should be none mod divergence): False
+equations: 120 rank A: 4 rank [A|b]: 4
+solution: {(-2, 1/2, 1, -1/4)}
+multiple 0 of D pi: rank A 4 rank [A|b] 5
+multiple 1/2 of D pi: rank A 4 rank [A|b] 5
+multiple -1 of D pi: rank A 4 rank [A|b] 5
+multiple 2 of D pi: rank A 4 rank [A|b] 5

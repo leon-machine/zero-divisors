@@ -1,0 +1,12 @@
+synthesis.quadratic-invariants-of-the-frozen-point-field-strength-with-the-frame-metric (version 1): Quadratic invariants of the frozen-point field strength with the frame's metric
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_fifteen_invariant_forms_ten_on_the_lorentz_block_five_on_the_translation_block
+  pass  check.py::check_wedge_only_forms_span_three_of_the_fifteen
+  pass  check.py::check_restrictions_of_the_ten_lorentz_block_forms_have_rank_four
+  pass  check.py::check_torsion_free_curvatures_carry_four_forms_and_the_macdowell_mansouri_one_is_y_plus_ricci
+  pass  check.py::check_both_densities_are_weyl_square_ricci_square_and_scalar_square_with_one_sign_changed
+  pass  check.py::check_fourth_order_symbol_has_rank_two_with_kernel_the_wedge_only_forms
+  pass  check.py::check_first_order_scalar_is_the_trace_against_q_id_minus_k_k
+  pass  check.py::check_wedge_only_class_has_frame_equations_affine_in_the_curvature
+  pass  check.py::check_fields_with_the_frozen_einstein_equation_are_double_zeros_of_the_fourth_order_forms
+all 9 checks passed
