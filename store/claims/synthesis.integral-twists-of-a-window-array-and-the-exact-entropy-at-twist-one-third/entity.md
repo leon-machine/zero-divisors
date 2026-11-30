@@ -21,7 +21,7 @@ review: draft
 derivations:
 - name: main
   uses:
-  - synthesis.window-energy-tests-with-free-spacing-admit-twists-half-third-and-quarter@2
+  - synthesis.window-energy-tests-with-free-spacing-admit-twists-half-third-and-quarter@3
   - synthesis.thermal-test-on-the-ground-conic-holds-at-exactly-three-points@1
   - synthesis.imported-theta-function-identities@2
   - synthesis.residue-from-mode-entropy@4

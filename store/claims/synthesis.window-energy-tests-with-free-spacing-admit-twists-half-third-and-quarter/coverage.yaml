@@ -15,8 +15,10 @@ functions:
     kind: sampled
     clauses:
     - (iii)
+    - Remark 3
     omits: rigorous rational enclosures of the entropy sums; the continuum rate pi/6 enters only as the bound
-      pi/6 > 0.5235
+      pi/6 > 0.5235; for Remark 3 only that the three closed forms lie in the enclosures (agreement to 10^-12 at the
+      entropy), the identity itself being the later result's
   check_parity_clause_leaves_the_half_array_and_its_two_halves:
     kind: partial
     clauses:

@@ -24,7 +24,7 @@ outside_ga:
 derivations:
 - name: main
   uses:
-  - synthesis.window-energy-tests-with-free-spacing-admit-twists-half-third-and-quarter@2
+  - synthesis.window-energy-tests-with-free-spacing-admit-twists-half-third-and-quarter@3
   - synthesis.null-ordering-of-counted-units-is-zeta-symmetric@4
   proof: proof-main.tex
 checked_by:

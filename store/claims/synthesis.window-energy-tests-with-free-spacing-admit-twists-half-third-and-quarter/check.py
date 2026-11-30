@@ -10,7 +10,8 @@ Ground test:  B_2(delta)/(2 r) + r/24 = 0.      Thermal test:  t(r, delta) := B_
 (2) the thermal test holds at (r^2, delta) = (1, 1/2), (1/4, 1/4), (2/3, 1/3) (rigorous rational enclosures of width
     below 10^-12; exact equality is the proof's eta-quotient argument) and fails at controls;
 (3) entropies at the three points: (1/2) ln 2, (1/4) ln 2 and a value in (0.29379, 0.29380), that is 0.3598 per
-    thermal period at twist 1/3 against (1/2) ln 2 < 0.3466 and pi/6 > 0.5235;
+    thermal period at twist 1/3 against (1/2) ln 2 < 0.3466 and pi/6 > 0.5235; the closed forms of Remark 3,
+    (1/3) ln(1 + sqrt 2), ln(1 + sqrt 2)/sqrt 6 and 3 ln 2/ln(1 + sqrt 2), lie in the three enclosures;
 (4) with the parity clause (every beta omega an odd multiple of pi): r = 1/m, delta = (j + 1/2)/m, the ground test is
     m^2 - 3 n^2 = 1 with n = 2j + 1 - m, and the thermal test fails for every such m >= 7 (bound checked to m = 400).
 """
@@ -168,6 +169,14 @@ def check_entropies_at_the_three_points():
     GA.check("(1/2) ln 2 < 0.3466 and pi/6 > 0.5235", l2hi / 2 < F(3466, 10000) and pl / 6 > F(5235, 10000))
     # arrays per ln 2 at the third twist: not 2 and not an integer
     GA.check("ln 2 over the third-twist entropy lies in (2.35, 2.36)", F(235, 100) * hi3 < l2lo and l2hi < F(236, 100) * lo3)
+    # Remark 3: the closed forms of the later result lie in the enclosures of clause (iii)
+    s2lo, s2hi = series.sqrt_bounds(F(2), 30)
+    ulo, uhi = series.log_bounds(1 + s2lo)[0], series.log_bounds(1 + s2hi)[1]          # ln(1 + sqrt 2)
+    GA.check("the enclosure of the third-twist entropy contains (1/3) ln(1 + sqrt 2), to 10^-12",
+             lo3 <= ulo / 3 and uhi / 3 <= hi3 and hi3 - lo3 < tol and uhi - ulo < tol)
+    GA.check("ln(1 + sqrt 2)/sqrt 6 lies in (0.3598, 0.3599)",
+             ulo ** 2 / 6 > F(3598, 10000) ** 2 and uhi ** 2 / 6 < F(3599, 10000) ** 2)
+    GA.check("3 ln 2/ln(1 + sqrt 2) lies in (2.35, 2.36)", F(235, 100) * uhi < 3 * l2lo and 3 * l2hi < F(236, 100) * ulo)
     return True
 
 

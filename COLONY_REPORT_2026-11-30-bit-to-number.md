@@ -115,6 +115,11 @@ one-liner says so.
   was found, and entity 1 says so.
 
 ## Decisions for Leon
+Decided on 30 November 2026: D1, all four entities kept; D2, the parent result amended to version 3 (clause (iii)
+keeps its enclosures and names the closed forms, a new Remark 3 cites the later result with no edge, one check
+function gains three lines); D5, the chain and the table of rings go into the companion note T0a, where the
+primer's section on the bit now lives. D3, D4 and the link of the 24 atoms remain open.
+
 D1. Keep or drop each entity, given that all four are classical in substance. Recommended: keep 1 (it
     replaces a stored interval by a closed form and narrows the slope freedom conditionally) and 4 (it
     proves two things the store only computed or compared); 2 and 3 are sound and exact but optional.
