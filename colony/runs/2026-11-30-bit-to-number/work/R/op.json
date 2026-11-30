@@ -1,0 +1,288 @@
+{
+ "problem": {
+  "id": "op.positivity-of-values",
+  "title": "Positivity of values (P): derive it or show it independent, and settle the split and the observables",
+  "area": "clifford-structure",
+  "kind": "research",
+  "difficulty": "frontier",
+  "status": "open",
+  "source": "The CHSH results accepted 10 November and Leon's decisions of 10 November (positivity of values adopted as a named premise, with reality, relative to the split that defines the modes; both parity settings recorded side by side); the six results on positivity and the Born rule accepted 10 November and Leon's decision 4 of that day (the stored Born account rests on (P) and sharpness in place of the imported envariance argument); the additive-weights and running-maxima results accepted 18 November; the results on the parity-even form, on Hypothesis (RP) and on Hypothesis (CP) with the reversal on one party accepted 24 November, and Leon's decision of that day ((RP) a named hypothesis, neither adopted nor rejected; the fork recorded)",
+  "statement": "Premise (P), positivity of values (\\claimref{synthesis.premise-positivity-of-values}), says that values are given by a state: a $k$-linear $\\omega$ on the Clifford algebra $\\Cl_{k}(p,q)$ over an ordered field with $\\omega(1) = 1$, $\\omega(xx^{\\dagger}) \\ge 0$ and $\\omega(x^{\\dagger}) = \\omega(x)$, where $\\dagger$ is the blade inverse for the split of the generators into squares $+1$ and $-1$ that defines the modes. It is assumed, not derived, and it is not a foundation postulate. Derive (P) from the series' structure (for example from the record-chain account of measurement and a derived Born rule), or show that it is independent of the series' other premises. With that, settle the two questions the premise leaves open: which stored premise supplies the split that defines the adjoint when the signature is indefinite, and whether elements odd under the total parity are observables.",
+  "why": "Restated 24 November. (P) is the only stored premise about values between the algebra of the foundation and the quantum bound, and until 24 November every stored statement about CHSH values held given (P): the identity for the square of the CHSH element is a theorem of the algebra, the bound $2\\sqrt{2}$ on its value is not, and with no sign condition the value $4$ occurs. But (P) is not the least condition that gives the bound. The bound follows already from Hypothesis (CP), non-negative values of one party given each recorded outcome of the other, which (P) implies and which does not imply (P) (\\claimref{synthesis.local-records-give-the-chsh-bound-without-positivity-and-reversal-on-one-party-keeps-them}, clauses (ii), (iv) and (v); (CP) is a hypothesis of that result, not a stored premise). So the question whether the series derives the quantum limit on correlations or assumes it has two parts: what supplies the sign on one party's records, which is all the bound needs, and what supplies the rest of (P), which no condition on the weights of local records of two fixed parties fixes (argued in that result). The same premise is where the Born rule enters: from 10 November the store's Born account rests on (P) with a sharpness condition, in place of an imported argument, so a derivation of (P) or of sharpness is what a derivation of the Born rule in the series now requires.",
+  "known": "Six results hold given (P) (10 November). The base (\\claimref{synthesis.chsh-bound-for-two-subsystems-of-a-clifford-algebra-by-a-rational-certificate}): for two commuting pairs of self-adjoint elements of square one, $C^{2} = 4 - XY$ with $X$, $Y$ the two commutators, and $8 - C^{2}$ is one half of a sum of three squares with rational coefficients; these are identities of elements and need only the foundation postulates F1 to F3. Under (P) they give $\\omega(C)^{2} \\le 8$, with strict inequality over $\\Q$; every rational value of square below $8$ occurs, and the value $2\\sqrt{2}$ is attained only when $\\sqrt{2}$ is adjoined, by a state that is a single primitive idempotent of the algebra. The completion postulate F4 is not needed. The other five: the fourteen signatures in which one copy of the algebra has no two commuting pairs with value above $2$ (\\claimref{synthesis.signatures-in-which-commuting-observables-exceed-the-chsh-value-two}); the two settings for observables (\\claimref{synthesis.chsh-with-parity-even-observables-needs-two-modes-per-party-and-no-klein-twist}); the counter-model (\\claimref{synthesis.chsh-bound-needs-positivity-across-settings-and-anticommutation-holds-only-on-the-state}); the values over the rationals at fixed settings, where the pure states of a sector are the rational points of a circle and every rational value $P/Q$ in lowest terms obeys $8 - (P/Q)^{2} \\ge 4/Q^{2}$, with equality on a Pell sequence $2, \\tfrac{14}{5}, \\tfrac{82}{29}, \\tfrac{478}{169}, \\dots$ (\\claimref{synthesis.chsh-over-the-rationals-pure-states-on-a-circle-and-the-pell-records}); and the three-party trade-off $\\omega(C_{AB})^{2} + \\omega(C_{AD})^{2} \\le 8$ for a shared party using the same two observables in both (\\claimref{synthesis.three-party-trade-off-of-chsh-values-and-the-local-value-two}). What each proof uses of (P): positivity on elements of the form $xx^{\\dagger}$ built from the configuration, and normalisation; the reality clause only where a functional is fixed on all elements by its values on self-adjoint ones. The counter-model: on the algebra of two modes the functional $\\lambda(x) = \\langle(1 + C)x\\rangle_{0}$ is linear, normalised and real, gives a probability table with no signalling at each of the four pairs of settings (the Popescu-Rohrlich box), and has $\\lambda(C) = 4$; the form $\\lambda(xy^{\\dagger})$ has inertia $(12, 4, 0)$, and $\\lambda$ is negative only on elements that combine different pairs among those four, never inside one of them (one such element is a joint outcome of a pair of local directions outside the four; see the paragraph of 10 November below). So the algebra with linearity, normalisation and reality does not imply (P). This is a functional on one algebra; it is not a model of the store's whole premise set, so the independence of (P) from the other premises is not proved. Stored states, elements $\\rho = \\sum_{r}x_{r}x_{r}^{\\dagger}$ of unit trace, satisfy (P); the premise extends that definition from elements to functionals. The split: in definite signature the adjoint does not depend on the orthonormal frame; in indefinite signature it does, and in $\\Cl_{\\Q}(2,2)$ a unit vector of a boosted frame, of square one and not self-adjoint for the original split, gives the CHSH combination the value $\\tfrac{17}{4}$ on a state of the original split (the base, clause (vi)); the list of fourteen signatures does not depend on the frame. The observables: with parity-even observables one mode per party never exceeds $2$ and two modes per party reach every value $8r$ with $8r^{2} \\le 1$, with no twist; with parity-odd elements allowed, one mode against the Klein-twisted other mode exceeds $2$, and the parity average of the descent sends those odd elements to zero. Neither setting is singled out.\n(10 November, the results on positivity and the Born rule.) Settled, all given (P) where states are spoken of. Weights under (P) and sharpness: in every $\\Cl_{k}(p,q)$ over an ordered field, a state sharp on an atom (a self-adjoint idempotent whose corner has only its own multiples as self-adjoint elements; atoms exist in every signature) is that atom's scalar-part functional, so its weights are ratios of squared norms, in $k$, with no fine-graining and no continuity; each clause of (P) and the atom condition are needed (\\claimref{synthesis.born-weights-under-positivity-a-state-sharp-on-an-atom-is-its-trace-functional}; proved). The stored Born account (\\claimref{one-relation.measure-indifference-borns-rule-located}, version 4) now rests on this in place of the imported envariance argument, which is retired and named as prior art (Zurek); it is not a derivation of the Born rule: the non-contextuality assumption is relocated into (P), sharpness is assumed, physical states are not shown to be sharp, and the account covers finite algebras and projectors of the algebra only. What (P) says: over $\\Q$ and Archimedean ordered fields it is equivalent to non-negative, normalised weights on effects that add whenever the sum is an effect, also across effects that do not commute; that this is the stored residual postulate (weights exist and add) is a reading, argued (\\claimref{synthesis.positivity-of-values-is-additivity-of-non-negative-weights-on-effects}). The parity average creates no positivity: it keeps the cone of hermitian squares, and a functional invariant under it satisfies (P) only if it is already non-negative on the fixed positive elements; the mode-wise average reduces (P) to finitely many non-negative weights, the total-parity average does not (same result, clause (iv)). No two-valued weights: on the atoms with rational coefficients of two modes no assignment of $0$ and $1$ with one $1$ in each context exists (eighteen atoms in nine contexts, exhaustive), while the even subalgebra of two modes admits one (\\claimref{synthesis.no-two-valued-weights-on-the-atoms-of-two-modes-the-even-subalgebra-admits-them}; no premise about values is used). Local weights do not fix (P): with one twisted mode per party, non-negative weights at all pairs of local directions already give the CHSH bound, the box functional has the weight $-\\tfrac{1}{10}$ at a pair outside its four, and a one-parameter family of functionals with the same values on all products of local observables satisfies (P) at one parameter only (\\claimref{synthesis.local-weights-give-the-chsh-bound-and-do-not-fix-positivity-of-values}); the premise's sentence on what the counter-model shows is restated accordingly (version 2). The split: in the mode algebras the stored null pairs as vectors fix it; the two isotropic subspaces fix it only up to a positive definite form on one of them, and the states common to all such splits are the mixtures of the sector projectors of the number element (\\claimref{synthesis.splits-adapted-to-the-null-pairs-and-the-states-common-to-all-of-them}). The observables: the sector average $x \\mapsto \\tfrac12(x + axa)$ of an observable $a$ keeps every even state even exactly when $a$ is even or odd; with one mode per party, parity-homogeneous settings give even states at most $2$ (\\claimref{synthesis.records-keep-even-states-even-only-for-parity-homogeneous-observables}). That the sector average describes a record is a reading, not a theorem; it is recorded side by side with the stored theorem that stationary states of an even flow are even when no odd resonance occurs (\\claimref{synthesis.univalence-from-even-stationary-dynamics}), which under the reading that recorded means stationary gives a stronger conclusion (even only) in another realisation. Still open: a derivation of (P), or of sharpness on an atom, from the measurement premises; which observables are physical; what fixes the null pairs within their isotropic subspaces; and whether non-negative additive weights on the rational projectors of size four are linear (a statement of Gleason type over $\\Q$), which is undecided.\n(18 November.) Two items are settled. Additive weights (\\claimref{synthesis.additive-weights-on-the-rational-projectors-of-two-modes-are-linear}; proved, with four finite exact computations carried by its check): on the algebra of two modes over $\\Q$ every function on the self-adjoint idempotents that adds on orthogonal pairs, with values in any rational vector space and with no sign, normalisation or continuity condition, is the restriction of a linear functional. So the question of Gleason type is answered positively and in a stronger form: linearity does not need the sign condition. With non-negativity and normalisation the weights are exactly the restrictions of the states of (P) to the projectors, so of what (P) asserts about projectors only the sign is not implied by additivity. (P) also gives values to elements whose spectral projectors are not rational, the CHSH element among them, and that those values are the linear extension remains part of (P). The stored functional of value $4$ restricts to an additive weight and takes the value $-\\tfrac14$ on one atom. On the atoms of rational unit vectors alone the statement fails (a parity weight, proved there; a two-valued one is prior art). No premise about values is used, nothing in it derives (P), and more than two modes are not treated. Prior art, read through abstracts and a summary only and to be confirmed from the papers: Mushtari (2001) poses the question for non-negative measures on the rational orthogonal projections of $\\Q^{n}$ as open (his Problem G) and gives a two-valued measure on the unit atoms of $\\Q^{4}$; Mushtari (1995, 1998) proves the trace form for signed measures on all rational idempotents, a larger domain from which the statement does not follow. Running maxima (\\claimref{synthesis.pell-values-are-the-running-maxima-of-the-pure-state-chsh-values-over-the-rationals}; proved): for every $D \\ge 1$ the largest pure-state value of denominator at most $D$ is the Pell value whose denominator is the largest Pell denominator not above $D$, attained only there, so the running maxima of the pure-state values are exactly $2, \\tfrac{14}{5}, \\tfrac{82}{29}, \\tfrac{478}{169}, \\tfrac{2786}{985}, \\dots$ for every denominator. This is a statement about pure states at the stored settings; among all state values the Pell values are not the running maxima (stored). The sentence above that linearity is undecided is superseded.\n(24 November.) More than two modes: done for every size from four. Every function on the symmetric idempotents of $\\Mat_{n}(\\Q)$, $n \\ge 4$, that adds on orthogonal ones, with values in a rational vector space and no sign condition, is the restriction of a linear functional, so the same holds on the algebra of $\\ell \\ge 2$ modes, and with non-negativity and normalisation the weights are the restrictions of the states of (P) (\\claimref{synthesis.additive-weights-on-the-rational-projectors-are-linear-in-every-size-from-four}; proved, given the stored theorem for size four, on which it rests entirely). The first step named in the item of 18 November is false: two rational vectors lie in a four-dimensional subspace similar to the standard one only if the square of their bivector is, up to sign, a sum of three rational squares, and for $e_{1}$ and $e_{2} + e_{3} + e_{4} + 2e_{5}$ it is $7$. The proof goes instead by one reflection per vector and induction on the support, and its one arithmetic input is the four-square theorem, proved in the store with the product of the even subalgebra of $\\Cl_{\\Q}(3,0)$ (\\claimref{synthesis.positive-rationals-are-the-squares-of-the-even-subalgebra-of-cl-three}); the fact on positive definite rational forms named as the candidate import is true and is not needed. The same result records that the rational field has exactly one ordering, whose positive scalars are the squares $x\\tilde{x}$ of that even subalgebra, so over the rational scalars the ordered field of (P) is no further datum. For one mode the statement on additive weights is false (a parity weight on the rays of $\\Q^{2}$). The stored theorem for size four, on which this rests, was reviewed line by line on 24 November with every finite step recomputed by separate code, and no gap was found. The prior art named on 18 November was read in part: the paper of 2001 in full (through a summarising tool), the papers of 1995 and 1998 through abstracts and the author's slides; nothing read proves a trace form for weights on the orthogonal rational projections, the trace-form theorems of 1995 and 1998 being on the larger logic of all idempotents, and the paper of 1995, where the question is posed, is still to be read in full. Not done: size three; ordered fields other than $\\Q$.\n(24 November, second pass.) Three results and a decision. The parity-even form (\\claimref{synthesis.additive-weights-on-the-even-projectors-are-linear-from-three-modes-on}; proved, a corollary of the theorem for every size from four, on which it rests entirely): the even subalgebra of $\\ell$ modes is the commutant of the pseudoscalar, two matrix blocks of size $2^{\\ell-1}$, so for $\\ell \\ge 3$ every function defined only on the self-adjoint idempotents of the even subalgebra that adds on orthogonal ones is the restriction of a linear map on the even subalgebra. With non-negativity and normalisation it is the restriction of a state of (P), the only one that vanishes on odd elements; vanishing on odd elements is a choice of extension, and other states may restrict to the same weight. For $\\ell = 2$ the blocks have size two and the statement fails (a parity weight). No additive weight on the even projectors of three or more modes is two-valued, which answers the question the two-valued result left open (whether three modes suffice: they do). So the tie between the item on which projectors can label a record and the item on parity holds on two modes only: from three modes on, the passage from additive weights to a linear functional needs no projector that is odd under the total parity. The result does not decide whether odd elements are observables, gives no sign, and says nothing of the values of odd elements. Hypothesis (RP) (\\claimref{synthesis.under-rp-record-weights-bound-the-chsh-sum-of-correlators-on-two-modes}): the reading that every self-adjoint projector with rational coefficients can label a record, with frequencies that are non-negative, do not depend on the context and add on orthogonal projectors. On two modes at the stored settings the CHSH element is $C = 2(E_{11} + E_{12} + E_{21} - E_{22}) - 2$ with four rational projectors, and it is a rational combination of no commuting family of projectors ($C^{3} = 8C$, $C^{2} = 4 + 4K \\ne 8$; proved), so no record has $C$ as its mean. The quantity a CHSH test reports, the sum $S$ of four correlators recorded separately, equals $L(C)$ for the linear functional of the two-mode theorem, and under (RP) $S^{2} < 8$, with no assumption on the value of the element $C$ (proved, given the two-mode theorem). That $L(C)$ is the value of $C$ itself stays a convention, or the part of (P) that (RP) does not give. The stored functional of value $4$ is excluded only by the sign on projectors that are not joint local outcomes (computed, restating stored results). (RP) with non-negative additive weights is equivalent to (P) on the projectors, by the two-mode theorem: the result relocates (P) into a statement about records and derives neither (P) nor (RP) (argued, and said in the result). Its extension past two modes is named there and is not carried out or checked. Leon's decision (24 November): (RP) is a named hypothesis, neither adopted nor rejected; it stays a hypothesis of the results that use it, and (P) stays the postulate; the fork (every rational projector, or products of local outcomes only) stays open and is recorded on the attack item below. The bound needs only (CP), and local records do not fix (P) (\\claimref{synthesis.local-records-give-the-chsh-bound-without-positivity-and-reversal-on-one-party-keeps-them}): for two parties holding any numbers of modes, over any ordered field, $4 + 2t^{2} - 2tC$ is for every $t$ a sum of four elements $s^{2}F$, with $s$ a self-adjoint element of one party and $F$ an outcome idempotent of the other, so a normalised linear functional that is non-negative on those elements (Hypothesis (CP), a hypothesis of that result and not a stored premise) has $\\lambda(C)^{2} \\le 8$, strictly over $\\Q$ (proved). (P) implies (CP) and (CP) does not imply (P), so the quantum bound needs strictly less than (P). Over $\\Q$, for a first party of two or more modes, (CP) follows from weights of that party's records, given each outcome of the other party, that are non-negative, add on orthogonal projectors and have the same marginal for both of the other party's settings, with no linearity assumed and no projector that is not a product of local ones (proved, given the stored theorems on additive weights). The reversal on one party: the adjoint applied on one party's factor is a linear involution, and a state composed with it is a linear, normalised, real functional with the state's weight on every sequence of local records at every number of modes, and the state's values on products of one observable of each party, not on all products of local observables (proved). On two modes the reversal of the state of the stored one-parameter family has weight $-\\tfrac12$ on a joint outcome and violates (P), and within that family two copies leave only the state and its reversal (proved). So no condition on the weights of records of local observables of two fixed parties implies (P), while (P) implies all of them: this is argued, in the result's Reading, on the scope of two fixed parties (a laboratory pair), and that the stored recording premises are conditions of that kind is a reading. It is not a model of the whole premise set. It is fragile: one unitary that mixes the parties' modes, followed by a local record, gives the reversed functional a negative weight, and on two modes a linear functional is non-negative on all $xx^{\\dagger}$ exactly when one atom has non-negative weight after every unitary (proved for $\\Q$ and two modes). Where the unit $I_{4}$ multiplies both parties' elements the blade that separates a state from its reversal is a product of one self-adjoint element of each party (proved); that the reversal is then the partial transposition is prior art cited from memory. Not stored, from working notes of 24 November, each with its label: the Krein-form premise and (P) are not one premise (computed); (N$_{+}$) does not supply the split, being stated on an algebra whose adjoint is already given (argued); the stored recording premises do not imply macroscopic locality (argued, with a certificate computed). The literature the three results name (Wootters; Hardy and Wootters; Caves, Fuchs and Rungta; Barnum and others; Navascues and Wunderlich; Bell) is cited from memory, and nothing of it is imported. All three results are transport-absent.",
+  "attack": [
+   "Derive (P) from the series' structure, for instance from the record-chain account of measurement together with a derived Born rule; or prove it independent of the full premise set. The independence proof needs more than the counter-model, which is a functional on one algebra and not a model of the whole store: it needs an assignment of values that satisfies every other stored premise and violates positivity. Narrowed (10 November): the descent does not supply (P) (the parity average creates no positivity, \\claimref{synthesis.positivity-of-values-is-additivity-of-non-negative-weights-on-effects}, clause (iv)), and premises that speak only of the values of products of local observables cannot supply it on two modes (\\claimref{synthesis.local-weights-give-the-chsh-bound-and-do-not-fix-positivity-of-values}, clause (iv); that the stored recording premises are of that kind is argued). What remains: a derivation of (P), or of sharpness on an atom, from the measurement premises, or the independence proof. Narrowed further (24 November; \\claimref{synthesis.local-records-give-the-chsh-bound-without-positivity-and-reversal-on-one-party-keeps-them}): the bound itself needs only (CP), which is strictly weaker than (P), so a derivation of the bound and a derivation of (P) are two tasks. The reversal on one party carries the two-mode family to every state and every number of modes: a state and its reversal have the same weight on every sequence of local records (proved), so no condition on such weights for two fixed parties supplies (P) (argued on that scope). What separates the two is a record of a projector that is not a product of local ones, or a local record after a unitary that mixes the parties' modes (proved on two modes over $\\Q$). This is still not the independence proof: a reading of the stored postulates on the scope of a laboratory pair found the reversed functional to pass every premise other than (P) (argued, working notes of 24 November, not stored), and it fails as soon as the parties' modes can be brought together and recorded.",
+   "Answered in part (10 November; \\claimref{synthesis.splits-adapted-to-the-null-pairs-and-the-states-common-to-all-of-them}): in the mode algebras the stored null pairs as vectors fix the split, and the two isotropic subspaces they span fix it only up to a positive definite form; that the flag cannot supply that form, and that the observer's tube point may, are observations, not proved. What remains: what fixes the pairs within their subspaces, and the other indefinite signatures. The item as posed: decide which stored premise supplies the split of the generators into squares $+1$ and $-1$ that defines the adjoint in indefinite signature. The flag as datum (\\claimref{dark-matter.premise-flag-as-datum}) is the candidate: test whether its datum fixes the split that defines the modes, or only part of it, and what (P) becomes under a change of flag. (24 November; from working notes, not stored.) A route through the positive-energy half of the null translations, with states as the vacuum conjugated by elements, is answered in part: (N$_{+}$) does not supply the split, since it is stated on an algebra whose adjoint is already given, and the orientation datum of (N$_{+}$) is a different datum from the split, which the exchange of the two isotropic subspaces leaves unchanged (argued); covariance and locality fix the form along a generator up to scale, and the transverse and internal form stays a datum (argued). What is left: whether the indefinite form of a floor carrying ghost or regulator modes reaches physical values; an expectation in the Krein form there is not a state of (P) unless the vector is an eigenvector of the involution (computed on one floor, not stored).",
+   "Decide whether elements odd under the total parity are observables. Both settings are recorded side by side: parity-even observables need two modes per party and no twist; the one-mode Klein-twisted realisation uses parity-odd elements, which the parity average of the descent erases. A stored premise that selects one setting, or a result that both describe one physical situation, would settle it; the univalence premise (\\claimref{singularity.p-univalence}) restricts states, not observables, and its bearing is to be worked out. Bearing worked out in part (10 November): a restriction to even states together with the parity average does not reduce one setting to the other (\\claimref{synthesis.positivity-of-values-is-additivity-of-non-negative-weights-on-effects}, clause (v)); if univalence is asked to hold after the sector average of an observable as well as before, the observable is even or odd (\\claimref{synthesis.records-keep-even-states-even-only-for-parity-homogeneous-observables}), which is a reading of recording and not a theorem about it, recorded side by side with the stationary-implies-even theorem (\\claimref{synthesis.univalence-from-even-stationary-dynamics}). Which observables are physical stays open. (24 November; \\claimref{synthesis.additive-weights-on-the-even-projectors-are-linear-from-three-modes-on}.) The tie between this item and the item on which projectors can label a record holds on two modes only: from three modes on, additive weights on the projectors of the even subalgebra alone are linear on the even subalgebra, and none is two-valued (proved, given the theorem for every size from four). This does not decide the item: it says nothing on whether odd elements are observables or on their values.",
+   "Done (10 November; \\claimref{synthesis.born-weights-under-positivity-a-state-sharp-on-an-atom-is-its-trace-functional}): for every atom of every $\\Cl_{k}(p,q)$ and every state sharp on it; the stored Born account cites it in place of the imported envariance argument (Leon's decision 4), which relocates the non-contextuality assumption into (P) and is not a derivation of the Born rule. Not done: that physical states are sharp. The item as posed: obtain the Born weights from (P) and sharpness on a primitive idempotent, in place of the imported envariance argument. In the base this is done for one state: normalisation, positivity and the sharp value $2\\sqrt{2}$ of $C$ fix the functional on self-adjoint elements as $4\\langle Px\\rangle_{0}$, $P$ the saturating idempotent, and reality fixes it on all elements (clause (viii)); its reading as a Born rule is argued.",
+   "Done (18 November; \\claimref{synthesis.additive-weights-on-the-rational-projectors-of-two-modes-are-linear}): yes, and without the sign condition. Every weight on the projectors with rational coefficients of two modes that adds on orthogonal projectors is the restriction of a linear functional; with non-negativity and normalisation it is the restriction of exactly one state of (P). The item as posed: decide whether non-negative additive weights on the projectors with rational coefficients of two modes (size four over $\\Q$) are restrictions of linear functionals, a statement of Gleason type; two-valued weights are excluded there (\\claimref{synthesis.no-two-valued-weights-on-the-atoms-of-two-modes-the-even-subalgebra-admits-them}). Not done: more than two modes; other ordered fields. (24 November: more than two modes is done, see the paragraph of that day under known; other ordered fields are not.)",
+   "Done (18 November; \\claimref{synthesis.pell-values-are-the-running-maxima-of-the-pure-state-chsh-values-over-the-rationals}): the Pell values are the running maxima of the pure-state values for every denominator (proved). The item as posed: decide whether the pure-state values of the sector that meet the denominator law with equality are the running maxima among pure-state values for every denominator; this had been computed for denominators up to $400$ in the stored check and below $1200$ in a separate computation.",
+   "Answered in part (24 November). The fork stays open and is recorded here by Leon's decision of 24 November: the first reading, that every self-adjoint projector with rational coefficients can label a record, is Hypothesis (RP), a named hypothesis that is neither adopted nor rejected; it stays a hypothesis of the results that use it, and (P) stays the postulate. On the first branch (\\claimref{synthesis.under-rp-record-weights-bound-the-chsh-sum-of-correlators-on-two-modes}): (RP) with non-negative, context-independent, additive weights is (P) on the projectors, a relocation of (P) and not a derivation of it (argued); the sum of four separately recorded correlators is then bounded, $S^{2} < 8$, with no assumption on the value of the CHSH element, which no record has as its mean (proved on two modes at the stored settings; the extension to more modes is named and not carried out). On the second branch, products of local outcomes only (\\claimref{synthesis.local-records-give-the-chsh-bound-without-positivity-and-reversal-on-one-party-keeps-them}): the bound still follows, from (CP) (proved), and (P) is fixed at no number of modes, by the reversal on one party (argued on the scope of two fixed parties). The tie to the parity item holds on two modes only (\\claimref{synthesis.additive-weights-on-the-even-projectors-are-linear-from-three-modes-on}). The first step toward more than two modes named below is superseded by the paragraph of 24 November under known. The item as posed (18 November): which projectors can label a record: every projector with rational coefficients that is self-adjoint for the split, or only products of local outcomes? On the first reading, with weights that are non-negative, do not depend on the context and add on orthogonal projectors, the weights on two modes are the restriction of one state of (P), by the result on additive weights, and what (P) still assumes there is the value of elements whose spectral projectors are not rational. On the second, (P) is not fixed by such weights on two modes, by the stored one-parameter family (\\claimref{synthesis.local-weights-give-the-chsh-bound-and-do-not-fix-positivity-of-values}). The choice is a reading of the residual postulate and is Leon's; it is tied to the parity item above, since the theorem uses projectors that are odd under the total parity (argued). With it: more than two modes, where a first step is to show that any two rational vectors of $\\Q^{2^{\\ell}}$ lie in a four-dimensional rational subspace similar to the standard one, which needs an imported fact on the representation of positive rationals by positive definite rational forms of dimension at least four (named as the candidate, not checked); and the prior art, to be read before the result is described as new: Mushtari, Lobachevskii J. Math. 9 (2001) 47, so far read through a summary only.",
+   "New (24 November). The flag-sector form of (RP): take as record labels only the sector projectors of Witt flags adapted to the split, the family that the wording of the stored recording premise names (\\claimref{one-relation.recorded-sectors-superselected-premise}; that premise names neither weights nor a sign). These projectors are parity-even and form a proper subfamily of the even projectors, which the corollary on even projectors does not cover (\\claimref{synthesis.additive-weights-on-the-even-projectors-are-linear-from-three-modes-on}, note). On two modes the family gives nothing, the blocks having size two. An exact test at three modes: decide whether the vacua of the maximal isotropic subspaces of $\\Q^{3,3}$ are exactly the rational rays of the two blocks of size four (conjectured; the Klein correspondence, from memory). If they are, the corollary applies to them, and the flag-sector form with non-negative additive frequencies would be (P) on the even subalgebra of three modes, with no projector beyond those the recording premises already name. It ends at three modes if the identification fails. For four or more modes the flag vacua are a proper subfamily of the rays and the question is open either way. Nothing of this is computed.",
+   "New (24 November; conjectured). Decide whether a functional whose weights on products of local records are non-negative at every number of copies is a state or the reversal of a state on one party. Known: within the stored one-parameter family on two modes, two copies leave exactly the state and its reversal (\\claimref{synthesis.local-records-give-the-chsh-bound-without-positivity-and-reversal-on-one-party-keeps-them}, clause (v)). The general question is that of positivity of maps under tensor powers (prior art, cited from memory, to be read first). A proof would say that local records at every number of copies fix (P) up to the reversal; a third survivor would be a further candidate for an independence model. Ordered fields other than $\\Q$ are not treated."
+  ],
+  "success": "(P) derived from the series' structure, or shown independent of the full premise set; with the split that defines the adjoint traced to a stored premise (or shown to be a further datum), and the status of parity-odd elements as observables decided. A derivation of sharpness on an atom for physical states would settle the Born-rule part given (P).",
+  "entities": [
+   "synthesis.premise-positivity-of-values",
+   "synthesis.chsh-bound-for-two-subsystems-of-a-clifford-algebra-by-a-rational-certificate",
+   "synthesis.born-weights-under-positivity-a-state-sharp-on-an-atom-is-its-trace-functional",
+   "synthesis.positivity-of-values-is-additivity-of-non-negative-weights-on-effects",
+   "synthesis.splits-adapted-to-the-null-pairs-and-the-states-common-to-all-of-them",
+   "synthesis.local-weights-give-the-chsh-bound-and-do-not-fix-positivity-of-values",
+   "synthesis.records-keep-even-states-even-only-for-parity-homogeneous-observables",
+   "synthesis.no-two-valued-weights-on-the-atoms-of-two-modes-the-even-subalgebra-admits-them",
+   "synthesis.additive-weights-on-the-rational-projectors-of-two-modes-are-linear",
+   "synthesis.pell-values-are-the-running-maxima-of-the-pure-state-chsh-values-over-the-rationals",
+   "synthesis.additive-weights-on-the-rational-projectors-are-linear-in-every-size-from-four",
+   "synthesis.positive-rationals-are-the-squares-of-the-even-subalgebra-of-cl-three",
+   "synthesis.additive-weights-on-the-even-projectors-are-linear-from-three-modes-on",
+   "synthesis.under-rp-record-weights-bound-the-chsh-sum-of-correlators-on-two-modes",
+   "synthesis.local-records-give-the-chsh-bound-without-positivity-and-reversal-on-one-party-keeps-them"
+  ],
+  "added": "2026-11-10"
+ },
+ "entities": [
+  {
+   "id": "synthesis.premise-positivity-of-values",
+   "title": "Premise (P): positivity of values",
+   "kind": "claim",
+   "status": "postulate",
+   "subject": "clifford-structure",
+   "one_liner": "Premise (P), assumed and not a foundation postulate: values are given by a state, a $k$-linear $\\omega$ on $\\Cl_{k}(p,q)$ with $\\omega(1) = 1$, $\\omega(xx^{\\dagger}) \\ge 0$ and $\\omega(x^{\\dagger}) = \\omega(x)$, $\\dagger$ the blade inverse, relative to the split of the generators into squares $+1$ and $-1$ that defines the modes; it turns $C^{2} = 4 - XY$ into Tsirelson's bound, and without positivity the value $4$ occurs.",
+   "used_by": 15,
+   "past_cone_size": 0,
+   "future_cone_size": 20
+  },
+  {
+   "id": "synthesis.chsh-bound-for-two-subsystems-of-a-clifford-algebra-by-a-rational-certificate",
+   "title": "CHSH bound under positivity (P): certificate, blade lemma and $\\Cl(2,2)$ realisation",
+   "kind": "claim",
+   "status": "proved",
+   "subject": "clifford-structure",
+   "one_liner": "Under Hypothesis (P) (values are given by a state, a linear $\\omega$ with $\\omega(1) = 1$, $\\omega(xx^{\\dagger}) \\ge 0$, $\\omega(x^{\\dagger}) = \\omega(x)$; assumed, not derived), commuting pairs of self-adjoint square-one elements of a rational Clifford algebra satisfy $C^{2} = 4 - XY$, $8 - C^{2} = \\tfrac12(Z^{\\dagger}Z + S_{A}^{2} + S_{B}^{2})$ and $\\omega(C)^{2} \\le 8$ (strictly over $\\Q$); blades anticommuting within the pairs give $C^{2} = 4 + 4K$ and states of value $8r$, $8r^{2} \\le 1$; without positivity the value $4$ occurs; in the one-mode Klein-twisted realisation in $\\Cl(2,2)$, with parity-odd directions, $C^{2} = 4 + 4(a_{1} \\wedge a_{2})(b_{1} \\wedge b_{2})e_{1}f_{2}$ and the saturating state at blade settings is $\\tfrac14(1 + e_{1}f_{2}) + \\tfrac{\\sqrt{2}}{8}C$.",
+   "holds_given": [
+    "synthesis.premise-positivity-of-values"
+   ],
+   "used_by": 11,
+   "past_cone_size": 39,
+   "future_cone_size": 18
+  },
+  {
+   "id": "synthesis.born-weights-under-positivity-a-state-sharp-on-an-atom-is-its-trace-functional",
+   "title": "Born weights under positivity (P): a state sharp on an atom is that atom's functional",
+   "kind": "claim",
+   "status": "proved",
+   "subject": "clifford-structure",
+   "one_liner": "Under (P), in $\\Cl_{k}(p,q)$ over any ordered field: a state sharp on an atom $\\Pi$ (an idempotent, self-adjoint for the split of (P), whose corner has only the multiples of $\\Pi$ self-adjoint; atoms exist in every signature) is $x \\mapsto \\langle\\Pi x\\rangle_{0}/\\langle\\Pi\\rangle_{0}$, so the weight of a projector $E$ is the squared norm $\\langle(E\\Pi)^{\\dagger}E\\Pi\\rangle_{0}/\\langle\\Pi\\rangle_{0}$, in $k$ with no square root; each clause of (P) and the atom condition are needed; this relocates the non-contextuality assumption of the envariance argument (Zurek, prior art) into the linearity of (P) and does not remove it, and physical states are not shown to be sharp.",
+   "holds_given": [
+    "synthesis.premise-positivity-of-values"
+   ],
+   "used_by": 5,
+   "past_cone_size": 41,
+   "future_cone_size": 11
+  },
+  {
+   "id": "synthesis.positivity-of-values-is-additivity-of-non-negative-weights-on-effects",
+   "title": "Positivity (P) as additive weights on effects (reading argued); parity average adds none",
+   "kind": "claim",
+   "status": "proved",
+   "subject": "clifford-structure",
+   "one_liner": "Under the stated definitions, in $\\Cl_{k}(p,q)$ over $\\Q$ or an Archimedean ordered field: the states of (P) are exactly the non-negative, normalised, additive weights on effects (over $\\Q$ additivity alone gives linearity; close to a restatement of (P), and that the stored postulate that weights exist and add means this, for effects that do not commute, is argued, not proved); the parity average maps positive elements to positive elements and creates no positivity; and for even states the CHSH element of mixed-parity directions has the value of $Xu + Z\\Gamma$, up to $|X| + |Z|$ (for example $\\tfrac{14}{5}$), not that of the averaged directions.",
+   "holds_given": [
+    "singularity.c1-curvature-cutoff",
+    "singularity.c2-cell-density",
+    "singularity.c3-counted-epoch",
+    "singularity.l-boundary-mode-locality",
+    "singularity.p-univalence",
+    "singularity.r-regularity-fixed-locus",
+    "singularity.rate-models-kinematic-inputs-l-u",
+    "synthesis.premise-positivity-of-values"
+   ],
+   "used_by": 4,
+   "past_cone_size": 120,
+   "future_cone_size": 9
+  },
+  {
+   "id": "synthesis.splits-adapted-to-the-null-pairs-and-the-states-common-to-all-of-them",
+   "title": "Splits adapted to the isotropic subspaces of the null pairs; states of (P) common to all",
+   "kind": "claim",
+   "status": "proved",
+   "subject": "clifford-structure",
+   "one_liner": "In $\\Cl_{k}(\\ell,\\ell)$ the two isotropic subspaces spanned by the null pairs (the pairs up to a change of dual bases, which keeps the anticommutation relations) fix the split behind the adjoint of (P) only up to a positive definite form on one of them (for one mode a scale; the stored boosted frame is one case); the null pairs themselves, as vectors, fix it. Given (P), the states common to all adapted splits are exactly the mixtures of the sector projectors of the number element, and with one mode per party and the directions of any one adapted split they give the CHSH element at most $2$.",
+   "holds_given": [
+    "sheaf.tameness",
+    "singularity.c1-curvature-cutoff",
+    "singularity.c2-cell-density",
+    "singularity.c3-counted-epoch",
+    "singularity.l-boundary-mode-locality",
+    "singularity.p-univalence",
+    "singularity.r-regularity-fixed-locus",
+    "singularity.rate-models-kinematic-inputs-l-u",
+    "synthesis.premise-positivity-of-values"
+   ],
+   "used_by": 0,
+   "past_cone_size": 179,
+   "future_cone_size": 0
+  },
+  {
+   "id": "synthesis.local-weights-give-the-chsh-bound-and-do-not-fix-positivity-of-values",
+   "title": "One twisted mode per party: local weights bound CHSH; they and total parity give no (P)",
+   "kind": "claim",
+   "status": "proved",
+   "subject": "clifford-structure",
+   "one_liner": "In $\\Cl_{k}(2,2)$, $k$ a subfield of $\\R$, with one twisted mode per party and directions as observables, assuming non-negative weights at every pair of local directions, $\\lambda(C)^{2} \\le 8$ holds without (P) and the assumption excludes the box functional (weight $-\\tfrac{1}{10}$); the functionals $\\langle(1 - U - V + cK)x\\rangle_{0}$ agree on all products of local observables and satisfy (P) only for $c = -1$; the mode-wise parity average reduces (P) to four non-negative weights, the total-parity average does not give it.",
+   "holds_given": [
+    "sheaf.tameness",
+    "singularity.c1-curvature-cutoff",
+    "singularity.c2-cell-density",
+    "singularity.c3-counted-epoch",
+    "singularity.l-boundary-mode-locality",
+    "singularity.p-univalence",
+    "singularity.r-regularity-fixed-locus",
+    "singularity.rate-models-kinematic-inputs-l-u",
+    "synthesis.premise-positivity-of-values"
+   ],
+   "used_by": 0,
+   "past_cone_size": 143,
+   "future_cone_size": 0
+  },
+  {
+   "id": "synthesis.records-keep-even-states-even-only-for-parity-homogeneous-observables",
+   "title": "Sector average (x + axa)/2 keeps even states of (P) even iff a is parity-homogeneous",
+   "kind": "claim",
+   "status": "proved",
+   "subject": "clifford-structure",
+   "one_liner": "In $\\Cl_{k}(\\ell,\\ell)$ under (P), the sector average $E_{a}(x) = \\tfrac12(x + axa)$ of an observable (a record of $a$, on a reading that is argued) sends every even state to an even state exactly when $a$ is even or odd; with one twisted mode per party the homogeneous settings give every even state $|\\omega(C)| \\le 2$, a mixed setting gives $\\tfrac{14}{5}$ and its record breaks evenness, and two modes per party with odd observables give $\\tfrac83$.",
+   "holds_given": [
+    "singularity.c1-curvature-cutoff",
+    "singularity.c2-cell-density",
+    "singularity.c3-counted-epoch",
+    "singularity.l-boundary-mode-locality",
+    "singularity.p-univalence",
+    "singularity.r-regularity-fixed-locus",
+    "singularity.rate-models-kinematic-inputs-l-u",
+    "synthesis.premise-positivity-of-values"
+   ],
+   "used_by": 1,
+   "past_cone_size": 121,
+   "future_cone_size": 4
+  },
+  {
+   "id": "synthesis.no-two-valued-weights-on-the-atoms-of-two-modes-the-even-subalgebra-admits-them",
+   "title": "No two-valued weights on the rational atoms of two modes; the even subalgebra admits them",
+   "kind": "claim",
+   "status": "proved",
+   "subject": "clifford-structure",
+   "one_liner": "In $\\Cl_{\\Q}(2,2)$, eighteen atoms with rational coefficients (rank-one projectors, not only those of rational unit vectors) built from the ladder pairs form nine contexts with each atom in two, so no function to $\\{0,1\\}$ sums to $1$ on every context, and nine blades in a square have row products $1, 1, -1$ and column products $1, 1, 1$; the even subalgebra of two modes admits a two-valued additive weight on its self-adjoint idempotents.",
+   "holds_given": [
+    "singularity.c1-curvature-cutoff",
+    "singularity.c2-cell-density",
+    "singularity.c3-counted-epoch",
+    "singularity.l-boundary-mode-locality",
+    "singularity.p-univalence",
+    "singularity.r-regularity-fixed-locus",
+    "singularity.rate-models-kinematic-inputs-l-u",
+    "synthesis.premise-positivity-of-values"
+   ],
+   "used_by": 1,
+   "past_cone_size": 121,
+   "future_cone_size": 5
+  },
+  {
+   "id": "synthesis.additive-weights-on-the-rational-projectors-of-two-modes-are-linear",
+   "title": "Additive weights on the rational projectors of two modes are linear; no sign condition",
+   "kind": "claim",
+   "status": "proved",
+   "subject": "clifford-structure",
+   "one_liner": "In $\\Cl_{\\Q}(2,2)$, with projectors the symmetric idempotents of $\\Mat_{4}(\\Q)$ and rays read as rational rotors of $\\Cl_{\\Q}^{+}(3,0)$ (frames are cosets of half-turn groups), every function on projectors that adds on orthogonal ones, with values in any rational vector space and no sign condition, is the restriction of a linear functional, $\\mu(\\Pi_{r}) = \\sum\\rho_{ij}r_{i}r_{j}/(r \\cdot r)$; with non-negativity and normalisation these are exactly the restrictions of the states of (P) to the projectors (that elements with irrational spectral projectors, such as the CHSH element, take the value of the linear extension stays part of (P)); on the atoms of rational unit vectors alone additive weights that are not linear exist (known; a parity form is proved here).",
+   "used_by": 3,
+   "past_cone_size": 23,
+   "future_cone_size": 4
+  },
+  {
+   "id": "synthesis.pell-values-are-the-running-maxima-of-the-pure-state-chsh-values-over-the-rationals",
+   "title": "Pell values are the running maxima of pure-state CHSH values over the rationals",
+   "kind": "claim",
+   "status": "proved",
+   "subject": "clifford-structure",
+   "one_liner": "For the pure states of the sector of $\\Cl_{\\Q}(2,2)$ at the stored settings, a value $P/Q$ in lowest terms has $8 - (P/Q)^{2} = 4b^{2}/Q^{2}$ with $b = 1$ (the Pell values $S_{n}$) or $b \\ge 7$, and since $Q_{n+1}^{2} < 34Q_{n}^{2}$ every value with $b \\ge 7$ is below the Pell value of the largest smaller denominator; so the running maxima by denominator are exactly $2, \\tfrac{14}{5}, \\tfrac{82}{29}, \\tfrac{478}{169}, \\dots$ for every denominator.",
+   "holds_given": [
+    "synthesis.premise-positivity-of-values"
+   ],
+   "used_by": 0,
+   "past_cone_size": 42,
+   "future_cone_size": 0
+  },
+  {
+   "id": "synthesis.additive-weights-on-the-rational-projectors-are-linear-in-every-size-from-four",
+   "title": "Additive weights on rational projectors are linear from size four: two or more modes",
+   "kind": "claim",
+   "status": "proved",
+   "subject": "clifford-structure",
+   "one_liner": "For every $n \\ge 4$, and so for the algebra $\\Cl_{\\Q}(\\ell,\\ell) \\cong \\Mat_{2^{\\ell}}(\\Q)$ of $\\ell \\ge 2$ modes, a function on the symmetric idempotents that adds on orthogonal ones, with values in a rational vector space and no sign condition, is the restriction of a linear functional (given the stored theorem for size four): every rational vector lies in the reflection $-u\\,\\Q^{T}u^{-1}$ of a coordinate four-space, found from four squares, in which vectors of smaller support fill three hyperplanes; the pairwise route fails ($e_{1}$ and $e_{2} + e_{3} + e_{4} + 2e_{5}$ lie in no four-space similar to the standard one, since $7$ is not a sum of three squares).",
+   "used_by": 2,
+   "past_cone_size": 28,
+   "future_cone_size": 2
+  },
+  {
+   "id": "synthesis.positive-rationals-are-the-squares-of-the-even-subalgebra-of-cl-three",
+   "title": "Positive rationals are the squares x x~ of the even subalgebra of Cl(3,0); the order of Q",
+   "kind": "claim",
+   "status": "proved",
+   "subject": "clifford-structure",
+   "one_liner": "In $\\Cl^{+}_{\\Q}(3,0)$ the square $x\\tilde{x} = x_{0}^{2} + x_{1}^{2} + x_{2}^{2} + x_{3}^{2}$ is multiplicative and (Lagrange's theorem, proved here by the descent $x \\mapsto x\\tilde{y}/m$) takes every positive rational value; so $\\Q$ has exactly one ordering and its positive cone is $\\{x\\tilde{x} : x \\ne 0\\}$, three components do not suffice (no rational bivector squares to $-7$), and every positive semidefinite element of $\\Mat_{n}(\\Q)$ is a sum of at most $4n$ squares $yy^{T}$.",
+   "used_by": 1,
+   "past_cone_size": 21,
+   "future_cone_size": 3
+  },
+  {
+   "id": "synthesis.additive-weights-on-the-even-projectors-are-linear-from-three-modes-on",
+   "title": "Additive weights on parity-even rational projectors are linear from three modes on",
+   "kind": "claim",
+   "status": "proved",
+   "subject": "clifford-structure",
+   "one_liner": "A corollary, given the stored theorem for every size from four: in $\\Cl_{\\Q}(\\ell,\\ell)$ the even subalgebra is the commutant of the pseudoscalar $\\Gamma$, two matrix blocks of size $2^{\\ell-1}$ with identities $\\tfrac12(1 \\pm \\Gamma)$, so for $\\ell \\ge 3$ a function defined only on the self-adjoint idempotents of the even subalgebra that adds on orthogonal ones is the restriction of a linear map on the even subalgebra (with non-negativity and normalisation, of a state of (P), unique among those vanishing on odd elements; other states may restrict to the same weight), while for $\\ell = 2$ (blocks of size two) a parity weight is additive and not linear; the sign and the status of odd elements are not decided.",
+   "used_by": 0,
+   "past_cone_size": 29,
+   "future_cone_size": 0
+  },
+  {
+   "id": "synthesis.under-rp-record-weights-bound-the-chsh-sum-of-correlators-on-two-modes",
+   "title": "Under Hypothesis (RP): record weights bound the CHSH sum of correlators on two modes",
+   "kind": "claim",
+   "status": "proved",
+   "subject": "clifford-structure",
+   "one_liner": "Under Hypothesis (RP) (a reading, not a premise: every self-adjoint idempotent of $\\Cl_{\\Q}(2,2)$ with rational coefficients can label a record, with non-negative weights that do not depend on the context and add on orthogonal projectors), the CHSH sum of four correlators at the stored settings equals $L(C)$ for the linear functional of the theorem on additive weights and satisfies $S^{2} < 8$, with no assumption on the value of the element $C = 2(E_{11} + E_{12} + E_{21} - E_{22}) - 2$, which is a combination of four rational projectors but of no commuting ones ($C^{3} = 8C$); that $L(C)$ is the value of $C$ itself stays a convention or part of (P), and the stored functional of value $4$ is excluded only by the sign on projectors that are not joint local outcomes.",
+   "used_by": 0,
+   "past_cone_size": 24,
+   "future_cone_size": 0
+  },
+  {
+   "id": "synthesis.local-records-give-the-chsh-bound-without-positivity-and-reversal-on-one-party-keeps-them",
+   "title": "Under (CP) one party's values bound CHSH without (P); local record weights do not fix (P)",
+   "kind": "claim",
+   "status": "proved",
+   "subject": "clifford-structure",
+   "one_liner": "In $\\Cl_{k}(\\ell,\\ell)$ with the modes split between two parties: $4 + 2t^{2} - 2tC$ is a sum of four squares $s^{2}F$ ($s$ of one party, $F$ an outcome of the other), so non-negative values of one party given the other's outcomes (Hypothesis (CP)) give $\\lambda(C)^{2} \\le 8$ without (P) (over $\\Q$, for a party of two or more modes, from non-negative additive weights of its records given each outcome of the other party, with the same marginal for both of the other party's settings); and the adjoint applied on one party's factor turns every state into a functional with the same weights on all sequences of local records at every number of modes (and the same values on products of one observable per party, not on all products of local observables), which on two modes has weight $-\\tfrac12$ on a joint outcome and is exposed by one unitary between the parties.",
+   "used_by": 0,
+   "past_cone_size": 42,
+   "future_cone_size": 0
+  }
+ ],
+ "work_in_store": [
+  "synthesis.additive-weights-on-the-even-projectors-are-linear-from-three-modes-on",
+  "synthesis.additive-weights-on-the-rational-projectors-are-linear-in-every-size-from-four",
+  "synthesis.additive-weights-on-the-rational-projectors-of-two-modes-are-linear",
+  "synthesis.born-weights-under-positivity-a-state-sharp-on-an-atom-is-its-trace-functional",
+  "synthesis.local-records-give-the-chsh-bound-without-positivity-and-reversal-on-one-party-keeps-them",
+  "synthesis.local-weights-give-the-chsh-bound-and-do-not-fix-positivity-of-values",
+  "synthesis.no-two-valued-weights-on-the-atoms-of-two-modes-the-even-subalgebra-admits-them",
+  "synthesis.pell-values-are-the-running-maxima-of-the-pure-state-chsh-values-over-the-rationals",
+  "synthesis.positive-rationals-are-the-squares-of-the-even-subalgebra-of-cl-three",
+  "synthesis.positivity-of-values-is-additivity-of-non-negative-weights-on-effects",
+  "synthesis.premise-positivity-of-values",
+  "synthesis.records-keep-even-states-even-only-for-parity-homogeneous-observables",
+  "synthesis.splits-adapted-to-the-null-pairs-and-the-states-common-to-all-of-them",
+  "synthesis.under-rp-record-weights-bound-the-chsh-sum-of-correlators-on-two-modes"
+ ]
+}

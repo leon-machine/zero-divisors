@@ -1,0 +1,18 @@
+synthesis.dyadic-atoms-of-two-modes-and-the-three-notions-of-state-that-separate-there
+  check_blades_have_integer_matrices_and_matrix_units_have_dyadic_coefficients: 2 of 8 sampled perturbations survive (27 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 294 col 40: 0 -> 1   ok = ok and all(dyadic(c) for i in (0, 5, 7) for j in (2, 6) for c in m3.prod(m3.s[i], m3.sd[j]).val
+   *survives  line 294 col 62: 6 -> 7   ok = ok and all(dyadic(c) for i in (0, 5, 7) for j in (2, 6) for c in m3.prod(m3.s[i], m3.sd[j]).val
+  check_atoms_with_dyadic_coefficients_are_four_twenty_four_and_unbounded_from_five_coordinates: 2 of 8 sampled perturbations survive (96 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 309 col 60: 4 -> 5   ok = ok and all((a * a + b * b) % 4 != 0 for a in range(4) for b in range(4) if a % 2 or b % 2)
+   *survives  line 333 col 47: 1 -> 2   ok = ok and not projector_is_dyadic((1, 1, 1, 0)) and not projector_is_dyadic((2, 1, 0, 0))
+  check_dyadic_pure_states_have_chsh_value_at_most_two_at_every_dyadic_configuration: 1 of 8 sampled perturbations survive (65 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 380 col 28: 1 -> 2   ok = ok and len(refl) > 1 and tuple(tuple(int(2 * t) for t in row) for row in m2.mat(refl)) in idx
+  check_stored_family_separates_mixtures_states_and_non_negative_weights: 1 of 8 sampled perturbations survive (202 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 432 col 30: 1 -> 2   ok = ok and 8 * r0 * r0 < 1 and 8 * r0 > 2
+  check_spectator_mode_gives_dyadic_atoms_with_values_above_two: 3 of 8 sampled perturbations survive (136 literals; 5 killed by an exception, not an assert) ok
+   *survives  line 503 col 19: 2 -> 3   m2, m3 = Modes(2), Modes(3)
+   *survives  line 546 col 29: 5 -> 6   ok = ok and best > F(14, 5) and best > F(2828, 1000)
+   *survives  line 557 col 46: 5 -> 6   for shift, cross in ((0, 0), (1, 2), (-3, 5)):
+  check_odd_denominators_outside_the_sector_and_primes_one_modulo_four_inside: 2 of 8 sampled perturbations survive (58 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 584 col 33: 1 -> 2   for x in range(-BOX2, BOX2 + 1):
+   *survives  line 601 col 34: 1 -> 2   if val.denominator == 1:

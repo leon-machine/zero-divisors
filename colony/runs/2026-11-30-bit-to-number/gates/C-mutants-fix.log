@@ -1,0 +1,10 @@
+synthesis.totally-singular-codes-of-blades-atoms-corners-and-the-clock-over-the-dyadic-ring
+  check_totally_singular_codes_are_the_commuting_square_one_blades_and_give_idempotents: 0 of 8 sampled perturbations survive (16 literals; 1 killed by an exception, not an assert) ok
+  check_gauss_sum_over_the_quotient_fixes_dimension_and_kernel_for_all_signatures_to_eight: 0 of 8 sampled perturbations survive (60 literals) ok
+  check_corner_of_an_atom_is_cl_zero_d_and_matrix_units_form_a_dyadic_basis: 0 of 8 sampled perturbations survive (73 literals; 2 killed by an exception, not an assert) ok
+  check_primitive_needs_an_ordered_field_and_scalar_parts_are_multiples_of_the_atom_weight: 3 of 8 sampled perturbations survive (108 literals) ok
+   *survives  line 378 col 14: 1 -> 2   for d in (1, 2):
+   *survives  line 420 col 52: 1 -> 2   for a, b, mask in ((F(1), F(1, 2), 1), (F(2), F(1, 3), 6), (F(1), F(3), 11)):
+   *survives  line 431 col 43: 1 -> 2   assert r != 1 or any(abs(c) * 4 != 1 for c in E.values())      # not an atom of a code
+  check_even_codes_of_half_dimension_exist_exactly_at_clock_position_zero_and_the_length_eight_code: 1 of 8 sampled perturbations survive (112 literals; 2 killed by an exception, not an assert) ok
+   *survives  line 453 col 56: 6 -> 7   maximal = singular_codes(E, qv, bf)[-1] if n <= 6 else greedy_codes(E, qv, bf)

@@ -1,0 +1,8 @@
+synthesis.exact-window-sugawara-splits-as-lie-brackets-and-the-algebra-of-the-sixteen-channels (version 1): Exact window Sugawara splits as Lie brackets; the 78-dimensional algebra of the sixteen
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_bracket_is_a_lie_bracket_exactly_when_the_antisymmetrised_tensor_vanishes
+  pass  check.py::check_window_energy_is_the_sum_of_the_sugawara_parts_for_a_passing_family_only
+  pass  check.py::check_the_sixteen_bracket_is_the_scalar_part_plus_a_third_of_the_bivector_part
+  pass  check.py::check_killing_form_and_dynkin_diagram_of_the_algebra_of_dimension_seventy_eight
+  pass  check.py::check_stored_subalgebras_of_the_chain_only_so10_with_the_number_generator_removes_the_remainder
+all 5 checks passed

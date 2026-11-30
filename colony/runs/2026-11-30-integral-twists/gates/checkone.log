@@ -1,0 +1,10 @@
+synthesis.integral-twists-of-a-window-array-and-the-exact-entropy-at-twist-one-third (version 1): Integral twists of a window array and the exact entropy at twist one third
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_integral_twists_are_five_and_three_of_them_have_a_real_self_dual_point
+  pass  check.py::check_weber_forms_of_the_five_partition_functions_and_their_inversions
+  pass  check.py::check_degree_three_theta_identity_by_a_sixth_turn_of_the_lattice
+  pass  check.py::check_exact_value_at_twist_one_third
+  pass  check.py::check_closed_forms_of_the_stored_numbers_at_twist_one_third
+  pass  check.py::check_no_whole_number_of_bits_with_an_array_at_twist_one_third
+  pass  check.py::check_pell_step_of_the_stored_chsh_records_is_the_square_of_the_same_unit
+all 7 checks passed

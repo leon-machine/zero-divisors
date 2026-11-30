@@ -1,0 +1,21 @@
+functions:
+  check_totally_singular_codes_are_the_commuting_square_one_blades_and_give_idempotents:
+    kind: complete
+    clauses: ["(i) for every subspace of F_2^n in the 14 signatures with n <= 4: q vanishes on it exactly when all its blades square to 1 in GA, and then they commute", "(i) for each of the 78 totally singular codes there: the 2^m products are idempotent, with pairwise vanishing products and sum 1, supported on the code's blades with coefficients +-2^-m (170 idempotents)"]
+    omits: "complete only for n <= 4; the general statement is the proof's"
+  check_gauss_sum_over_the_quotient_fixes_dimension_and_kernel_for_all_signatures_to_eight:
+    kind: partial
+    clauses: ["(ii) G equals the sum over C^perp and q is constant on cosets, for every totally singular code of the 27 signatures with n <= 6 (1069 codes)", "(iii) for all 44 signatures with n <= 8: G is the stored value; every maximal code examined has the dimension m, the size of C^perp, the anisotropic quotient, G = |C| (1, 0, -2) and the membership of z of the table"]
+    omits: "for n = 7, 8 the maximal codes are those grown from every singular starting vector in two orders, not all of them; the dimension formula for C^perp is tested only through the sizes; the forms are the stored closed forms (compared with GA products in the first check for n <= 4)"
+  check_corner_of_an_atom_is_cl_zero_d_and_matrix_units_form_a_dyadic_basis:
+    kind: sampled
+    clauses: ["(iv) for one maximal code in each of the 20 signatures with n <= 5 and in (3,3), (2,4): Pi e_T Pi is e_T Pi on C^perp and 0 elsewhere, the corner has rank 2^d and the multiplication table of Cl(0,d)", "(v) for n <= 5: conjugation by every blade permutes the idempotents by the stated signs, the orbits are one or two, the 2^n elements g c g'^-1 have dyadic coefficients and a power of two as determinant; for n <= 4 all their products are those of matrix units", "the eight rows of the table of clause (i) of the stored theorem on weights"]
+    omits: "one maximal code per signature; the non-maximal case of (iv) and rings other than the rationals are the proof's"
+  check_primitive_needs_an_ordered_field_and_scalar_parts_are_multiples_of_the_atom_weight:
+    kind: sampled
+    clauses: ["(iv) Cl(0,1) and Cl(0,2) have no idempotent but 0, 1 with coefficients in the quarter integers from -1 to 1; 3 + e_1 is idempotent in Cl(0,1) modulo 5; modulo 3, Cl(0,1) has no idempotent but 0, 1 and Cl(0,2) has twelve others, 2 + 2e_1 + 2e_2 among them", "(vi) every idempotent of Cl(1,1), Cl(2,0), Cl(1,0) on that grid other than 0, 1 has scalar part 1/2 (60, 60, 2 of them); a boosted idempotent of Cl(1,1); conjugated sums of r idempotents of a maximal code of Cl(2,2) have scalar part r/4"]
+    omits: "a grid and four algebras; the general statements (no idempotent in Cl_R(0,d) over a subring of an ordered field; scalar part r/2^m) are the proof's"
+  check_even_codes_of_half_dimension_exist_exactly_at_clock_position_zero_and_the_length_eight_code:
+    kind: partial
+    clauses: ["(vii) for all 44 signatures with n <= 8: the Gauss sum over the even sets is half the sum of the two Gauss sums and has the stated value, and the maximal totally singular codes of even sets have the stated dimension, n/2 exactly for p - q = 0 mod 8", "(vii) (8,0): q is |S|/2 mod 2 on even sets; 270 maximal codes, exactly 30 of even sets, each with weights 0, 4 (14 times), 8 and self-orthogonal; the stated code is one of them and is totally singular in (0,8) and (4,4)", "(vii) its sixteen idempotents in Cl(8,0): idempotent, pairwise vanishing products, sum 1, coefficients +-1/16, eight in each class of the pseudoscalar, corner of rank one"]
+    omits: "for n = 7, 8 other than (8,0) the maximal even codes are grown from every singular vector, not enumerated; lengths above 8 are the proof's; the matrix-ring isomorphism at n = 8 is the proof's (clauses (iv), (v))"

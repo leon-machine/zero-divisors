@@ -1,0 +1,8 @@
+synthesis.dyadic-atoms-of-two-modes-and-the-three-notions-of-state-that-separate-there  (store/claims/synthesis.dyadic-atoms-of-two-modes-and-the-three-notions-of-state-that-separate-there)
+  I400  check_atoms_with_dyadic_coefficients_are_four_twenty_four_and_unbounded_from_five_coordinates: pass in 0.11 s
+  I400  check_blades_have_integer_matrices_and_matrix_units_have_dyadic_coefficients: pass in 0.47 s
+  I400  check_dyadic_pure_states_have_chsh_value_at_most_two_at_every_dyadic_configuration: pass in 0.83 s
+  I400  check_odd_denominators_outside_the_sector_and_primes_one_modulo_four_inside: pass in 0.11 s
+  I400  check_spectator_mode_gives_dyadic_atoms_with_values_above_two: pass in 0.27 s
+  I400  check_stored_family_separates_mixtures_states_and_non_negative_weights: pass in 0.44 s
+tp lint: 1 entities, 6 check functions run; 0 error(s), 0 warning(s), 6 info; 2.4 s

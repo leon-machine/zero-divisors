@@ -1,0 +1,70 @@
+== synthesis.integral-twists-of-a-window-array-and-the-exact-entropy-at-twist-one-third
+synthesis.integral-twists-of-a-window-array-and-the-exact-entropy-at-twist-one-third  (store/claims/synthesis.integral-twists-of-a-window-array-and-the-exact-entropy-at-twist-one-third)
+  I400  check_closed_forms_of_the_stored_numbers_at_twist_one_third: pass in 0.29 s
+  I400  check_degree_three_theta_identity_by_a_sixth_turn_of_the_lattice: pass in 0.06 s
+  I400  check_exact_value_at_twist_one_third: pass in 0.07 s
+  I400  check_integral_twists_are_five_and_three_of_them_have_a_real_self_dual_point: pass in 0.05 s
+  I400  check_no_whole_number_of_bits_with_an_array_at_twist_one_third: pass in 0.05 s
+  I400  check_pell_step_of_the_stored_chsh_records_is_the_square_of_the_same_unit: pass in 0.05 s
+  I400  check_weber_forms_of_the_five_partition_functions_and_their_inversions: pass in 0.32 s
+tp lint: 1 entities, 7 check functions run; 0 error(s), 0 warning(s), 7 info; 1.0 s
+synthesis.integral-twists-of-a-window-array-and-the-exact-entropy-at-twist-one-third (version 1): Integral twists of a window array and the exact entropy at twist one third
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_integral_twists_are_five_and_three_of_them_have_a_real_self_dual_point
+  pass  check.py::check_weber_forms_of_the_five_partition_functions_and_their_inversions
+  pass  check.py::check_degree_three_theta_identity_by_a_sixth_turn_of_the_lattice
+  pass  check.py::check_exact_value_at_twist_one_third
+  pass  check.py::check_closed_forms_of_the_stored_numbers_at_twist_one_third
+  pass  check.py::check_no_whole_number_of_bits_with_an_array_at_twist_one_third
+  pass  check.py::check_pell_step_of_the_stored_chsh_records_is_the_square_of_the_same_unit
+all 7 checks passed
+== synthesis.exact-window-sugawara-splits-as-lie-brackets-and-the-algebra-of-the-sixteen-channels
+synthesis.exact-window-sugawara-splits-as-lie-brackets-and-the-algebra-of-the-sixteen-channels  (store/claims/synthesis.exact-window-sugawara-splits-as-lie-brackets-and-the-algebra-of-the-sixteen-channels)
+  I400  check_bracket_is_a_lie_bracket_exactly_when_the_antisymmetrised_tensor_vanishes: pass in 1.05 s
+  I400  check_killing_form_and_dynkin_diagram_of_the_algebra_of_dimension_seventy_eight: pass in 1.12 s
+  I400  check_stored_subalgebras_of_the_chain_only_so10_with_the_number_generator_removes_the_remainder: pass in 0.22 s
+  I400  check_the_sixteen_bracket_is_the_scalar_part_plus_a_third_of_the_bivector_part: pass in 2.22 s
+  I400  check_window_energy_is_the_sum_of_the_sugawara_parts_for_a_passing_family_only: pass in 0.09 s
+tp lint: 1 entities, 5 check functions run; 0 error(s), 0 warning(s), 5 info; 4.9 s
+synthesis.exact-window-sugawara-splits-as-lie-brackets-and-the-algebra-of-the-sixteen-channels (version 1): Exact window Sugawara splits as Lie brackets; the 78-dimensional algebra of the sixteen
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_bracket_is_a_lie_bracket_exactly_when_the_antisymmetrised_tensor_vanishes
+  pass  check.py::check_window_energy_is_the_sum_of_the_sugawara_parts_for_a_passing_family_only
+  pass  check.py::check_the_sixteen_bracket_is_the_scalar_part_plus_a_third_of_the_bivector_part
+  pass  check.py::check_killing_form_and_dynkin_diagram_of_the_algebra_of_dimension_seventy_eight
+  pass  check.py::check_stored_subalgebras_of_the_chain_only_so10_with_the_number_generator_removes_the_remainder
+all 5 checks passed
+== synthesis.dyadic-atoms-of-two-modes-and-the-three-notions-of-state-that-separate-there
+synthesis.dyadic-atoms-of-two-modes-and-the-three-notions-of-state-that-separate-there  (store/claims/synthesis.dyadic-atoms-of-two-modes-and-the-three-notions-of-state-that-separate-there)
+  I400  check_atoms_with_dyadic_coefficients_are_four_twenty_four_and_unbounded_from_five_coordinates: pass in 0.12 s
+  I400  check_blades_have_integer_matrices_and_matrix_units_have_dyadic_coefficients: pass in 0.52 s
+  I400  check_dyadic_pure_states_have_chsh_value_at_most_two_at_every_dyadic_configuration: pass in 0.78 s
+  I400  check_odd_denominators_outside_the_sector_and_primes_one_modulo_four_inside: pass in 0.09 s
+  I400  check_spectator_mode_gives_dyadic_atoms_with_values_above_two: pass in 0.25 s
+  I400  check_stored_family_separates_mixtures_states_and_non_negative_weights: pass in 0.37 s
+tp lint: 1 entities, 6 check functions run; 0 error(s), 0 warning(s), 6 info; 2.3 s
+synthesis.dyadic-atoms-of-two-modes-and-the-three-notions-of-state-that-separate-there (version 1): Dyadic coefficients on two modes: twenty-four atoms and three notions of state
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_blades_have_integer_matrices_and_matrix_units_have_dyadic_coefficients
+  pass  check.py::check_atoms_with_dyadic_coefficients_are_four_twenty_four_and_unbounded_from_five_coordinates
+  pass  check.py::check_dyadic_pure_states_have_chsh_value_at_most_two_at_every_dyadic_configuration
+  pass  check.py::check_stored_family_separates_mixtures_states_and_non_negative_weights
+  pass  check.py::check_spectator_mode_gives_dyadic_atoms_with_values_above_two
+  pass  check.py::check_odd_denominators_outside_the_sector_and_primes_one_modulo_four_inside
+all 6 checks passed
+== synthesis.totally-singular-codes-of-blades-atoms-corners-and-the-clock-over-the-dyadic-ring
+synthesis.totally-singular-codes-of-blades-atoms-corners-and-the-clock-over-the-dyadic-ring  (store/claims/synthesis.totally-singular-codes-of-blades-atoms-corners-and-the-clock-over-the-dyadic-ring)
+  I400  check_corner_of_an_atom_is_cl_zero_d_and_matrix_units_form_a_dyadic_basis: pass in 0.25 s
+  I400  check_even_codes_of_half_dimension_exist_exactly_at_clock_position_zero_and_the_length_eight_code: pass in 2.00 s
+  I400  check_gauss_sum_over_the_quotient_fixes_dimension_and_kernel_for_all_signatures_to_eight: pass in 1.14 s
+  I400  check_primitive_needs_an_ordered_field_and_scalar_parts_are_multiples_of_the_atom_weight: pass in 1.09 s
+  I400  check_totally_singular_codes_are_the_commuting_square_one_blades_and_give_idempotents: pass in 0.10 s
+tp lint: 1 entities, 5 check functions run; 0 error(s), 0 warning(s), 5 info; 4.7 s
+synthesis.totally-singular-codes-of-blades-atoms-corners-and-the-clock-over-the-dyadic-ring (version 1): Totally singular codes of blades: atoms, corners and the mod-8 clock over the dyadic ring
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_totally_singular_codes_are_the_commuting_square_one_blades_and_give_idempotents
+  pass  check.py::check_gauss_sum_over_the_quotient_fixes_dimension_and_kernel_for_all_signatures_to_eight
+  pass  check.py::check_corner_of_an_atom_is_cl_zero_d_and_matrix_units_form_a_dyadic_basis
+  pass  check.py::check_primitive_needs_an_ordered_field_and_scalar_parts_are_multiples_of_the_atom_weight
+  pass  check.py::check_even_codes_of_half_dimension_exist_exactly_at_clock_position_zero_and_the_length_eight_code
+all 5 checks passed
