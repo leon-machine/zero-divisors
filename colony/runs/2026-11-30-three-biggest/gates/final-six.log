@@ -1,0 +1,128 @@
+== synthesis.closure-of-the-first-order-gravitational-constraints-with-matter-at-second-order
+synthesis.closure-of-the-first-order-gravitational-constraints-with-matter-at-second-order  (store/claims/synthesis.closure-of-the-first-order-gravitational-constraints-with-matter-at-second-order)
+  I400  check_closure_at_the_first_nontrivial_order_has_a_nine_dimensional_solution_space: pass in 0.28 s
+  I400  check_closure_fails_with_matter_alone: pass in 0.27 s
+  I400  check_first_order_constraints_are_the_stored_components_and_their_field_parts_commute: pass in 0.79 s
+  I400  check_forced_kinetic_term_is_the_time_time_component_of_the_stored_einstein_map: pass in 0.89 s
+  I400  check_forced_potential_is_the_time_time_component_of_the_stored_einstein_map_on_static_fields: pass in 1.12 s
+  I400  check_forced_vector_terms_are_the_time_space_components_of_the_stored_einstein_map: pass in 1.15 s
+  I400  check_maxwell_densities_obey_the_equal_time_relations_on_source_free_fields: pass in 0.41 s
+  I400  check_normal_form_one_constant_and_the_response_to_the_whole_stress: pass in 0.31 s
+  I400  check_null_energy_of_the_shear_closes_along_a_generator_only_with_the_stored_constant: pass in 0.08 s
+  I400  check_scalar_field_densities_obey_the_equal_time_relations: pass in 0.14 s
+  I400  check_squares_of_the_first_order_curvature_drop_out_of_every_bracket: pass in 0.14 s
+  I400  check_two_kinds_of_matter_close_only_with_one_coupling: pass in 0.09 s
+  I400  check_without_matter_closure_does_not_tie_the_kinetic_term_to_the_potential: pass in 0.35 s
+tp lint: 1 entities, 13 check functions run; 0 error(s), 0 warning(s), 13 info; 6.3 s
+synthesis.closure-of-the-first-order-gravitational-constraints-with-matter-at-second-order (version 1): Closure of the first-order gravitational constraints with matter, at second order
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_first_order_constraints_are_the_stored_components_and_their_field_parts_commute
+  pass  check.py::check_scalar_field_densities_obey_the_equal_time_relations
+  pass  check.py::check_maxwell_densities_obey_the_equal_time_relations_on_source_free_fields
+  pass  check.py::check_closure_fails_with_matter_alone
+  pass  check.py::check_closure_at_the_first_nontrivial_order_has_a_nine_dimensional_solution_space
+  pass  check.py::check_normal_form_one_constant_and_the_response_to_the_whole_stress
+  pass  check.py::check_two_kinds_of_matter_close_only_with_one_coupling
+  pass  check.py::check_forced_potential_is_the_time_time_component_of_the_stored_einstein_map_on_static_fields
+  pass  check.py::check_forced_kinetic_term_is_the_time_time_component_of_the_stored_einstein_map
+  pass  check.py::check_forced_vector_terms_are_the_time_space_components_of_the_stored_einstein_map
+  pass  check.py::check_squares_of_the_first_order_curvature_drop_out_of_every_bracket
+  pass  check.py::check_null_energy_of_the_shear_closes_along_a_generator_only_with_the_stored_constant
+  pass  check.py::check_without_matter_closure_does_not_tie_the_kinetic_term_to_the_potential
+all 13 checks passed
+== synthesis.source-of-the-gravitational-field-what-the-helicity-two-mode-fixes-and-four-models
+synthesis.source-of-the-gravitational-field-what-the-helicity-two-mode-fixes-and-four-models  (store/claims/synthesis.source-of-the-gravitational-field-what-the-helicity-two-mode-fixes-and-four-models)
+  I400  check_coupling_of_the_mode_is_covariant_only_for_a_source_conserved_up_to_the_identity: pass in 0.16 s
+  I400  check_fourth_order_term_adds_a_massive_mode_and_leaves_the_null_kernel: pass in 0.59 s
+  I400  check_null_rotors_move_the_two_free_directions_by_displacements: pass in 0.56 s
+  I400  check_scalar_admixture_keeps_the_cone_and_changes_the_static_coupling: pass in 0.18 s
+  I400  check_self_source_quadratic_in_the_curvature_is_conserved_and_not_a_reparametrisation: pass in 1.78 s
+  I400  check_soft_factor_is_covariant_for_one_coupling_or_none: pass in 0.14 s
+  I400  check_two_dusts_with_unequal_couplings_close_in_the_field_and_fail_under_one_generator: pass in 0.15 s
+  I400  check_what_reads_a_canonical_pair_writes_it: pass in 0.06 s
+tp lint: 1 entities, 8 check functions run; 0 error(s), 0 warning(s), 8 info; 3.8 s
+synthesis.source-of-the-gravitational-field-what-the-helicity-two-mode-fixes-and-four-models (version 1): The source of the gravitational field: what the helicity-two mode fixes, and four models
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_null_rotors_move_the_two_free_directions_by_displacements
+  pass  check.py::check_coupling_of_the_mode_is_covariant_only_for_a_source_conserved_up_to_the_identity
+  pass  check.py::check_soft_factor_is_covariant_for_one_coupling_or_none
+  pass  check.py::check_what_reads_a_canonical_pair_writes_it
+  pass  check.py::check_scalar_admixture_keeps_the_cone_and_changes_the_static_coupling
+  pass  check.py::check_two_dusts_with_unequal_couplings_close_in_the_field_and_fail_under_one_generator
+  pass  check.py::check_fourth_order_term_adds_a_massive_mode_and_leaves_the_null_kernel
+  pass  check.py::check_self_source_quadratic_in_the_curvature_is_conserved_and_not_a_reparametrisation
+all 8 checks passed
+== synthesis.audited-scale-relations-under-the-rescaling-that-moves-n-at-fixed-g
+synthesis.audited-scale-relations-under-the-rescaling-that-moves-n-at-fixed-g  (store/claims/synthesis.audited-scale-relations-under-the-rescaling-that-moves-n-at-fixed-g)
+  I400  check_anomaly_corrected_de_sitter_rate_with_lambda_restored_bounds_n_below_and_fixes_nothing: pass in 0.04 s
+  I400  check_every_audited_monomial_relation_holds_in_three_exact_models: pass in 0.07 s
+  I400  check_scalings_preserving_the_monomial_relations_move_n_the_level_and_the_majorana_scale_independently: pass in 0.15 s
+  I400  check_stored_formulas_not_carried_to_themselves_by_the_rescaling: pass in 0.04 s
+  I400  check_vacuum_at_one_level_for_every_h_is_source_free_with_one_constant_and_the_weak_scale_relation: pass in 0.05 s
+  I400  check_whole_horizon_counts_restrict_the_rescaling_to_ratios_of_whole_numbers: pass in 0.04 s
+tp lint: 1 entities, 6 check functions run; 0 error(s), 0 warning(s), 6 info; 0.5 s
+synthesis.audited-scale-relations-under-the-rescaling-that-moves-n-at-fixed-g (version 1): The audited scale relations under the rescaling that moves N at fixed G
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_every_audited_monomial_relation_holds_in_three_exact_models
+  pass  check.py::check_scalings_preserving_the_monomial_relations_move_n_the_level_and_the_majorana_scale_independently
+  pass  check.py::check_vacuum_at_one_level_for_every_h_is_source_free_with_one_constant_and_the_weak_scale_relation
+  pass  check.py::check_stored_formulas_not_carried_to_themselves_by_the_rescaling
+  pass  check.py::check_anomaly_corrected_de_sitter_rate_with_lambda_restored_bounds_n_below_and_fixes_nothing
+  pass  check.py::check_whole_horizon_counts_restrict_the_rescaling_to_ratios_of_whole_numbers
+all 6 checks passed
+== synthesis.de-sitter-rate-and-frozen-point-norm-differ-by-the-vacuum-value-of-the-rung-potential
+synthesis.de-sitter-rate-and-frozen-point-norm-differ-by-the-vacuum-value-of-the-rung-potential  (store/claims/synthesis.de-sitter-rate-and-frozen-point-norm-differ-by-the-vacuum-value-of-the-rung-potential)
+  I400  check_de_sitter_field_of_the_shifted_rate_solves_the_frame_equation_with_the_vacuum_stress: pass in 0.31 s
+  I400  check_free_constant_makes_the_two_numbers_independent_and_equal_rates_hold_at_one_norm: pass in 0.06 s
+  I400  check_frozen_point_lift_is_null_and_the_family_invariants_come_from_the_product: pass in 0.04 s
+  I400  check_instanton_action_and_clock_density_with_a_vacuum_value: pass in 0.07 s
+  I400  check_record_bound_for_a_nonnegative_added_invariant_and_a_positive_norm: pass in 0.05 s
+  I400  check_two_numbers_in_the_stored_models_and_the_supremum_at_one_action: pass in 0.05 s
+  I400  check_vacuum_value_of_the_stored_potential_is_positive_and_is_a_closed_form_in_the_tree_masses: pass in 0.05 s
+tp lint: 1 entities, 7 check functions run; 0 error(s), 0 warning(s), 7 info; 0.7 s
+synthesis.de-sitter-rate-and-frozen-point-norm-differ-by-the-vacuum-value-of-the-rung-potential (version 1): De Sitter rate and frozen-point norm differ by the vacuum value of the rung potential
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_frozen_point_lift_is_null_and_the_family_invariants_come_from_the_product
+  pass  check.py::check_vacuum_value_of_the_stored_potential_is_positive_and_is_a_closed_form_in_the_tree_masses
+  pass  check.py::check_de_sitter_field_of_the_shifted_rate_solves_the_frame_equation_with_the_vacuum_stress
+  pass  check.py::check_two_numbers_in_the_stored_models_and_the_supremum_at_one_action
+  pass  check.py::check_record_bound_for_a_nonnegative_added_invariant_and_a_positive_norm
+  pass  check.py::check_free_constant_makes_the_two_numbers_independent_and_equal_rates_hold_at_one_norm
+  pass  check.py::check_instanton_action_and_clock_density_with_a_vacuum_value
+all 7 checks passed
+== synthesis.band-data-of-the-descent-two-models-against-the-postulates-and-later-sources-on-a-scope
+synthesis.band-data-of-the-descent-two-models-against-the-postulates-and-later-sources-on-a-scope  (store/claims/synthesis.band-data-of-the-descent-two-models-against-the-postulates-and-later-sources-on-a-scope)
+  I400  check_band_bogoliubov_maps_reach_every_ratio_and_cost_no_energy: pass in 0.05 s
+  I400  check_causal_range_bound_before_a_mode_enters: pass in 0.05 s
+  I400  check_growing_solution_slice_data_and_projection: pass in 0.05 s
+  I400  check_no_exit_after_the_descent_and_every_row_misses_the_window: pass in 0.05 s
+  I400  check_table_of_the_postulates_is_sorted_into_seven_classes: pass in 0.10 s
+  I400  check_two_members_differ_in_amplitude_and_index_on_the_observed_band: pass in 0.05 s
+tp lint: 1 entities, 6 check functions run; 0 error(s), 0 warning(s), 6 info; 0.5 s
+synthesis.band-data-of-the-descent-two-models-against-the-postulates-and-later-sources-on-a-scope (version 1): Band data of the descent: two models against the 74 postulates; later sources on a scope
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_growing_solution_slice_data_and_projection
+  pass  check.py::check_two_members_differ_in_amplitude_and_index_on_the_observed_band
+  pass  check.py::check_band_bogoliubov_maps_reach_every_ratio_and_cost_no_energy
+  pass  check.py::check_table_of_the_postulates_is_sorted_into_seven_classes
+  pass  check.py::check_no_exit_after_the_descent_and_every_row_misses_the_window
+  pass  check.py::check_causal_range_bound_before_a_mode_enters
+all 6 checks passed
+== synthesis.weight-zero-scalars-against-the-anomaly-weights-the-count-and-the-order-of-the-equation
+synthesis.weight-zero-scalars-against-the-anomaly-weights-the-count-and-the-order-of-the-equation  (store/claims/synthesis.weight-zero-scalars-against-the-anomaly-weights-the-count-and-the-order-of-the-equation)
+  I400  check_count_of_weight_zero_scalars_for_the_stored_content: pass in 0.05 s
+  I400  check_lorentz_invariant_weight_zero_elements_of_the_conformal_algebra: pass in 0.12 s
+  I400  check_powers_of_the_wave_operator_intertwine_one_weight_each: pass in 0.96 s
+  I400  check_thomas_operator_twice_on_weight_zero_is_the_square_of_the_wave_operator: pass in 0.09 s
+  I400  check_trace_on_the_robertson_walker_field_is_fourth_order_in_the_logarithm_of_the_scale_factor: pass in 0.05 s
+  I400  check_weight_zero_module_and_the_regulated_sums_of_the_content: pass in 0.05 s
+tp lint: 1 entities, 6 check functions run; 0 error(s), 0 warning(s), 6 info; 1.4 s
+synthesis.weight-zero-scalars-against-the-anomaly-weights-the-count-and-the-order-of-the-equation (version 1): Weight-zero scalars against the anomaly weights: the count and the order of the equation
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_count_of_weight_zero_scalars_for_the_stored_content
+  pass  check.py::check_powers_of_the_wave_operator_intertwine_one_weight_each
+  pass  check.py::check_thomas_operator_twice_on_weight_zero_is_the_square_of_the_wave_operator
+  pass  check.py::check_lorentz_invariant_weight_zero_elements_of_the_conformal_algebra
+  pass  check.py::check_weight_zero_module_and_the_regulated_sums_of_the_content
+  pass  check.py::check_trace_on_the_robertson_walker_field_is_fourth_order_in_the_logarithm_of_the_scale_factor
+all 6 checks passed

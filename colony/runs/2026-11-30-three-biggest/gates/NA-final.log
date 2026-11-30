@@ -1,0 +1,17 @@
+synthesis.audited-scale-relations-under-the-rescaling-that-moves-n-at-fixed-g  (store/claims/synthesis.audited-scale-relations-under-the-rescaling-that-moves-n-at-fixed-g)
+  I400  check_anomaly_corrected_de_sitter_rate_with_lambda_restored_bounds_n_below_and_fixes_nothing: pass in 0.05 s
+  I400  check_every_audited_monomial_relation_holds_in_three_exact_models: pass in 0.06 s
+  I400  check_scalings_preserving_the_monomial_relations_move_n_the_level_and_the_majorana_scale_independently: pass in 0.10 s
+  I400  check_stored_formulas_not_carried_to_themselves_by_the_rescaling: pass in 0.06 s
+  I400  check_vacuum_at_one_level_for_every_h_is_source_free_with_one_constant_and_the_weak_scale_relation: pass in 0.06 s
+  I400  check_whole_horizon_counts_restrict_the_rescaling_to_ratios_of_whole_numbers: pass in 0.05 s
+tp lint: 1 entities, 6 check functions run; 0 error(s), 0 warning(s), 6 info; 0.5 s
+synthesis.audited-scale-relations-under-the-rescaling-that-moves-n-at-fixed-g (version 1): The audited scale relations under the rescaling that moves N at fixed G
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_every_audited_monomial_relation_holds_in_three_exact_models
+  pass  check.py::check_scalings_preserving_the_monomial_relations_move_n_the_level_and_the_majorana_scale_independently
+  pass  check.py::check_vacuum_at_one_level_for_every_h_is_source_free_with_one_constant_and_the_weak_scale_relation
+  pass  check.py::check_stored_formulas_not_carried_to_themselves_by_the_rescaling
+  pass  check.py::check_anomaly_corrected_de_sitter_rate_with_lambda_restored_bounds_n_below_and_fixes_nothing
+  pass  check.py::check_whole_horizon_counts_restrict_the_rescaling_to_ratios_of_whole_numbers
+all 6 checks passed

@@ -1,0 +1,21 @@
+synthesis.source-of-the-gravitational-field-what-the-helicity-two-mode-fixes-and-four-models  (store/claims/synthesis.source-of-the-gravitational-field-what-the-helicity-two-mode-fixes-and-four-models)
+  I400  check_coupling_of_the_mode_is_covariant_only_for_a_source_conserved_up_to_the_identity: pass in 0.17 s
+  I400  check_fourth_order_term_adds_a_massive_mode_and_leaves_the_null_kernel: pass in 0.63 s
+  I400  check_null_rotors_move_the_two_free_directions_by_displacements: pass in 0.62 s
+  I400  check_scalar_admixture_keeps_the_cone_and_changes_the_static_coupling: pass in 0.17 s
+  I400  check_self_source_quadratic_in_the_curvature_is_conserved_and_not_a_reparametrisation: pass in 1.60 s
+  I400  check_soft_factor_is_covariant_for_one_coupling_or_none: pass in 0.12 s
+  I400  check_two_dusts_with_unequal_couplings_close_in_the_field_and_fail_under_one_generator: pass in 0.19 s
+  I400  check_what_reads_a_canonical_pair_writes_it: pass in 0.06 s
+tp lint: 1 entities, 8 check functions run; 0 error(s), 0 warning(s), 8 info; 3.7 s
+synthesis.source-of-the-gravitational-field-what-the-helicity-two-mode-fixes-and-four-models (version 1): The source of the gravitational field: what the helicity-two mode fixes, and four models
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_null_rotors_move_the_two_free_directions_by_displacements
+  pass  check.py::check_coupling_of_the_mode_is_covariant_only_for_a_source_conserved_up_to_the_identity
+  pass  check.py::check_soft_factor_is_covariant_for_one_coupling_or_none
+  pass  check.py::check_what_reads_a_canonical_pair_writes_it
+  pass  check.py::check_scalar_admixture_keeps_the_cone_and_changes_the_static_coupling
+  pass  check.py::check_two_dusts_with_unequal_couplings_close_in_the_field_and_fail_under_one_generator
+  pass  check.py::check_fourth_order_term_adds_a_massive_mode_and_leaves_the_null_kernel
+  pass  check.py::check_self_source_quadratic_in_the_curvature_is_conserved_and_not_a_reparametrisation
+all 8 checks passed

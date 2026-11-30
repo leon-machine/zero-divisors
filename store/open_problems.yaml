@@ -1569,6 +1569,43 @@
     the gauge
     (\claimref{synthesis.series-content-induces-a-newton-coupling-only-through-an-unfixed-cut-off}). So the
     response way is narrowed by a stored result, and is not closed by it.
+
+    (30 November.) Two results; the two conditions are relocated, not removed. Write (Q$'$) for a field
+    equation affine in the curvature and of nothing else, and (C$'$) for the whole conserved stress as its
+    source (a re-split of the conditions (Q) and (C) of
+    \claimref{synthesis.field-equation-linear-in-the-curvature-with-a-conserved-source-is-einsteins}).
+    First, what the helicity-two mode fixes
+    (\claimref{synthesis.source-of-the-gravitational-field-what-the-helicity-two-mode-fixes-and-four-models}).
+    A coupling of the mode is covariant under the rotors that fix its null momentum exactly when the
+    source maps the momentum to a multiple of itself (proved). Given the pole form (P) of soft emission,
+    all matter couples with one constant or none (proved), so covariance with Premise (TT) alone allows no
+    coupling at all. Given (TT), the stored response and a named hypothesis (U), one generator for the
+    pair and for matter, the trace-free stress is a source on the cone with one constant; (U) is strictly
+    stronger than (TT) and close to the conclusion. Four exact models show what is not forced: a scalar
+    admixture (the source clause; it keeps the cone only after the constant is reset and it leaves the
+    route of one field felt through its response); unequal couplings, which close as field equations and
+    are excluded by one generator or by that route; a fourth-order term with a massive mode at first
+    order, which also changes the static coupling; and a conserved self-source quadratic in the curvature
+    at second order that is not a local reparametrisation (ranks computed on a hand list of twenty-one
+    fields, and in review on two hundred and one). Second, closure
+    (\claimref{synthesis.closure-of-the-first-order-gravitational-constraints-with-matter-at-second-order}).
+    With canonical variables on all six spatial components of the first-order field (more than (TT)
+    grants), the four first-order constraints sourced by the matter's energy and momentum densities, the
+    equal-time relations of spinless matter, at most two derivatives and classical brackets, the total
+    constraints do not close with matter alone, and closure at the first nontrivial order has a unique
+    normal form: the kinetic term, the potential, the response through the whole spatial stress and one
+    constant, equal to the time components of the stored Einstein map through second order (the matter
+    side of the momentum components proved for the scalar field, argued otherwise). Two kinds of matter
+    close only with equal weights. Without matter closure ties nothing (the kinetic and potential terms
+    close separately), and squares of the first-order curvature drop out of every bracket at that order.
+    So, given those hypotheses: derived, the second-order terms of four of the ten equations, the response
+    through the whole stress and the one coupling; assumed, the first-order source clause (inside the
+    constraints), the bound on derivatives (inside the ansatz) and the canonical variables; open, both of
+    those clauses, the six dynamical equations, cubic and higher orders, matter with spin and the quantum
+    terms of the equal-time relations. A converse of the first law at first order (the area law about
+    every cut is equivalent to the first-order equation up to a multiple of the identity) was found and
+    not filed: its hypothesis is the area side, so it saves no premise. The success clause is not met and
+    the status is unchanged.
   attack:
     - "The state on Weyl-curved fields: a Hadamard state where the Weyl curvature is nonzero, derived or imported, from which the renormalised stress, the source, can be built (shared with op.qft-on-gtg-fields)."
     - >-
@@ -1627,11 +1664,34 @@
       state-dependent null flux, so it leaves out the state-independent anomalous stress, which the stored
       inverse-problem result admits as a matter-independent term. The route must say whether that term is a
       source.
+    - >-
+      New (30 November). The next order of closure, where the cubic terms enter, and closure with matter
+      that has spin (the Dirac field's stress is not stored in the form the closure result needs). Prior
+      art for the mechanism, not read: Teitelboim 1973; Hojman, Kuchar and Teitelboim 1976; read: Farkas
+      and Martinec, arXiv:1002.4449, which covers ultralocal quadratic kinetic terms without matter.
+      Whether any of these is imported is the maintainer's decision. It ends if closure at the next
+      order leaves a family within the two-derivative ansatz.
+    - >-
+      New (30 November). The bound on derivatives from the requirement of no signal outside the light
+      cone: the one conserved self-source found that is not affine in the curvature is quadratic in the
+      curvature and vanishes on single plane waves but not on crossing ones
+      (\claimref{synthesis.source-of-the-gravitational-field-what-the-helicity-two-mode-fixes-and-four-models},
+      model D). A published argument that cubic curvature terms violate causality unless further massive
+      states exist (Camanho, Edelstein, Maldacena and Zhiboedov 2014; from memory, to be read first)
+      suggests that the series' own requirement might exclude it and replace part of (Q$'$). It needs
+      the field beyond second order, which no stored model has.
+    - >-
+      Note (30 November) on the item of 24 November under Premise (TT) (the coupling of a mode of
+      helicity two): carried out at soft momentum in
+      \claimref{synthesis.source-of-the-gravitational-field-what-the-helicity-two-mode-fixes-and-four-models}.
+      The one-coupling half follows from the pole form; the whole-stress half does not follow from
+      covariance and (TT), which allow no coupling at all, and is obtained on the cone only with
+      hypothesis (U).
   success: >-
     Einstein's equations from the field theory's consistency with fewer
     premises than the present routes, or a proof that no algebra of the
     series' objects does it.
-  entities: [synthesis.einstein-equations-from-c-loc-and-clausius, synthesis.weyl-flat-variations-carry-only-the-stress-trace-and-the-whole-stress-clause-is-the-trace-free-channel, synthesis.series-content-induces-a-newton-coupling-only-through-an-unfixed-cut-off, synthesis.krein-quartet-drops-from-the-induced-einstein-hilbert-coefficient-only-under-a-regulator-that-treats-it-alike, synthesis.twistor-flat-fields-give-nordstrom-not-einstein, synthesis.attachment-modules-give-sakharov-weights-cancelling-at-three-separate-generations, synthesis.imported-lovelock-and-anderson-duchamp-natural-lagrangians, synthesis.field-space-premise-parallel-frozen-point, synthesis.first-order-gravitational-field-has-two-free-directions-at-null-momentum-and-four-constraints, synthesis.premise-canonical-pair-on-the-two-null-directions, synthesis.helicity-two-composites-of-light-ray-fermions-on-a-generator-and-off-the-null-plane]
+  entities: [synthesis.einstein-equations-from-c-loc-and-clausius, synthesis.weyl-flat-variations-carry-only-the-stress-trace-and-the-whole-stress-clause-is-the-trace-free-channel, synthesis.series-content-induces-a-newton-coupling-only-through-an-unfixed-cut-off, synthesis.krein-quartet-drops-from-the-induced-einstein-hilbert-coefficient-only-under-a-regulator-that-treats-it-alike, synthesis.twistor-flat-fields-give-nordstrom-not-einstein, synthesis.attachment-modules-give-sakharov-weights-cancelling-at-three-separate-generations, synthesis.imported-lovelock-and-anderson-duchamp-natural-lagrangians, synthesis.field-space-premise-parallel-frozen-point, synthesis.first-order-gravitational-field-has-two-free-directions-at-null-momentum-and-four-constraints, synthesis.premise-canonical-pair-on-the-two-null-directions, synthesis.helicity-two-composites-of-light-ray-fermions-on-a-generator-and-off-the-null-plane, synthesis.source-of-the-gravitational-field-what-the-helicity-two-mode-fixes-and-four-models, synthesis.closure-of-the-first-order-gravitational-constraints-with-matter-at-second-order]
   added: 2026-11-01
 
 - id: op.qft-structural-inputs
@@ -6580,6 +6640,35 @@
     deposit is excluded by its index and, high in the window, by its size. The position is unchanged: the
     series records no mechanism for the measured spectrum, and the amplitude and the index are both still
     free.
+
+    Results of 30 November: two results and no mechanism. First, on a stated scope (first order in the
+    slice data, free test fields on a radiation-type collar and not the wall, the 74 entities of status
+    postulate at listed versions), two explicit descents with locally the same stored thermal deposit and
+    different growing amplitudes, one with the record's amplitude and index put in by hand (an
+    independence model, not a mechanism), and two scalar deposits that differ by a Bogoliubov map on a
+    shell of momenta, are constructed (proved). That each of the twenty postulates that could bear on the
+    deposit is satisfied by every member is argued (the Hadamard-deposit premise on the perturbed field;
+    the Kasner premises through a constructed state and rule; indifference read on the ensemble; tameness
+    of the perturbed wall not examined), so that the present postulates leave the band data free is
+    argued. The free datum is the growing amplitude of the descent: the slice's expansion datum of 16
+    November and the field of local delays of the modulation result are one datum in two slicings (the
+    stored results with the standard separate-universe statement). Given a named hypothesis (CS), that the
+    curvature perturbation of a later source has causal range, a source acting after the descent is
+    bounded by $\tfrac{16}{3\pi}\sigma^{2}X^{-3}$, and the stored stages have no exit
+    (\claimref{synthesis.band-data-of-the-descent-two-models-against-the-postulates-and-later-sources-on-a-scope}).
+    Not covered: an active source at entry other than the stored defects, the vacuum of the pair of
+    Premise (TT) at second order, a state of the conformal factor, added content, and (CS) itself. Second,
+    the lead from scalars of weight zero with a fourth-order equation (Boyle and Turok) dies on the count
+    for the working branch: thirty-six of them cancel both anomaly weights only when the content has no
+    elementary scalar, which is the source's own condition (stored Fact (c)); with the eight doublet
+    components the two conditions give $254/7$ and $37$, and $1016$ is not a multiple of $28$. No stored
+    structure supplies such quantum fields (argued; the candidates by dimension, the curvature operator
+    among them, fail the weight and the order of the equation); the response route needs a count near $7.7
+    \times 10^{8}$ against stored counts of at most $1016$ (a comparison of size only); and the vacuum of
+    the (TT) pair acting through the focusing equation has zero mean and index three or more (argued)
+    (\claimref{synthesis.weight-zero-scalars-against-the-anomaly-weights-the-count-and-the-order-of-the-equation}).
+    The position is unchanged: no mechanism, and the amplitude and index are free initial data of the
+    descent on the present postulates.
   attack:
     - >-
       Test whether a red or non-Gaussian modulator of the deposit can carry an occupation law $n_{k} \propto
@@ -6653,6 +6742,20 @@
       for the 207 (the route is stated on op.non-gaussian-completion): if that state is deposited it is a
       candidate for the non-Gaussian modulator of the first item above. It ends if the state has no
       long-range order.
+    - >-
+      New (30 November). What would reopen the two-model result of
+      \claimref{synthesis.band-data-of-the-descent-two-models-against-the-postulates-and-later-sources-on-a-scope}:
+      a premise that names the growing amplitude of the descent (a junction rule at the join, a locality
+      premise on the slice, the form of the rule that carries the Kasner state into the descended
+      phase), or a derivation or failure of its hypothesis (CS). The wall-level postulates have not been
+      examined for the perturbed members.
+    - >-
+      New (30 November). The branch without elementary scalars: only there can both anomaly weights be
+      cancelled, by thirty-six scalars of weight zero
+      (\claimref{synthesis.weight-zero-scalars-against-the-anomaly-weights-the-count-and-the-order-of-the-equation}),
+      and only there does the item of 24 November on added content that cancels the Euler weight remain
+      open. The working branch of the rung field has elementary doublets; whether the other branch is
+      recorded as a route is the maintainer's decision.
   success: >-
     A mechanism in the series for the measured amplitude and index, with a computed $n_{s}$ to set against the
     measured value; or a proof that the series cannot fix the deposited occupation numbers and that no
@@ -6670,6 +6773,8 @@
     - synthesis.quasi-free-deposit-has-white-energy-noise-unless-pure-and-stationary
     - synthesis.exchangeable-deposits-carry-two-numbers-and-no-spectral-shape
     - synthesis.sparse-fermion-deposit-reaches-the-amplitude-on-a-flat-slice-only-with-super-planckian-quanta
+    - synthesis.band-data-of-the-descent-two-models-against-the-postulates-and-later-sources-on-a-scope
+    - synthesis.weight-zero-scalars-against-the-anomaly-weights-the-count-and-the-order-of-the-equation
   added: '2026-10-22'
 - id: op.eigenbundle-class-of-degenerations
   title: "The eigenbundle class of a degenerating family, beyond tame walls"
@@ -7147,6 +7252,32 @@
     (\claimref{programme.n-parameter-of-the-laws}). The horizon count
     $\pi N^{2}/\ln 2 \approx 4.8 \times 10^{122}$ is of registered units and compares with the rules' counts
     in size only.
+
+    (30 November.) Freedom on a stated scope, and two numbers where the premise has one. An audit of the
+    stored formal-level formulas in which $\Lambda$, $H$, $G$, $M_{P}$, $N$ or a horizon count occurs
+    gives a table of thirty-one monomial relations and the relations with a sum. All hold on a family of
+    de Sitter fields with the pure D-term rung vacuum on which $N$, the level $\xi G$ and the Majorana
+    scale vary independently, given hypothesis (V0) of that result, that one constant makes the rung
+    vacuum source-free
+    (\claimref{synthesis.audited-scale-relations-under-the-rescaling-that-moves-n-at-fixed-g}; proved for
+    the listed relations, argued for the other audited formulas; proofs, statements in words and joint
+    consequences of two statements are not covered; the family is a model of the premises and not of the
+    record, its tree spectrum being excluded). One joint consequence is known, and it is the content of
+    (V0): given the stored frame equation with matter and minimal coupling, the value $V^{*}$ of the rung
+    potential at its vacuum, whose D-term part is positive, shifts the de Sitter rate, so the number of
+    the record, $N_{\mathrm{dS}}$, and the number defined from the frozen point's norm, $N_{I}$, obey
+    $N_{\mathrm{dS}}^{-2} = N_{I}^{-2} + \tfrac{8\pi}{3}G^{2}V^{*}$ and are equal only if a constant of
+    the potential is chosen so
+    (\claimref{synthesis.de-sitter-rate-and-frozen-point-norm-differ-by-the-vacuum-value-of-the-rung-potential}).
+    This is the tree-level cosmological-constant problem located in the store, not a refutation of the
+    freedom of $N$: with that constant free both numbers are free. Premise (N) as registered identifies
+    the two; which of them it registers, and whether the constant is a further input, is for the
+    maintainer. With $\Lambda$ restored the anomaly-corrected field equation gives $N^{2} \ge 508/(45\pi)$
+    under its hypotheses and no value. Two leads are closed: of eighty-three exact counts produced by the
+    two counting rules, listed before any comparison, none lies in the measured interval of the horizon
+    count; and a relation between a spread of $\Lambda$ and a count (Sorkin's fluctuation argument) has no
+    support in the stored promotion and conflicts with the registered $w = -1$. On the counting rules, the
+    selection claim and the global pair there are arguments and no result. The success clause is not met.
   attack:
     - >-
       The counting rule: find a stored structure that selects one of the two rules (or a third), or prove
@@ -7183,6 +7314,21 @@
       so that form is struck. What can be asked instead: whether the orientation datum, which a symmetry of
       the wall cannot supply (the same result, clause (vi)), is the same bit for the global pair. No stored
       result answers it, and the reading of $N$ as the state of a pair is itself to be stated first.
+    - >-
+      New (30 November). The vacuum value: a stored structure that fixed the constant of the rung
+      potential would tie $N_{\mathrm{dS}}$ to the level through the relation of
+      \claimref{synthesis.de-sitter-rate-and-frozen-point-norm-differ-by-the-vacuum-value-of-the-rung-potential},
+      which is a route to the refutation of the premise. It ends if the constant is registered as free.
+      Whether a vacuum value is a source at all is the trace part of the whole-stress clause of
+      op.einstein-from-the-field-theory: null fluxes with conservation fix the source only up to a
+      multiple of the identity, so on the Clausius route, and under the promotion, the datum is the
+      whole constant $3H_{\mathrm{dS}}^{2}$ and its identification with three times the frozen point's
+      norm is a separate clause (argued, not reviewed as a result).
+    - >-
+      New (30 November). The audit's residue: the freedom of
+      \claimref{synthesis.audited-scale-relations-under-the-rescaling-that-moves-n-at-fixed-g} covers
+      the audited formulas. Left are relations stated in words alone, proofs, and joint consequences of
+      two stored statements, of which one is known (the vacuum value above).
   success: >-
     A derivation of $N$ or of a relation tying it to another registered number, which refutes the premise as
     registered; or a proof on a stated scope that the stored structure selects no counting rule and fixes no
@@ -7198,4 +7344,6 @@
     - synthesis.exponential-reading-of-the-tower-is-the-iterated-fock-functor-not-the-ascent
     - synthesis.invariant-forms-on-the-fock-module-and-the-pair-counts-of-a-next-level
     - synthesis.number-n-free-at-fixed-d-term-level-on-the-stored-relations
+    - synthesis.audited-scale-relations-under-the-rescaling-that-moves-n-at-fixed-g
+    - synthesis.de-sitter-rate-and-frozen-point-norm-differ-by-the-vacuum-value-of-the-rung-potential
   added: 2026-11-18

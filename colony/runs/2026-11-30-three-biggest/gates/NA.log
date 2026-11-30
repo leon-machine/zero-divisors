@@ -1,0 +1,28 @@
+synthesis.audited-scale-relations-under-the-rescaling-that-moves-n-at-fixed-g  (store/claims/synthesis.audited-scale-relations-under-the-rescaling-that-moves-n-at-fixed-g)
+  I400  check_anomaly_corrected_de_sitter_rate_with_lambda_restored_bounds_n_below_and_fixes_nothing: pass in 0.06 s
+  I400  check_every_audited_monomial_relation_holds_in_three_exact_models: pass in 0.08 s
+  I400  check_scalings_preserving_the_monomial_relations_move_n_the_level_and_the_majorana_scale_independently: pass in 0.15 s
+  I400  check_stored_formulas_not_carried_to_themselves_by_the_rescaling: pass in 0.06 s
+  I400  check_vacuum_at_one_level_for_every_h_is_source_free_with_one_constant_and_the_weak_scale_relation: pass in 0.07 s
+  I400  check_whole_horizon_counts_restrict_the_rescaling_to_ratios_of_whole_numbers: pass in 0.06 s
+tp lint: 1 entities, 6 check functions run; 0 error(s), 0 warning(s), 6 info; 0.6 s
+synthesis.audited-scale-relations-under-the-rescaling-that-moves-n-at-fixed-g (version 1): The audited scale relations under the rescaling that moves N at fixed G
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_every_audited_monomial_relation_holds_in_three_exact_models
+  pass  check.py::check_scalings_preserving_the_monomial_relations_move_n_the_level_and_the_majorana_scale_independently
+  pass  check.py::check_vacuum_at_one_level_for_every_h_is_source_free_with_one_constant_and_the_weak_scale_relation
+  pass  check.py::check_stored_formulas_not_carried_to_themselves_by_the_rescaling
+  pass  check.py::check_anomaly_corrected_de_sitter_rate_with_lambda_restored_bounds_n_below_and_fixes_nothing
+  pass  check.py::check_whole_horizon_counts_restrict_the_rescaling_to_ratios_of_whole_numbers
+all 6 checks passed
+synthesis.audited-scale-relations-under-the-rescaling-that-moves-n-at-fixed-g
+  check_every_audited_monomial_relation_holds_in_three_exact_models: 0 of 8 sampled perturbations survive (55 literals; 8 killed by an exception, not an assert) ok
+  check_scalings_preserving_the_monomial_relations_move_n_the_level_and_the_majorana_scale_independently: 0 of 8 sampled perturbations survive (18 literals; 8 killed by an exception, not an assert) ok
+  check_vacuum_at_one_level_for_every_h_is_source_free_with_one_constant_and_the_weak_scale_relation: 1 of 8 sampled perturbations survive (35 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 354 col 20: 0 -> 1   ok = ok and 0 < lam < H
+  check_stored_formulas_not_carried_to_themselves_by_the_rescaling: 0 of 8 sampled perturbations survive (26 literals; 8 killed by an exception, not an assert) ok
+  check_anomaly_corrected_de_sitter_rate_with_lambda_restored_bounds_n_below_and_fixes_nothing: 1 of 8 sampled perturbations survive (54 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 438 col 11: 1 -> 2   yy = F(1, 10 ** 6)
+  check_whole_horizon_counts_restrict_the_rescaling_to_ratios_of_whole_numbers: 1 of 8 sampled perturbations survive (29 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 463 col 23: 441 -> 442   for n in (1, 2, 7, 441, 1000003):
+EXIT 0

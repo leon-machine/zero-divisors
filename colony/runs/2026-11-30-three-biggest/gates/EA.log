@@ -1,0 +1,60 @@
+synthesis.closure-of-the-first-order-gravitational-constraints-with-matter-at-second-order  (store/claims/synthesis.closure-of-the-first-order-gravitational-constraints-with-matter-at-second-order)
+  I400  check_closure_at_the_first_nontrivial_order_has_a_nine_dimensional_solution_space: pass in 0.31 s
+  I400  check_closure_fails_with_matter_alone: pass in 0.28 s
+  I400  check_first_order_constraints_are_the_stored_components_and_their_field_parts_commute: pass in 0.92 s
+  I400  check_forced_kinetic_term_is_the_time_time_component_of_the_stored_einstein_map: pass in 0.92 s
+  I400  check_forced_potential_is_the_time_time_component_of_the_stored_einstein_map_on_static_fields: pass in 1.19 s
+  I400  check_forced_vector_terms_are_the_time_space_components_of_the_stored_einstein_map: pass in 1.09 s
+  I400  check_maxwell_densities_obey_the_equal_time_relations_on_source_free_fields: pass in 0.34 s
+  I400  check_normal_form_one_constant_and_the_response_to_the_whole_stress: pass in 0.34 s
+  I400  check_null_energy_of_the_shear_closes_along_a_generator_only_with_the_stored_constant: pass in 0.08 s
+  I400  check_scalar_field_densities_obey_the_equal_time_relations: pass in 0.14 s
+  I400  check_squares_of_the_first_order_curvature_drop_out_of_every_bracket: pass in 0.13 s
+  I400  check_two_kinds_of_matter_close_only_with_one_coupling: pass in 0.09 s
+  I400  check_without_matter_closure_does_not_tie_the_kinetic_term_to_the_potential: pass in 0.36 s
+tp lint: 1 entities, 13 check functions run; 0 error(s), 0 warning(s), 13 info; 6.6 s
+synthesis.closure-of-the-first-order-gravitational-constraints-with-matter-at-second-order (version 1): Closure of the first-order gravitational constraints with matter, at second order
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_first_order_constraints_are_the_stored_components_and_their_field_parts_commute
+  pass  check.py::check_scalar_field_densities_obey_the_equal_time_relations
+  pass  check.py::check_maxwell_densities_obey_the_equal_time_relations_on_source_free_fields
+  pass  check.py::check_closure_fails_with_matter_alone
+  pass  check.py::check_closure_at_the_first_nontrivial_order_has_a_nine_dimensional_solution_space
+  pass  check.py::check_normal_form_one_constant_and_the_response_to_the_whole_stress
+  pass  check.py::check_two_kinds_of_matter_close_only_with_one_coupling
+  pass  check.py::check_forced_potential_is_the_time_time_component_of_the_stored_einstein_map_on_static_fields
+  pass  check.py::check_forced_kinetic_term_is_the_time_time_component_of_the_stored_einstein_map
+  pass  check.py::check_forced_vector_terms_are_the_time_space_components_of_the_stored_einstein_map
+  pass  check.py::check_squares_of_the_first_order_curvature_drop_out_of_every_bracket
+  pass  check.py::check_null_energy_of_the_shear_closes_along_a_generator_only_with_the_stored_constant
+  pass  check.py::check_without_matter_closure_does_not_tie_the_kinetic_term_to_the_potential
+all 13 checks passed
+synthesis.closure-of-the-first-order-gravitational-constraints-with-matter-at-second-order
+  check_first_order_constraints_are_the_stored_components_and_their_field_parts_commute: 2 of 8 sampled perturbations survive (22 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 1129 col 58: 0 -> 1   C0, Ca, det, _ = canonical_side(TH, 0, ZERO_POT, (0, 0, 0))
+   *survives  line 1131 col 77: 0 -> 1   ok = ok and part(C0, 1).v == -2 * ETA[0] * G1[0][0].v and bool(G1[0][0].v)
+  check_scalar_field_densities_obey_the_equal_time_relations: 0 of 6 sampled perturbations survive (6 literals; 6 killed by an exception, not an assert) ok
+  check_maxwell_densities_obey_the_equal_time_relations_on_source_free_fields: 4 of 8 sampled perturbations survive (45 literals; 4 killed by an exception, not an assert) ok
+   *survives  line 1197 col 16: 2 -> 3   Ev, Bv = (F(2), F(-1), F(3)), (F(1, 2), F(4), F(-2, 3))
+   *survives  line 1197 col 53: 2 -> 3   Ev, Bv = (F(2), F(-1), F(3)), (F(1, 2), F(4), F(-2, 3))
+   *survives  line 1206 col 23: 30 -> 31   pot = [sample_poly(30 + i, 4) for i in range(6)]
+   *survives  line 1221 col 51: 1 -> 2   lin((-1, maxwell_E(xdN)), (1, maxwell_S(Th)))(zoff))
+  check_closure_fails_with_matter_alone: 1 of 8 sampled perturbations survive (16 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 1238 col 45: 0 -> 1   ok = ok and len(energy_bracket_condition(0, 0)) == 3 and not energy_bracket_condition(-1, 1)
+  check_closure_at_the_first_nontrivial_order_has_a_nine_dimensional_solution_space: 0 of 6 sampled perturbations survive (6 literals; 6 killed by an exception, not an assert) ok
+  check_normal_form_one_constant_and_the_response_to_the_whole_stress: 3 of 8 sampled perturbations survive (34 literals; 5 killed by an exception, not an assert) ok
+   *survives  line 1302 col 50: 1 -> 2   fixed = [dict(r) for r in rows] + [{IDX[k]: F(1)} for k in gauge]
+   *survives  line 1321 col 53: 4 -> 5   for change in ({"k1": -2, "k2": 1}, {"c1": F(-1, 4)}, {"c1": 0, "c2": F(-1, 6)}, {"k2": F(1, 3)}):
+   *survives  line 1321 col 97: 3 -> 4   for change in ({"k1": -2, "k2": 1}, {"c1": F(-1, 4)}, {"c1": 0, "c2": F(-1, 6)}, {"k2": F(1, 3)}):
+  check_two_kinds_of_matter_close_only_with_one_coupling: 0 of 8 sampled perturbations survive (14 literals; 8 killed by an exception, not an assert) ok
+  check_forced_potential_is_the_time_time_component_of_the_stored_einstein_map_on_static_fields: 0 of 7 sampled perturbations survive (7 literals; 7 killed by an exception, not an assert) ok
+  check_forced_kinetic_term_is_the_time_time_component_of_the_stored_einstein_map: 1 of 6 sampled perturbations survive (6 literals; 5 killed by an exception, not an assert) ok
+   *survives  line 1374 col 43: 4 -> 5   rows.append(scalar_invariants(H1)[:4])
+  check_forced_vector_terms_are_the_time_space_components_of_the_stored_einstein_map: 0 of 8 sampled perturbations survive (19 literals; 8 killed by an exception, not an assert) ok
+  check_squares_of_the_first_order_curvature_drop_out_of_every_bracket: 1 of 7 sampled perturbations survive (7 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 1414 col 22: 0 -> 1   ok = all(len(d) > 0 for d in dens) and len(dens) == 4
+  check_null_energy_of_the_shear_closes_along_a_generator_only_with_the_stored_constant: 1 of 8 sampled perturbations survive (17 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 1439 col 20: 3 -> 4   for k in (1, 2, 3, 4):
+  check_without_matter_closure_does_not_tie_the_kinetic_term_to_the_potential: 1 of 8 sampled perturbations survive (17 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 1511 col 21: 5 -> 6   mixed = [3 * x - 5 * y for x, y in zip(kin, pot)]
+EXIT 0

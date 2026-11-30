@@ -1,0 +1,17 @@
+synthesis.weight-zero-scalars-against-the-anomaly-weights-count-order-and-no-stored-source  (store/claims/synthesis.weight-zero-scalars-against-the-anomaly-weights-count-order-and-no-stored-source)
+  I400  check_count_of_weight_zero_scalars_for_the_stored_content: pass in 0.06 s
+  I400  check_lorentz_invariant_weight_zero_elements_of_the_conformal_algebra: pass in 0.11 s
+  I400  check_powers_of_the_wave_operator_intertwine_one_weight_each: pass in 1.22 s
+  I400  check_thomas_operator_twice_on_weight_zero_is_the_square_of_the_wave_operator: pass in 0.10 s
+  I400  check_trace_on_the_robertson_walker_field_is_fourth_order_in_the_logarithm_of_the_scale_factor: pass in 0.05 s
+  I400  check_weight_zero_module_and_the_regulated_sums_of_the_content: pass in 0.07 s
+tp lint: 1 entities, 6 check functions run; 0 error(s), 0 warning(s), 6 info; 1.7 s
+synthesis.weight-zero-scalars-against-the-anomaly-weights-count-order-and-no-stored-source (version 1): Weight-zero scalars against the anomaly weights: the count and the order of the equation
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_count_of_weight_zero_scalars_for_the_stored_content
+  pass  check.py::check_powers_of_the_wave_operator_intertwine_one_weight_each
+  pass  check.py::check_thomas_operator_twice_on_weight_zero_is_the_square_of_the_wave_operator
+  pass  check.py::check_lorentz_invariant_weight_zero_elements_of_the_conformal_algebra
+  pass  check.py::check_weight_zero_module_and_the_regulated_sums_of_the_content
+  pass  check.py::check_trace_on_the_robertson_walker_field_is_fourth_order_in_the_logarithm_of_the_scale_factor
+all 6 checks passed

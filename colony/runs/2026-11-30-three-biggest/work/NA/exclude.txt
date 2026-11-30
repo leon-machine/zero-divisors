@@ -1,0 +1,4 @@
+synthesis.audited-scale-relations-under-the-rescaling-that-moves-n-at-fixed-g
+synthesis.band-data-of-the-descent-are-free-on-the-stored-postulates-and-no-stored-later-source-supplies-them
+synthesis.de-sitter-rate-and-frozen-point-norm-differ-by-the-vacuum-value-of-the-rung-potential
+synthesis.source-of-the-gravitational-field-what-the-helicity-two-mode-fixes-and-four-models

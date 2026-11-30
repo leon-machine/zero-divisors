@@ -1,0 +1,39 @@
+synthesis.band-data-of-the-descent-are-free-on-the-stored-postulates-and-no-stored-later-source-supplies-them  (store/claims/synthesis.band-data-of-the-descent-are-free-on-the-stored-postulates-and-no-stored-later-source-supplies-them)
+  I400  check_band_bogoliubov_maps_reach_every_ratio_and_cost_no_energy: pass in 0.04 s
+  I400  check_causal_range_bound_before_a_mode_enters: pass in 0.04 s
+  I400  check_growing_solution_slice_data_and_projection: pass in 0.06 s
+  I400  check_no_exit_after_the_descent_and_every_row_misses_the_window: pass in 0.04 s
+  I400  check_table_of_the_postulates_is_sorted_into_seven_classes: pass in 0.11 s
+  I400  check_two_members_differ_in_amplitude_and_index_on_the_observed_band: pass in 0.04 s
+tp lint: 1 entities, 6 check functions run; 0 error(s), 0 warning(s), 6 info; 0.5 s
+synthesis.band-data-of-the-descent-are-free-on-the-stored-postulates-and-no-stored-later-source-supplies-them (version 1): Band data of the descent: two models against the 74 postulates; later sources on a scope
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_growing_solution_slice_data_and_projection
+  pass  check.py::check_two_members_differ_in_amplitude_and_index_on_the_observed_band
+  pass  check.py::check_band_bogoliubov_maps_reach_every_ratio_and_cost_no_energy
+  pass  check.py::check_table_of_the_postulates_is_sorted_into_seven_classes
+  pass  check.py::check_no_exit_after_the_descent_and_every_row_misses_the_window
+  pass  check.py::check_causal_range_bound_before_a_mode_enters
+all 6 checks passed
+synthesis.band-data-of-the-descent-are-free-on-the-stored-postulates-and-no-stored-later-source-supplies-them
+  check_growing_solution_slice_data_and_projection: 4 of 8 sampled perturbations survive (139 literals; 4 killed by an exception, not an assert) ok
+   *survives  line 100 col 10: 24 -> 25   top = 24
+   *survives  line 125 col 65: 7 -> 8   for a, H, k, psi in ((F(2), F(3, 7), F(5, 11), F(1, 13)), (F(7, 3), F(2, 5), F(1, 9), F(-3, 4))):
+   *survives  line 144 col 38: 2 -> 3   for a, H, k, psi, delta, v in ((F(2), F(3, 7), F(5, 11), F(1, 13), F(2, 9), F(-1, 6)),
+   *survives  line 145 col 76: 5 -> 6   (F(7, 3), F(2, 5), F(1, 9), F(-3, 4), F(-5, 8), F(3, 10))):
+  check_two_members_differ_in_amplitude_and_index_on_the_observed_band: 3 of 8 sampled perturbations survive (86 literals; 5 killed by an exception, not an assert) ok
+   *survives  line 170 col 79: 10000 -> 10001   -8 * N1 == F(2808, 10 ** 4) and 121 ** 10000 < 2 ** 2808 * 100 ** 10000 < 122 ** 10000)
+   *survives  line 172 col 78: 10000 -> 10001   5 * N1 == F(-1755, 10 ** 4) and 88 ** 10000 * 2 ** 1755 < 100 ** 10000 < 89 ** 10000 * 2 ** 1755)
+   *survives  line 175 col 94: 5 -> 6   GA.check("2^(3159/10000) < 5/4", -9 * N1 == F(3159, 10 ** 4) and 2 ** 3159 * 4 ** 10000 < 5 ** 10000
+  check_band_bogoliubov_maps_reach_every_ratio_and_cost_no_energy: 3 of 8 sampled perturbations survive (68 literals; 5 killed by an exception, not an assert) ok
+   *survives  line 194 col 12: 2 -> 3   ts = (F(2), F(3), F(1, 2), F(5, 7), F(11, 3))
+   *survives  line 223 col 46: 36 -> 37   nmax == F(20449, 576) and nmax < 36)
+   *survives  line 230 col 48: 10 -> 11   GA.check("k_*/(a_d T_d) below 2e-26", F(19, 10 ** 27) < y < F(2, 10 ** 26))
+  check_table_of_the_postulates_is_sorted_into_seven_classes: 0 of 8 sampled perturbations survive (23 literals; 8 killed by an exception, not an assert) ok
+  check_no_exit_after_the_descent_and_every_row_misses_the_window: 2 of 8 sampled perturbations survive (93 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 399 col 29: 685 -> 686   Om, OL = F(315, 1000), F(685, 1000)
+   *survives  line 418 col 110: 100 -> 101   GA.check("3 - sqrt 7 > 0.35", F(265, 100) ** 2 > 7 and 3 - F(265, 100) == F(35, 100) and not inside(
+  check_causal_range_bound_before_a_mode_enters: 2 of 8 sampled perturbations survive (34 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 431 col 82: 1 -> 2   GA.check("largest whole X allowed by the bound", xmax ** 3 <= v < (xmax + 1) ** 3)
+   *survives  line 436 col 37: 0 -> 1   3 * 13 == 39 and NOBS < 0)
+EXIT 0

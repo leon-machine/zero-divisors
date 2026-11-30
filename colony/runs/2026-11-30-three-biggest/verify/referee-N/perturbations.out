@@ -1,0 +1,89 @@
+== p1: 1
+437 lines changed vs E1/E2
+PASS  (v) with Lambda restored the anomaly-corrected de Sitter rate obeys x (1 - x) = 16 pi alpha/N^2, x = 2 alpha H_p^2/Mbar_P^2: real exactly for N^2 >= 64 pi alpha = 508/(45 pi) at alpha = 127/(720
+PASS check_anomaly_corrected_de_sitter_rate_with_lambda_restored_bounds_n_below_and_fixes_nothing   
+FAIL  (i) each of the 31 monomial relations of the audited table holds in the three exact models (93 evaluations), every quantity computed from its own stored definition; A and B have one level xi G a
+FAIL check_every_audited_monomial_relation_holds_in_three_exact_models   (returned False)
+PASS  (ii) the exponent matrix of the 31 relations in 38 symbols has rank 28, so the scalings that carry every relation to itself form a space of dimension 10 containing the rescaling of the norm at f
+PASS check_scalings_preserving_the_monomial_relations_move_n_the_level_and_the_majorana_scale_independently   
+FAIL  (iv) three stored formulas are not carried to themselves: the weight-two Majorana tie (it needs k^2 = 1125000/6817 in A and 3969000000/24405761 in B at one Majorana scale), the relation m_h^3 ~ 
+FAIL check_stored_formulas_not_carried_to_themselves_by_the_rescaling   (returned False)
+FAIL check_vacuum_at_one_level_for_every_h_is_source_free_with_one_constant_and_the_weak_scale_relation
+FAIL  (vi) the models A and B have whole horizon counts 441 and 256 in the capacity convention (the one-nat count is ln 2 times that), the rescaling between them has s^2 = 441/256, and at the level of
+FAIL check_whole_horizon_counts_restrict_the_rescaling_to_ratios_of_whole_numbers   (returned False)
+== p2: 1
+437 lines changed vs E1/E2
+PASS  (v) with Lambda restored the anomaly-corrected de Sitter rate obeys x (1 - x) = 16 pi alpha/N^2, x = 2 alpha H_p^2/Mbar_P^2: real exactly for N^2 >= 64 pi alpha = 508/(45 pi) at alpha = 127/(720
+PASS check_anomaly_corrected_de_sitter_rate_with_lambda_restored_bounds_n_below_and_fixes_nothing   
+PASS  (i) each of the 31 monomial relations of the audited table holds in the three exact models (93 evaluations), every quantity computed from its own stored definition; A and B have one level xi G a
+PASS check_every_audited_monomial_relation_holds_in_three_exact_models   
+FAIL  (ii) the exponent matrix of the 31 relations in 38 symbols has rank 28, so the scalings that carry every relation to itself form a space of dimension 10 containing the rescaling of the norm at f
+FAIL check_scalings_preserving_the_monomial_relations_move_n_the_level_and_the_majorana_scale_independently   (returned False)
+PASS  (iv) three stored formulas are not carried to themselves: the weight-two Majorana tie (it needs k^2 = 1125000/6817 in A and 3969000000/24405761 in B at one Majorana scale), the relation m_h^3 ~ 
+PASS check_stored_formulas_not_carried_to_themselves_by_the_rescaling   
+PASS  (iii) at kappa = 0 the frames of A, B, C are minima along the lift family at their levels; the vacuum value of the potential is g^2 g'^2 xi^2/(8 (g^2 + g'^2)), the same in A and B (54080000/81),
+PASS check_vacuum_at_one_level_for_every_h_is_source_free_with_one_constant_and_the_weak_scale_relation   
+PASS  (vi) the models A and B have whole horizon counts 441 and 256 in the capacity convention (the one-nat count is ln 2 times that), the rescaling between them has s^2 = 441/256, and at the level of
+PASS check_whole_horizon_counts_restrict_the_rescaling_to_ratios_of_whole_numbers   
+== p3: 1
+437 lines changed vs E1/E2
+PASS  (v) with Lambda restored the anomaly-corrected de Sitter rate obeys x (1 - x) = 16 pi alpha/N^2, x = 2 alpha H_p^2/Mbar_P^2: real exactly for N^2 >= 64 pi alpha = 508/(45 pi) at alpha = 127/(720
+PASS check_anomaly_corrected_de_sitter_rate_with_lambda_restored_bounds_n_below_and_fixes_nothing   
+FAIL  (i) each of the 31 monomial relations of the audited table holds in the three exact models (93 evaluations), every quantity computed from its own stored definition; A and B have one level xi G a
+FAIL check_every_audited_monomial_relation_holds_in_three_exact_models   (returned False)
+FAIL  (ii) the exponent matrix of the 31 relations in 38 symbols has rank 28, so the scalings that carry every relation to itself form a space of dimension 10 containing the rescaling of the norm at f
+FAIL check_scalings_preserving_the_monomial_relations_move_n_the_level_and_the_majorana_scale_independently   (returned False)
+PASS  (iv) three stored formulas are not carried to themselves: the weight-two Majorana tie (it needs k^2 = 1125000/6817 in A and 3969000000/24405761 in B at one Majorana scale), the relation m_h^3 ~ 
+PASS check_stored_formulas_not_carried_to_themselves_by_the_rescaling   
+PASS  (iii) at kappa = 0 the frames of A, B, C are minima along the lift family at their levels; the vacuum value of the potential is g^2 g'^2 xi^2/(8 (g^2 + g'^2)), the same in A and B (54080000/81),
+PASS check_vacuum_at_one_level_for_every_h_is_source_free_with_one_constant_and_the_weak_scale_relation   
+PASS  (vi) the models A and B have whole horizon counts 441 and 256 in the capacity convention (the one-nat count is ln 2 times that), the rescaling between them has s^2 = 441/256, and at the level of
+PASS check_whole_horizon_counts_restrict_the_rescaling_to_ratios_of_whole_numbers   
+== q1: 333
+1 lines changed vs E1/E2
+FAIL  (iii) the de Sitter field of rate^2 11128392766/4822335 (A), 700740946663/176359680 (B), built on flat spacetime, has curvature H_dS^2 B on all six planes and solves calG(a) + 3 H_I^2 a + (V*/Mb
+FAIL check_de_sitter_field_of_the_shifted_rate_solves_the_frame_equation_with_the_vacuum_stress   (returned False)
+FAIL  (v) with w0 = 2207716196864/405 (A) and 151398118319/405 (B) both frames have H_dS^2 = 4096, Nb_dS^2 = 3969/16, with Nb_I^2 = 441 and 256; with w0 = -4539629056/405 the rates agree in A and diff
+FAIL check_free_constant_makes_the_two_numbers_independent_and_equal_rates_hold_at_one_norm   (returned False)
+PASS  (i) in Cl(3,5) the frozen point I = n_inf + (H^2/2) n_0 has Q(I) = H^2, the family point c has Q(c) = -H^2 and I + c is null; N(c) = 3104, 4481 and m(c) = 2080 in the two stored frames
+PASS check_frozen_point_lift_is_null_and_the_family_invariants_come_from_the_product   
+FAIL  (vi) on the four-sphere of radius 1/H_dS the frozen-point action with the vacuum value is 8 pi^2 (Nb_I^2 - Nb_dS^2): 3910110183/5564196383 (A), 196960446208/700740946663 (B) in that unit; the st
+FAIL check_instanton_action_and_clock_density_with_a_vacuum_value   (returned False)
+PASS  (iii) record bound: v^2 M_W^2 M_Z^2/(8 (M_Z^2 - M_W^2)) is 2.19 x 10^8 GeV^4, above (121 GeV)^4, so with a nonnegative added invariant at the vacuum and a positive norm N_dS < 3.48 x 10^33
+PASS check_record_bound_for_a_nonnegative_added_invariant_and_a_positive_norm   
+FAIL  (iv) Nb_I^2 = 441, 256 and Nb_dS^2 = 2449900494720/5564196383, 179192721899520/700740946663 in the stored models; the horizon area gives Nb_dS; at this action Nb_dS^2 < 69997156992/229333 for ev
+FAIL check_two_numbers_in_the_stored_models_and_the_supremum_at_one_action   (returned False)
+FAIL  (ii) the stored frames are minima along the family at the level 171808/9; V_D(m*) = 751841792/81 and V* = 4539629056/405, 5385637201/405; V_D(m*) = (m*^2/4N*)(m_pm^4 + M_W^2 (M_Z^2 - M_W^2))/(M_
+FAIL check_vacuum_value_of_the_stored_potential_is_positive_and_is_a_closed_form_in_the_tree_masses   (returned False)
+== q2: 333
+1 lines changed vs E1/E2
+FAIL  (iii) the de Sitter field of rate^2 11128392766/4822335 (A), 700740946663/176359680 (B), built on flat spacetime, has curvature H_dS^2 B on all six planes and solves calG(a) + 3 H_I^2 a + (V*/Mb
+FAIL check_de_sitter_field_of_the_shifted_rate_solves_the_frame_equation_with_the_vacuum_stress   (returned False)
+PASS  (v) with w0 = 2207716196864/405 (A) and 151398118319/405 (B) both frames have H_dS^2 = 4096, Nb_dS^2 = 3969/16, with Nb_I^2 = 441 and 256; with w0 = -4539629056/405 the rates agree in A and diff
+PASS check_free_constant_makes_the_two_numbers_independent_and_equal_rates_hold_at_one_norm   
+PASS  (i) in Cl(3,5) the frozen point I = n_inf + (H^2/2) n_0 has Q(I) = H^2, the family point c has Q(c) = -H^2 and I + c is null; N(c) = 3104, 4481 and m(c) = 2080 in the two stored frames
+PASS check_frozen_point_lift_is_null_and_the_family_invariants_come_from_the_product   
+PASS  (vi) on the four-sphere of radius 1/H_dS the frozen-point action with the vacuum value is 8 pi^2 (Nb_I^2 - Nb_dS^2): 3910110183/5564196383 (A), 196960446208/700740946663 (B) in that unit; the st
+PASS check_instanton_action_and_clock_density_with_a_vacuum_value   
+PASS  (iii) record bound: v^2 M_W^2 M_Z^2/(8 (M_Z^2 - M_W^2)) is 2.19 x 10^8 GeV^4, above (121 GeV)^4, so with a nonnegative added invariant at the vacuum and a positive norm N_dS < 3.48 x 10^33
+PASS check_record_bound_for_a_nonnegative_added_invariant_and_a_positive_norm   
+PASS  (iv) Nb_I^2 = 441, 256 and Nb_dS^2 = 2449900494720/5564196383, 179192721899520/700740946663 in the stored models; the horizon area gives Nb_dS; at this action Nb_dS^2 < 69997156992/229333 for ev
+PASS check_two_numbers_in_the_stored_models_and_the_supremum_at_one_action   
+PASS  (ii) the stored frames are minima along the family at the level 171808/9; V_D(m*) = 751841792/81 and V* = 4539629056/405, 5385637201/405; V_D(m*) = (m*^2/4N*)(m_pm^4 + M_W^2 (M_Z^2 - M_W^2))/(M_
+PASS check_vacuum_value_of_the_stored_potential_is_positive_and_is_a_closed_form_in_the_tree_masses   
+== q3: 333
+1 lines changed vs E1/E2
+PASS  (iii) the de Sitter field of rate^2 11128392766/4822335 (A), 700740946663/176359680 (B), built on flat spacetime, has curvature H_dS^2 B on all six planes and solves calG(a) + 3 H_I^2 a + (V*/Mb
+PASS check_de_sitter_field_of_the_shifted_rate_solves_the_frame_equation_with_the_vacuum_stress   
+PASS  (v) with w0 = 2207716196864/405 (A) and 151398118319/405 (B) both frames have H_dS^2 = 4096, Nb_dS^2 = 3969/16, with Nb_I^2 = 441 and 256; with w0 = -4539629056/405 the rates agree in A and diff
+PASS check_free_constant_makes_the_two_numbers_independent_and_equal_rates_hold_at_one_norm   
+PASS  (i) in Cl(3,5) the frozen point I = n_inf + (H^2/2) n_0 has Q(I) = H^2, the family point c has Q(c) = -H^2 and I + c is null; N(c) = 3104, 4481 and m(c) = 2080 in the two stored frames
+PASS check_frozen_point_lift_is_null_and_the_family_invariants_come_from_the_product   
+PASS  (vi) on the four-sphere of radius 1/H_dS the frozen-point action with the vacuum value is 8 pi^2 (Nb_I^2 - Nb_dS^2): 3910110183/5564196383 (A), 196960446208/700740946663 (B) in that unit; the st
+PASS check_instanton_action_and_clock_density_with_a_vacuum_value   
+FAIL  (iii) record bound: v^2 M_W^2 M_Z^2/(8 (M_Z^2 - M_W^2)) is 2.19 x 10^8 GeV^4, above (121 GeV)^4, so with a nonnegative added invariant at the vacuum and a positive norm N_dS < 3.48 x 10^33
+FAIL check_record_bound_for_a_nonnegative_added_invariant_and_a_positive_norm   (returned False)
+PASS  (iv) Nb_I^2 = 441, 256 and Nb_dS^2 = 2449900494720/5564196383, 179192721899520/700740946663 in the stored models; the horizon area gives Nb_dS; at this action Nb_dS^2 < 69997156992/229333 for ev
+PASS check_two_numbers_in_the_stored_models_and_the_supremum_at_one_action   
+PASS  (ii) the stored frames are minima along the family at the level 171808/9; V_D(m*) = 751841792/81 and V* = 4539629056/405, 5385637201/405; V_D(m*) = (m*^2/4N*)(m_pm^4 + M_W^2 (M_Z^2 - M_W^2))/(M_
+PASS check_vacuum_value_of_the_stored_potential_is_positive_and_is_a_closed_form_in_the_tree_masses   
