@@ -1,0 +1,36 @@
+PASS  pure D-term V* at H=10, lam=3: general form = closed form 53227129501/720000
+PASS    lam=3 is critical (central difference ~ 0: -2.056e-19)
+PASS    kappa=0: V* at norm 400 equals V* at norm 100
+PASS    kappa=0: V* at norm 100/9 equals V* at norm 100
+PASS    kappa=0: V* at norm 17 equals V* at norm 100
+PASS  pure D-term V* at H=7, lam=5: general form = closed form 119981898/390625
+PASS    lam=5 is critical (central difference ~ 0: -1.758e-21)
+PASS    kappa=0: V* at norm 196 equals V* at norm 49
+PASS    kappa=0: V* at norm 49/9 equals V* at norm 49
+PASS    kappa=0: V* at norm 17 equals V* at norm 49
+PASS  pure D-term V* at H=1/3, lam=1/9: general form = closed form 1082/18225
+PASS    lam=1/9 is critical (central difference ~ 0: -1.670e-25)
+PASS    kappa=0: V* at norm 4/9 equals V* at norm 1/9
+PASS    kappa=0: V* at norm 1/81 equals V* at norm 1/9
+PASS    kappa=0: V* at norm 17 equals V* at norm 1/9
+PASS  kappa=1/5: tuned at norm 5, V*(q)=0 only at q=5 among samples: [Fraction(5, 1)]
+PASS    envelope dV*/dq = 2 kappa q at q=3
+PASS  kappa=1/3: tuned at norm 5, V*(q)=0 only at q=5 among samples: [Fraction(5, 1)]
+PASS    envelope dV*/dq = 2 kappa q at q=3
+PASS  entity 2 model H_I=48: vacuum condition 0, V*=4539629056/405, H_dS^2, Nbar_dS^2 as stated
+PASS    relation (ii): 1/Nbar_dS^2 = 1/Nbar_I^2 + V*/(3 Mb^4)
+PASS    S^4 action/(pi/G) = 1/H_I^2 - 1/H_dS^2 (my Euclidean route)
+PASS  entity 2 model H_I=63: vacuum condition 0, V*=5385637201/405, H_dS^2, Nbar_dS^2 as stated
+PASS    relation (ii): 1/Nbar_dS^2 = 1/Nbar_I^2 + V*/(3 Mb^4)
+PASS    S^4 action/(pi/G) = 1/H_I^2 - 1/H_dS^2 (my Euclidean route)
+PASS  V_D(m*) = 751841792/81
+PASS  (v)(b): w0 tuned at 48, V*_B = 2088909, H_dS^2(B) = 149387197/37632
+PASS  (iv) supremum 69997156992/229333 < 305221
+PASS  v^2 X/8 = 2.192990e+08 GeV^4 in (121^4, 122^4)
+PASS  N_dS^2 bound = 1.2093e+67, N_dS < 3.5e33
+PASS  3 rho_Lambda / V_D = 3.420e-55 < 4e-55
+PASS  my table: 31 relations, 38 symbols, rank 28 (entity: 31, 38, 28)
+PASS  G pinned rank 29; +N,xi,MR -> 32 (independent iff +3)
+PASS  xi occurs in exactly one row (with m* only); MR2 in exactly one (with m3, Dirac datum)
+PASS  control: with a sham row xi G N^2 = const the gain is 2 (<3)
+failures: 0

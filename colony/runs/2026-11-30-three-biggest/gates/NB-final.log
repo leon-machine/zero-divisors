@@ -1,0 +1,19 @@
+synthesis.de-sitter-rate-and-frozen-point-norm-differ-by-the-vacuum-value-of-the-rung-potential  (store/claims/synthesis.de-sitter-rate-and-frozen-point-norm-differ-by-the-vacuum-value-of-the-rung-potential)
+  I400  check_de_sitter_field_of_the_shifted_rate_solves_the_frame_equation_with_the_vacuum_stress: pass in 0.28 s
+  I400  check_free_constant_makes_the_two_numbers_independent_and_equal_rates_hold_at_one_norm: pass in 0.04 s
+  I400  check_frozen_point_lift_is_null_and_the_family_invariants_come_from_the_product: pass in 0.06 s
+  I400  check_instanton_action_and_clock_density_with_a_vacuum_value: pass in 0.05 s
+  I400  check_record_bound_for_a_nonnegative_added_invariant_and_a_positive_norm: pass in 0.04 s
+  I400  check_two_numbers_in_the_stored_models_and_the_supremum_at_one_action: pass in 0.04 s
+  I400  check_vacuum_value_of_the_stored_potential_is_positive_and_is_a_closed_form_in_the_tree_masses: pass in 0.07 s
+tp lint: 1 entities, 7 check functions run; 0 error(s), 0 warning(s), 7 info; 0.7 s
+synthesis.de-sitter-rate-and-frozen-point-norm-differ-by-the-vacuum-value-of-the-rung-potential (version 1): De Sitter rate and frozen-point norm differ by the vacuum value of the rung potential
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_frozen_point_lift_is_null_and_the_family_invariants_come_from_the_product
+  pass  check.py::check_vacuum_value_of_the_stored_potential_is_positive_and_is_a_closed_form_in_the_tree_masses
+  pass  check.py::check_de_sitter_field_of_the_shifted_rate_solves_the_frame_equation_with_the_vacuum_stress
+  pass  check.py::check_two_numbers_in_the_stored_models_and_the_supremum_at_one_action
+  pass  check.py::check_record_bound_for_a_nonnegative_added_invariant_and_a_positive_norm
+  pass  check.py::check_free_constant_makes_the_two_numbers_independent_and_equal_rates_hold_at_one_norm
+  pass  check.py::check_instanton_action_and_clock_density_with_a_vacuum_value
+all 7 checks passed

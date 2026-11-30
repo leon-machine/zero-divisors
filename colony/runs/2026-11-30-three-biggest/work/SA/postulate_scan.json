@@ -1,0 +1,1260 @@
+[
+ {
+  "id": "dark-matter.d-democracy-total-mass",
+  "version": 4,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 1,
+   "initial": 0,
+   "hubble": 3,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 4885
+ },
+ {
+  "id": "dark-matter.e-equal-mass-per-unit-ball",
+  "version": 1,
+  "hits": {
+   "descent": 0,
+   "deposit": 2,
+   "slice": 2,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 6489
+ },
+ {
+  "id": "dark-matter.hyp-u-equal-rank-one-eigenvalues",
+  "version": 3,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 1,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 1523
+ },
+ {
+  "id": "dark-matter.odd-towers-populated",
+  "version": 2,
+  "hits": {
+   "descent": 5,
+   "deposit": 4,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 3609
+ },
+ {
+  "id": "dark-matter.p1-single-frozen-point",
+  "version": 3,
+  "hits": {
+   "descent": 3,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 1,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 1
+  },
+  "chars": 6160
+ },
+ {
+  "id": "dark-matter.p2-indifference",
+  "version": 2,
+  "hits": {
+   "descent": 5,
+   "deposit": 7,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 5,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 11,
+   "everyfield": 0
+  },
+  "chars": 3358
+ },
+ {
+  "id": "dark-matter.p3-nearest-dimension-representatives",
+  "version": 3,
+  "hits": {
+   "descent": 1,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 2,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 3077
+ },
+ {
+  "id": "dark-matter.p5-boundary-modes-hold-entropy-not",
+  "version": 1,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 1,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 1819
+ },
+ {
+  "id": "dark-matter.premise-cpt-covariance",
+  "version": 4,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 4
+  },
+  "chars": 6903
+ },
+ {
+  "id": "dark-matter.premise-flag-as-datum",
+  "version": 4,
+  "hits": {
+   "descent": 6,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 1,
+   "initial": 1,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 2
+  },
+  "chars": 4761
+ },
+ {
+  "id": "dark-matter.r1-equal-mass-per-quantum",
+  "version": 1,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 970
+ },
+ {
+  "id": "dark-matter.r2-one-quantum-per-unit-ball",
+  "version": 3,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 1815
+ },
+ {
+  "id": "dark-matter.r3-one-cell-per-unshared-direction",
+  "version": 3,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 2,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 3529
+ },
+ {
+  "id": "dark-matter.single-ideal-at-residues-zero-and-four",
+  "version": 1,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 4062
+ },
+ {
+  "id": "dark-tower-matter.h1-momentum",
+  "version": 2,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 3037
+ },
+ {
+  "id": "dark-tower-matter.h2-identification",
+  "version": 1,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 1105
+ },
+ {
+  "id": "dark-tower-matter.hypothesis-s-slot-statistics",
+  "version": 2,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 7,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 1485
+ },
+ {
+  "id": "dark-tower-matter.u-transposition-rule",
+  "version": 4,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 3941
+ },
+ {
+  "id": "families.hyp-face-identification",
+  "version": 3,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 2758
+ },
+ {
+  "id": "families.slot-covariance-of-mass-law",
+  "version": 1,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 2,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 3490
+ },
+ {
+  "id": "hawking.joint-j3-s-wave-reduction",
+  "version": 4,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 12,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 3
+  },
+  "chars": 7149
+ },
+ {
+  "id": "hawking.premise-i-interface-identification",
+  "version": 1,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 5,
+   "initial": 0,
+   "hubble": 7,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 885
+ },
+ {
+  "id": "lepton.hyp-c-constituent",
+  "version": 2,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 10,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 2334
+ },
+ {
+  "id": "neutrino.h-second-stage-hierarchical",
+  "version": 1,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 1,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 2342
+ },
+ {
+  "id": "neutrino.m-framework-realises-majorana-term-scale",
+  "version": 1,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 2,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 1865
+ },
+ {
+  "id": "neutrino.r-descent-reheats-below-lower-heavy",
+  "version": 1,
+  "hits": {
+   "descent": 7,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 3,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 5,
+   "everyfield": 0
+  },
+  "chars": 2227
+ },
+ {
+  "id": "neutrino.real-breaking-assumption",
+  "version": 2,
+  "hits": {
+   "descent": 1,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 1,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 1,
+   "everyfield": 0
+  },
+  "chars": 2651
+ },
+ {
+  "id": "one-relation.recorded-sectors-superselected-premise",
+  "version": 1,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 2855
+ },
+ {
+  "id": "one-relation.recording-irreversible-stated-so-it-can",
+  "version": 1,
+  "hits": {
+   "descent": 3,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 2,
+   "everyfield": 0
+  },
+  "chars": 1897
+ },
+ {
+  "id": "one-relation.supervenience-stated-so-it-can-be",
+  "version": 1,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 1,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 1020
+ },
+ {
+  "id": "rungs.hyp-r-rung-reading",
+  "version": 2,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 7,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 1495
+ },
+ {
+  "id": "scrambling.indifference-structural-premise-series",
+  "version": 2,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 1489
+ },
+ {
+  "id": "scrambling.intrinsic-clock-ic-flagged-premise",
+  "version": 3,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 1,
+   "initial": 0,
+   "hubble": 7,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 3013
+ },
+ {
+  "id": "sheaf.tameness",
+  "version": 1,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 12,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 1543
+ },
+ {
+  "id": "simulations.c-odd-towers-collisionless",
+  "version": 3,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 3462
+ },
+ {
+  "id": "simulations.s1-one-species-per-tower",
+  "version": 3,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 2429
+ },
+ {
+  "id": "simulations.s2-sheet-fluid",
+  "version": 3,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 3922
+ },
+ {
+  "id": "simulations.s3-mirror-cluster",
+  "version": 4,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 4,
+   "everyfield": 0
+  },
+  "chars": 3042
+ },
+ {
+  "id": "simulations.s4-our-matter",
+  "version": 2,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 1669
+ },
+ {
+  "id": "simulations.s5-halos",
+  "version": 2,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 1434
+ },
+ {
+  "id": "singularity.c1-curvature-cutoff",
+  "version": 5,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 1,
+   "spectrum": 0,
+   "state": 1,
+   "initial": 0,
+   "hubble": 10,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 5594
+ },
+ {
+  "id": "singularity.c2-cell-density",
+  "version": 4,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 4,
+   "spectrum": 0,
+   "state": 1,
+   "initial": 0,
+   "hubble": 6,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 5327
+ },
+ {
+  "id": "singularity.c3-counted-epoch",
+  "version": 1,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 5,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 1053
+ },
+ {
+  "id": "singularity.l-boundary-mode-locality",
+  "version": 2,
+  "hits": {
+   "descent": 6,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 4,
+   "everyfield": 0
+  },
+  "chars": 4505
+ },
+ {
+  "id": "singularity.p-univalence",
+  "version": 2,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 5,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 1002
+ },
+ {
+  "id": "singularity.q-joint-quasi-freeness-s-wave",
+  "version": 3,
+  "hits": {
+   "descent": 1,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 1,
+   "state": 21,
+   "initial": 0,
+   "hubble": 4,
+   "wall": 0,
+   "occup": 13,
+   "everyfield": 0
+  },
+  "chars": 7718
+ },
+ {
+  "id": "singularity.r-regularity-fixed-locus",
+  "version": 4,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 1,
+   "state": 4,
+   "initial": 0,
+   "hubble": 4,
+   "wall": 0,
+   "occup": 8,
+   "everyfield": 0
+  },
+  "chars": 4038
+ },
+ {
+  "id": "singularity.rate-models-kinematic-inputs-l-u",
+  "version": 2,
+  "hits": {
+   "descent": 1,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 5,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 2,
+   "occup": 2,
+   "everyfield": 0
+  },
+  "chars": 3337
+ },
+ {
+  "id": "standard-model.no-spectator-slots",
+  "version": 2,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 1,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 3675
+ },
+ {
+  "id": "standard-model.premise-ew-equal-weight",
+  "version": 1,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 1489
+ },
+ {
+  "id": "standard-model.slot-module-hypothesis",
+  "version": 5,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 23,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 1,
+   "everyfield": 0
+  },
+  "chars": 14439
+ },
+ {
+  "id": "synthesis.c-loc-local-horizon-premise",
+  "version": 6,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 4,
+   "spectrum": 5,
+   "state": 8,
+   "initial": 0,
+   "hubble": 38,
+   "wall": 0,
+   "occup": 21,
+   "everyfield": 1
+  },
+  "chars": 18640
+ },
+ {
+  "id": "synthesis.colour-angle-registered-free-input",
+  "version": 1,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 1,
+   "state": 2,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 10887
+ },
+ {
+  "id": "synthesis.common-ceiling-coupling-premise",
+  "version": 1,
+  "hits": {
+   "descent": 2,
+   "deposit": 2,
+   "slice": 0,
+   "spectrum": 1,
+   "state": 6,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 5,
+   "everyfield": 0
+  },
+  "chars": 5328
+ },
+ {
+  "id": "synthesis.continuum-completion-premise",
+  "version": 2,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 4039
+ },
+ {
+  "id": "synthesis.down-type-126-weight-registered-free-input",
+  "version": 1,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 4864
+ },
+ {
+  "id": "synthesis.field-space-premise-parallel-frozen-point",
+  "version": 2,
+  "hits": {
+   "descent": 2,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 3,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 3,
+   "occup": 0,
+   "everyfield": 2
+  },
+  "chars": 16451
+ },
+ {
+  "id": "synthesis.hadamard-deposit-premise",
+  "version": 4,
+  "hits": {
+   "descent": 42,
+   "deposit": 22,
+   "slice": 38,
+   "spectrum": 5,
+   "state": 58,
+   "initial": 0,
+   "hubble": 11,
+   "wall": 12,
+   "occup": 15,
+   "everyfield": 2
+  },
+  "chars": 16257
+ },
+ {
+  "id": "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields",
+  "version": 3,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 4,
+   "state": 18,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 2
+  },
+  "chars": 14786
+ },
+ {
+  "id": "synthesis.majorana-scale-free-input",
+  "version": 2,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 1,
+   "hubble": 2,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 6527
+ },
+ {
+  "id": "synthesis.matter-asymmetry-registered-free-input",
+  "version": 6,
+  "hits": {
+   "descent": 21,
+   "deposit": 8,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 2,
+   "initial": 4,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 8,
+   "everyfield": 0
+  },
+  "chars": 15327
+ },
+ {
+  "id": "synthesis.n-plus-null-ground-state",
+  "version": 12,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 4,
+   "state": 94,
+   "initial": 0,
+   "hubble": 63,
+   "wall": 0,
+   "occup": 40,
+   "everyfield": 0
+  },
+  "chars": 28827
+ },
+ {
+  "id": "synthesis.number-n-registered-free-input",
+  "version": 2,
+  "hits": {
+   "descent": 3,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 4,
+   "initial": 4,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 7707
+ },
+ {
+  "id": "synthesis.pre-descent-contracting-kasner-stage-premise",
+  "version": 1,
+  "hits": {
+   "descent": 29,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 5,
+   "state": 6,
+   "initial": 0,
+   "hubble": 6,
+   "wall": 15,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 6968
+ },
+ {
+  "id": "synthesis.pre-descent-state-carried-into-descended-phase-premise",
+  "version": 1,
+  "hits": {
+   "descent": 35,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 10,
+   "state": 17,
+   "initial": 1,
+   "hubble": 5,
+   "wall": 17,
+   "occup": 0,
+   "everyfield": 1
+  },
+  "chars": 7158
+ },
+ {
+  "id": "synthesis.premise-canonical-pair-on-the-two-null-directions",
+  "version": 1,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 13,
+   "initial": 0,
+   "hubble": 2,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 17506
+ },
+ {
+  "id": "synthesis.premise-minimal-non-commutativity",
+  "version": 2,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 3560
+ },
+ {
+  "id": "synthesis.premise-positivity-of-values",
+  "version": 3,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 15,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 1
+  },
+  "chars": 14648
+ },
+ {
+  "id": "synthesis.premise-superposition-over-the-integers",
+  "version": 2,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 2625
+ },
+ {
+  "id": "synthesis.premise-the-bit",
+  "version": 2,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 3,
+   "initial": 0,
+   "hubble": 0,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 0
+  },
+  "chars": 2925
+ },
+ {
+  "id": "synthesis.r-lambda-regularity-cosmological-horizon",
+  "version": 5,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 1,
+   "state": 5,
+   "initial": 0,
+   "hubble": 15,
+   "wall": 0,
+   "occup": 8,
+   "everyfield": 0
+  },
+  "chars": 5043
+ },
+ {
+  "id": "synthesis.rung-unit-second-free-number",
+  "version": 4,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 0,
+   "initial": 7,
+   "hubble": 6,
+   "wall": 0,
+   "occup": 0,
+   "everyfield": 1
+  },
+  "chars": 8531
+ },
+ {
+  "id": "synthesis.tube-point-clause-invariant-under-boost-commuting-symmetries",
+  "version": 3,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 0,
+   "state": 13,
+   "initial": 0,
+   "hubble": 23,
+   "wall": 0,
+   "occup": 3,
+   "everyfield": 0
+  },
+  "chars": 10018
+ },
+ {
+  "id": "synthesis.window-reading-array-killing-energy",
+  "version": 3,
+  "hits": {
+   "descent": 0,
+   "deposit": 0,
+   "slice": 0,
+   "spectrum": 4,
+   "state": 19,
+   "initial": 0,
+   "hubble": 4,
+   "wall": 0,
+   "occup": 20,
+   "everyfield": 0
+  },
+  "chars": 11961
+ }
+]

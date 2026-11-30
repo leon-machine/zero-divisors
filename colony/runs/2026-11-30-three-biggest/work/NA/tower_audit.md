@@ -1,0 +1,97 @@
+# Stored claims and objects whose formal level names floors, residues, periods or the rules' counts
+
+93 entities.
+
+- [clifford-structure] dark-matter.residue-soldered-invariant-not-algebraic-one (proved): residue
+- [clifford-structure] one-relation.imported-square-roots-real-clifford-algebras (imported): selects
+- [clifford-structure] rule2.imported-classification-centre-type-c (proved): residue
+- [clifford-structure] rule2.imported-classification-centre-type-c-external (imported): period
+- [clifford-structure] rule2.imported-gamma-matrices-odd-dimension (imported): selects
+- [clifford-structure] rule2.odd-lorentzian-dimension-exactly-one-real (proved): residue
+- [clifford-structure] synthesis.blade-square-signs-f2-quadratic-form (proved): residue
+- [clifford-structure] synthesis.chsh-bound-for-two-subsystems-of-a-clifford-algebra-by-a-rational-certificate (proved): selects
+- [clifford-structure] synthesis.chsh-with-parity-even-observables-needs-two-modes-per-party-and-no-klein-twist (proved): selects
+- [clifford-structure] synthesis.composition-cycles-counting-needs-addition (proved): residue, selects
+- [clifford-structure] synthesis.exchange-of-set-and-clear-is-inner-and-fixed-by-no-integer-state (proved): residue, selects
+- [clifford-structure] synthesis.local-records-give-the-chsh-bound-without-positivity-and-reversal-on-one-party-keeps-them (proved): selects
+- [clifford-structure] synthesis.local-weights-give-the-chsh-bound-and-do-not-fix-positivity-of-values (proved): selects
+- [clifford-structure] synthesis.premise-minimal-non-commutativity (postulate): selects
+- [clifford-structure] synthesis.premise-superposition-over-the-integers (postulate): residue
+- [clifford-structure] synthesis.records-keep-even-states-even-only-for-parity-homogeneous-observables (proved): selects
+- [clifford-structure] synthesis.signed-directions-and-the-integer-clifford-algebra (proved): residue
+- [clifford-structure] synthesis.splits-adapted-to-the-null-pairs-and-the-states-common-to-all-of-them (proved): selects
+- [clifford-structure] synthesis.the-sign-is-the-rotor-at-infinity (proved): residue
+- [clifford-structure] transport.classification-real-clifford-algebras (proved): residue
+- [clifford-structure] transport.corner-even-subalgebra (proved): residue
+- [clifford-structure] transport.odd-lorentzian-dimension-exactly-one-real (proved): residue
+- [clifford-structure] transport.sign (proved): residue
+- [conformal-spacetime] odd-extensions.twistor-algebra (proved): residue
+- [dark-energy] odd-extensions.not-coupling-between-towers (proved): residue, selects
+- [dark-energy] odd-extensions.transport-constrains-frozen-point-only-through (proved): selects
+- [dark-energy] standard-model.why-large (conjectured): residue, floor, witt, counts, selects
+- [dark-matter] dark-matter.mode-counts-two-modules-which-one (proved): residue, witt, selects
+- [dark-matter] dark-matter.open-channels-their-costs (proved): floor, selects
+- [dark-matter] dark-matter.p3-nearest-dimension-representatives (postulate): residue, witt
+- [dark-matter] dark-matter.population-count-one-share-half-percent (proved): residue, floor, selects
+- [dark-matter] dark-matter.seeding-gravity-floor-dark-towers-temperature (proved): floor, selects
+- [dark-matter] dark-matter.stored-asymmetry-charge-not-number (proved): residue, floor, selects
+- [dark-matter] dark-matter.total-function-thickness (proved): residue, counts
+- [dark-matter] dark-tower-matter.five-dimensional-towers (proved): floor, selects
+- [dark-matter] odd-extensions.imported-copy-theorem-soldered-residue (proved): residue, selects
+- [dark-matter] odd-extensions.imported-representatives-dimension-nearest-four-types (proved): residue
+- [dark-matter] synthesis.bott-shifted-model-leaves-the-odd-towers-dimension-free (proved): residue, witt, selects
+- [dark-matter] synthesis.gauge-algebra-by-tower (proved): residue, witt
+- [einstein] synthesis.frozen-point-integrand-on-tractor-transport-is-weyl-squared (proved): counts, selects
+- [generations] families.chart-computation-sign-twist-bracket-form (proved): floor, selects
+- [generations] families.skeleton-rank-one-plus-ordering-shift (proved): floor, selects
+- [generations] synthesis.mass-squared-reading-needs-millions-of-face-pairs (proved): floor, selects
+- [generations] synthesis.pair-singlet-mass-form-is-floor-plus-face-density (proved): floor, selects
+- [generations] synthesis.real-structure-breaks-source-stabiliser-to-z2 (proved): floor, selects
+- [one-relation] one-relation.two-capacities-three-consequences (proved): residue, witt, selects
+- [quantum-fields] synthesis.clifford-conjugation-is-the-twistor-adjoint-and-its-trace-form-is-the-one-particle-gupta-bleuler-form (proved): floor, selects
+- [quantum-fields] synthesis.field-level-brst-of-the-two-doublets-and-the-thooft-feynman-gauge (proved): counts
+- [quantum-fields] synthesis.first-order-gravitational-field-has-two-free-directions-at-null-momentum-and-four-constraints (proved): residue, floor, selects
+- [quantum-fields] synthesis.heating-coefficients-across-curvature-couplings-and-on-the-chains-bath (proved): floor, selects
+- [quantum-fields] synthesis.lattice-model-of-first-order-gravity-slaved-field-dressed-pair-and-the-dipole-obstruction (proved): residue, floor, selects
+- [quantum-fields] synthesis.premise-canonical-pair-on-the-two-null-directions (postulate): residue, floor, selects
+- [quantum-fields] synthesis.trace-anomaly-leaves-no-exact-radiation-field-at-a-tame-wall (proved): floor, selects
+- [quantum-fields] synthesis.wall-conjugation-invariance-on-a-radiation-type-descent-floors-the-dirac-deposit-and-selects-none (proved): floor, selects
+- [standard-algebra] std-algebra.existence-uniqueness (proved): residue
+- [standard-algebra] std-algebra.orthogonal-anticommute (proved): witt
+- [standard-algebra] std-algebra.periodicity (proved): residue
+- [standard-algebra] std-algebra.square-roots-of-minus-one (proved): period
+- [standard-model] standard-model.global-form-quotient-determined (proved): residue, floor, selects
+- [standard-model] standard-model.raw-representation-content-state-space (proved): floor, selects
+- [standard-model] standard-model.spectrum-run (proved): counts
+- [standard-model] synthesis.georgi-jarlskog-majorana-moment-map (proved): counts, selects
+- [standard-model] synthesis.neutral-singlet-bit-decided-by-gauge-algebra-leaving-u5 (proved): floor, selects
+- [tower] correspondence.imported-ladder-pairs-fock-modules-over (imported): witt
+- [tower] dark-matter.imported-eight-towers-mod-8-clock (proved): residue, period
+- [tower] hawking.imported-algebra-boundary-modes-car-algebra (proved): residue
+- [tower] obj.tower.tower (defined): residue
+- [tower] odd-extensions.belongs-tower (proved): residue
+- [tower] odd-extensions.every-path-mirror-crosses-two-time (proved): residue
+- [tower] odd-extensions.four-extensions-are-four-odd-towers (proved): residue
+- [tower] odd-extensions.four-extensions-oriented-pair (proved): residue
+- [tower] odd-extensions.imported-towers-clock (proved): residue
+- [tower] odd-extensions.two-readings-which-which (proved): residue
+- [tower] odd-extensions.two-towers-one-curved-universe (proved): selects
+- [tower] rungs.imported-tower-one-qubit-per-rung (proved): floor, witt
+- [tower] scrambling.pair-mode-qubit-one-object (proved): witt
+- [tower] standard-model.imported-tower-commuting-copies-fock-module (proved): floor
+- [tower] synthesis.exponential-reading-of-the-tower-is-the-iterated-fock-functor-not-the-ascent (proved): residue, floor, witt, counts, selects
+- [tower] synthesis.infinite-strings-tail-classes-and-reading-rules-linear-and-not (proved): floor, selects
+- [tower] synthesis.invariant-forms-on-the-fock-module-and-the-pair-counts-of-a-next-level (proved): residue, floor, witt, counts, selects
+- [tower] synthesis.plane-commutant-even-ground (proved): residue, floor, selects
+- [tower] synthesis.plane-grading-records-residue-sign (proved): residue, floor
+- [tower] synthesis.records-of-unbounded-length-on-the-tower-interference-factor-and-limit (proved): selects
+- [tower] synthesis.selector-candidates-on-the-tower-integer-states-parity-deterministic-laws (proved): selects
+- [tower] synthesis.state-of-a-new-rung-unique-symmetric-extension-is-the-half-weight (proved): selects
+- [tower] synthesis.tower-limit-forgets-residue (proved): residue, floor
+- [tower] synthesis.tower-top-pair-forgets-reversal (proved): residue, floor, selects
+- [tower] tower.rigidity-clock-frozen (proved): residue, period, floor
+- [tower] tower.structure-tower-c-norms (proved): floor
+- [tower] tower.witt-index-quantum-capacity (proved): witt
+- [walls] odd-extensions.exceptional-algebra-residue-completion-both-sides (proved): residue
+- [walls] odd-extensions.imported-tame-walls-exceptional-algebra-residue (proved): residue
+- [walls] odd-extensions.line-tame-wall (proved): residue

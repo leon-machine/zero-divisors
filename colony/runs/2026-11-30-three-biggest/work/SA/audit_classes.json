@@ -1,0 +1,90 @@
+{
+ "D": [
+  "dark-matter.d-democracy-total-mass@4",
+  "dark-matter.e-equal-mass-per-unit-ball@1",
+  "dark-matter.odd-towers-populated@2",
+  "dark-matter.p1-single-frozen-point@3",
+  "dark-matter.p2-indifference@2",
+  "dark-matter.premise-flag-as-datum@4",
+  "dark-matter.r2-one-quantum-per-unit-ball@3",
+  "neutrino.r-descent-reheats-below-lower-heavy@1",
+  "scrambling.indifference-structural-premise-series@2",
+  "sheaf.tameness@1",
+  "singularity.p-univalence@2",
+  "synthesis.c-loc-local-horizon-premise@6",
+  "synthesis.field-space-premise-parallel-frozen-point@2",
+  "synthesis.hadamard-deposit-premise@4",
+  "synthesis.matter-asymmetry-registered-free-input@6",
+  "synthesis.n-plus-null-ground-state@12",
+  "synthesis.pre-descent-contracting-kasner-stage-premise@1",
+  "synthesis.pre-descent-state-carried-into-descended-phase-premise@1",
+  "synthesis.premise-canonical-pair-on-the-two-null-directions@1",
+  "synthesis.r-lambda-regularity-cosmological-horizon@5"
+ ],
+ "B": [
+  "dark-matter.hyp-u-equal-rank-one-eigenvalues@3",
+  "dark-matter.r1-equal-mass-per-quantum@1",
+  "neutrino.h-second-stage-hierarchical@1",
+  "neutrino.m-framework-realises-majorana-term-scale@1",
+  "neutrino.real-breaking-assumption@2",
+  "standard-model.premise-ew-equal-weight@1",
+  "synthesis.colour-angle-registered-free-input@1",
+  "synthesis.common-ceiling-coupling-premise@1",
+  "synthesis.down-type-126-weight-registered-free-input@1",
+  "synthesis.majorana-scale-free-input@2",
+  "synthesis.number-n-registered-free-input@2",
+  "synthesis.rung-unit-second-free-number@4"
+ ],
+ "C": [
+  "dark-matter.p3-nearest-dimension-representatives@3",
+  "dark-matter.premise-cpt-covariance@4",
+  "dark-matter.r3-one-cell-per-unshared-direction@3",
+  "dark-matter.single-ideal-at-residues-zero-and-four@1",
+  "dark-tower-matter.h1-momentum@2",
+  "dark-tower-matter.h2-identification@1",
+  "dark-tower-matter.hypothesis-s-slot-statistics@2",
+  "dark-tower-matter.u-transposition-rule@4",
+  "families.hyp-face-identification@3",
+  "families.slot-covariance-of-mass-law@1",
+  "lepton.hyp-c-constituent@2",
+  "rungs.hyp-r-rung-reading@2",
+  "standard-model.no-spectator-slots@2",
+  "standard-model.slot-module-hypothesis@5",
+  "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@3"
+ ],
+ "H": [
+  "dark-matter.p5-boundary-modes-hold-entropy-not@1",
+  "hawking.joint-j3-s-wave-reduction@4",
+  "hawking.premise-i-interface-identification@1",
+  "scrambling.intrinsic-clock-ic-flagged-premise@3",
+  "singularity.c1-curvature-cutoff@5",
+  "singularity.c2-cell-density@4",
+  "singularity.c3-counted-epoch@1",
+  "singularity.l-boundary-mode-locality@2",
+  "singularity.q-joint-quasi-freeness-s-wave@3",
+  "singularity.r-regularity-fixed-locus@4",
+  "singularity.rate-models-kinematic-inputs-l-u@2",
+  "synthesis.tube-point-clause-invariant-under-boost-commuting-symmetries@3",
+  "synthesis.window-reading-array-killing-energy@3"
+ ],
+ "O": [
+  "one-relation.recorded-sectors-superselected-premise@1",
+  "one-relation.recording-irreversible-stated-so-it-can@1",
+  "one-relation.supervenience-stated-so-it-can-be@1"
+ ],
+ "M": [
+  "simulations.c-odd-towers-collisionless@3",
+  "simulations.s1-one-species-per-tower@3",
+  "simulations.s2-sheet-fluid@3",
+  "simulations.s3-mirror-cluster@4",
+  "simulations.s4-our-matter@2",
+  "simulations.s5-halos@2"
+ ],
+ "A": [
+  "synthesis.continuum-completion-premise@2",
+  "synthesis.premise-minimal-non-commutativity@2",
+  "synthesis.premise-positivity-of-values@3",
+  "synthesis.premise-superposition-over-the-integers@2",
+  "synthesis.premise-the-bit@2"
+ ]
+}

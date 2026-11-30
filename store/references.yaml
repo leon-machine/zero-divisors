@@ -3990,3 +3990,47 @@ Deser1970:
     Self-interaction and gauge invariance,
 
     Gen. Rel. Grav. \textbf{1} (1970), 9--18; arXiv:gr-qc/0411023.'
+Weinberg1965:
+  citation: 'S. Weinberg, Photons and gravitons in perturbation theory: derivation of Maxwell''s and Einstein''s equations, Phys. Rev. 138 (1965), B988--B1002.'
+  doi: 10.1103/PhysRev.138.B988
+  first_in: synthesis
+  latex: 'S. Weinberg, Photons and gravitons in perturbation theory: derivation of Maxwell''s and Einstein''s equations, Phys. Rev. 138 (1965), B988--B1002.'
+BoyleTurok2021:
+  citation: 'L. Boyle and N. Turok, Cancelling the vacuum energy and Weyl anomaly in the standard model with
+    dimension-zero scalar fields, arXiv:2110.06258.'
+  doi: null
+  first_in: synthesis
+  latex: 'L.~Boyle and N.~Turok,
+
+    Cancelling the vacuum energy and Weyl anomaly in the standard model with dimension-zero scalar fields,
+
+    arXiv:2110.06258.'
+TurokBoyle2023:
+  citation: 'N. Turok and L. Boyle, A minimal explanation of the primordial cosmological perturbations,
+    arXiv:2302.00344.'
+  doi: null
+  first_in: synthesis
+  latex: 'N.~Turok and L.~Boyle,
+
+    A minimal explanation of the primordial cosmological perturbations,
+
+    arXiv:2302.00344.'
+McFaddenSkenderis2009:
+  citation: 'P. McFadden and K. Skenderis, Holography for cosmology, arXiv:0907.5542.'
+  doi: null
+  first_in: synthesis
+  latex: 'P.~McFadden and K.~Skenderis,
+
+    Holography for cosmology,
+
+    arXiv:0907.5542.'
+FarkasMartinec2011:
+  citation: 'S. Farkas and E. J. Martinec, Gravity from the extension of spatial diffeomorphisms, J. Math. Phys. 52 (2011), 062501; arXiv:1002.4449.'
+  doi: 10.1063/1.3596173
+  first_in: synthesis
+  latex: 'S. Farkas and E. J. Martinec, Gravity from the extension of spatial diffeomorphisms, J. Math. Phys. 52 (2011), 062501; arXiv:1002.4449.'
+Wald1986:
+  citation: 'R. M. Wald, Spin-two fields and general covariance, Phys. Rev. D 33 (1986), 3613--3625.'
+  doi: 10.1103/PhysRevD.33.3613
+  first_in: synthesis
+  latex: 'R. M. Wald, Spin-two fields and general covariance, Phys. Rev. D 33 (1986), 3613--3625.'

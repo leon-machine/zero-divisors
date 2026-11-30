@@ -1,0 +1,43 @@
+synthesis.source-of-the-gravitational-field-what-the-helicity-two-mode-fixes-and-four-models  (store/claims/synthesis.source-of-the-gravitational-field-what-the-helicity-two-mode-fixes-and-four-models)
+  I400  check_coupling_of_the_mode_is_covariant_only_for_a_source_conserved_up_to_the_identity: pass in 0.16 s
+  I400  check_fourth_order_term_adds_a_massive_mode_and_leaves_the_null_kernel: pass in 0.56 s
+  I400  check_null_rotors_move_the_two_free_directions_by_displacements: pass in 0.50 s
+  I400  check_scalar_admixture_keeps_the_cone_and_changes_the_static_coupling: pass in 0.17 s
+  I400  check_self_source_quadratic_in_the_curvature_is_conserved_and_not_a_reparametrisation: pass in 1.62 s
+  I400  check_soft_factor_is_covariant_for_one_coupling_or_none: pass in 0.13 s
+  I400  check_two_dusts_with_unequal_couplings_close_in_the_field_and_fail_under_one_generator: pass in 0.12 s
+  I400  check_what_reads_a_canonical_pair_writes_it: pass in 0.06 s
+tp lint: 1 entities, 8 check functions run; 0 error(s), 0 warning(s), 8 info; 3.5 s
+synthesis.source-of-the-gravitational-field-what-the-helicity-two-mode-fixes-and-four-models (version 1): The source of the gravitational field: what the helicity-two mode fixes, and four models
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_null_rotors_move_the_two_free_directions_by_displacements
+  pass  check.py::check_coupling_of_the_mode_is_covariant_only_for_a_source_conserved_up_to_the_identity
+  pass  check.py::check_soft_factor_is_covariant_for_one_coupling_or_none
+  pass  check.py::check_what_reads_a_canonical_pair_writes_it
+  pass  check.py::check_scalar_admixture_keeps_the_cone_and_changes_the_static_coupling
+  pass  check.py::check_two_dusts_with_unequal_couplings_close_in_the_field_and_fail_under_one_generator
+  pass  check.py::check_fourth_order_term_adds_a_massive_mode_and_leaves_the_null_kernel
+  pass  check.py::check_self_source_quadratic_in_the_curvature_is_conserved_and_not_a_reparametrisation
+all 8 checks passed
+synthesis.source-of-the-gravitational-field-what-the-helicity-two-mode-fixes-and-four-models
+  check_null_rotors_move_the_two_free_directions_by_displacements: 4 of 8 sampled perturbations survive (47 literals; 4 killed by an exception, not an assert) ok
+   *survives  line 628 col 48: 3 -> 4   probe = wedge(vec([1, 2, 0, 1]), vec([0, 1, 3, -2]))
+   *survives  line 637 col 27: 0 -> 1   for ck in (0, 2):
+   *survives  line 643 col 40: 4 -> 5   for a in ([1, 2, 3, 4], [3, -1, 2, 5]):
+   *survives  line 657 col 62: 3 -> 4   hk = madd(madd(outer(m1, m2), dyad(m1), 2), outer(k, [3 * m1[i] - m2[i] + 2 * k[i] for i in range(D)
+  check_coupling_of_the_mode_is_covariant_only_for_a_source_conserved_up_to_the_identity: 3 of 8 sampled perturbations survive (23 literals; 5 killed by an exception, not an assert) ok
+   *survives  line 675 col 30: 3 -> 4   for k, (m1, m2) in NULLS[:3]:
+   *survives  line 687 col 39: 0 -> 1   seen += 1 if change != 0 else 0
+   *survives  line 689 col 21: 3 -> 4   w = [3 * m1[i] - m2[i] + 2 * k[i] for i in range(D)]
+  check_soft_factor_is_covariant_for_one_coupling_or_none: 0 of 8 sampled perturbations survive (115 literals; 8 killed by an exception, not an assert) ok
+  check_what_reads_a_canonical_pair_writes_it: 3 of 8 sampled perturbations survive (88 literals; 5 killed by an exception, not an assert) ok
+   *survives  line 755 col 31: 1 -> 2   tp_ = add(scal(F(2), mul(E[1], E[2], S)), scal(F(3), mul(E[0], E[3], S)))
+   *survives  line 759 col 55: 1 -> 2   m = add(mul(E[2], E[3], S), scal(F(5), mul(E[0], E[1], S)))
+   *survives  line 777 col 36: 0 -> 1   H2 = {(1, 1): scal(w, one), (0, 0): M0, (1, 0): scal(g, tau), (0, 1): scal(F(7), m)}
+  check_scalar_admixture_keeps_the_cone_and_changes_the_static_coupling: 0 of 8 sampled perturbations survive (60 literals; 8 killed by an exception, not an assert) ok
+  check_two_dusts_with_unequal_couplings_close_in_the_field_and_fail_under_one_generator: 1 of 8 sampled perturbations survive (23 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 858 col 82: 1 -> 2   ok = ok and dB == [0, F(2321, 30000), F(11, 1200), F(1221, 16000)] and all(dA[1:])
+  check_fourth_order_term_adds_a_massive_mode_and_leaves_the_null_kernel: 0 of 8 sampled perturbations survive (65 literals; 8 killed by an exception, not an assert) ok
+  check_self_source_quadratic_in_the_curvature_is_conserved_and_not_a_reparametrisation: 1 of 8 sampled perturbations survive (34 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 947 col 40: 8 -> 9   rc0, rc1, n = ansatz_ranks(samples[:8], lambda smp, fields, pp: theta_trace_type(madd(fields[11], fi
+EXIT 0

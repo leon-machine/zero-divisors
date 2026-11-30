@@ -1,0 +1,8 @@
+entities read: 2477
+entities with a hit: 748
+tier 1: 312
+tier 2: 352
+tier 3: 84
+postulates: 74; with a hit at formal level: 26; with a hit anywhere: 27
+tier 1 by kind and status: {('claims', 'conjectured'): 10, ('claims', 'proved'): 171, ('claims', 'imported'): 16, ('claims', 'postulate'): 16, ('objects', 'defined'): 3, ('notes', 'setting'): 69, ('notes', 'remark'): 20, ('predictions', 'live'): 2, ('quantities', 'measured'): 4, ('quantities', 'derived'): 1}
+sha256: 00a0d55324d2d3cdabc8900d029086eb76b0b3cf89bfcad1b83a0f97b8825188
