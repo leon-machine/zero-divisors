@@ -1,0 +1,10 @@
+synthesis.exact-window-sugawara-splits-as-lie-brackets-and-the-algebra-of-the-sixteen-channels
+  check_bracket_is_a_lie_bracket_exactly_when_the_antisymmetrised_tensor_vanishes: 1 of 8 sampled perturbations survive (49 literals) ok
+   *survives  line 353 col 32: 0 -> 1   Cbad = _combo(*zip([sug[0] + F(1, 7)] + sug[1:], tens))
+  check_window_energy_is_the_sum_of_the_sugawara_parts_for_a_passing_family_only: 0 of 8 sampled perturbations survive (31 literals) ok
+  check_the_sixteen_bracket_is_the_scalar_part_plus_a_third_of_the_bivector_part: 3 of 8 sampled perturbations survive (53 literals; 1 killed by an exception, not an assert) ok
+   *survives  line 560 col 22: 1 -> 2   assert bracket_ga(1, 2, F(1, 2)) != Dmat[1][2]
+   *survives  line 573 col 24: 1 -> 2   Dbad = _D(_combo((F(1, 6), Cso), (F(1, 3), CN)), n)
+   *survives  line 574 col 49: 0 -> 1   assert any(Dbad[0][t][i][1] != Dbad[1][t][i][0] for t in range(n) for i in range(n))
+  check_killing_form_and_dynkin_diagram_of_the_algebra_of_dimension_seventy_eight: 0 of 8 sampled perturbations survive (99 literals; 1 killed by an exception, not an assert) ok
+  check_stored_subalgebras_of_the_chain_only_so10_with_the_number_generator_removes_the_remainder: 0 of 8 sampled perturbations survive (108 literals; 1 killed by an exception, not an assert) ok

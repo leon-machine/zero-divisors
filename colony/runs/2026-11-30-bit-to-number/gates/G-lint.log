@@ -1,0 +1,7 @@
+synthesis.exact-window-sugawara-splits-as-lie-brackets-and-the-algebra-of-the-sixteen-channels  (store/claims/synthesis.exact-window-sugawara-splits-as-lie-brackets-and-the-algebra-of-the-sixteen-channels)
+  I400  check_bracket_is_a_lie_bracket_exactly_when_the_antisymmetrised_tensor_vanishes: pass in 1.28 s
+  I400  check_killing_form_and_dynkin_diagram_of_the_algebra_of_dimension_seventy_eight: pass in 1.24 s
+  I400  check_stored_subalgebras_of_the_chain_only_so10_with_the_number_generator_removes_the_remainder: pass in 0.26 s
+  I400  check_the_sixteen_bracket_is_the_scalar_part_plus_a_third_of_the_bivector_part: pass in 1.35 s
+  I400  check_window_energy_is_the_sum_of_the_sugawara_parts_for_a_passing_family_only: pass in 0.10 s
+tp lint: 1 entities, 5 check functions run; 0 error(s), 0 warning(s), 5 info; 4.4 s

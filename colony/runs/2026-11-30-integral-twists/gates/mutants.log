@@ -1,0 +1,10 @@
+synthesis.integral-twists-of-a-window-array-and-the-exact-entropy-at-twist-one-third
+  check_integral_twists_are_five_and_three_of_them_have_a_real_self_dual_point: 1 of 8 sampled perturbations survive (112 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 218 col 91: 7 -> 8   GA.check("the integers t with a rotor of finite order are five", [t for t in range(-6, 7) if _order(
+  check_weber_forms_of_the_five_partition_functions_and_their_inversions: 0 of 8 sampled perturbations survive (118 literals; 8 killed by an exception, not an assert) ok
+  check_degree_three_theta_identity_by_a_sixth_turn_of_the_lattice: 1 of 8 sampled perturbations survive (54 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 324 col 17: 7 -> 8   box = range(-7, 8)
+  check_exact_value_at_twist_one_third: 0 of 8 sampled perturbations survive (119 literals; 8 killed by an exception, not an assert) ok
+  check_closed_forms_of_the_stored_numbers_at_twist_one_third: 0 of 8 sampled perturbations survive (32 literals; 8 killed by an exception, not an assert) ok
+  check_no_whole_number_of_bits_with_an_array_at_twist_one_third: 0 of 8 sampled perturbations survive (72 literals; 8 killed by an exception, not an assert) ok
+  check_pell_step_of_the_stored_chsh_records_is_the_square_of_the_same_unit: 0 of 8 sampled perturbations survive (24 literals; 8 killed by an exception, not an assert) ok

@@ -1,0 +1,28 @@
+Cl(0,1) over Z/5: nontrivial idempotents (2, {0: 3, 1: 1})
+Cl(0,1) over Z/3: nontrivial idempotents (0, None)
+Cl(0,2) over Z/3: nontrivial idempotents (12, {0: 2, 2: 1, 3: 1})
+Cl(0,2) over Z/5: nontrivial idempotents (30, {0: 3, 3: 1})
+Cl(0,1) over Z/13: nontrivial idempotents (2, {0: 7, 1: 4})
+Cl(0,1) eighth-grid idempotents other than 0,1: 0
+Cl(0,2) eighth-grid idempotents other than 0,1: 0
+non-maximal code idempotents split: 368
+idempotent scalar parts on half grid (2, 1) m=2 {Fraction(0, 1): 1, Fraction(1, 2): 586, Fraction(1, 1): 1}
+idempotent scalar parts on half grid (0, 3) m=1 {Fraction(0, 1): 1, Fraction(1, 2): 2, Fraction(1, 1): 1}
+idempotent scalar parts on half grid (3, 0) m=1 {Fraction(0, 1): 1, Fraction(1, 2): 270, Fraction(1, 1): 1}
+idempotent scalar parts on half grid (1, 2) m=1 {Fraction(0, 1): 1, Fraction(1, 2): 270, Fraction(1, 1): 1}
+random conjugated sums of atoms: scalar part r/2^m confirmed
+half-dim even codes exist in: [(1, 1), (2, 2), (3, 3), (0, 8), (4, 4), (8, 0)]
+definite (9, 0) max even code dim 4 half? False
+definite (0, 9) max even code dim 4 half? False
+definite (10, 0) max even code dim 4 half? False
+definite (0, 10) max even code dim 4 half? False
+Hamming weights [0, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 8]
+Hamming idempotents 16 with e_z P = P: 8
+Cl(8,0) maximal codes 270 even 30 Hamming among them True
+Lounesto k agrees with m for p,q <= 16: True
+
+real	3m13.919s
+user	3m11.825s
+sys	0m0.204s
+
+[exited with code 0]

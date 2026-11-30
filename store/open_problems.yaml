@@ -1197,6 +1197,19 @@
     rank is $3$, a corollary of stored clauses
     (\claimref{synthesis.higgs-sector-brst-does-not-fix-the-breaking-pattern-of-two-doublets}). All of this is
     free and perturbative.
+
+    (30 November.) The exact window identity for one generation is characterised
+    (\claimref{synthesis.exact-window-sugawara-splits-as-lie-brackets-and-the-algebra-of-the-sixteen-channels}):
+    for invariant current tensors the window remainder vanishes exactly when the bracket on dual channels,
+    currents and channels, in which a channel and a dual channel give the current, is a Lie bracket; the
+    Sugawara coefficients are then fixed by that algebra's Killing form and the number current is always
+    needed. For the sixteen channels the algebra has dimension $78$ and its computed root diagram is that
+    of $E_{6}$. Of the five algebras of the chain only $\so(10)$ with the number generator has an exact
+    split (the gauge algebra and the Pati-Salam algebra do not, with any abelian currents added);
+    $\mathfrak{gl}(16)$ and the sum of the general linear algebras of the six multiplets also have one.
+    This is the finite-window form of a classical theorem (Goddard, Nahm and Olive; argued, the paper not
+    read). The algebra is a record of a cancellation, not a symmetry of the window, and it says nothing
+    about the four-dimensional gauge field. The problem has not moved.
   attack:
     - "The interacting charge: the operator BRST charge of the interacting theory on the Krein space (renormalisation and the Slavnov-Taylor identities, for example in causal perturbation theory, where the local construction is imported for electrodynamics and Yang-Mills), and positivity of its physical space under Kugo and Ojima's hypotheses."
     - >-
@@ -1224,7 +1237,7 @@
     gauge-invariant non-perturbative definition) and a positive physical space,
     with the scalar sector's BRST included, or a proof that the series cannot
     carry them.
-  entities: [synthesis.field-level-brst-differential-of-the-derived-gauge-fields-is-nilpotent, synthesis.quartet-homotopy-makes-gluon-and-massive-vector-physical-states-positive-at-every-number-of-quanta, synthesis.non-abelian-gauge-fixing-has-gribov-copies-and-the-weak-rotor-lattice-with-doublets-has-a-perimeter-law, synthesis.clifford-conjugation-is-the-twistor-adjoint-and-its-trace-form-is-the-one-particle-gupta-bleuler-form, synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields, synthesis.self-adjoint-brst-charge-needs-a-krein-form-and-the-tower-supplies-the-ghosts, synthesis.weak-factor-rotor-lattice-strong-coupling-area-law, standard-model.gauge-algebra-minimal-massive-composite, synthesis.colour-centre-flux-bounds-polyakov-lines-and-the-leading-glueball-tube, synthesis.a-finite-subgroup-of-colour-shares-its-strong-coupling-expansion-through-link-degree-three, synthesis.colour-triplets-give-the-fundamental-colour-loop-a-perimeter-law-at-strong-coupling, synthesis.gauge-factor-sugawara-parts-satisfy-virasoro-relations-on-the-band, synthesis.field-level-brst-of-the-two-doublets-and-the-thooft-feynman-gauge, synthesis.higgs-sector-brst-does-not-fix-the-breaking-pattern-of-two-doublets]
+  entities: [synthesis.field-level-brst-differential-of-the-derived-gauge-fields-is-nilpotent, synthesis.quartet-homotopy-makes-gluon-and-massive-vector-physical-states-positive-at-every-number-of-quanta, synthesis.non-abelian-gauge-fixing-has-gribov-copies-and-the-weak-rotor-lattice-with-doublets-has-a-perimeter-law, synthesis.clifford-conjugation-is-the-twistor-adjoint-and-its-trace-form-is-the-one-particle-gupta-bleuler-form, synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields, synthesis.self-adjoint-brst-charge-needs-a-krein-form-and-the-tower-supplies-the-ghosts, synthesis.weak-factor-rotor-lattice-strong-coupling-area-law, standard-model.gauge-algebra-minimal-massive-composite, synthesis.colour-centre-flux-bounds-polyakov-lines-and-the-leading-glueball-tube, synthesis.a-finite-subgroup-of-colour-shares-its-strong-coupling-expansion-through-link-degree-three, synthesis.colour-triplets-give-the-fundamental-colour-loop-a-perimeter-law-at-strong-coupling, synthesis.gauge-factor-sugawara-parts-satisfy-virasoro-relations-on-the-band, synthesis.field-level-brst-of-the-two-doublets-and-the-thooft-feynman-gauge, synthesis.higgs-sector-brst-does-not-fix-the-breaking-pattern-of-two-doublets, synthesis.exact-window-sugawara-splits-as-lie-brackets-and-the-algebra-of-the-sixteen-channels]
   added: 2026-11-01
 
 - id: op.qft-bosons-and-the-rung-field
@@ -1817,6 +1830,18 @@
     gauge parameter are not admissible; the conclusion that the induced-gravity lead leaves $n_{g}$ free is
     unchanged, the zero still moving with the scalars' curvature coupling and with the graviton
     (\claimref{synthesis.capacity-and-sakharov-readings-leave-the-generation-number-free}, version 2).
+
+    (30 November.) Three further leads on the number three were tested and closed as coincidences of
+    number (working notes of the run of that day, and
+    \claimref{synthesis.exact-window-sugawara-splits-as-lie-brackets-and-the-algebra-of-the-sixteen-channels}
+    for the first): the centre of order three attached to the $78$-dimensional algebra of one generation's
+    channels, whose generator is the exponential of the fermion number and acts as the identity on every
+    window; the cyclic turn of the three faces, which has no action on one generation; and the third-turn
+    of the unit bivectors of $\Cl(3,0)$, which acts through the number operator and never as the scalar of
+    the recurrence test. That the one-window evolution of sixteen arrays is the grading times a turn of
+    two thirds is arithmetic already in the stored recurrence result; its eighth-root part agrees with the
+    stored mod-8 clock in modulus only, there being no stored map from arrays to directions. The
+    recurrence stays a test, not a premise.
   attack:
     - >-
       Three generations: the number is free under the slot-module premise; find a premise or dynamics of the series
@@ -2891,6 +2916,26 @@
     locality (argued, with a certificate computed). The literature the three results name (Wootters; Hardy
     and Wootters; Caves, Fuchs and Rungta; Barnum and others; Navascues and Wunderlich; Bell) is cited from
     memory, and nothing of it is imported. All three results are transport-absent.
+
+    (30 November.) The coefficient ring $\Z[\tfrac12]$, the first with a projector, is charted on two
+    modes
+    (\claimref{synthesis.dyadic-atoms-of-two-modes-and-the-three-notions-of-state-that-separate-there};
+    proved, with finite enumerations carried by its check; the mathematics is classical or enumerated).
+    The atoms with coefficients in $\Z[\tfrac12]$ are exactly $24$ (infinitely many from three modes on);
+    they admit no two-valued weight; additive functions on the dyadic projectors are linear; and no dyadic
+    atom exceeds the value $2$ of the stored CHSH element at any configuration of dyadic observables. The
+    three notions that coincide over $\Q$ separate there, each strictly inside the next: mixtures of
+    dyadic atoms with dyadic weights reach $2$; states of (P) with dyadic values reach every dyadic value
+    of square below $8$; weights that are non-negative and additive on the dyadic projectors reach $4$, at
+    the member $r = \tfrac12$ of the stored family, which an atom with denominator $3$ excludes. So that a
+    state is a mixture of pure states is a fact about $\Q$ (four squares), and a derivation of the bound
+    from non-negative weights of records on projectors (Hypothesis (RP)) that stays within two modes must
+    use projectors with an odd prime in their denominators. Both the bound $2$ on dyadic pure states and
+    the survival of the value $4$ are properties of the two-mode algebra: with one spectator mode a dyadic
+    atom has the value $\tfrac94$, such atoms approach $2\sqrt2$, and no linear extension of the
+    functional of value $4$ is non-negative on the dyadic atoms of three modes (proved for that
+    functional; not decided for all weights on three modes). Nothing in it derives (P), and the problem is
+    unchanged.
   attack:
     - >-
       Derive (P) from the series' structure, for instance from the record-chain account of measurement
@@ -3049,6 +3094,7 @@
     - synthesis.additive-weights-on-the-even-projectors-are-linear-from-three-modes-on
     - synthesis.under-rp-record-weights-bound-the-chsh-sum-of-correlators-on-two-modes
     - synthesis.local-records-give-the-chsh-bound-without-positivity-and-reversal-on-one-party-keeps-them
+    - synthesis.dyadic-atoms-of-two-modes-and-the-three-notions-of-state-that-separate-there
   added: "2026-11-10"
 
 # ---------------------------------------------------------------- completion
@@ -3934,6 +3980,24 @@
     recorded beside these results: character sums over the twist fibres of an array are values of Dirichlet
     L-functions at $0$ and $-1$ (\claimref{synthesis.character-sums-over-the-twist-fibres-of-an-array-are-dirichlet-l-values}); its three classical hypotheses
     are now imported Facts, cited from memory; it constrains nothing. None of this derives the count unit.
+
+    (30 November.) The entropy of the third array admitted by the two energy equalities is exact: at twist
+    one third and ratio $\sqrt{2/3}$ the cube of the partition function is $1 + \sqrt2$, so the array
+    carries $\tfrac13\ln(1 + \sqrt2)$, given the imported theta identities
+    (\claimref{synthesis.integral-twists-of-a-window-array-and-the-exact-entropy-at-twist-one-third}; the
+    number is classical, a singular value of Weber's functions, and what is stored is its identification
+    and a proof from the stored identities). Since $\ln(1 + \sqrt2)$ and $\ln 2$ are independent over
+    $\Q$, no finite content of passing arrays that includes one at twist one third, each at its own
+    self-dual ratio and at the Hawking temperature, carries a rational number of bits. Under the area-law
+    hypothesis the registered residue therefore excludes the third slope for every grouping; and if a
+    registered unit is assumed to carry a whole number of bits, a hypothesis that is not stored and is
+    entropy matching in other words, the slope is excluded with no clause of (Q). The constant of any
+    duality $r \mapsto c/r$ of an array is forced to be $-12B_{2}(\delta)$, so the ground conic is the
+    locus of possible self-dual windows. The three passing twists are those with integer $R + \tilde R$
+    for the window rotor and a positive constant; that is an agreement of two short lists under a
+    definition chosen afterwards, and that the foundation's integers select these twists is a reading
+    which no premise requires. None of this derives the count unit, and the question of the problem has
+    not moved.
   attack:
     - >-
       Derive the count unit from the boundary-mode structure: show that a
@@ -4001,6 +4065,7 @@
     - pred.boundary-mode-density
     - synthesis.the-residue-requires-two-arrays-per-unit-on-average-and-fixes-no-grouping
     - synthesis.thermal-test-on-the-ground-conic-holds-at-exactly-three-points
+    - synthesis.integral-twists-of-a-window-array-and-the-exact-entropy-at-twist-one-third
   added: "2026-10-22"
 
 - id: op.counted-mode-energy

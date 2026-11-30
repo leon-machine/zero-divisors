@@ -1,0 +1,21 @@
+functions:
+  check_bracket_is_a_lie_bracket_exactly_when_the_antisymmetrised_tensor_vanishes:
+    kind: sampled
+    clauses: ["(i)", "(ii)"]
+    omits: "Four passing families (gl(2), gl(3), so(3) + 1 on three channels, sl(2) + sl(2) + 1 on 2 x 2) and one failing family (sl(2) + 1 on the cubic forms): the full Jacobi identity on every triple of basis elements, the Killing values, the solution line, K = 1/2. The general statements are covered by the proof only."
+  check_window_energy_is_the_sum_of_the_sugawara_parts_for_a_passing_family_only:
+    kind: sampled
+    clauses: ["(i)", "(ii)"]
+    omits: "Every basis state of a two-level window for so(3) + 1; the states of at most two fermions for sl(2) + sl(2) + 1; the one- and two-fermion states for the failing family. Larger windows are covered by the proof and the stored lemma."
+  check_the_sixteen_bracket_is_the_scalar_part_plus_a_third_of_the_bivector_part:
+    kind: exact
+    clauses: ["(iii)"]
+    omits: "The Jacobi identity on all 1920 triples of two channels and a dual channel (complete for that type only), and on all 76076 triples of the 78 basis elements of the algebra, of every type (complete; with the ratio 1/6 : 1/3 it fails on 480 of them); the geometric-algebra form of the bracket compared on 64 of the 256 pairs of basis elements, the rest by the proof."
+  check_killing_form_and_dynkin_diagram_of_the_algebra_of_dimension_seventy_eight:
+    kind: exact
+    clauses: ["(iii)", "(iv)"]
+    omits: "The Killing form on the Cartan subalgebra from the roots (complete) and on four pairs of a channel with a dual channel from the bracket; one system of positive roots. The roots and the diagram do not depend on the coefficients of the bracket: the Lie property is carried by the check of the bracket (the Jacobi identity on all triples) and by the proof."
+  check_stored_subalgebras_of_the_chain_only_so10_with_the_number_generator_removes_the_remainder:
+    kind: exact
+    clauses: ["(v)"]
+    omits: "The linear systems on all index quadruples (complete) for the five named algebras, gl(16) and the sum of the gl of the six multiplets; no other subalgebra is tested."
