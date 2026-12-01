@@ -1619,6 +1619,46 @@
     every cut is equivalent to the first-order equation up to a multiple of the identity) was found and
     not filed: its hypothesis is the area side, so it saves no premise. The success clause is not met and
     the status is unchanged.
+    (30 November, second run.) Three candidate principles for the two conditions were tested, with a
+    cross-route counter-model; none saves a premise. Route 1, path independence with one generator
+    (\claimref{synthesis.path-independence-with-one-generator-the-constraints-with-matter-and-what-it-leaves-free}):
+    given canonical variables for the first-order field, the stored response of matter (R), one generator of
+    the deformations of a slice for field and matter (ONE), agreement of two normal deformations taken in
+    either order (PI), and the field's own generator taken from the closure result ($\Phi$), the mismatch on
+    the field's momentum is the stored momentum constraint with the matter's whole momentum density in it
+    (proved; four cubic terms fixed exactly, relative to the stored form of the potential); the energy
+    constraint is argued. Without ($\Phi$) what is derived is that the matter's whole momentum equals some
+    local expression in the field. (ONE), (PI) and ($\Phi$) are not stored statements (the displacement
+    freedom of the stored definition and the transport principle do not supply them), so the count of
+    hypotheses rises by one. The principle does not bound the derivatives, and it is blind to a scalar second
+    gravitational variable coupled to the trace of the stress. Across the routes
+    (\claimref{synthesis.first-order-field-with-one-scalar-mixing-in-two-frames}): a scalar mixes with the
+    first-order field in one way; a change of frame removes the mixing and gives the stored equation with the
+    stored source, the other matter then coupling to the scalar through its trace; in the frame of the
+    coupling, without a mass, it is the stored model A, and with a mass it has the operator form of model C
+    at a smaller strength (model C itself is the auxiliary case that the scalar's kinetic hypothesis
+    excludes). So the two conditions are relative to a frame, and each route needs the clause that the pair
+    $(\hb, \Omega)$ is the only gravitational variable, which none supplies. Route 2, the frozen point
+    (\claimref{synthesis.quadratic-invariants-of-the-frozen-point-field-strength-with-the-frame-metric}): on
+    connections preserving the frozen point, with the frame's metric allowed on form indices, the invariant
+    quadratic forms of the field strength number fifteen, four on torsion-free curvatures; two of them (the
+    squares of the trace-free Ricci map and of $\mathcal{R} - 4\Lambda$) give fourth-order frame equations,
+    are invariant under the stabiliser of the frozen point and keep Einstein's vacuum fields with the frozen
+    constant stationary; none of the four stored constructions examined fixes their coefficients (argued).
+    What removes them is the hypothesis of no inverse frame, with no further field, applied to the density,
+    which is the derivative condition in variational form. Route 3, the low-energy reading
+    (\claimref{synthesis.bound-on-derivatives-as-a-low-energy-statement-first-order-family-and-its-logarithms}):
+    at first order every covariant, displacement-invariant, conserved operator of finite order is
+    $a(Q(p))\,\mathcal{G}_{p} + b(Q(p))\,\mathcal{S}_{p}$ with two polynomials (proved); with the whole
+    stress as source the exchange has Einstein's pole at null momentum whatever the order, and departs from
+    it by terms of relative size $Q(p)$ times a squared length; the stored content fixes the logarithmic
+    slopes of the two curvature-square coefficients and not their constants, so the scale is a datum (near
+    the Planck mass under a hypothesis of naturalness; observation alone bounds it only below about fifty
+    micrometres). Under the hypotheses of the trace-anomaly result exact (Q$'$) is false for the stored
+    content. The low-energy statement is weaker than (Q$'$) and yields less; models A and B are untouched by
+    it. Counted plainly, no combination of the three principles gives Einstein's equations with fewer
+    premises than the present routes; what changes is the kind of premise. The success clause is not met and
+    the status is unchanged.
   attack:
     - "The state on Weyl-curved fields: a Hadamard state where the Weyl curvature is nonzero, derived or imported, from which the renormalised stress, the source, can be built (shared with op.qft-on-gtg-fields)."
     - >-
@@ -1700,11 +1740,22 @@
       The one-coupling half follows from the pole form; the whole-stress half does not follow from
       covariance and (TT), which allow no coupling at all, and is obtained on the cone only with
       hypothesis (U).
+    - >-
+      New (30 November, second run). The one clause every tested route needs: derive that the pair
+      $(\hb, \Omega)$ is the only gravitational variable, equivalently that conserved sources exchange no
+      state at null momentum besides the two free directions of Premise (TT), or fix the frame by a premise
+      on the curvature coupling of the matter's scalars (the rung field's $\xi_{R}$). At first order the two
+      conditions can be stated without a frame: the exchange between conserved sources has at null momentum
+      the pole of the two free directions and no other (computed identity; its use is argued).
+    - >-
+      New (30 November, second run). Derive one generator (ONE) and path independence (PI) from the series'
+      structure, or show them independent of it; and carry the classification of covariant conserved
+      operators to second order, where the stored model D lives.
   success: >-
     Einstein's equations from the field theory's consistency with fewer
     premises than the present routes, or a proof that no algebra of the
     series' objects does it.
-  entities: [synthesis.einstein-equations-from-c-loc-and-clausius, synthesis.weyl-flat-variations-carry-only-the-stress-trace-and-the-whole-stress-clause-is-the-trace-free-channel, synthesis.series-content-induces-a-newton-coupling-only-through-an-unfixed-cut-off, synthesis.krein-quartet-drops-from-the-induced-einstein-hilbert-coefficient-only-under-a-regulator-that-treats-it-alike, synthesis.twistor-flat-fields-give-nordstrom-not-einstein, synthesis.attachment-modules-give-sakharov-weights-cancelling-at-three-separate-generations, synthesis.imported-lovelock-and-anderson-duchamp-natural-lagrangians, synthesis.field-space-premise-parallel-frozen-point, synthesis.first-order-gravitational-field-has-two-free-directions-at-null-momentum-and-four-constraints, synthesis.premise-canonical-pair-on-the-two-null-directions, synthesis.helicity-two-composites-of-light-ray-fermions-on-a-generator-and-off-the-null-plane, synthesis.source-of-the-gravitational-field-what-the-helicity-two-mode-fixes-and-four-models, synthesis.closure-of-the-first-order-gravitational-constraints-with-matter-at-second-order]
+  entities: [synthesis.einstein-equations-from-c-loc-and-clausius, synthesis.weyl-flat-variations-carry-only-the-stress-trace-and-the-whole-stress-clause-is-the-trace-free-channel, synthesis.series-content-induces-a-newton-coupling-only-through-an-unfixed-cut-off, synthesis.krein-quartet-drops-from-the-induced-einstein-hilbert-coefficient-only-under-a-regulator-that-treats-it-alike, synthesis.twistor-flat-fields-give-nordstrom-not-einstein, synthesis.attachment-modules-give-sakharov-weights-cancelling-at-three-separate-generations, synthesis.imported-lovelock-and-anderson-duchamp-natural-lagrangians, synthesis.field-space-premise-parallel-frozen-point, synthesis.first-order-gravitational-field-has-two-free-directions-at-null-momentum-and-four-constraints, synthesis.premise-canonical-pair-on-the-two-null-directions, synthesis.helicity-two-composites-of-light-ray-fermions-on-a-generator-and-off-the-null-plane, synthesis.source-of-the-gravitational-field-what-the-helicity-two-mode-fixes-and-four-models, synthesis.closure-of-the-first-order-gravitational-constraints-with-matter-at-second-order, synthesis.path-independence-with-one-generator-the-constraints-with-matter-and-what-it-leaves-free, synthesis.first-order-field-with-one-scalar-mixing-in-two-frames, synthesis.quadratic-invariants-of-the-frozen-point-field-strength-with-the-frame-metric, synthesis.bound-on-derivatives-as-a-low-energy-statement-first-order-family-and-its-logarithms]
   added: 2026-11-01
 
 - id: op.qft-structural-inputs

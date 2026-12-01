@@ -1,0 +1,9 @@
+synthesis.path-independence-with-one-generator-the-constraints-with-matter-and-what-it-leaves-free
+  check_matter_in_the_field_has_the_inverse_derived_metric_as_structure_function: 0 of 8 sampled perturbations survive (13 literals; 8 killed by an exception, not an assert) ok
+  check_structure_function_of_scalar_matter_is_the_product_of_its_two_coefficient_fields: 0 of 4 sampled perturbations survive (4 literals; 4 killed by an exception, not an assert) ok
+  check_mismatch_on_the_momentum_fixes_the_cubic_terms_and_is_the_momentum_generator: 0 of 8 sampled perturbations survive (10 literals; 8 killed by an exception, not an assert) ok
+  check_mismatch_identity_tests_each_coefficient_and_the_pointwise_form_of_the_potential: 0 of 3 sampled perturbations survive (3 literals; 3 killed by an exception, not an assert) ok
+  check_unit_lapse_evolution_keeps_the_momentum_generator_without_forcing_it_to_vanish: 0 of 3 sampled perturbations survive (3 literals; 3 killed by an exception, not an assert) ok
+  check_a_scalar_second_variable_passes_and_changes_the_exchange: 1 of 8 sampled perturbations survive (25 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 636 col 81: 0 -> 1   == F(4, 5) * exchange(REST, REST, sigma) * exchange(NULL, REST, 0))
+mutants exit 0

@@ -1,0 +1,9 @@
+synthesis.bound-on-derivatives-as-a-low-energy-statement-first-order-family-and-its-logarithms  (store/claims/synthesis.bound-on-derivatives-as-a-low-energy-statement-first-order-family-and-its-logarithms)
+  I400  check_exchange_of_every_member_has_einsteins_pole: pass in 0.09 s
+  I400  check_local_conserved_first_order_operators_are_spanned_by_two_families: pass in 0.61 s
+  I400  check_logarithmic_weights_of_the_stored_content_and_the_long_range_coefficient: pass in 0.04 s
+  I400  check_scaling_of_the_four_stored_models_with_the_momentum: pass in 0.09 s
+  I400  check_sign_of_the_model_c_coefficient_against_the_free_anomaly_coefficient: pass in 0.08 s
+  I400  check_signs_of_the_massive_modes: pass in 0.07 s
+  I400  check_two_curvature_squares_at_first_order: pass in 1.21 s
+tp lint: 1 entities, 7 check functions run; 0 error(s), 0 warning(s), 7 info; 2.4 s

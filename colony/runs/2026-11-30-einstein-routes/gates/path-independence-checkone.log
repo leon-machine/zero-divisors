@@ -1,0 +1,9 @@
+synthesis.path-independence-with-one-generator-the-constraints-with-matter-and-what-it-leaves-free (version 1): Path independence with one generator: the constraints with matter, and what it leaves free
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_matter_in_the_field_has_the_inverse_derived_metric_as_structure_function
+  pass  check.py::check_structure_function_of_scalar_matter_is_the_product_of_its_two_coefficient_fields
+  pass  check.py::check_mismatch_on_the_momentum_fixes_the_cubic_terms_and_is_the_momentum_generator
+  pass  check.py::check_mismatch_identity_tests_each_coefficient_and_the_pointwise_form_of_the_potential
+  pass  check.py::check_unit_lapse_evolution_keeps_the_momentum_generator_without_forcing_it_to_vanish
+  pass  check.py::check_a_scalar_second_variable_passes_and_changes_the_exchange
+all 6 checks passed

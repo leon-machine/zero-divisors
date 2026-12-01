@@ -1,0 +1,9 @@
+synthesis.first-order-field-with-one-scalar-mixing-in-two-frames  (store/claims/synthesis.first-order-field-with-one-scalar-mixing-in-two-frames)
+  I400  check_change_of_frame_removes_the_mixing_and_the_exchange: pass in 0.23 s
+  I400  check_mixings_of_a_scalar_with_the_field_form_one_line: pass in 0.21 s
+  I400  check_scalar_part_at_the_conformal_value_is_unchanged_by_a_change_of_scale: pass in 0.17 s
+  I400  check_system_is_symmetric_conserved_and_keeps_the_two_free_directions: pass in 0.40 s
+  I400  check_velocities_of_the_field_and_the_scalar_are_mixed_in_the_first_frame: pass in 0.06 s
+  I400  check_with_a_mass_the_first_frame_is_a_fourth_order_equation: pass in 0.22 s
+  I400  check_without_a_mass_the_first_frame_is_the_stored_scalar_admixture: pass in 0.15 s
+tp lint: 1 entities, 7 check functions run; 0 error(s), 0 warning(s), 7 info; 1.5 s

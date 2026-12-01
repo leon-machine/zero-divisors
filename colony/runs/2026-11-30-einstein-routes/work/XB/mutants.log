@@ -1,0 +1,11 @@
+synthesis.first-order-field-with-one-scalar-mixing-in-two-frames
+  check_mixings_of_a_scalar_with_the_field_form_one_line: 0 of 8 sampled perturbations survive (35 literals; 8 killed by an exception, not an assert) ok
+  check_system_is_symmetric_conserved_and_keeps_the_two_free_directions: 0 of 8 sampled perturbations survive (47 literals; 8 killed by an exception, not an assert) ok
+  check_change_of_frame_removes_the_mixing_and_the_exchange: 0 of 8 sampled perturbations survive (38 literals; 8 killed by an exception, not an assert) ok
+  check_without_a_mass_the_first_frame_is_the_stored_scalar_admixture: 1 of 8 sampled perturbations survive (32 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 379 col 74: 0 -> 1   ok = ok and betas == [F(-1, 2), F(-1, 24), F(-3, 7)] and all(-1 < b < 0 for b in betas)
+  check_with_a_mass_the_first_frame_is_a_fourth_order_equation: 0 of 8 sampled perturbations survive (24 literals; 8 killed by an exception, not an assert) ok
+  check_velocities_of_the_field_and_the_scalar_are_mixed_in_the_first_frame: 0 of 8 sampled perturbations survive (57 literals; 8 killed by an exception, not an assert) ok
+  check_scalar_part_at_the_conformal_value_is_unchanged_by_a_change_of_scale: 2 of 8 sampled perturbations survive (39 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 462 col 16: 1 -> 2   for v in (F(1, 2), F(3), F(-2, 5)):
+   *survives  line 470 col 27: 5 -> 6   other = (-F(1, 5) * v * v, F(1, 5) * v, F(1), F(0))

@@ -1,0 +1,10 @@
+synthesis.bound-on-derivatives-as-a-low-energy-statement-first-order-family-and-its-logarithms (version 1): The bound on derivatives as a low-energy statement: first-order family and its logarithms
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_local_conserved_first_order_operators_are_spanned_by_two_families
+  pass  check.py::check_exchange_of_every_member_has_einsteins_pole
+  pass  check.py::check_signs_of_the_massive_modes
+  pass  check.py::check_two_curvature_squares_at_first_order
+  pass  check.py::check_logarithmic_weights_of_the_stored_content_and_the_long_range_coefficient
+  pass  check.py::check_scaling_of_the_four_stored_models_with_the_momentum
+  pass  check.py::check_sign_of_the_model_c_coefficient_against_the_free_anomaly_coefficient
+all 7 checks passed
