@@ -793,6 +793,24 @@
     regularity at positive time needs $\sigma > 5/2$, and then the
     Hubble-normalised second tangential derivative tends to zero like
     $t^{\sigma - 2}$ (argued, 31 October; Bessel asymptotics from memory).
+
+    (4 December 2026, the standard Bianchi IX results.) No new result. Ringstrom's Bianchi IX attractor
+    theorem (arXiv:gr-qc/0006035; abstract read, body not read) gives, for vacuum and orthogonal
+    perfect-fluid Bianchi IX, generic convergence to the closure of the vacuum type II orbits, and for every
+    Bianchi class A solution other than the vacuum Taub type an unbounded curvature invariant along
+    incomplete inextendible causal geodesics. This supports the argued dichotomy between curvature blow-up
+    and a Taub-NUT Cauchy horizon for vacuum Bianchi IX, but it was not imported: the abstract does not
+    state that the alpha-limit set holds Kasner points off the Taub points, which is what the dichotomy
+    needs, and the store has no dictionary from the Wainwright-Hsu variables to the Hubble-normalised
+    field of \claimref{obj.interior.weighted-blow-up-hubble-normalisation-admissible}. Both are needed
+    before the import is usable; no standard theorem covers the tangential-derivative bound for the
+    admissible class. One exact observation (argued, not filed): on the Kasner circle
+    ($\sum p_{i} = \sum p_{i}^{2} = 1$) a point with some $p_{i} = 0$ is a Taub point, so every non-Taub
+    point has all $p_{i} \neq 0$ and its three values generate $\Lambda^{2}W$. Given the alpha-limit
+    statement and the dictionary, blow-up would then give accumulated values generating $\Lambda^{2}W$
+    through \claimref{synthesis.bkl-bounce-invariant-holonomy-and-bound}, provided its return hypothesis
+    is read as an alpha-limit point on the Kasner circle off the Taub points; whether to restate it so is
+    a decision for the maintainer.
   attack:
     - >-
       State the billiard-invariant limit on the holonomy algebra
