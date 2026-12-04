@@ -2680,6 +2680,26 @@
     the complex structure of the massive field is what the audit decides. On the range of the projector of a null
     direction, left $I_{4}$ and right $I\sigma_{3}$ agree on a real two-dimensional half and are opposite on the
     other (computed in review, not stored).
+
+    (4 December 2026, the candidate list widened.) The list above came from results on the Dirac field that name a
+    mass and the Hadamard condition. A grep of every claim's entity.md and proof-main.tex for $e^{I_{4}\theta}$
+    (and $\alpha$, $\phi$, $\chi$ in place of $\theta$) and $\mathrm{span}\{1, I_{4}\}$ finds 128 claims. Among them
+    are results on masses and mixing
+    (\claimref{synthesis.series-family-structures-give-no-lopsided-second-stage},
+    \claimref{synthesis.theta23-at-s3-s2-direction},
+    \claimref{synthesis.residual-s2-decouples-first-family-from-ckm-and-pmns},
+    \claimref{synthesis.complex-neutrino-stages-keep-the-solar-sum-rule},
+    \claimref{synthesis.circulant-charged-leptons-excluded-with-real-neutrino-sectors},
+    \claimref{synthesis.pair-singlet-mass-form-is-floor-plus-face-density},
+    \claimref{synthesis.phase-of-the-quark-mass-determinant-on-the-covariant-completion}), on the matter flag
+    (\claimref{synthesis.flag-conjugate-antilinear-on-one-chirality-and-conjugation-reverses-jarlskog}) and on the
+    descent spectrum (\claimref{synthesis.kasner-approach-gives-horizon-exit-and-index-three},
+    \claimref{synthesis.kasner-approach-coupled-modes-reach-measured-tilt-only-by-a-fitted-curvature-coupling},
+    \claimref{synthesis.weight-zero-scalars-against-the-anomaly-weights-the-count-and-the-order-of-the-equation}).
+    Most of these are expected to use $I_{4}$ on mass matrices, on phases of couplings or on the slot module, which
+    the decision leaves unaffected; the flag result was read and uses $I_{4}$ on the slot module only. The others
+    are not yet read for this question. A chiral rotation $\psi e^{I_{4}\theta}$ that moves the phase of a mass
+    term is the correct reading of $I_{4}$ for $m > 0$, not an error.
   attack:
   - >-
     For each candidate, decide whether $I_{4}$ acts on the massive field's values (as a phase, as the complex
@@ -2693,6 +2713,9 @@
   - >-
     After the audit, grep again for $e^{I_{4}\theta}$, $\mathrm{span}\{1, I_{4}\}$ and "gauge-invariant
     quasi-free" in results on the massive Dirac field, so that no reading is missed.
+  - >-
+    Sort the 128 claims found by the widened grep into the two kinds of the first item, starting with those on
+    masses, mixing, the matter flag and the descent spectrum named under known.
   success: >-
     Every stored result on the massive Dirac field in the even form either reads that field's numbers with right
     multiplication by $I\sigma_{3}$ or restricts its $I_{4}$ reading to $m = 0$, with a note saying which; or a
@@ -2711,6 +2734,17 @@
   - synthesis.h-e-on-the-eternal-hole-from-the-hadamard-condition-in-a-kruskal-gauge
   - synthesis.collapse-hole-transport-bound-over-all-channels-and-a-smooth-collapse-field
   - synthesis.imported-dirac-hadamard-form-propagates-and-adiabatic-states-are-hadamard
+  - synthesis.series-family-structures-give-no-lopsided-second-stage
+  - synthesis.theta23-at-s3-s2-direction
+  - synthesis.residual-s2-decouples-first-family-from-ckm-and-pmns
+  - synthesis.complex-neutrino-stages-keep-the-solar-sum-rule
+  - synthesis.circulant-charged-leptons-excluded-with-real-neutrino-sectors
+  - synthesis.pair-singlet-mass-form-is-floor-plus-face-density
+  - synthesis.phase-of-the-quark-mass-determinant-on-the-covariant-completion
+  - synthesis.flag-conjugate-antilinear-on-one-chirality-and-conjugation-reverses-jarlskog
+  - synthesis.kasner-approach-gives-horizon-exit-and-index-three
+  - synthesis.kasner-approach-coupled-modes-reach-measured-tilt-only-by-a-fitted-curvature-coupling
+  - synthesis.weight-zero-scalars-against-the-anomaly-weights-the-count-and-the-order-of-the-equation
   added: '2026-12-04'
 # ---------------------------------------------------------------- walls
 
@@ -8135,6 +8169,17 @@
     count; and a relation between a spread of $\Lambda$ and a count (Sorkin's fluctuation argument) has no
     support in the stored promotion and conflicts with the registered $w = -1$. On the counting rules, the
     selection claim and the global pair there are arguments and no result. The success clause is not met.
+
+    (4 December 2026, a dependency to re-read.) The link between the largeness of $N$ and the horizon's mode
+    space rests on \claimref{synthesis.de-sitter-mode-count}, the cosmological horizon's count under the black
+    hole's rule. That count reaches the joint reduction (J3) and the joint quasi-freeness premise (Q) only through
+    \claimref{hawking.helicity-lift-joints-itemised}, which is pinned to version 4 of
+    \claimref{hawking.joint-j3-s-wave-reduction}, the version with the per-ray reduction that version 5 no longer
+    states. Version 5 of (Q) also records that the weight clause is the identification of the counted array, and
+    that the Noether-charge entropy does not fix the count unit
+    (\claimref{synthesis.every-array-has-the-matsubara-frequencies-and-the-weight-clause-is-their-real-time-copy}).
+    Whether the de Sitter count inherits that choice is to be decided when the helicity-lift entity is re-read
+    against version 5 of (J3); until then the mode-space side of the six claims rests on a superseded version.
   attack:
     - >-
       The counting rule: find a stored structure that selects one of the two rules (or a third), or prove
