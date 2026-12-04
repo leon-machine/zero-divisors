@@ -30,7 +30,7 @@ derivations:
   uses:
   - pairing.pairing-functional-pair-creation-amplitude@6
   - pairing.static-frame-only-expansion-survives@9
-  - singularity.modular-flow-boundary-modes-holonomy-universal@2
+  - singularity.modular-flow-boundary-modes-holonomy-universal@3
   proof: proof-main.tex
 checked_by:
 - kind: proof

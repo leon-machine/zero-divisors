@@ -29,7 +29,7 @@ derivations:
   - interior.imported-schwarzschild-curvature-spectrum@7
   - singularity.stretched-singularity-count@9
   - singularity.area-law-test@5
-  - singularity.modular-descent@8
+  - singularity.modular-descent@9
   proof: proof-main.tex
 checked_by:
 - kind: check

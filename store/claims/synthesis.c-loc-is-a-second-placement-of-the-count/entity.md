@@ -32,7 +32,7 @@ derivations:
   - synthesis.imported-jacobson-clausius-1995@3
   - synthesis.kerr-ring-count-misses-area-law@7
   - synthesis.imported-kerr-surface-gravity-entropy@2
-  - synthesis.quarter-from-temperature@1
+  - synthesis.quarter-from-temperature@2
   proof: proof-main.tex
 checked_by:
 - kind: check

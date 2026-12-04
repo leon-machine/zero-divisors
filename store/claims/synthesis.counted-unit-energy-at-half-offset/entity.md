@@ -29,11 +29,11 @@ review: draft
 derivations:
 - name: main
   uses:
-  - synthesis.boundary-mode-thermal-entropy@2
+  - synthesis.boundary-mode-thermal-entropy@3
   - synthesis.half-integer-weight-array-carries-half-ln2@5
   - synthesis.imported-theta-function-identities@2
-  - synthesis.residue-from-mode-entropy@4
-  - synthesis.quarter-from-temperature@1
+  - synthesis.residue-from-mode-entropy@5
+  - synthesis.quarter-from-temperature@2
   - synthesis.hole-mass-is-ground-energy-label@3
   assumes:
   - singularity.q-joint-quasi-freeness-s-wave@3

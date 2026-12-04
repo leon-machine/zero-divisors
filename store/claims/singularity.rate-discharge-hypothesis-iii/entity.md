@@ -1,7 +1,7 @@
 ---
 id: singularity.rate-discharge-hypothesis-iii
 kind: claim
-version: 6
+version: 7
 title: The rate, and the discharge of hypothesis (iii)
 status: proved
 region: singularity
@@ -25,6 +25,10 @@ credit:
   role: 'unit resolution pass, the flow and the KMS gluing written with the transverse unit J'
   version: 6
   source: maintainer pass 2026-11-07 (resolve units)
+- name: Claude Opus 5.5
+  role: maintainer pass, pin of Premise (R) moved from assumes to uses after (R) became proved
+  version: 7
+  source: maintainer pass 2026-12-04
 review: typed
 derivations:
 - name: main
@@ -34,9 +38,9 @@ derivations:
   - singularity.descended-form-state-independent@4
   - singularity.modular-structure-completed-pair@5
   - singularity.plane-rate@4
+  - singularity.r-regularity-fixed-locus@5
   assumes:
   - singularity.p-univalence@2
-  - singularity.r-regularity-fixed-locus@4
   proof: proof-main.tex
 checked_by:
 - kind: legacy
@@ -57,6 +61,10 @@ locators:
   label: thm:rate
   line: 1880
 extraction:
+  maintainer_pass_r_theorem:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: Version 6 -> 7. Premise (R) became a proved claim at version 5 (holds given the window reading of the atom ladders and the edge-regularity premise), so its pin moved from assumes@4 to uses@5; statement and proof unchanged.
   maintainer_pass_resolve_units:
     by: maintainer-2026-11-07
     date: '2026-11-07'

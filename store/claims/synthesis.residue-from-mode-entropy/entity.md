@@ -1,7 +1,7 @@
 ---
 id: synthesis.residue-from-mode-entropy
 kind: claim
-version: 4
+version: 5
 title: The calibration residue re-expressed as a reciprocal mode entropy
 status: proved
 region: synthesis
@@ -17,19 +17,23 @@ credit:
 - name: Claude Opus 5.5
   role: proposal and drafting
   source: Co-Authored-By trailer of the commit that added it
+- name: Claude Opus 5.5
+  role: maintainer pass, pin of Premise (R) moved from assumes to uses after (R) became proved
+  version: 5
+  source: maintainer pass 2026-12-04
 review: draft
 about:
 - obj.synthesis.cosmological-horizon-boundary-modes
 derivations:
 - name: main
   uses:
-  - synthesis.boundary-mode-thermal-entropy@2
-  - synthesis.quarter-from-temperature@1
+  - synthesis.boundary-mode-thermal-entropy@3
+  - synthesis.quarter-from-temperature@2
   - synthesis.de-sitter-entropy-pi-n-squared@6
   - synthesis.de-sitter-temperature-frozen-point-norm@7
+  - singularity.r-regularity-fixed-locus@5
   assumes:
   - singularity.p-univalence@2
-  - singularity.r-regularity-fixed-locus@4
   - synthesis.r-lambda-regularity-cosmological-horizon@5
   proof: proof-main.tex
 checked_by:
@@ -45,6 +49,10 @@ lineage:
   - singularity.q-joint-quasi-freeness-s-wave
   - synthesis.de-sitter-mode-count
 extraction:
+  maintainer_pass_r_theorem:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: Version 4 -> 5. Premise (R) became a proved claim at version 5 (holds given the window reading of the atom ladders and the edge-regularity premise), so its pin moved from assumes@4 to uses@5; statement and proof unchanged.
   maintainer_pass:
     by: maintainer-2026-10-23
     date: '2026-10-23'

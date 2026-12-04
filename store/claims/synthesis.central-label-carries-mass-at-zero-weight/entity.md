@@ -21,9 +21,9 @@ review: draft
 derivations:
 - name: main
   uses:
-  - synthesis.quarter-from-temperature@1
-  - synthesis.residue-from-mode-entropy@4
-  - synthesis.boundary-mode-thermal-entropy@2
+  - synthesis.quarter-from-temperature@2
+  - synthesis.residue-from-mode-entropy@5
+  - synthesis.boundary-mode-thermal-entropy@3
   - hawking.modular-structure-completed-pair@4
   - scrambling.boundary-mode-space-matrix@4
   proof: proof-main.tex

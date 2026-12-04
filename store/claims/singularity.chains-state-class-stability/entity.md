@@ -1,7 +1,7 @@
 ---
 id: singularity.chains-state-class-stability
 kind: claim
-version: 7
+version: 8
 title: The chain's state class, and its stability
 status: proved
 region: singularity
@@ -17,6 +17,10 @@ credit:
 - name: Claude Fable 5
   role: mathematics and drafting
   source: authorship disclosure of T05, deposited version
+- name: Claude Opus 5.5
+  role: maintainer pass, pin of Premise (R) moved from assumes to uses after (R) became proved
+  version: 8
+  source: maintainer pass 2026-12-04
 review: typed
 about:
 - obj.singularity.geometric-modular-condition-g
@@ -27,11 +31,11 @@ derivations:
   - singularity.kms-uniqueness-factor@6
   - singularity.number-diagonal-dynamics-models-scrambling-derived@4
   - singularity.parity-protection@2
-  - singularity.rate-discharge-hypothesis-iii@6
+  - singularity.rate-discharge-hypothesis-iii@7
+  - singularity.r-regularity-fixed-locus@5
   proof: proof-main.tex
   assumes:
   - singularity.p-univalence@2
-  - singularity.r-regularity-fixed-locus@4
   - singularity.l-boundary-mode-locality@2
 checked_by:
 - kind: legacy
@@ -50,6 +54,10 @@ locators:
   label: cor:stateclass
   line: 1984
 extraction:
+  maintainer_pass_r_theorem:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: Version 7 -> 8. Premise (R) became a proved claim at version 5 (holds given the window reading of the atom ladders and the edge-regularity premise), so its pin moved from assumes@4 to uses@5; statement and proof unchanged.
   maintainer_pass_tests:
     by: maintainer-2026-10-23-tests
     date: '2026-10-23'

@@ -1,7 +1,7 @@
 ---
 id: state-selection.rate-discharge-hypothesis-iii
 kind: claim
-version: 10
+version: 11
 title: The rate under the geometric modular condition, with hypothesis (iii) presupposed
 status: proved
 region: state-selection
@@ -21,6 +21,10 @@ credit:
   role: 'unit resolution pass, the phase flow and KMS strip written with J, the spinor continuation with I_6'
   version: 10
   source: maintainer pass 2026-11-07 (resolve units)
+- name: Claude Opus 5.5
+  role: maintainer pass, pin of Premise (R) moved from assumes to uses after (R) became proved
+  version: 11
+  source: maintainer pass 2026-12-04
 review: typed
 about:
 - obj.singularity.geometric-modular-condition-g
@@ -31,9 +35,9 @@ derivations:
   - state-selection.euclidean-partner-curvature-selected@5
   - singularity.kms-uniqueness-factor@6
   - singularity.universality-temperature-under-g@4
+  - singularity.r-regularity-fixed-locus@5
   assumes:
   - singularity.p-univalence@2
-  - singularity.r-regularity-fixed-locus@4
   proof: proof-main.tex
 checked_by:
 - kind: proof
@@ -52,6 +56,10 @@ locators:
   label: thm:rate
   line: 282
 extraction:
+  maintainer_pass_r_theorem:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: Version 10 -> 11. Premise (R) became a proved claim at version 5 (holds given the window reading of the atom ladders and the edge-regularity premise), so its pin moved from assumes@4 to uses@5; statement and proof unchanged.
   maintainer_pass_resolve_units:
     by: maintainer-2026-11-07
     date: '2026-11-07'

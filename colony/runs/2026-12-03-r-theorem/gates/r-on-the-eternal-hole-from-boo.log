@@ -1,0 +1,17 @@
+synthesis.r-on-the-eternal-hole-from-boost-stationarity-and-a-local-condition-at-the-edge  (store/claims/synthesis.r-on-the-eternal-hole-from-boost-stationarity-and-a-local-condition-at-the-edge)
+  I400  check_boost_dilates_the_generators_and_weight_one_half_keeps_the_anticommutator: pass in 0.05 s
+  I400  check_exterior_half_carries_the_ladder_wording_at_rapidity_period_two_pi: pass in 0.05 s
+  I400  check_homogeneous_kernels_on_a_quadrant_have_equal_dyadic_shells: pass in 0.04 s
+  I400  check_homogeneous_remainder_bounded_at_the_edge_vanishes: pass in 0.05 s
+  I400  check_surface_gravity_and_killing_period: pass in 0.05 s
+tp lint: 1 entities, 5 check functions run; 0 error(s), 0 warning(s), 5 info; 0.3 s
+synthesis.r-on-the-eternal-hole-from-boost-stationarity-and-a-local-condition-at-the-edge (version 1): Continuum form of (R) on the eternal hole from boost stationarity and an edge condition
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_boost_dilates_the_generators_and_weight_one_half_keeps_the_anticommutator
+  pass  check.py::check_homogeneous_remainder_bounded_at_the_edge_vanishes
+  pass  check.py::check_surface_gravity_and_killing_period
+  pass  check.py::check_exterior_half_carries_the_ladder_wording_at_rapidity_period_two_pi
+  pass  check.py::check_homogeneous_kernels_on_a_quadrant_have_equal_dyadic_shells
+all 5 checks passed
+
+synthesis.r-on-the-eternal-hole-from-boost-stationarity-and-a-local-condition-at-the-edge: 0 error(s), 0 other finding(s); check result: pass

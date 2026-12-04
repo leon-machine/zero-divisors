@@ -35,7 +35,7 @@ about:
 derivations:
 - name: main
   uses:
-  - singularity.chains-state-class-stability@7
+  - singularity.chains-state-class-stability@8
   - singularity.exact-equilibrium-over-determines-boundary-modes@5
   - singularity.kms-uniqueness-factor@6
   - singularity.deficit-carried-quanta-correlations@5
@@ -45,7 +45,7 @@ derivations:
   - scrambling.boundary-mode-space-matrix@4
   - scrambling.principality-indifference-sphere@4
   - synthesis.residue-common-weight-particle-hole@5
-  - synthesis.residue-from-mode-entropy@4
+  - synthesis.residue-from-mode-entropy@5
   proof: proof-main.tex
 checked_by:
 - kind: check

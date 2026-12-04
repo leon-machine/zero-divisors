@@ -1,7 +1,7 @@
 ---
 id: singularity.modular-descent
 kind: claim
-version: 8
+version: 9
 title: Modular descent
 status: proved
 region: singularity
@@ -29,6 +29,10 @@ credit:
   role: consistency pass, modular flow no longer written with the letter of the boost element sigma
   version: 8
   source: maintainer pass 2026-11-07 (consistency)
+- name: Claude Opus 5.5
+  role: maintainer pass, pin of Premise (R) moved from assumes to uses after (R) became proved
+  version: 9
+  source: maintainer pass 2026-12-04
 review: typed
 derivations:
 - name: main
@@ -37,9 +41,8 @@ derivations:
   - singularity.modular-theory-matrix-factor-proved-outright@6
   - singularity.plane-rate@4
   - singularity.schmidt-forcing-proved-outright@6
+  - singularity.r-regularity-fixed-locus@5
   proof: proof-main.tex
-  assumes:
-  - singularity.r-regularity-fixed-locus@4
 - name: standard-route
   uses:
   - angle.imported-theorems-deliver-their-hypotheses@3
@@ -61,6 +64,10 @@ locators:
   label: thm:descent
   line: 1725
 extraction:
+  maintainer_pass_r_theorem:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: Version 8 -> 9. Premise (R) became a proved claim at version 5 (holds given the window reading of the atom ladders and the edge-regularity premise), so its pin moved from assumes@4 to uses@5; statement and proof unchanged.
   maintainer_pass_consistency:
     by: maintainer-2026-11-07
     date: '2026-11-07'

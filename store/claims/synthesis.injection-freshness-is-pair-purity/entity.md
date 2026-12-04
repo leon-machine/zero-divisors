@@ -25,8 +25,8 @@ review: draft
 derivations:
 - name: main
   uses:
-  - singularity.modular-descent@8
-  - singularity.chains-state-class-stability@7
+  - singularity.modular-descent@9
+  - singularity.chains-state-class-stability@8
   proof: proof-main.tex
 checked_by:
 - kind: check

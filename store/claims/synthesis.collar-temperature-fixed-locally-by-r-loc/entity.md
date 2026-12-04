@@ -29,7 +29,7 @@ review: draft
 derivations:
 - name: main
   uses:
-  - singularity.modular-flow-boundary-modes-holonomy-universal@2
+  - singularity.modular-flow-boundary-modes-holonomy-universal@3
   - synthesis.collar-kms-extension-three-flows@3
   - synthesis.collar-kms-extension-completion-locus@4
   - synthesis.collar-isotropy-selects-t-boost@2

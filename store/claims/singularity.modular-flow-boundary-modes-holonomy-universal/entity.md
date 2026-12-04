@@ -1,7 +1,7 @@
 ---
 id: singularity.modular-flow-boundary-modes-holonomy-universal
 kind: claim
-version: 2
+version: 3
 title: The modular flow of the boundary modes as a holonomy, and its universal temperature
 status: proved
 region: singularity
@@ -17,6 +17,10 @@ credit:
 - name: Claude Fable 5
   role: mathematics and drafting
   source: authorship disclosure of T05, deposited version
+- name: Claude Opus 5.5
+  role: maintainer pass, pin of Premise (R) moved from assumes to uses after (R) became proved
+  version: 3
+  source: maintainer pass 2026-12-04
 review: typed
 derivations:
 - name: main
@@ -25,8 +29,7 @@ derivations:
   - singularity.imported-interior-collar-kasner-form@7
   - singularity.modular-structure-completed-pair@5
   - singularity.plane-rate@4
-  assumes:
-  - singularity.r-regularity-fixed-locus@4
+  - singularity.r-regularity-fixed-locus@5
   proof: proof-main.tex
 checked_by:
 - kind: legacy
@@ -45,6 +48,10 @@ locators:
   label: prop:holonomy
   line: 2445
 extraction:
+  maintainer_pass_r_theorem:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: Version 2 -> 3. Premise (R) became a proved claim at version 5 (holds given the window reading of the atom ladders and the edge-regularity premise), so its pin moved from assumes@4 to uses@5; statement and proof unchanged.
   maintainer_pass_tests:
     by: maintainer-2026-10-23-tests
     date: '2026-10-23'

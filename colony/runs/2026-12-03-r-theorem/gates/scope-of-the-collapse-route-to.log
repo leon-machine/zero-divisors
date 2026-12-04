@@ -1,0 +1,13 @@
+synthesis.scope-of-the-collapse-route-to-r-orientation-rigid-transport-and-coupled-channels  (store/claims/synthesis.scope-of-the-collapse-route-to-r-orientation-rigid-transport-and-coupled-channels)
+  I400  check_coupled_channels_spoil_the_fermi_dirac_marginal_unless_decoupled: pass in 0.04 s
+  I400  check_no_rigidly_transported_outgoing_mover_in_a_coupled_dirac_channel: pass in 0.06 s
+  I400  check_one_mode_relation_of_r_is_even_in_the_unit_and_odd_in_the_radial_plane: pass in 0.10 s
+tp lint: 1 entities, 3 check functions run; 0 error(s), 0 warning(s), 3 info; 0.3 s
+synthesis.scope-of-the-collapse-route-to-r-orientation-rigid-transport-and-coupled-channels (version 1): Scope of the collapse route to (R): orientation, rigid transport, coupled channels
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_one_mode_relation_of_r_is_even_in_the_unit_and_odd_in_the_radial_plane
+  pass  check.py::check_no_rigidly_transported_outgoing_mover_in_a_coupled_dirac_channel
+  pass  check.py::check_coupled_channels_spoil_the_fermi_dirac_marginal_unless_decoupled
+all 3 checks passed
+
+synthesis.scope-of-the-collapse-route-to-r-orientation-rigid-transport-and-coupled-channels: 0 error(s), 0 other finding(s); check result: pass

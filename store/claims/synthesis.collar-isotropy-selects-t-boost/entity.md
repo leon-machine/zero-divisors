@@ -30,7 +30,7 @@ derivations:
 - name: main
   uses:
   - singularity.imported-interior-collar-kasner-form@7
-  - singularity.modular-flow-boundary-modes-holonomy-universal@2
+  - singularity.modular-flow-boundary-modes-holonomy-universal@3
   - singularity.kms-uniqueness-factor@6
   - synthesis.phase-flow-is-time-rotor-flow-kms-continuation@4
   - std-algebra.complexification-is-the-odd-extension@2

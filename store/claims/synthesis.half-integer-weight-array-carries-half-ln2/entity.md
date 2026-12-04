@@ -25,8 +25,8 @@ review: draft
 derivations:
 - name: main
   uses:
-  - synthesis.boundary-mode-thermal-entropy@2
-  - synthesis.residue-from-mode-entropy@4
+  - synthesis.boundary-mode-thermal-entropy@3
+  - synthesis.residue-from-mode-entropy@5
   - state-selection.where-fermi-dirac-comes@6
   - singularity.bosonisation-bridge-s-wave-sector@8
   - synthesis.imported-theta-function-identities@2

@@ -1,0 +1,19 @@
+synthesis.hadamard-state-gives-the-late-time-hawking-state-of-a-collapse-hole  (store/claims/synthesis.hadamard-state-gives-the-late-time-hawking-state-of-a-collapse-hole)
+  I400  check_bounded_remainder_scales_away_at_the_rate_of_the_dilation: pass in 0.04 s
+  I400  check_in_state_at_any_temperature_is_in_the_class: pass in 0.04 s
+  I400  check_kruskal_parameter_is_regular_and_dilated_on_the_ingoing_sheet: pass in 0.04 s
+  I400  check_limit_state_on_the_exterior_half_is_kms_at_two_pi_over_kappa: pass in 0.04 s
+  I400  check_scaling_limit_survives_a_reparametrisation_that_is_only_c1: pass in 0.04 s
+  I400  check_schwarzian_of_the_kruskal_parameter_at_the_crossing_is_finite: pass in 0.04 s
+tp lint: 1 entities, 6 check functions run; 0 error(s), 0 warning(s), 6 info; 0.4 s
+synthesis.hadamard-state-gives-the-late-time-hawking-state-of-a-collapse-hole (version 1): Collapse hole: Hadamard scaling limit at the horizon, and the per-ray late-time state
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_scaling_limit_survives_a_reparametrisation_that_is_only_c1
+  pass  check.py::check_in_state_at_any_temperature_is_in_the_class
+  pass  check.py::check_bounded_remainder_scales_away_at_the_rate_of_the_dilation
+  pass  check.py::check_kruskal_parameter_is_regular_and_dilated_on_the_ingoing_sheet
+  pass  check.py::check_limit_state_on_the_exterior_half_is_kms_at_two_pi_over_kappa
+  pass  check.py::check_schwarzian_of_the_kruskal_parameter_at_the_crossing_is_finite
+all 6 checks passed
+
+synthesis.hadamard-state-gives-the-late-time-hawking-state-of-a-collapse-hole: 0 error(s), 0 other finding(s); check result: pass

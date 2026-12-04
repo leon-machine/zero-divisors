@@ -31,8 +31,8 @@ derivations:
   - scrambling.imported-kostant-madore-partition-data@1
   - scrambling.boundary-mode-space-matrix@4
   - hawking.imported-quasi-free-states-car-algebra@2
-  - synthesis.boundary-mode-thermal-entropy@2
-  - synthesis.residue-from-mode-entropy@4
+  - synthesis.boundary-mode-thermal-entropy@3
+  - synthesis.residue-from-mode-entropy@5
   proof: proof-main.tex
 checked_by:
 - kind: check

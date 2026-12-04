@@ -1,7 +1,7 @@
 ---
 id: synthesis.boundary-mode-thermal-entropy
 kind: claim
-version: 2
+version: 3
 title: The thermal entropy of one boundary mode, and its maximum at zero weight
 status: proved
 region: synthesis
@@ -17,14 +17,18 @@ credit:
 - name: Claude Opus 5.5
   role: proposal and drafting
   source: Co-Authored-By trailer of the commit that added it
+- name: Claude Opus 5.5
+  role: maintainer pass, pin of Premise (R) moved from assumes to uses after (R) became proved
+  version: 3
+  source: maintainer pass 2026-12-04
 review: draft
 derivations:
 - name: main
   uses:
-  - singularity.rate-discharge-hypothesis-iii@6
+  - singularity.rate-discharge-hypothesis-iii@7
+  - singularity.r-regularity-fixed-locus@5
   assumes:
   - singularity.p-univalence@2
-  - singularity.r-regularity-fixed-locus@4
   proof: proof-main.tex
 checked_by:
 - kind: check
@@ -32,6 +36,10 @@ checked_by:
 - kind: proof
   derivation: main
 extraction:
+  maintainer_pass_r_theorem:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: Version 2 -> 3. Premise (R) became a proved claim at version 5 (holds given the window reading of the atom ladders and the edge-regularity premise), so its pin moved from assumes@4 to uses@5; statement and proof unchanged.
   maintainer_pass:
     by: maintainer-2026-10-23
     date: '2026-10-23'
