@@ -1,0 +1,10 @@
+synthesis.gauge-change-of-the-photon-line-dresses-the-dirac-line-and-shifts-closed-loops  (store/claims/synthesis.gauge-change-of-the-photon-line-dresses-the-dirac-line-and-shifts-closed-loops)
+  I400  check_closed_loop_insertion_is_a_shift_and_the_polarisation_remainder_is_a_boundary_term: pass in 0.04 s
+  I400  check_covariant_family_and_coulomb_line_are_related_along_the_momentum: pass in 0.13 s
+  I400  check_gauge_part_of_the_self_energy_integrand_is_a_dressing_of_the_line: pass in 0.07 s
+  I400  check_line_identity_and_telescoping_of_a_chain: pass in 0.08 s
+  I400  check_on_shell_vertex_integrand_changes_by_the_inverse_dressing: pass in 0.08 s
+  I400  check_three_point_function_changes_by_a_dressing_of_its_legs: pass in 0.21 s
+tp lint: 1 entities, 6 check functions run; 0 error(s), 0 warning(s), 6 info; 0.7 s
+
+synthesis.gauge-change-of-the-photon-line-dresses-the-dirac-line-and-shifts-closed-loops: 0 error(s), 0 other finding(s); check result: pass

@@ -36,7 +36,7 @@ derivations:
   - synthesis.quarter-from-temperature@3
   - synthesis.hole-mass-is-ground-energy-label@3
   assumes:
-  - singularity.q-joint-quasi-freeness-s-wave@4
+  - singularity.q-joint-quasi-freeness-s-wave@5
   proof: proof-main.tex
 checked_by:
 - kind: check

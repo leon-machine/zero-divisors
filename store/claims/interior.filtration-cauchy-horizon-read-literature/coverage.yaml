@@ -14,6 +14,7 @@ functions:
 untouched_premises:
   interior.imported-mass-inflation-stability: "findings (1) and (2) read literature regularity classes and a C^0 extension; no finite computation (docstring); finding (3)'s divergence of extreme weight is imported"
   singularity.type-n-only-type-n: "finding (1), the obstruction type N at the Cauchy horizon, is a classification reading with no finite computation here"
+  synthesis.area-radius-is-the-removal-function-at-the-spherical-scalar-field-cauchy-horizon: "finding (2)'s separation of Levi-Civita and tractor transport along outgoing radial light rays is quoted from that theorem's clauses (v) to (vii), which carry their own checks; nothing here recomputes it"
 judge:
   by: fix-round-2026-10-23
   date: '2026-10-23'

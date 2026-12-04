@@ -381,6 +381,7 @@ def check_schwarzian_of_the_kruskal_parameter_at_the_crossing_is_finite():
     term in r is one in U (form of the conclusion of the cited theorems used in clause (ii)). The
     derivatives are read off the series of -z e^z."""
     premise(HS_ID)
+    premise("synthesis.gauge-covariance-of-the-generator-field-and-of-the-hadamard-scaling-limit")  # the conclusion of (HS)(b) in the Painleve-Gullstrand gauge
     premise(REP_ID)
     premise("hawking.imported-quasi-free-states-car-algebra")
     premise("synthesis.imported-dirac-hadamard-form-propagates-and-adiabatic-states-are-hadamard")

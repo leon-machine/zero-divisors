@@ -1,7 +1,7 @@
 ---
 id: interior.filtration-cauchy-horizon-read-literature
 kind: claim
-version: 7
+version: 8
 title: The filtration at the Cauchy horizon, read from the literature
 status: proved
 region: interior
@@ -17,6 +17,14 @@ credit:
 - name: Claude Fable 5
   role: mathematics and drafting
   source: authorship disclosure of T06, deposited version
+- name: Claude Opus 5.5
+  role: 'maintainer pass, restatement of finding (2): square-integrability fails for both connections, while along outgoing radial light rays of the spherical scalar-field hole Levi-Civita transport extends and tractor transport diverges'
+  version: 8
+  source: maintainer pass 2026-12-04
+amendments:
+- version: 8
+  kind: restatement
+  defect: 'finding (2) said that connection-level structure, the rotation-gauge field and the tractor connection alike, generically fails, and the proof that the two descriptions succeed or fail together; what the imports give is the generic failure of local square-integrability of the connection components, while along outgoing radial light rays of the spherically symmetric scalar-field hole Levi-Civita transport extends continuously to the Cauchy horizon and tractor transport diverges in the nilpotent slot, so the two transports separate along a curve'
 review: typed
 about:
 - obj.transport.obstruction-types
@@ -27,6 +35,7 @@ derivations:
   - interior.imported-mass-inflation-stability@3
   - interior.stabilisers-flat-model@6
   - singularity.type-n-only-type-n@5
+  - synthesis.area-radius-is-the-removal-function-at-the-spherical-scalar-field-cauchy-horizon@1
   proof: proof-main.tex
 checked_by:
 - kind: proof
@@ -43,6 +52,10 @@ locators:
   label: prop:ordering
   line: 896
 extraction:
+  maintainer_pass_2026_12_04_ks:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Version 7 -> 8: finding (2) restated, its failure clause read as the generic failure of local square-integrability of the connection components (Fact (ii'') as imported), and the separation of Levi-Civita from tractor transport along outgoing radial light rays added from synthesis.area-radius-is-the-removal-function-at-the-spherical-scalar-field-cauchy-horizon@1 (v) to (vii), under Dafermos''s condition (141), pinned (no postulate beyond the four foundation postulates already in this cone); the sentence on a separation at fixed derivative level is kept, since the separation found is by derivative level along the curve; findings (1) and (3) and the check unchanged.'
   maintainer_pass_2026_11_10_protraction:
     by: maintainer-2026-11-10
     date: '2026-11-10'
@@ -83,18 +96,18 @@ extraction:
 In the framework's language, Fact \claimref{interior.imported-mass-inflation-stability} yields three findings; each is a reading of the imported statements, and the one-step translation carrying each reading is proved below.
 \begin{enumerate}
 \item \emph{Obstruction type:} the degeneration at the perturbed Cauchy horizon is of type N (null kernel direction), in the degenerate-radical reading the series fixes at the Schwarzschild centre \cite[Prop.~3.1]{ButlerT5}, which extends T1's taxonomy \cite[Def.~3.1]{ButlerT1} to radical directions through \cite[Thm.~4.4, Cor.~4.5]{ButlerT4}: the same class as at the centre, realised on a null hypersurface rather than at a point.
-\item \emph{Filtration by derivative level:} a $C^0$ derived metric $g(a,b) = \hb^{-1}(a) \cdot \hb^{-1}(b)$ (Definition \claimref{obj.synthesis.gtg-flat-spacetime-gauge-fields}) determines a $C^0$ conformal class (pointwise multiplication by a positive function preserves continuity, and the class map $g \mapsto [g]$ is continuous), so point-level structure, metric and conformal alike, extends continuously across the Cauchy horizon, while connection-level structure, the rotation-gauge field $\Omega$ (whose reading on $g$ is the Levi-Civita connection) and the tractor connection alike (on flat spacetime the $\Cl(2,4)$ gauge field of Theorem \claimref{synthesis.gtg-tractor-gauge-field-reproduces-tractor-connection}, whose $\nO$ summand carries the Schouten map, two derivatives of $g$), generically fails: proved in spherical symmetry by Fact \claimref{interior.imported-mass-inflation-stability}(ii$'$), expected for Kerr. The ordering is by derivative level; a strict separation of the conformal description from the metric one at fixed derivative level is not among the imports, and is exactly the open transport question of Section \ref{sec:scope}.
+\item \emph{Filtration by derivative level:} a $C^0$ derived metric $g(a,b) = \hb^{-1}(a) \cdot \hb^{-1}(b)$ (Definition \claimref{obj.synthesis.gtg-flat-spacetime-gauge-fields}) determines a $C^0$ conformal class (pointwise multiplication by a positive function preserves continuity, and the class map $g \mapsto [g]$ is continuous), so point-level structure, metric and conformal alike, extends continuously across the Cauchy horizon, while connection-level structure generically fails to be locally square-integrable: the components of the rotation-gauge field $\Omega$ (whose reading on $g$ is the Levi-Civita connection), and with them those of the tractor connection (on flat spacetime the $\Cl(2,4)$ gauge field of Theorem \claimref{synthesis.gtg-tractor-gauge-field-reproduces-tractor-connection}, whose $\nO$ summand carries the Schouten map, two derivatives of $g$), which contains them: proved in spherical symmetry by Fact \claimref{interior.imported-mass-inflation-stability}(ii$'$), expected for Kerr. Along a single light ray the two transports separate, by derivative level: on the spherically symmetric Einstein-Maxwell-scalar field with Dafermos's hypotheses and his condition (141), along every outgoing radial light ray near timelike infinity, Levi-Civita transport extends continuously to the Cauchy horizon (the parallel frame needs only the continuous derived metric), while under mass inflation, or under Luk and Oh's averaged lower bound with (141), parallel tractors diverge there in the nilpotent slot $\mathfrak g_{1}$ along the conormal, the integral of the null-null Schouten component along the ray being infinite (Theorem \claimref{synthesis.area-radius-is-the-removal-function-at-the-spherical-scalar-field-cauchy-horizon}(v), (vi), (vii)). The ordering is by derivative level; a strict separation of the conformal description from the metric one at fixed derivative level is not among the imports, and is exactly the open transport question of Section \ref{sec:scope}.
 \item \emph{Filtration:} in a physical frame adapted to the horizon generators, the divergent components of the field strength $\mathcal{R}(B)$ are those of extreme boost weight, the top of the parabolic filtration attached to the null direction: the divergence occupies the nilpotent slots, as in every previous instance of the obstruction.
 \end{enumerate}
 \emph{Beyond one flat chart.} The Cauchy horizon, as the boundary of the maximal development, and the extension of the field across it are global and are not carried by a single gravitational field $(\hb, \Omega)$ on flat spacetime; the statements above that hold on the invertible region (the type and kernel of the degeneration, the regularity of the derived metric and of $\Omega$ along the approach, the boost weights of the divergent components) are in Gauge Theory Gravity, and the Cauchy horizon and the extension across it are read on the manifold assembled from the derived metric's charts.
 
 ## technical
-Reading the imported results on mass inflation and $C^0$ stability in the framework's language gives three findings. First, the degeneration at the perturbed Cauchy horizon is of type N, with a null kernel direction, in the degenerate-radical reading fixed at the Schwarzschild centre: the same obstruction class, now realised on a null hypersurface. Second, survival is ordered by derivative level: a $C^0$ derived metric gives a $C^0$ conformal class, so point-level structure, metric and conformal alike, extends across the horizon, while connection-level structure, the rotation-gauge field $\Omega$ (the Levi-Civita connection) and the tractor connection alike, generically fails; this failure is proved in spherical symmetry and expected for Kerr.
+Reading the imported results on mass inflation and $C^0$ stability in the framework's language gives three findings. First, the degeneration at the perturbed Cauchy horizon is of type N, with a null kernel direction, in the degenerate-radical reading fixed at the Schwarzschild centre: the same obstruction class, now realised on a null hypersurface. Second, survival is ordered by derivative level: a $C^0$ derived metric gives a $C^0$ conformal class, so point-level structure, metric and conformal alike, extends across the horizon, while the components of the connections, the rotation-gauge field $\Omega$ (the Levi-Civita connection) and the tractor connection alike, generically fail to be square-integrable; this failure is proved in spherical symmetry and expected for Kerr. Along an outgoing radial light ray of the spherically symmetric scalar-field hole, under Dafermos's hypotheses with his integrability condition, the two transports separate: Levi-Civita transport extends continuously to the Cauchy horizon, while under mass inflation, or Luk and Oh's averaged lower bound with that condition, tractor transport diverges in the nilpotent slot along the conormal.
 
 No strict separation of the conformal and metric descriptions at fixed derivative level follows from the imports; that question stays open. Third, in a frame adapted to the horizon generators the divergent components of the field strength have extreme boost weight, the top of the parabolic filtration of the null direction, so the divergence occupies the nilpotent slots. Its Cauchy horizon and the extension across it are global: no single gravitational field on flat spacetime carries them, so that part is read on several charts of flat spacetime, each carrying its own gravitational field, glued on overlaps by displacement and rotation gauge transformations.
 
 ## lay
-The inner horizon of a rotating black hole is known to be unstable: perturbations make the strength of the gravitational field blow up there, although the field itself stays continuous. This result translates those established findings into the series' language. It finds the same kind of breakdown as at the centre of a non-rotating black hole, one that generically hits the rules for comparing directions but not the field itself (proved in the spherically symmetric case and expected for rotating holes), and it places the divergence where the framework expects it.
+The inner horizon of a rotating black hole is known to be unstable: perturbations make the strength of the gravitational field blow up there, although the field itself stays continuous. This result translates those established findings into the series' language. It finds the same kind of breakdown as at the centre of a non-rotating black hole, one that generically hits the rules for comparing directions but not the field itself (proved in the spherically symmetric case and expected for rotating holes); along a single light ray of the spherical case the ordinary rule for carrying directions still reaches the horizon, while the finer rule that also tracks scale does not, and it places the divergence where the framework expects it.
 
 ## one-liner
-Read through the imported Cauchy-horizon results, the perturbed Kerr Cauchy horizon is a type-N degeneration, with survival ordered by derivative level (point-level structure extends, connection-level structure generically fails, proved in spherical symmetry and expected for Kerr) and the divergence in the nilpotent slots.
+Read through the imported Cauchy-horizon results, the perturbed Kerr Cauchy horizon is a type-N degeneration, with survival ordered by derivative level (point-level structure extends, connection components generically fail to be square-integrable, proved in spherical symmetry and expected for Kerr, and along outgoing radial light rays of the spherical scalar-field hole Levi-Civita transport extends while tractor transport diverges in the nilpotent slot) and the divergence in the nilpotent slots.

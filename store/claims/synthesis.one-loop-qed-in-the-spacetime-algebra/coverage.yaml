@@ -31,4 +31,4 @@ functions:
     omits: 'five x, three masses, two loop momenta; the logarithmic integral multiplying 8 m^2 g is imported'
 untouched_premises:
   synthesis.imported-one-loop-integrals-and-pauli-villars-regulators: "the imported loop machinery (parametrisation, Wick-rotated integrals, Pauli-Villars, covariant propagator) is stated in the proof; the check computes the exact numerators and rational integrals it is applied to"
-  synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields: "the premise licenses the covariant propagator and negative-weight regulators; nothing in the check computes from it"
+  synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields: "the premise licenses the covariant propagator inside the loop (its regulator clause, retired in its version 5, is used here only as a stated alternative); nothing in the check computes from it"

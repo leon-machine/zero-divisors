@@ -1,0 +1,10 @@
+synthesis.area-law-repointed-to-the-noether-charge-entropy  (store/claims/synthesis.area-law-repointed-to-the-noether-charge-entropy)
+  I400  check_count_unit_is_not_seen_by_the_noether_charge_entropy: pass in 0.06 s
+  I400  check_euler_term_is_a_constant_shift: pass in 0.06 s
+  I400  check_first_law_and_clausius_along_the_schwarzschild_family: pass in 0.06 s
+  I400  check_label_function_is_the_noether_charge_entropy_written_backwards: pass in 0.06 s
+  I400  check_local_formula_gives_the_quarter_and_matter_terms_vanish_on_vacuum: pass in 0.06 s
+  I400  check_ricci_squared_term_spoils_the_transfer_at_nonzero_lambda: pass in 0.06 s
+tp lint: 1 entities, 6 check functions run; 0 error(s), 0 warning(s), 6 info; 0.4 s
+
+synthesis.area-law-repointed-to-the-noether-charge-entropy: 0 error(s), 0 other finding(s); check result: pass

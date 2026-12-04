@@ -29,7 +29,7 @@ derivations:
   - synthesis.de-sitter-entropy-pi-n-squared@6
   - dark-matter.stored-asymmetry-charge-not-number@13
   assumes:
-  - singularity.q-joint-quasi-freeness-s-wave@4
+  - singularity.q-joint-quasi-freeness-s-wave@5
   - singularity.c2-cell-density@4
   - synthesis.window-reading-array-killing-energy@3
   proof: proof-main.tex

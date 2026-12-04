@@ -1,0 +1,10 @@
+synthesis.collapse-hole-transport-bound-over-all-channels-and-a-smooth-collapse-field  (store/claims/synthesis.collapse-hole-transport-bound-over-all-channels-and-a-smooth-collapse-field)
+  I400  check_constants_of_the_channel_sum: pass in 0.05 s
+  I400  check_orthogonal_sum_instance_of_the_combined_estimate: pass in 0.05 s
+  I400  check_schwarzschild_part_gauges_and_monotone_labels: pass in 0.06 s
+  I400  check_smooth_null_dust_field_is_kerr_schild_with_a_time_function_and_flat_causal_cones: pass in 0.17 s
+  I400  check_sphere_operator_is_symmetric_up_to_a_divergence_on_the_sphere: pass in 0.12 s
+  I400  check_standard_dirac_theorem_at_zero_charge_and_rotation_has_the_stored_temperature: pass in 0.06 s
+tp lint: 1 entities, 6 check functions run; 0 error(s), 0 warning(s), 6 info; 0.6 s
+
+synthesis.collapse-hole-transport-bound-over-all-channels-and-a-smooth-collapse-field: 0 error(s), 0 other finding(s); check result: pass

@@ -1,0 +1,9 @@
+synthesis.spherical-harmonics-of-the-two-sphere-derived-with-their-completeness  (store/claims/synthesis.spherical-harmonics-of-the-two-sphere-derived-with-their-completeness)
+  I400  check_fischer_pairing_makes_multiplication_by_q_adjoint_to_the_laplacian: pass in 0.19 s
+  I400  check_harmonic_space_of_degree_m_has_dimension_2m_plus_1: pass in 0.53 s
+  I400  check_harmonics_of_different_degree_are_orthogonal_on_the_sphere: pass in 0.11 s
+  I400  check_restricted_polynomials_to_degree_m_are_the_harmonics_to_degree_m: pass in 0.13 s
+  I400  check_sphere_mean_is_the_iterated_laplacian_over_odd_factorial: pass in 0.16 s
+tp lint: 1 entities, 5 check functions run; 0 error(s), 0 warning(s), 5 info; 1.2 s
+
+synthesis.spherical-harmonics-of-the-two-sphere-derived-with-their-completeness: 0 error(s), 0 other finding(s); check result: pass

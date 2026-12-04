@@ -29,7 +29,7 @@ derivations:
   - synthesis.attachment-modules-give-sakharov-weights-cancelling-at-three-separate-generations@4
   - synthesis.null-ordering-of-counted-units-is-zeta-symmetric@4
   assumes:
-  - singularity.q-joint-quasi-freeness-s-wave@4
+  - singularity.q-joint-quasi-freeness-s-wave@5
   - synthesis.window-reading-array-killing-energy@3
   proof: proof-main.tex
 checked_by:

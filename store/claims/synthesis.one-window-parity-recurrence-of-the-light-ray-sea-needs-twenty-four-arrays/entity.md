@@ -32,7 +32,7 @@ derivations:
   - synthesis.null-plane-photon-data-and-the-pair-currents-of-the-generators@1
   - synthesis.slot-module-makes-the-faces-separate-composites-and-leaves-the-generation-number-free@2
   assumes:
-  - singularity.q-joint-quasi-freeness-s-wave@4
+  - singularity.q-joint-quasi-freeness-s-wave@5
   - synthesis.window-reading-array-killing-energy@3
   proof: proof-main.tex
 checked_by:

@@ -47,6 +47,10 @@ lineage:
   - hawking.joint-j3-s-wave-reduction
   - synthesis.light-ray-good-part-of-a-spinor-is-two-chirality-arrays
 extraction:
+  maintainer_pass_2026_12_04_ks:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Dated note (4 December 2026), statement unchanged: of the classical facts cited from memory at the formal level, the scalar half of (C1) (the spherical harmonics Y_lm span the functions on the sphere) is now proved in the store, in geometric algebra and without import, by synthesis.spherical-harmonics-of-the-two-sphere-derived-with-their-completeness (clause (v): L2 of the sphere is the Hilbert direct sum of the harmonic spaces of dimension 2l + 1), and (C2) (one-forms on S^2 split into exact and co-exact parts) by synthesis.hodge-split-of-tangent-fields-on-the-two-sphere-derived (clauses (iii), (v), (vi): no harmonic tangent fields, the smooth split grad_S p + *grad_S q, and the orthonormal channel basis of the square-integrable tangent fields). For the spin-2 field the analogue of (C2), reachability of the Regge-Wheeler gauge, is proved channel by channel given the completeness of the tensor harmonics (synthesis.regge-wheeler-gauge-reached-uniquely-and-algebraically-for-l-at-least-two, on r > 2M). What remains cited from memory here is the spinor half of (C1): completeness of the eigenfields of the sphere operator T~ (the spinor spherical harmonics), which the current-boson result names hypothesis (SH); their orthogonality for distinct eigenvalues is proved (synthesis.collapse-hole-transport-bound-over-all-channels-and-a-smooth-collapse-field, clause (i)). No pin is added: the derived results are cited by mention, and the formal level keeps its wording, which a later version may update.'
   maintainer_pass:
     by: maintainer-2026-11-09
     date: '2026-11-09'

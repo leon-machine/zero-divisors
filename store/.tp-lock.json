@@ -82,7 +82,7 @@
  "angle.imported-singularity-papers-state-selection": {
   "assumes": [
    "singularity.l-boundary-mode-locality@2",
-   "singularity.q-joint-quasi-freeness-s-wave@4"
+   "singularity.q-joint-quasi-freeness-s-wave@5"
   ],
   "credit": [
    [
@@ -1644,7 +1644,7 @@
  },
  "dark-energy.imported-s-wave-current-algebra": {
   "assumes": [
-   "singularity.q-joint-quasi-freeness-s-wave@4"
+   "singularity.q-joint-quasi-freeness-s-wave@5"
   ],
   "credit": [
    [
@@ -7418,7 +7418,7 @@
  },
  "hawking.imported-s-wave-bosonic-sector": {
   "assumes": [
-   "singularity.q-joint-quasi-freeness-s-wave@4"
+   "singularity.q-joint-quasi-freeness-s-wave@5"
   ],
   "credit": [
    [
@@ -7545,18 +7545,23 @@
     "Claude Fable 5.2",
     "dated note at every level: the channel reduction for even-parity spin 2 is now derived in the store on oscillating channels, given the cited facts (C1) and (C2); the premise's clauses are not changed",
     4
+   ],
+   [
+    "Claude Opus 5.5",
+    "maintainer pass, version 5: the premise restated so that its only content is the realisation of each field channel by a harmonic combination of boundary-mode densities; the even-parity spin-2 channel-reduction clause dropped; the proved isomorphism, lift and reductions cited",
+    5
    ]
   ],
-  "hash": "99b78955f4e52a30",
+  "hash": "e33a10fdad6ad2d4",
   "ledger": null,
   "parts": {
    "checks": "c3f5c97be96adb97",
    "proofs": "2ced0a75ebab5a10",
    "rest": "5b63229ea6eed232",
-   "statement": "a476f20395ec025a"
+   "statement": "2ae25884bbb6b9e7"
   },
   "status": "postulate",
-  "version": 4
+  "version": 5
  },
  "hawking.kms-restricts-invariant-subalgebras": {
   "assumes": [],
@@ -7860,18 +7865,23 @@
     "Claude Fable 5",
     "mathematics and drafting",
     null
+   ],
+   [
+    "Claude Opus 5.5",
+    "maintainer pass, restatement of finding (2): square-integrability fails for both connections, while along outgoing radial light rays of the spherical scalar-field hole Levi-Civita transport extends and tractor transport diverges",
+    8
    ]
   ],
-  "hash": "7fcfc7eef0c5f99a",
+  "hash": "85e02717c45dec6f",
   "ledger": null,
   "parts": {
    "checks": "50a60f71b9a5a251",
-   "proofs": "12dfacfa2af65b7e",
+   "proofs": "917d0620f8092d0e",
    "rest": "09c0f573088b13e6",
-   "statement": "9a54a6ca0b56e0db"
+   "statement": "20a3c882f0eb65f0"
   },
   "status": "proved",
-  "version": 7
+  "version": 8
  },
  "interior.gauge-trajectory-unipotent-ray": {
   "assumes": [],
@@ -42587,7 +42597,7 @@
  },
  "singularity.bosonisation-bridge-s-wave-sector": {
   "assumes": [
-   "singularity.q-joint-quasi-freeness-s-wave@4"
+   "singularity.q-joint-quasi-freeness-s-wave@5"
   ],
   "credit": [
    [
@@ -44022,7 +44032,7 @@
  },
  "singularity.p-univalence": {
   "assumes": [
-   "synthesis.premise-boundary-state-regular-at-the-edge@2",
+   "synthesis.premise-boundary-state-regular-at-the-edge@3",
    "synthesis.premise-window-reading-of-the-atom-ladders@1"
   ],
   "credit": [
@@ -44235,22 +44245,27 @@
     "Claude Fable 5.2",
     "maintainer pass, version 4: the two clauses separated, the state clause cited from the split of (Q) under the edge premise and the window reading, the weight clause stated as the grading at one period, the offset paragraph corrected",
     4
+   ],
+   [
+    "Claude Opus 5.5",
+    "maintainer pass, version 5: the weight clause worded as the identification of the counted array with the self-dual array, citing the equivalence proved for it; no change of content",
+    5
    ]
   ],
-  "hash": "847b45e7951e9679",
+  "hash": "043a4004a7375bf7",
   "ledger": null,
   "parts": {
    "checks": "c3f5c97be96adb97",
    "proofs": "2ced0a75ebab5a10",
    "rest": "21420ed22109ede0",
-   "statement": "ef9f779a1f2e2722"
+   "statement": "6ac014ef2e42a49f"
   },
   "status": "postulate",
-  "version": 4
+  "version": 5
  },
  "singularity.r-regularity-fixed-locus": {
   "assumes": [
-   "synthesis.premise-boundary-state-regular-at-the-edge@2",
+   "synthesis.premise-boundary-state-regular-at-the-edge@3",
    "synthesis.premise-window-reading-of-the-atom-ladders@1"
   ],
   "credit": [
@@ -49155,6 +49170,66 @@
   "status": "proved",
   "version": 1
  },
+ "synthesis.area-law-repointed-to-the-noether-charge-entropy": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction (the request to bring the standard solutions of the counting problems into the graph, and the question whether the counting results can be repointed to the standard derivation of the quarter without loss)",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "routes and kill conditions",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "2d27fa1aafdff700",
+  "ledger": null,
+  "parts": {
+   "checks": "6729df1dba25f7ae",
+   "proofs": "5745b32306933d0a",
+   "rest": "36880587349d3e5c",
+   "statement": "a5410273173566e2"
+  },
+  "status": "proved",
+  "version": 1
+ },
+ "synthesis.area-radius-is-the-removal-function-at-the-spherical-scalar-field-cauchy-horizon": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal (the route through the focusing equation of the radial light rays)",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "c6107de200ffca06",
+  "ledger": null,
+  "parts": {
+   "checks": "1bedd03e7f72361c",
+   "proofs": "0d11584fa91b7d07",
+   "rest": "36880587349d3e5c",
+   "statement": "be6426836becbcc1"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.array-ln2-is-zero-mode-doublet-one-tower": {
   "assumes": [],
   "credit": [
@@ -50741,15 +50816,50 @@
     "Claude Fable 5.2",
     "proposal, proof and drafting",
     null
+   ],
+   [
+    "Claude Opus 5.5",
+    "maintainer pass, version 2: hypothesis (G) deleted at every level, the stored gauge-covariance theorem pinned and cited in its place, the collapse theorem repinned at its version 2",
+    2
    ]
   ],
-  "hash": "2e41a4056b77f8ae",
+  "hash": "6c76696b69b39cbc",
   "ledger": null,
   "parts": {
-   "checks": "effe3a67d2965769",
-   "proofs": "77a68c17e38789bc",
+   "checks": "88ce32b874e0058e",
+   "proofs": "a81f9b07aec68b7e",
    "rest": "f3e4dea33f4dfed7",
-   "statement": "1cecbdad3a9fb0aa"
+   "statement": "4fe5e77abff7b12c"
+  },
+  "status": "proved",
+  "version": 2
+ },
+ "synthesis.collapse-hole-transport-bound-over-all-channels-and-a-smooth-collapse-field": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "routes and kill conditions",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "350413f59df31a24",
+  "ledger": null,
+  "parts": {
+   "checks": "240aff89b9e00cdb",
+   "proofs": "6a7bbc12bcea017f",
+   "rest": "f3e4dea33f4dfed7",
+   "statement": "588f42b6b362e82e"
   },
   "status": "proved",
   "version": 1
@@ -51454,7 +51564,7 @@
  },
  "synthesis.counted-unit-energy-at-half-offset": {
   "assumes": [
-   "singularity.q-joint-quasi-freeness-s-wave@4"
+   "singularity.q-joint-quasi-freeness-s-wave@5"
   ],
   "credit": [
    [
@@ -51650,6 +51760,36 @@
    "proofs": "66b09caf28d98785",
    "rest": "d3b65c89b700e77b",
    "statement": "60a4972e52fff358"
+  },
+  "status": "proved",
+  "version": 1
+ },
+ "synthesis.current-boson-identification-and-partial-wave-lift-on-a-horizon": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction (the request to bring the standard solutions of the open problems into the store, the targets, the kill condition on state and normal ordering)",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "routes and kill conditions",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "f97e1e0926500daa",
+  "ledger": null,
+  "parts": {
+   "checks": "978b4d7baba9507b",
+   "proofs": "024e97ddd23b7f28",
+   "rest": "22cd46a92ec6fa2c",
+   "statement": "781718d3a1655244"
   },
   "status": "proved",
   "version": 1
@@ -52570,7 +52710,7 @@
  },
  "synthesis.electron-positron-to-muon-pairs-in-the-spacetime-algebra-lsz-tree-cross-section-and-one-loop-unitarity": {
   "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@4"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@5"
   ],
   "credit": [
    [
@@ -52784,6 +52924,36 @@
   },
   "status": "proved",
   "version": 3
+ },
+ "synthesis.every-array-has-the-matsubara-frequencies-and-the-weight-clause-is-their-real-time-copy": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction (the request to bring the standard solutions of the open problems into the graph, and the question of which standard object carries the weights kappa(k + 1/2) and whether the count follows from the standard entropy)",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal (the routes and kill conditions)",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "proof, checks and drafting",
+    null
+   ]
+  ],
+  "hash": "dfea365c6fea8de5",
+  "ledger": null,
+  "parts": {
+   "checks": "21880bc66e5c870d",
+   "proofs": "a7d0c58dae5cb181",
+   "rest": "2949ff83db536858",
+   "statement": "563a7272acebe9c8"
+  },
+  "status": "proved",
+  "version": 1
  },
  "synthesis.eviction-deficit-against-page-deficit": {
   "assumes": [],
@@ -54094,6 +54264,66 @@
   "status": "proved",
   "version": 1
  },
+ "synthesis.gauge-change-of-the-photon-line-dresses-the-dirac-line-and-shifts-closed-loops": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal and drafting (the first draft of the checks)",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "proposal, proof and drafting (statement, proof, the three-point clause, corrected checks)",
+    null
+   ]
+  ],
+  "hash": "5fb466b49b6db6f8",
+  "ledger": null,
+  "parts": {
+   "checks": "a07b9634105122d7",
+   "proofs": "1627c94d9dfda5ad",
+   "rest": "3ae2f3aba227a8a2",
+   "statement": "234b626a6ffd385d"
+  },
+  "status": "proved",
+  "version": 1
+ },
+ "synthesis.gauge-covariance-of-the-generator-field-and-of-the-hadamard-scaling-limit": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, route and first draft of the check",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "be7db47431788231",
+  "ledger": null,
+  "parts": {
+   "checks": "2cf6a944b98d0cf4",
+   "proofs": "54b975c30490e1dd",
+   "rest": "f3e4dea33f4dfed7",
+   "statement": "be0f9b1c1f10795b"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.gauge-factor-sugawara-parts-satisfy-virasoro-relations-on-the-band": {
   "assumes": [],
   "credit": [
@@ -54281,18 +54511,23 @@
     "Claude Fable 5.2",
     "proposal, proof and drafting",
     null
+   ],
+   [
+    "Claude Opus 5.5",
+    "maintainer pass, restatement of clause (iv) with the derived tree tensor in place of Hypothesis (T)",
+    2
    ]
   ],
-  "hash": "63f30588c956d4aa",
+  "hash": "e3653c6b178431c2",
   "ledger": null,
   "parts": {
-   "checks": "ff6aad4dcd5e9f95",
-   "proofs": "e8224b24510e333a",
+   "checks": "758e3fda456fb894",
+   "proofs": "a86e3a817a11e715",
    "rest": "3ae2f3aba227a8a2",
-   "statement": "50349a64f06c7784"
+   "statement": "c6ba6cbc1eb33dff"
   },
   "status": "proved",
-  "version": 1
+  "version": 2
  },
  "synthesis.gravitational-pair-production-from-the-operator-source-at-first-order": {
   "assumes": [],
@@ -54345,6 +54580,36 @@
    "proofs": "3714b2f9553880b2",
    "rest": "36880587349d3e5c",
    "statement": "f7f1eae27f98f737"
+  },
+  "status": "proved",
+  "version": 1
+ },
+ "synthesis.h-e-on-the-eternal-hole-from-the-hadamard-condition-in-a-kruskal-gauge": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "route (the Kruskal-type gauge and the order of the assembly)",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "24638edfec063151",
+  "ledger": null,
+  "parts": {
+   "checks": "a2a74b4d6c4d25fc",
+   "proofs": "f982026214f1351a",
+   "rest": "f3e4dea33f4dfed7",
+   "statement": "34f44ed6a1a744ab"
   },
   "status": "proved",
   "version": 1
@@ -54506,18 +54771,23 @@
     "Claude Fable 5.2",
     "proposal, proof and drafting",
     null
+   ],
+   [
+    "Claude Opus 5.5",
+    "maintainer pass, version 2: hypothesis (G) deleted at every level and the stored gauge-covariance theorem pinned and cited in its place",
+    2
    ]
   ],
-  "hash": "f522f58965eef1c9",
+  "hash": "b3ffb695666d7b3f",
   "ledger": null,
   "parts": {
-   "checks": "e099498252027298",
-   "proofs": "64dca62b63e66f1e",
+   "checks": "cf2485acd89adc95",
+   "proofs": "afdd2c3b16f73747",
    "rest": "f3e4dea33f4dfed7",
-   "statement": "15c299fa1c14d1aa"
+   "statement": "b5c2fcc30a0fff16"
   },
   "status": "proved",
-  "version": 1
+  "version": 2
  },
  "synthesis.half-integer-weight-array-carries-half-ln2": {
   "assumes": [],
@@ -54670,6 +54940,31 @@
    "proofs": "cc37301c5b1da011",
    "rest": "d3b65c89b700e77b",
    "statement": "bdf7f323cd6df33f"
+  },
+  "status": "proved",
+  "version": 1
+ },
+ "synthesis.hodge-split-of-tangent-fields-on-the-two-sphere-derived": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction (the question whether the imported harmonic-analysis Facts can be derived in geometric algebra instead of imported)",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "proof and drafting",
+    null
+   ]
+  ],
+  "hash": "3b1ceb04d346efca",
+  "ledger": null,
+  "parts": {
+   "checks": "f9129f48579e49c4",
+   "proofs": "153b599404a325f8",
+   "rest": "d3b65c89b700e77b",
+   "statement": "f68b0bfb73eb9886"
   },
   "status": "proved",
   "version": 1
@@ -55401,6 +55696,31 @@
   "status": "imported",
   "version": 1
  },
+ "synthesis.imported-dafermos-c0-extension-and-mass-inflation-in-spherical-symmetry": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "proposal and drafting",
+    null
+   ]
+  ],
+  "hash": "93f37b911ec8db50",
+  "ledger": null,
+  "parts": {
+   "checks": "c3f5c97be96adb97",
+   "proofs": "2ced0a75ebab5a10",
+   "rest": "abadf9001e2d79ca",
+   "statement": "272e07277e099a53"
+  },
+  "status": "imported",
+  "version": 1
+ },
  "synthesis.imported-de-sitter-invariant-hadamard-state-unique": {
   "assumes": [],
   "credit": [
@@ -55862,6 +56182,31 @@
    "proofs": "2ced0a75ebab5a10",
    "rest": "830457d7a0f9b36f",
    "statement": "80b3d48db1ac9ba1"
+  },
+  "status": "imported",
+  "version": 1
+ },
+ "synthesis.imported-gerard-stoskopf-dirac-hadamard-states-exist-on-globally-hyperbolic-fields": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "proposal and drafting",
+    null
+   ]
+  ],
+  "hash": "40ea20bc74f4adf0",
+  "ledger": null,
+  "parts": {
+   "checks": "c3f5c97be96adb97",
+   "proofs": "2ced0a75ebab5a10",
+   "rest": "547e8284af9963b1",
+   "statement": "e34be2ab9efd6b36"
   },
   "status": "imported",
   "version": 1
@@ -56806,6 +57151,31 @@
   "status": "imported",
   "version": 1
  },
+ "synthesis.imported-luk-oh-blow-up-of-the-radial-derivative-at-the-spherical-cauchy-horizon": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "proposal and drafting",
+    null
+   ]
+  ],
+  "hash": "e298a2a16cc6fa51",
+  "ledger": null,
+  "parts": {
+   "checks": "c3f5c97be96adb97",
+   "proofs": "2ced0a75ebab5a10",
+   "rest": "ba9c6ed04d74dfae",
+   "statement": "565b6dd913e38d0b"
+  },
+  "status": "imported",
+  "version": 1
+ },
  "synthesis.imported-luscher-mack-conformal-energy-on-the-einstein-static-field": {
   "assumes": [],
   "credit": [
@@ -57312,6 +57682,31 @@
    "proofs": "2ced0a75ebab5a10",
    "rest": "0075f50dc66d9296",
    "statement": "2ddd7b196c349a13"
+  },
+  "status": "imported",
+  "version": 1
+ },
+ "synthesis.imported-perturbative-gauge-invariance-and-physical-unitarity-of-causal-yang-mills": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "proposal and drafting",
+    null
+   ]
+  ],
+  "hash": "e1b8d8c6a01f99b4",
+  "ledger": null,
+  "parts": {
+   "checks": "c3f5c97be96adb97",
+   "proofs": "2ced0a75ebab5a10",
+   "rest": "045e9920c4ac9a8c",
+   "statement": "c7d267aa539f3a77"
   },
   "status": "imported",
   "version": 1
@@ -59290,22 +59685,27 @@
     "Claude Fable 5.2",
     "maintainer pass, restatement of the premise as (K3) and the interacting part of (K4), the free clauses cited from the results of 4 December 2026",
     4
+   ],
+   [
+    "Claude Opus 5.5",
+    "maintainer pass, restatement retiring (K3) and citing the results of 4 December 2026 for what of the interacting clause they cover",
+    5
    ]
   ],
-  "hash": "60840a5b64d4bdb2",
+  "hash": "557a02f0a2004b5a",
   "ledger": null,
   "parts": {
    "checks": "c3f5c97be96adb97",
    "proofs": "2ced0a75ebab5a10",
    "rest": "fc42fa34a35160e7",
-   "statement": "f2e14ee27eaed209"
+   "statement": "bee3fded42b32eed"
   },
   "status": "postulate",
-  "version": 4
+  "version": 5
  },
  "synthesis.krein-quartet-drops-from-the-induced-einstein-hilbert-coefficient-only-under-a-regulator-that-treats-it-alike": {
   "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@4"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@5"
   ],
   "credit": [
    [
@@ -59637,7 +60037,7 @@
  },
  "synthesis.light-ray-good-part-of-a-spinor-is-two-chirality-arrays": {
   "assumes": [
-   "singularity.q-joint-quasi-freeness-s-wave@4"
+   "singularity.q-joint-quasi-freeness-s-wave@5"
   ],
   "credit": [
    [
@@ -59679,7 +60079,7 @@
  },
  "synthesis.light-ray-recurrence-test-verdict-on-generations-is-set-by-the-scalar-content": {
   "assumes": [
-   "singularity.q-joint-quasi-freeness-s-wave@4",
+   "singularity.q-joint-quasi-freeness-s-wave@5",
    "synthesis.window-reading-array-killing-energy@3"
   ],
   "credit": [
@@ -60990,7 +61390,7 @@
  },
  "synthesis.no-single-curvature-coupling-serves-the-sakharov-zero-and-the-kasner-tilt": {
   "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@4"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@5"
   ],
   "credit": [
    [
@@ -61504,7 +61904,7 @@
  },
  "synthesis.one-loop-qed-in-the-spacetime-algebra": {
   "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@4"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@5"
   ],
   "credit": [
    [
@@ -61531,22 +61931,27 @@
     "Claude Opus 5.5",
     "GA rewrite (photon propagator as a linear map)",
     5
+   ],
+   [
+    "Claude Opus 5.5",
+    "maintainer pass, note that clauses (2) to (5) need no regulator field",
+    6
    ]
   ],
-  "hash": "980bd5b77763dcff",
+  "hash": "f98dd432f3346276",
   "ledger": null,
   "parts": {
    "checks": "56b528371d7d30e6",
-   "proofs": "89e94c7ebadc134a",
+   "proofs": "1bf5954f87cbc840",
    "rest": "3ae2f3aba227a8a2",
    "statement": "3dd81d2c855fd353"
   },
   "status": "proved",
-  "version": 5
+  "version": 6
  },
  "synthesis.one-loop-running-coefficients-from-spacetime-algebra-spin-traces": {
   "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@4"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@5"
   ],
   "credit": [
    [
@@ -61581,9 +61986,44 @@
   "status": "proved",
   "version": 3
  },
+ "synthesis.one-loop-self-energy-and-vertex-by-zero-momentum-subtraction-need-no-regulator-field": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction (the request to bring the standard solutions of the open problems into the store, the question of what of the regulator clause is left, the kill conditions)",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal and drafting (the routes, the kill conditions and the gauge-change computations of clause (vi), in a draft check)",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "proposal, proof and drafting (the zero-momentum subtraction, clauses (i) to (vii), the checks)",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "restatement after review: convergence off the mass shell, the infrared regulator in (vi), the subtraction terms read under a regularisation, the pins to theorems carrying postulates replaced by inline computation",
+    2
+   ]
+  ],
+  "hash": "c9e03dd6ea917b31",
+  "ledger": null,
+  "parts": {
+   "checks": "0b3a29a8d87201cb",
+   "proofs": "8dbc8b020ccc9d02",
+   "rest": "3ae2f3aba227a8a2",
+   "statement": "4fa7663a46e90e42"
+  },
+  "status": "proved",
+  "version": 2
+ },
  "synthesis.one-loop-self-energy-and-vertex-extend-with-the-ward-identity-holding-at-a-common-cut-off-length": {
   "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@4"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@5"
   ],
   "credit": [
    [
@@ -61610,7 +62050,7 @@
  },
  "synthesis.one-loop-vacuum-polarisation-extends-without-a-regulator-and-ward-preserving-extensions-differ-only-by-the-renormalisation-constants": {
   "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@4"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@5"
   ],
   "credit": [
    [
@@ -61682,7 +62122,7 @@
  },
  "synthesis.one-window-parity-recurrence-of-the-light-ray-sea-needs-twenty-four-arrays": {
   "assumes": [
-   "singularity.q-joint-quasi-freeness-s-wave@4",
+   "singularity.q-joint-quasi-freeness-s-wave@5",
    "synthesis.window-reading-array-killing-energy@3"
   ],
   "credit": [
@@ -62761,18 +63201,23 @@
     "Claude Fable 5.2",
     "maintainer pass, version 2: clause (H1) moved from a standing clause to a hypothesis of forms (b) and (d) of (H3), scope (2) restated on the modes scaled into the crossing",
     2
+   ],
+   [
+    "Claude Opus 5.5",
+    "maintainer pass, version 3: the premise restated as the Hadamard conditions on the field's state, the clauses on the carrier recorded as their consequences (eternal hole in a Kruskal gauge; collapse holes in the scaling limit for all channels), (G) dropped, the sentence on one flat chart withdrawn for the Schwarzschild field",
+    3
    ]
   ],
-  "hash": "4fb4b91756b3828a",
+  "hash": "80c90829d4a90107",
   "ledger": null,
   "parts": {
    "checks": "c3f5c97be96adb97",
    "proofs": "2ced0a75ebab5a10",
    "rest": "c0df8cdcc9eedc62",
-   "statement": "0ed4cbe7ef8a0a7c"
+   "statement": "b01e19a06a73e58d"
   },
   "status": "postulate",
-  "version": 2
+  "version": 3
  },
  "synthesis.premise-canonical-pair-on-the-two-null-directions": {
   "assumes": [],
@@ -63718,6 +64163,36 @@
   "status": "proved",
   "version": 1
  },
+ "synthesis.regge-wheeler-gauge-reached-uniquely-and-algebraically-for-l-at-least-two": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, routes and kill conditions, and the first draft of the check",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "proof, completion of the check (the invariance clause) and drafting",
+    null
+   ]
+  ],
+  "hash": "6427b760dd638eeb",
+  "ledger": null,
+  "parts": {
+   "checks": "777a6425d1b85997",
+   "proofs": "5122453e53c6a4a1",
+   "rest": "36880587349d3e5c",
+   "statement": "caf8843020a6fc8e"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.residual-s2-decouples-first-family-from-ckm-and-pmns": {
   "assumes": [],
   "credit": [
@@ -64290,7 +64765,7 @@
  },
  "synthesis.rung-field-quartics-run-to-strong-coupling-within-a-few-tev-on-the-transmutation-branch": {
   "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@4"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@5"
   ],
   "credit": [
    [
@@ -64524,6 +64999,36 @@
   },
   "status": "proved",
   "version": 3
+ },
+ "synthesis.scale-slot-of-null-tractor-transport-and-the-semiclassical-rnds-cauchy-horizon": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction (the request to bring the standard Cauchy-horizon results into the graph and to test the records against them)",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal (the routes and kill conditions of the adversarial attack, before the usage limit)",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "d622a0c50cd5fa14",
+  "ledger": null,
+  "parts": {
+   "checks": "98e1baea07fb1c33",
+   "proofs": "aaf5e450f74a6653",
+   "rest": "36880587349d3e5c",
+   "statement": "71b17b720b20361b"
+  },
+  "status": "proved",
+  "version": 1
  },
  "synthesis.schwarzschild-horizon-translations-are-no-conformal-symmetry": {
   "assumes": [],
@@ -65109,7 +65614,7 @@
  "synthesis.slot-module-makes-the-faces-separate-composites-and-leaves-the-generation-number-free": {
   "assumes": [
    "standard-model.slot-module-hypothesis@5",
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@4"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@5"
   ],
   "credit": [
    [
@@ -65290,6 +65795,31 @@
    "proofs": "67b1d2071d463f5b",
    "rest": "d3b65c89b700e77b",
    "statement": "9e43d7196d654f57"
+  },
+  "status": "proved",
+  "version": 1
+ },
+ "synthesis.spherical-harmonics-of-the-two-sphere-derived-with-their-completeness": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction (the question whether the imported harmonic-analysis Facts can be derived in geometric algebra instead of imported)",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "proof and drafting",
+    null
+   ]
+  ],
+  "hash": "e75fb8be48be65d3",
+  "ledger": null,
+  "parts": {
+   "checks": "85ce25c118399af4",
+   "proofs": "b2ff39c521228992",
+   "rest": "d3b65c89b700e77b",
+   "statement": "abb9d5f16a0f50e9"
   },
   "status": "proved",
   "version": 1
@@ -65891,7 +66421,7 @@
  "synthesis.the-residue-requires-two-arrays-per-unit-on-average-and-fixes-no-grouping": {
   "assumes": [
    "singularity.c2-cell-density@4",
-   "singularity.q-joint-quasi-freeness-s-wave@4",
+   "singularity.q-joint-quasi-freeness-s-wave@5",
    "synthesis.window-reading-array-killing-energy@3"
   ],
   "credit": [
@@ -66444,6 +66974,36 @@
   "status": "proved",
   "version": 4
  },
+ "synthesis.tree-tensor-of-a-scalar-line-with-two-gauge-quanta-from-the-stored-density": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "proposal, proof and drafting (continued)",
+    null
+   ]
+  ],
+  "hash": "75cbfd2d6541fab4",
+  "ledger": null,
+  "parts": {
+   "checks": "762708a32550d9c0",
+   "proofs": "2ba00ec965d0d589",
+   "rest": "3ae2f3aba227a8a2",
+   "statement": "6bfdfe81e4e40666"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.triangle-anomaly-in-the-spacetime-algebra-is-the-pseudoscalar-part-of-the-field-square-and-cancels-per-generation": {
   "assumes": [],
   "credit": [
@@ -66711,7 +67271,7 @@
  },
  "synthesis.two-loop-qed-in-the-spacetime-algebra-continued-in-dimension-gives-the-second-beta-coefficient": {
   "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@4"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@5"
   ],
   "credit": [
    [
@@ -67611,6 +68171,31 @@
    "proofs": "0333eaf7b373e1d9",
    "rest": "d3b65c89b700e77b",
    "statement": "0ba89f9c01873f6a"
+  },
+  "status": "proved",
+  "version": 1
+ },
+ "synthesis.yang-mills-with-dirac-fermions-gauge-invariance-at-first-order-and-at-second-order-tree-level": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "proof and drafting",
+    null
+   ]
+  ],
+  "hash": "63b2f4875440e0de",
+  "ledger": null,
+  "parts": {
+   "checks": "45cedd5db7798173",
+   "proofs": "baa1892ff4983d44",
+   "rest": "3ae2f3aba227a8a2",
+   "statement": "e5162bb89e67196b"
   },
   "status": "proved",
   "version": 1

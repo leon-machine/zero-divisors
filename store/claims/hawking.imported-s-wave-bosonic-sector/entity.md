@@ -25,7 +25,7 @@ derivations:
   - singularity.bosonisation-bridge-s-wave-sector@8
   - hawking.kms-restricts-invariant-subalgebras@3
   assumes:
-  - singularity.q-joint-quasi-freeness-s-wave@4
+  - singularity.q-joint-quasi-freeness-s-wave@5
   proof: proof-main.tex
 checked_by:
 - kind: proof
