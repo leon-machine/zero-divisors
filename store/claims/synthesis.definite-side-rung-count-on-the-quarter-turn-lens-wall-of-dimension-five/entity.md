@@ -1,7 +1,7 @@
 ---
 id: synthesis.definite-side-rung-count-on-the-quarter-turn-lens-wall-of-dimension-five
 kind: claim
-version: 1
+version: 2
 title: 'Definite-side rung count on the L^5(4) wall: at most five, five given Steenrod''s theorem'
 status: proved
 region: synthesis
@@ -17,17 +17,21 @@ credit:
 - name: Claude Fable 5.2
   role: proposal and drafting
   source: run 2026-11-09-bridges
+- name: Claude Fable 5.2
+  role: maintainer pass, tameness moved from assumes to about (it is a definition)
+  version: 2
+  source: maintainer pass 2026-12-04
 review: draft
+about:
+- sheaf.tameness
 derivations:
 - name: main
   uses:
   - synthesis.cohomology-of-the-quarter-turn-lens-spaces-from-the-equivariant-cell-structure@1
-  - synthesis.two-rungs-need-the-doubled-dying-line-stably-trivial@2
-  - synthesis.wall-rung-count-is-height-of-dying-line-class@2
+  - synthesis.two-rungs-need-the-doubled-dying-line-stably-trivial@3
+  - synthesis.wall-rung-count-is-height-of-dying-line-class@3
   - synthesis.no-quarter-turn-odd-map-from-the-five-sphere-to-four-components@1
-  - synthesis.three-rungs-do-not-complete-the-quarter-turn-lens-walls-on-any-side@1
-  assumes:
-  - sheaf.tameness@1
+  - synthesis.three-rungs-do-not-complete-the-quarter-turn-lens-walls-on-any-side@2
   proof: proof-main.tex
 checked_by:
 - kind: check
@@ -86,6 +90,10 @@ extraction:
     likely classical (the 1987 paper is reported to contain an upper bound of this kind; its exact form was not
     verified) and is not presented as new. The present proof uses none of this literature. Transport-absent: classical
     topology applied to the store's walls.
+  maintainer_pass_2026_12_04:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Version 1 -> 2, at Leon''s decision of 4 December 2026 that tameness is a definition: sheaf.tameness moved from the assumes list to about; statement, proof and checks unchanged.'
 outside_ga:
   kind: other
   why: 'The statement is algebraic topology: obstruction classes, characteristic classes and a Steenrod square on a Thom space. The quarter turn, the walls, and the explicit maps that give the upper bounds are written in geometric algebra; the cohomological computation is integer arithmetic with no geometric-algebra form.'

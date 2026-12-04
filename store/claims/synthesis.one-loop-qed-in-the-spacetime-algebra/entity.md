@@ -40,7 +40,7 @@ derivations:
   - field-theory.coupled-system-tree-level@4
   - synthesis.imported-one-loop-integrals-and-pauli-villars-regulators@3
   assumes:
-  - synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@3
+  - synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@4
   proof: proof-main.tex
 checked_by:
 - kind: check

@@ -22,5 +22,4 @@ functions:
     kind: exact
     clauses: ["(3) under chi -> I = e1e2 the class 2(1 - chi^2) goes to 4 = -(1 - I)^4, and 4 / (1 - I)^5 is not a Gaussian integer, so 2(1 - chi^2) is not zero for n >= 4"]
 untouched_premises:
-  sheaf.tameness: "the setting of the parent claim; no check computes with it"
   synthesis.imported-atiyah-hirzebruch-filtration-of-complex-k-theory: "enters only through clause (6) of the stored cohomology theorem"

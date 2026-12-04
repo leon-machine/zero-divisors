@@ -21,9 +21,9 @@ review: draft
 derivations:
 - name: main
   uses:
-  - synthesis.quarter-from-temperature@2
-  - synthesis.residue-from-mode-entropy@5
-  - synthesis.boundary-mode-thermal-entropy@3
+  - synthesis.quarter-from-temperature@3
+  - synthesis.residue-from-mode-entropy@6
+  - synthesis.boundary-mode-thermal-entropy@4
   - singularity.kms-uniqueness-factor@6
   proof: proof-main.tex
 checked_by:

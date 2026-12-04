@@ -100,7 +100,6 @@ def adj(M):
 
 def check_shadow_wall_is_a_simple_regular_level_set():
     premise("sheaf.determinant-identity-blow-up-expansion")
-    premise("sheaf.tameness")
     ok = True
     G, e = model_a()
     ok = ok and GA.rf_mat_det(G).eqrf(-T) and GA.mat_rank(at(G, F(0))) == 3

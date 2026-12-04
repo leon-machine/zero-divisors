@@ -1,0 +1,10 @@
+synthesis.free-krein-form-and-ghost-pair-forced-by-covariance-gauge-exactness-and-photon-energy  (store/claims/synthesis.free-krein-form-and-ghost-pair-forced-by-covariance-gauge-exactness-and-photon-energy)
+  I400  check_cohomology_is_the_fock_space_of_the_null_modes_with_their_energy_form: pass in 0.05 s
+  I400  check_colour_invariant_form_is_unique_for_three_colours: pass in 0.04 s
+  I400  check_covariant_forms_at_a_null_momentum_are_the_metric_and_the_square_of_the_momentum: pass in 0.05 s
+  I400  check_energy_form_fixes_the_multiple_of_the_metric_and_a_shear_removes_the_rest: pass in 0.04 s
+  I400  check_gauge_exactness_forces_the_ghost_pair_and_the_charge: pass in 0.07 s
+  I400  check_null_modes_carry_an_energy_form_equal_to_minus_the_square_of_the_polarisation: pass in 0.04 s
+tp lint: 1 entities, 6 check functions run; 0 error(s), 0 warning(s), 6 info; 0.4 s
+
+synthesis.free-krein-form-and-ghost-pair-forced-by-covariance-gauge-exactness-and-photon-energy: 0 error(s), 0 other finding(s); check result: pass

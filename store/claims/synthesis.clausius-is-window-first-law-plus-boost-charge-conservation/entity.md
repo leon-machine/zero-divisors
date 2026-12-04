@@ -32,8 +32,8 @@ derivations:
   - hawking.i-state@4
   - field-theory.second-quantisation@6
   - hawking.i-state-continuum@5
-  - synthesis.boundary-mode-thermal-entropy@3
-  - synthesis.residue-from-mode-entropy@5
+  - synthesis.boundary-mode-thermal-entropy@4
+  - synthesis.residue-from-mode-entropy@6
   - synthesis.imported-null-plane-modular-hamiltonian-first-law@2
   proof: proof-main.tex
 checked_by:

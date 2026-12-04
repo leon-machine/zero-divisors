@@ -43,9 +43,9 @@ about:
 derivations:
 - name: main
   uses:
-  - synthesis.quarter-from-temperature@2
+  - synthesis.quarter-from-temperature@3
   - scrambling.mode-count@3
-  - singularity.rate-discharge-hypothesis-iii@7
+  - singularity.rate-discharge-hypothesis-iii@8
   - synthesis.imported-wald-noether-charge-entropy@3
   - synthesis.imported-gtg-dictionary@2
   proof: proof-main.tex

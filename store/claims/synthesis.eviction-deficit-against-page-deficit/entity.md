@@ -34,7 +34,7 @@ derivations:
   - singularity.eviction-window-thermal-product-radiation-entropy@7
   - singularity.imported-page-average-entropy-subsystem@1
   - singularity.assembled-page-curve-up-typicality@3
-  - synthesis.boundary-mode-thermal-entropy@3
+  - synthesis.boundary-mode-thermal-entropy@4
   - synthesis.imported-pinsker-inequality@1
   proof: proof-main.tex
 checked_by:

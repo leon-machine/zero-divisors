@@ -37,7 +37,7 @@ derivations:
   uses:
   - synthesis.kasner-exit-needs-a-contracting-metric-stage-and-a-wall-matching@4
   - synthesis.attachment-transport-is-flat-only-where-weyl-vanishes@3
-  - dark-energy.imported-walls-sphere-theorem@6
+  - dark-energy.imported-walls-sphere-theorem@7
   - synthesis.imported-gtg-dictionary@2
   proof: proof-main.tex
 checked_by:

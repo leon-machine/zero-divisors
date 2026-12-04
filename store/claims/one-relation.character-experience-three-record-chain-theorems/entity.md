@@ -26,7 +26,7 @@ derivations:
 - name: main
   uses:
   - one-relation.imported-flag-arrow-superselection@7
-  - one-relation.imported-single-mode-thermality-modular-period@7
+  - one-relation.imported-single-mode-thermality-modular-period@8
   - standard-model.hyp-s-slot-statistics@10
   assumes:
   - one-relation.recording-irreversible-stated-so-it-can@1

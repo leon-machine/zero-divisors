@@ -140,7 +140,6 @@ def gram_h(G, e, mu, beta, sig):
 
 def check_rung_relaxed_construction():
     premise("sheaf.conservation-degeneracy-absolute-form")
-    premise("sheaf.tameness")
     premise("sheaf.determinant-identity-blow-up-expansion")
     premise("sheaf.one-sided-completion")
     premise("sheaf.tame-wall-induction")

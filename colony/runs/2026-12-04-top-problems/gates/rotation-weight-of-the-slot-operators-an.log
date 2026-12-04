@@ -1,0 +1,9 @@
+synthesis.rotation-weight-of-the-slot-operators-and-the-spin-route-to-slot-statistics  (store/claims/synthesis.rotation-weight-of-the-slot-operators-and-the-spin-route-to-slot-statistics)
+  I400  check_floor_slot_operators_commute_with_the_even_base_algebra: pass in 0.04 s
+  I400  check_no_rotor_of_the_base_implements_the_grading_of_the_floor: pass in 0.23 s
+  I400  check_one_and_three_doublets_both_pass_every_field_level_condition: pass in 0.09 s
+  I400  check_spectator_slot_operators_have_the_weights_of_a_vector: pass in 0.03 s
+  I400  check_univalence_assignments_on_the_composite_space: pass in 0.09 s
+tp lint: 1 entities, 5 check functions run; 0 error(s), 0 warning(s), 5 info; 0.6 s
+
+synthesis.rotation-weight-of-the-slot-operators-and-the-spin-route-to-slot-statistics: 0 error(s), 0 other finding(s); check result: pass

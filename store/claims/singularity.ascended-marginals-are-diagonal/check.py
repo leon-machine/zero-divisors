@@ -2,7 +2,7 @@
 
 Boundary modes are realised by Jordan-Wigner on N = 2, 3, 4 modes: v_k = Z x ... x Z x E_12 x 1 x
 ... x 1, number basis |b>, total parity Gamma = diag((-1)^popcount(b)). (P) is evenness,
-Gamma rho Gamma = rho (premise p-univalence).
+Gamma rho Gamma = rho (evenness, the hypothesis of the lemma; the condition of p-univalence).
 (1) General case, by linearity: every even matrix unit E_bc (popcount(b) = popcount(c) mod 2) has
 tr(E_bc v_k) = tr(E_bc v_k*) = 0 and a diagonal single-mode marginal at every k, for all N <= 4 and
 all k. So omega(v_k) = omega(v_k*) = 0 and rho_k is diagonal for every even state, hence equals
@@ -106,7 +106,6 @@ def model_state(pairs):
 
 
 def check_even_units_have_zero_ladder_expectation_and_diagonal_marginals():
-    premise("singularity.p-univalence")
     total = odd_carrying = 0
     for n in (2, 3, 4):
         D = 2 ** n
@@ -128,7 +127,6 @@ def check_even_units_have_zero_ladder_expectation_and_diagonal_marginals():
 
 
 def check_even_state_marginals_are_descended_gibbs():
-    premise("singularity.p-univalence")
     premise("singularity.descended-form-state-independent")
     seen = 0
     for n in (2, 3, 4):
@@ -151,7 +149,6 @@ def check_even_state_marginals_are_descended_gibbs():
 
 
 def check_parity_protection_is_special_case():
-    premise("singularity.p-univalence")
     for pairs in (MODEL[:2], MODEL):
         n, amps = model_state(pairs)
         assert all(popcount(m) % 2 == 0 for m in amps)

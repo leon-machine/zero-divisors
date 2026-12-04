@@ -28,8 +28,8 @@ derivations:
   - singularity.stretched-singularity-count@9
   - scrambling.epoch-modular-period-two-unknowns-become@6
   - synthesis.sds-clausius-fixes-area-constant@5
-  - synthesis.residue-from-mode-entropy@5
-  - synthesis.boundary-mode-thermal-entropy@3
+  - synthesis.residue-from-mode-entropy@6
+  - synthesis.boundary-mode-thermal-entropy@4
   - synthesis.q-splits-maximum-entropy-affine-weights@6
   proof: proof-main.tex
 checked_by:

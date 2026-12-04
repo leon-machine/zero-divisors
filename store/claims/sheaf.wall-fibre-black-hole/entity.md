@@ -27,7 +27,7 @@ about:
 derivations:
 - name: main
   uses:
-  - sheaf.degeneration-sheaf@6
+  - sheaf.degeneration-sheaf@7
   - sheaf.schwarzschild-degeneration-boundary-tame@6
   - primer.classification-real-clifford-algebras@3
   proof: proof-main.tex

@@ -41,7 +41,7 @@ derivations:
   - singularity.modular-theory-matrix-factor-proved-outright@6
   - singularity.plane-rate@4
   - singularity.schmidt-forcing-proved-outright@6
-  - singularity.r-regularity-fixed-locus@5
+  - singularity.r-regularity-fixed-locus@6
   proof: proof-main.tex
 - name: standard-route
   uses:

@@ -1,0 +1,10 @@
+synthesis.kerr-ring-in-the-corank-one-profile-two-tame-annuli-joined-at-corank-two-faces  (store/claims/synthesis.kerr-ring-in-the-corank-one-profile-two-tame-annuli-joined-at-corank-two-faces)
+  I400  check_components_and_determinant_of_the_rescaled_cometric: pass in 0.24 s
+  I400  check_corank_one_profile_is_tame_off_the_faces: pass in 0.10 s
+  I400  check_corank_two_on_the_faces: pass in 0.05 s
+  I400  check_transverse_radical_is_present_without_the_field: pass in 0.08 s
+  I400  check_weights_are_forced_on_a_grid: pass in 0.24 s
+  I400  check_zero_rotation_module_is_the_stored_schwarzschild_module: pass in 0.06 s
+tp lint: 1 entities, 6 check functions run; 0 error(s), 0 warning(s), 6 info; 0.8 s
+
+synthesis.kerr-ring-in-the-corank-one-profile-two-tame-annuli-joined-at-corank-two-faces: 0 error(s), 0 other finding(s); check result: pass

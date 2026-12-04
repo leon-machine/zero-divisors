@@ -34,7 +34,7 @@ derivations:
   uses:
   - hawking.imported-quasi-free-states-car-algebra@2
   - singularity.kms-uniqueness-factor@6
-  - singularity.chains-state-class-stability@8
+  - singularity.chains-state-class-stability@9
   proof: proof-main.tex
 checked_by:
 - kind: check

@@ -25,7 +25,7 @@ derivations:
   uses:
   - odd-extensions.exceptional-algebra-residue-completion-both-sides@4
   - odd-extensions.imported-minimal-completion-degenerate-algebra-rule@5
-  - odd-extensions.imported-tame-walls-exceptional-algebra-residue@4
+  - odd-extensions.imported-tame-walls-exceptional-algebra-residue@5
   proof: proof-main.tex
 checked_by:
 - kind: proof

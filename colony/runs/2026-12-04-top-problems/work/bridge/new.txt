@@ -1,0 +1,11 @@
+synthesis.free-krein-form-and-ghost-pair-forced-by-covariance-gauge-exactness-and-photon-energy
+synthesis.univalence-of-killing-stationary-states-of-the-generator-modes
+synthesis.boundary-tame-degenerations-double-to-tame-walls-and-the-painleve-gullstrand-class
+synthesis.kerr-ring-in-the-corank-one-profile-two-tame-annuli-joined-at-corank-two-faces
+synthesis.rotation-weight-of-the-slot-operators-and-the-spin-route-to-slot-statistics
+synthesis.stationary-states-regular-at-the-edge-are-the-null-vacuum-among-all-states
+synthesis.split-of-q-under-the-edge-premise-and-the-window-reading
+synthesis.ghost-quanta-are-unnecessary-for-free-gauge-fields-and-forced-with-odd-parity-at-second-order
+synthesis.order-of-the-central-wall-in-the-killing-profile-charge-makes-it-second-order
+synthesis.collapse-hole-dirac-modes-near-the-horizon-are-carried-between-ingoing-sheets
+synthesis.positive-physical-space-is-a-rank-condition-kept-by-formal-deformations-and-lost-at-rank-drops

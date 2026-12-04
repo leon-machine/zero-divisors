@@ -22,7 +22,7 @@ derivations:
 - name: main
   proof: proof-main.tex
   uses:
-  - sheaf.exceptional-algebra-deformation-normal-cone@5
+  - sheaf.exceptional-algebra-deformation-normal-cone@6
   - sheaf.schwarzschild-degeneration-boundary-tame@6
 checked_by:
 - kind: proof

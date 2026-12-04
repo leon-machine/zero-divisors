@@ -51,7 +51,6 @@ def gk(G, k):
 
 
 def check_radical_and_simple_pole():
-    premise("sheaf.tameness")
     premise("sheaf.metrics-residue-square-root-twist")
     ok = True
     for G in (SCHW, FAM):

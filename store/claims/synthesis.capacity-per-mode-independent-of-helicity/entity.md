@@ -22,7 +22,7 @@ derivations:
 - name: main
   uses:
   - scrambling.pair-mode-qubit-one-object@5
-  - synthesis.residue-from-mode-entropy@5
+  - synthesis.residue-from-mode-entropy@6
   - scrambling.residue-each-convention@4
   - scrambling.mode-count@3
   proof: proof-main.tex

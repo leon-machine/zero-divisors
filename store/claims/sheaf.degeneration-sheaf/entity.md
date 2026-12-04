@@ -1,7 +1,7 @@
 ---
 id: sheaf.degeneration-sheaf
 kind: claim
-version: 6
+version: 7
 title: The degeneration sheaf
 status: proved
 region: sheaf
@@ -17,9 +17,14 @@ credit:
 - name: Claude Fable 5
   role: mathematics and drafting
   source: authorship disclosure of T04, deposited version
+- name: Claude Fable 5.2
+  role: maintainer pass, tameness moved from assumes to about (it is a definition)
+  version: 7
+  source: maintainer pass 2026-12-04
 review: typed
 about:
 - obj.sheaf.clifford-sheaf
+- sheaf.tameness
 derivations:
 - name: main
   uses:
@@ -29,8 +34,6 @@ derivations:
   - primer.commutation-rule@3
   - std-algebra.existence-uniqueness@1
   - std-algebra.radical-ideal-and-quotient@2
-  assumes:
-  - sheaf.tameness@1
   proof: proof-main.tex
 checked_by:
 - kind: legacy
@@ -78,6 +81,10 @@ extraction:
     date: '2026-10-21'
     cited:
     - sheaf.tameness
+  maintainer_pass_2026_12_04:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Version 6 -> 7, at Leon''s decision of 4 December 2026 that tameness is a definition: sheaf.tameness moved from the assumes list to about; statement, proof and checks unchanged.'
 ---
 
 ## formal

@@ -31,7 +31,7 @@ derivations:
   uses:
   - singularity.descent-what-it-erases@6
   - singularity.modular-structure-completed-pair@5
-  - singularity.number-diagonal-dynamics-models-scrambling-derived@4
+  - singularity.number-diagonal-dynamics-models-scrambling-derived@5
   proof: proof-main.tex
 checked_by:
 - kind: check

@@ -1,7 +1,7 @@
 ---
 id: synthesis.wall-class-one-rung-obstruction
 kind: claim
-version: 3
+version: 4
 title: The torsion part of a tame wall obstructs exactly the one-rung completions
 status: proved
 region: synthesis
@@ -21,23 +21,26 @@ credit:
   role: 'maintainer pass, references to the conjecture''s clause (a) dated at Leon''s decisions'
   version: 3
   source: maintainer pass 2026-11-07 (decisions)
+- name: Claude Fable 5.2
+  role: maintainer pass, tameness moved from assumes to about (it is a definition)
+  version: 4
+  source: maintainer pass 2026-12-04
 review: draft
 about:
 - obj.sheaf.collar-data-coupling
+- sheaf.tameness
 derivations:
 - name: main
   uses:
-  - sheaf.conservation-degeneracy-absolute-form@4
-  - sheaf.degeneration-sheaf@6
-  - sheaf.metrics-residue-square-root-twist@5
+  - sheaf.conservation-degeneracy-absolute-form@5
+  - sheaf.degeneration-sheaf@7
+  - sheaf.metrics-residue-square-root-twist@6
   - sheaf.imported-real-line-bundles@1
   - sheaf.wall-gram@4
   - sheaf.determinant-identity-blow-up-expansion@3
-  - sheaf.one-sided-completion@4
-  - sheaf.tame-wall-induction@5
+  - sheaf.one-sided-completion@5
+  - sheaf.tame-wall-induction@6
   - sheaf.infinite-wall-sequence@4
-  assumes:
-  - sheaf.tameness@1
   proof: proof-main.tex
 checked_by:
 - kind: check
@@ -72,6 +75,10 @@ extraction:
     Transport-absent: the statement is about symmetric forms on bundles, with no Clifford input beyond
     the store's wall theory. Clause (5) sharpens the store's remark that the twisted variant is expected
     to be routine: it is obstructed unless the dying line extends over the physical side.
+  maintainer_pass_2026_12_04:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Version 3 -> 4, at Leon''s decision of 4 December 2026 that tameness is a definition: sheaf.tameness moved from the assumes list to about; statement, proof and checks unchanged.'
 ---
 
 ## formal

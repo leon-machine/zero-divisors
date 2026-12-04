@@ -43,10 +43,10 @@ derivations:
   - singularity.schmidt-forcing-proved-outright@6
   - singularity.class-relative-no-go-no-supplied@3
   - singularity.computed@5
-  - singularity.r-regularity-fixed-locus@5
+  - singularity.r-regularity-fixed-locus@6
   assumes:
   - singularity.l-boundary-mode-locality@2
-  - singularity.q-joint-quasi-freeness-s-wave@3
+  - singularity.q-joint-quasi-freeness-s-wave@4
   proof: proof-main.tex
 checked_by:
 - kind: proof

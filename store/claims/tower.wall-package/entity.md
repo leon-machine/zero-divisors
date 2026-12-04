@@ -1,7 +1,7 @@
 ---
 id: tower.wall-package
 kind: claim
-version: 5
+version: 6
 title: The wall package
 status: proved
 region: tower
@@ -17,20 +17,23 @@ credit:
 - name: Claude Fable 5
   role: mathematics and drafting
   source: authorship disclosure of T03, deposited version
+- name: Claude Fable 5.2
+  role: maintainer pass, tameness moved from assumes to about (it is a definition)
+  version: 6
+  source: maintainer pass 2026-12-04
 review: typed
 about:
 - obj.sheaf.collar-data-coupling
+- sheaf.tameness
 derivations:
 - name: main
   uses:
-  - sheaf.conservation-degeneracy-absolute-form@4
+  - sheaf.conservation-degeneracy-absolute-form@5
   - sheaf.conservation-degeneracy-located@3
   - sheaf.infinite-wall-sequence@4
-  - sheaf.one-sided-completion@4
-  - sheaf.tame-wall-induction@5
+  - sheaf.one-sided-completion@5
+  - sheaf.tame-wall-induction@6
   - transport.totality@3
-  assumes:
-  - sheaf.tameness@1
   proof: proof-main.tex
 checked_by:
 - kind: proof
@@ -66,6 +69,10 @@ extraction:
   - transport.totality
   flags:
   - 'fact restating several series results: derived from them'
+  maintainer_pass_2026_12_04:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Version 5 -> 6, at Leon''s decision of 4 December 2026 that tameness is a definition: sheaf.tameness moved from the assumes list to about; statement, proof and checks unchanged.'
 ---
 
 ## formal

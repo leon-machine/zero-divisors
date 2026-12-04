@@ -1,0 +1,7 @@
+synthesis.positive-physical-space-is-a-rank-condition-kept-by-formal-deformations-and-lost-at-rank-drops  (store/claims/synthesis.positive-physical-space-is-a-rank-condition-kept-by-formal-deformations-and-lost-at-rank-drops)
+  I400  check_every_first_order_deformation_lifts_the_closed_vectors: pass in 0.65 s
+  I400  check_signature_of_the_physical_space_is_p_minus_r_and_q_minus_r: pass in 0.24 s
+  I400  check_zero_momentum_has_no_quartets: pass in 0.07 s
+tp lint: 1 entities, 3 check functions run; 0 error(s), 0 warning(s), 3 info; 1.0 s
+
+synthesis.positive-physical-space-is-a-rank-condition-kept-by-formal-deformations-and-lost-at-rank-drops: 0 error(s), 0 other finding(s); check result: pass

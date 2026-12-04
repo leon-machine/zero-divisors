@@ -99,7 +99,6 @@ def check_aligned_tame_walls_regular_iff_radical_normal():
     -dtau^2 + dx^2 in tau = 2 sqrt t; radical tangent -> R = (3/2) t^-2, signature (2,2) far side."""
     premise("dark-energy.imported-walls-sphere-theorem")
     premise("sheaf.metrics-residue-square-root-twist")
-    premise("sheaf.tameness")  # the models' tameness: (T1) to (T3) of the definition, an assumes edge
     ok = True
     for (a, b) in ((1, 0), (0, 1), (2, 0), (0, 2), (1, 1)):
         # det G = -t^(a+b): tame (first-order corank-one) iff a + b = 1 and exactly one exponent is 1

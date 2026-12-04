@@ -136,7 +136,6 @@ def moebius(c, sn, t):
 
 
 def check_moebius_wall():
-    premise("sheaf.tameness")
     premise("sheaf.one-sided-completion")
     premise("sheaf.infinite-wall-sequence")
     premise("sheaf.imported-real-line-bundles")

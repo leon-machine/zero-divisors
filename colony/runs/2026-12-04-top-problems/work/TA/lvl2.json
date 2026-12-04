@@ -1,0 +1,88 @@
+{
+"dark-energy.lift-inherits-no-go-steps-itemised": [
+"dark-energy.imported-walls-sphere-theorem"
+],
+"synthesis.eigenbundle-class-of-a-corank-one-wall-is-the-dying-line": [
+"synthesis.wall-class-one-rung-obstruction",
+"synthesis.wall-rung-count-is-height-of-dying-line-class"
+],
+"synthesis.strict-completions-exist-exactly-when-the-signature-does-not-jump": [
+"sheaf.conservation-degeneracy-absolute-form",
+"synthesis.wall-class-one-rung-obstruction"
+],
+"sheaf.exceptional-algebra-black-hole": [
+"sheaf.exceptional-algebra-deformation-normal-cone"
+],
+"synthesis.selector-candidates-on-the-tower-integer-states-parity-deterministic-laws": [
+"tower.answers-iteration-question"
+],
+"singularity.matching-steps-4b-4c-join-equation": [
+"sheaf.one-sided-completion"
+],
+"one-relation.spacetime-manifold-vacuum-lines": [
+"sheaf.one-sided-completion"
+],
+"singularity.type-n-only-type-n": [
+"sheaf.one-sided-completion"
+],
+"odd-extensions.two-classes-completion": [
+"odd-extensions.imported-tame-walls-exceptional-algebra-residue"
+],
+"dark-energy.gravity-pre-metric-forces-degenerate-exactly": [
+"dark-energy.imported-walls-sphere-theorem"
+],
+"synthesis.wall-conjugation-invariance-on-a-radiation-type-descent-floors-the-dirac-deposit-and-selects-none": [
+"synthesis.radical-normal-tame-wall-is-a-regular-initial-surface-whose-smoothness-selects-no-state"
+],
+"sheaf.residue-square-root-twist-black-hole": [
+"sheaf.metrics-residue-square-root-twist"
+],
+"sheaf.localised-transport": [
+"sheaf.degeneration-sheaf",
+"sheaf.one-sided-completion"
+],
+"sheaf.infinite-wall-sequence": [
+"sheaf.one-sided-completion",
+"sheaf.tame-wall-induction"
+],
+"synthesis.infinite-strings-tail-classes-and-reading-rules-linear-and-not": [
+"tower.answers-iteration-question"
+],
+"synthesis.order-four-structure-on-real-projective-walls-and-the-signed-count-modulo-sixteen": [
+"synthesis.wall-rung-count-is-height-of-dying-line-class"
+],
+"synthesis.s-wave-array-is-a-boundary-mode-set": [
+"tower.answers-iteration-question"
+],
+"one-relation.imported-completion-ladder": [
+"tower.answers-iteration-question"
+],
+"odd-extensions.imported-frozen-point-degenerate-algebras": [
+"sheaf.degeneration-sheaf",
+"sheaf.one-sided-completion"
+],
+"sheaf.wall-fibre-black-hole": [
+"sheaf.degeneration-sheaf"
+],
+"scrambling.no-attic-route": [
+"tower.answers-iteration-question"
+],
+"odd-extensions.exceptional-algebra-residue-completion-both-sides": [
+"odd-extensions.imported-tame-walls-exceptional-algebra-residue"
+],
+"dark-energy.frozen-point-makes-stelle-west-vector": [
+"dark-energy.imported-walls-sphere-theorem"
+],
+"odd-extensions.line-tame-wall": [
+"odd-extensions.imported-tame-walls-exceptional-algebra-residue"
+],
+"synthesis.trace-anomaly-leaves-no-exact-radiation-field-at-a-tame-wall": [
+"synthesis.radical-normal-tame-wall-is-a-regular-initial-surface-whose-smoothness-selects-no-state"
+],
+"synthesis.kasner-field-is-weyl-flat-only-at-the-milne-and-isotropic-points": [
+"dark-energy.imported-walls-sphere-theorem"
+],
+"sheaf.wall-gram": [
+"sheaf.degeneration-sheaf"
+]
+}

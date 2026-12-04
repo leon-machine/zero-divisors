@@ -110,7 +110,6 @@ POINTS = {
 
 def check_lens_action_and_walls():
     premise("synthesis.wall-rung-count-is-height-of-dying-line-class")
-    premise("sheaf.tameness")
     premise("sheaf.imported-real-line-bundles")
     for m, n in ((2, 6), (3, 8)):
         assert n == 2 * m + 2

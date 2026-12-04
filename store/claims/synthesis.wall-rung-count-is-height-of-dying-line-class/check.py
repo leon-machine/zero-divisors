@@ -205,7 +205,6 @@ def two_rung(c, sn, t, mu, nu, b):
 
 
 def check_torus_two_rung_completion():
-    premise("sheaf.tameness")
     premise("sheaf.one-sided-completion")
     premise("sheaf.tame-wall-induction")
     premise("synthesis.twisted-wall-induction-conserves-dying-line-class")

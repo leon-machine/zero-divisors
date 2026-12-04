@@ -1,7 +1,7 @@
 ---
 id: one-relation.imported-single-mode-thermality-modular-period
 kind: claim
-version: 7
+version: 8
 title: 'Imported: the single-mode thermality and the modular period'
 status: proved
 region: one-relation
@@ -21,6 +21,10 @@ credit:
   role: maintainer pass, pin of Premise (R) moved from assumes to uses after (R) became proved
   version: 7
   source: maintainer pass 2026-12-04
+- name: Claude Fable 5.2
+  role: 'maintainer pass, the assumes edge to (P) at version 2 moved to a uses edge at version 3'
+  version: 8
+  source: maintainer pass 2026-12-04
 review: typed
 derivations:
 - name: main
@@ -32,9 +36,8 @@ derivations:
   - transport.door-one-way@5
   - transport.pinching-kernel@3
   - singularity.why-calibration-cannot-be-internal@6
-  - singularity.r-regularity-fixed-locus@5
-  assumes:
-  - singularity.p-univalence@2
+  - singularity.r-regularity-fixed-locus@6
+  - singularity.p-univalence@3
   proof: proof-main.tex
 checked_by:
 - kind: proof
@@ -51,6 +54,10 @@ locators:
   label: fact:thermality
   line: 517
 extraction:
+  maintainer_pass_2026_12_04:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Edge moved at Leon''s decision of 4 December 2026 (DP): Premise (P), singularity.p-univalence, is a theorem at its version 3 for the stationary and late-time states of a hole''s boundary modes, given clauses (H0), (H2) of the edge premise and clauses (W1), (W3) of the window reading; this result uses (P) on a hole''s boundary modes together with (R) version 5, which already rests on those two premises, so its assumes edge to (P) at version 2 becomes a uses edge at version 3 and nothing is added to what it holds given. Statement, proof and check unchanged; where the text says ''Premise'' of (P) it now refers to a theorem with named hypotheses.'
   maintainer_pass_r_theorem:
     by: maintainer-2026-12-04
     date: '2026-12-04'

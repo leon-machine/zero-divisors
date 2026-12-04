@@ -36,7 +36,7 @@ derivations:
   - synthesis.counted-unit-energy-at-half-offset@3
   - synthesis.imported-theta-function-identities@2
   - synthesis.hole-mass-is-ground-energy-label@3
-  - synthesis.residue-from-mode-entropy@5
+  - synthesis.residue-from-mode-entropy@6
   - synthesis.positive-null-energy-gives-r-premises@9
   assumes:
   - synthesis.window-reading-array-killing-energy@3

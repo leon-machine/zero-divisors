@@ -25,8 +25,8 @@ derivations:
   uses:
   - scrambling.mode-count@3
   - scrambling.epoch-modular-period-two-unknowns-become@6
-  - synthesis.residue-from-mode-entropy@5
-  - synthesis.quarter-from-temperature@2
+  - synthesis.residue-from-mode-entropy@6
+  - synthesis.quarter-from-temperature@3
   - angle.imported-theorems-deliver-their-hypotheses@3
   - synthesis.imported-jacobson-clausius-1995@3
   proof: proof-main.tex

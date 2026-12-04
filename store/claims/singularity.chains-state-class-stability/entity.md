@@ -1,7 +1,7 @@
 ---
 id: singularity.chains-state-class-stability
 kind: claim
-version: 8
+version: 9
 title: The chain's state class, and its stability
 status: proved
 region: singularity
@@ -21,6 +21,10 @@ credit:
   role: maintainer pass, pin of Premise (R) moved from assumes to uses after (R) became proved
   version: 8
   source: maintainer pass 2026-12-04
+- name: Claude Fable 5.2
+  role: 'maintainer pass, the assumes edge to (P) at version 2 moved to a uses edge at version 3'
+  version: 9
+  source: maintainer pass 2026-12-04
 review: typed
 about:
 - obj.singularity.geometric-modular-condition-g
@@ -29,13 +33,13 @@ derivations:
   uses:
   - singularity.exact-equilibrium-over-determines-boundary-modes@5
   - singularity.kms-uniqueness-factor@6
-  - singularity.number-diagonal-dynamics-models-scrambling-derived@4
+  - singularity.number-diagonal-dynamics-models-scrambling-derived@5
   - singularity.parity-protection@2
-  - singularity.rate-discharge-hypothesis-iii@7
-  - singularity.r-regularity-fixed-locus@5
+  - singularity.rate-discharge-hypothesis-iii@8
+  - singularity.r-regularity-fixed-locus@6
+  - singularity.p-univalence@3
   proof: proof-main.tex
   assumes:
-  - singularity.p-univalence@2
   - singularity.l-boundary-mode-locality@2
 checked_by:
 - kind: legacy
@@ -54,6 +58,10 @@ locators:
   label: cor:stateclass
   line: 1984
 extraction:
+  maintainer_pass_2026_12_04:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Edge moved at Leon''s decision of 4 December 2026 (DP): Premise (P), singularity.p-univalence, is a theorem at its version 3 for the stationary and late-time states of a hole''s boundary modes, given clauses (H0), (H2) of the edge premise and clauses (W1), (W3) of the window reading; this result uses (P) on a hole''s boundary modes together with (R) version 5, which already rests on those two premises, so its assumes edge to (P) at version 2 becomes a uses edge at version 3 and nothing is added to what it holds given. Statement, proof and check unchanged; where the text says ''Premise'' of (P) it now refers to a theorem with named hypotheses. Read for this entity: clause (1) concerns the state of the hole''s boundary modes under (P) and (R); clauses (2), (3) are about the class of even states and take evenness at injection as given, which the theorem supplies for stationary and late-time states only.'
   maintainer_pass_r_theorem:
     by: maintainer-2026-12-04
     date: '2026-12-04'

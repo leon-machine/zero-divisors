@@ -84,7 +84,6 @@ def residue(G):
 
 def check_residue_is_inverse_transversality():
     premise("sheaf.invariant-form-t3")
-    premise("sheaf.tameness")
     ok = True
     for n, T in MODELS:
         G = model(n, T)
@@ -107,7 +106,6 @@ def check_residue_is_inverse_transversality():
 
 def check_residue_weights():
     premise("sheaf.invariant-form-t3")
-    premise("sheaf.tameness")
     ok = True
     for n, T in MODELS:
         G = model(n, T)

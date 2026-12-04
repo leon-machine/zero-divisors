@@ -1,0 +1,8 @@
+synthesis.ghost-quanta-are-unnecessary-for-free-gauge-fields-and-forced-with-odd-parity-at-second-order  (store/claims/synthesis.ghost-quanta-are-unnecessary-for-free-gauge-fields-and-forced-with-odd-parity-at-second-order)
+  I400  check_charge_is_nilpotent_only_with_odd_ghost_quanta: pass in 0.05 s
+  I400  check_subsidiary_condition_without_ghosts_gives_the_stored_physical_space: pass in 0.05 s
+  I400  check_tree_vector_of_a_scalar_line_is_closed_only_with_its_ghost_components: pass in 0.04 s
+  I400  check_two_quantum_closed_vectors_and_their_norm: pass in 0.05 s
+tp lint: 1 entities, 4 check functions run; 0 error(s), 0 warning(s), 4 info; 0.3 s
+
+synthesis.ghost-quanta-are-unnecessary-for-free-gauge-fields-and-forced-with-odd-parity-at-second-order: 0 error(s), 0 other finding(s); check result: pass

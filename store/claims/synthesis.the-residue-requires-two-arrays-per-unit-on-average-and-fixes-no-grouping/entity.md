@@ -21,15 +21,15 @@ review: draft
 derivations:
 - name: main
   uses:
-  - synthesis.residue-from-mode-entropy@5
+  - synthesis.residue-from-mode-entropy@6
   - synthesis.half-integer-weight-array-carries-half-ln2@5
-  - synthesis.boundary-mode-thermal-entropy@3
+  - synthesis.boundary-mode-thermal-entropy@4
   - synthesis.capacity-per-mode-independent-of-helicity@2
   - synthesis.slot-module-light-ray-arrays-are-weyl-components@3
   - synthesis.de-sitter-entropy-pi-n-squared@6
   - dark-matter.stored-asymmetry-charge-not-number@13
   assumes:
-  - singularity.q-joint-quasi-freeness-s-wave@3
+  - singularity.q-joint-quasi-freeness-s-wave@4
   - singularity.c2-cell-density@4
   - synthesis.window-reading-array-killing-energy@3
   proof: proof-main.tex

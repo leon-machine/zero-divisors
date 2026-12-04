@@ -326,11 +326,14 @@ POSTULATES = {
 
 
 def store_versions_and_status():
-    """id -> (version, status) of every entity under store/claims, read from the front matter"""
-    base = os.path.join(tp_premise._STORE or "", "claims")
+    """id -> (version, status) of every entity under store/claims and store/objects, from the front matter"""
     out = {}
-    for name in sorted(os.listdir(base)):
-        ent = os.path.join(base, name, "entity.md")
+    paths = []
+    for kind in ("claims", "objects"):
+        base = os.path.join(tp_premise._STORE or "", kind)
+        if os.path.isdir(base):
+            paths += [os.path.join(base, name, "entity.md") for name in sorted(os.listdir(base))]
+    for ent in paths:
         if not os.path.exists(ent):
             continue
         with open(ent, encoding="utf-8") as fh:
@@ -364,12 +367,12 @@ def check_table_of_the_postulates_is_sorted_into_seven_classes():
     # one-sided on purpose: a postulate added to the store later, or a later version of a listed one, is
     # outside the table's scope and is reported by staleness, not by a failure of this check
     GA.check("the store holds at least the 74 postulates of the table", len(in_store) >= 74)
-    # a postulate of the table later proved (at a newer version) is also a change after the table's date
+    # a postulate of the table later proved or re-kinded as a definition (at a newer version) is also a change after the table's date
     allv = store_versions_and_status()
     GA.check("every postulate of the table is in the store at a version not below the listed one, still a "
-             "postulate there or proved at a newer version",
+             "postulate there or proved, or re-kinded as a definition, at a newer version",
              all(pid in allv and allv[pid][0] >= ver
-                 and (allv[pid][1] == "postulate" or (allv[pid][1] == "proved" and allv[pid][0] > ver))
+                 and (allv[pid][1] == "postulate" or (allv[pid][1] in ("proved", "defined") and allv[pid][0] > ver))
                  for pid, (ver, _) in POSTULATES.items()))
     count = {}
     for pid, (ver, cls) in POSTULATES.items():

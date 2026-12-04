@@ -39,7 +39,7 @@ derivations:
   uses:
   - dark-energy.imported-frozen-point-geometry@7
   - dark-energy.imported-macdowell-mansouri-theorem-stelle-west@4
-  - dark-energy.imported-walls-sphere-theorem@6
+  - dark-energy.imported-walls-sphere-theorem@7
   - dark-energy.stelle-west-vector-frozen-point@6
   - synthesis.gtg-tractor-gauge-field-reproduces-tractor-connection@1
   proof: proof-main.tex

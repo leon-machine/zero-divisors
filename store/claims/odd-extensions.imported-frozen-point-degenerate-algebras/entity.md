@@ -23,8 +23,8 @@ derivations:
   uses:
   - dark-energy.frozen-point-makes-stelle-west-vector@7
   - dark-energy.imported-frozen-point-geometry@7
-  - sheaf.degeneration-sheaf@6
-  - sheaf.one-sided-completion@4
+  - sheaf.degeneration-sheaf@7
+  - sheaf.one-sided-completion@5
   - sheaf.resolution-ideal-theoretically@4
   proof: proof-main.tex
 checked_by:

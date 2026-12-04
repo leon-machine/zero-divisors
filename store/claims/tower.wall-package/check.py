@@ -20,7 +20,6 @@ from tp_premise import premise
 
 
 def check_completion_nondegenerate_up_to_the_wall():
-    premise("sheaf.tameness")
     premise("sheaf.one-sided-completion")
     ex = premise("sheaf.infinite-wall-sequence")
     ok = True

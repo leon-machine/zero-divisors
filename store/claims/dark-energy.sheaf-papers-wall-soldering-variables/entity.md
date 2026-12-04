@@ -1,7 +1,7 @@
 ---
 id: dark-energy.sheaf-papers-wall-soldering-variables
 kind: claim
-version: 9
+version: 10
 title: The sheaf paper's wall in soldering variables
 status: proved
 region: dark-energy
@@ -21,18 +21,21 @@ credit:
   role: 'GA rewrite (coframe and metric components)'
   version: 9
   source: maintainer pass 2026-11-07 (consistency)
+- name: Claude Fable 5.2
+  role: maintainer pass, tameness moved from assumes to about (it is a definition)
+  version: 10
+  source: maintainer pass 2026-12-04
 review: typed
 about:
 - obj.synthesis.gtg-flat-spacetime-gauge-fields
+- sheaf.tameness
 derivations:
 - name: main
   uses:
   - dark-energy.stelle-west-vector-frozen-point@6
   - dark-energy.walls-free-sector@6
-  - sheaf.metrics-residue-square-root-twist@5
+  - sheaf.metrics-residue-square-root-twist@6
   - sheaf.localised-transport@6
-  assumes:
-  - sheaf.tameness@1
   proof: proof-main.tex
 checked_by:
 - kind: legacy
@@ -97,6 +100,10 @@ extraction:
     by: maintainer-2026-10-23-gtg
     date: '2026-10-23'
     note: 'GTG restatement: the cometric is the derived cometric of the gravitational field, G(a,b) = hb^T(a).hb^T(b); the soldering form (coframe) is the physical-vector map hb^{-1}; the frame map R^{1,3} -> TM is hb, so (i) reads: at the sheaf wall hb^{-1} acquires a half-power pole and hb itself drops rank; the Lorentz algebra is the rotation-gauge algebra of the invertible region. Statements, dimensions and cases unchanged; tractor wording in (iv) left to the lead. Proof: one opening sentence pointing to the GTG dictionary Fact.'
+  maintainer_pass_2026_12_04:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Version 9 -> 10, at Leon''s decision of 4 December 2026 that tameness is a definition: sheaf.tameness moved from the assumes list to about; statement, proof and checks unchanged.'
 ---
 
 ## formal

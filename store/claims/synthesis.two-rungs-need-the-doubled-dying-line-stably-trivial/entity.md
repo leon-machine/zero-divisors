@@ -1,7 +1,7 @@
 ---
 id: synthesis.two-rungs-need-the-doubled-dying-line-stably-trivial
 kind: claim
-version: 2
+version: 3
 title: 'Spin class of the doubled dying line obstructs two rungs'
 status: proved
 region: synthesis
@@ -21,21 +21,24 @@ credit:
   role: restatement, the lens-space hypotheses (L1) and (L3) replaced by citations of the stored cohomology theorem, the result left conditional on the spin class (L2)
   version: 2
   source: maintainer pass of 2026-11-09
+- name: Claude Fable 5.2
+  role: maintainer pass, tameness moved from assumes to about (it is a definition)
+  version: 3
+  source: maintainer pass 2026-12-04
 review: draft
 about:
 - obj.sheaf.collar-data-coupling
+- sheaf.tameness
 derivations:
 - name: main
   uses:
-  - synthesis.wall-rung-count-is-height-of-dying-line-class@2
-  - synthesis.lens-space-wall-rung-count-sees-the-integral-twist@6
-  - sheaf.degeneration-sheaf@6
+  - synthesis.wall-rung-count-is-height-of-dying-line-class@3
+  - synthesis.lens-space-wall-rung-count-sees-the-integral-twist@7
+  - sheaf.degeneration-sheaf@7
   - sheaf.imported-real-line-bundles@1
   - synthesis.imported-whitney-product-formula-and-projective-space@2
   - std-algebra.spin-double-cover@1
   - synthesis.cohomology-of-the-quarter-turn-lens-spaces-from-the-equivariant-cell-structure@1
-  assumes:
-  - sheaf.tameness@1
   proof: proof-main.tex
 checked_by:
 - kind: check
@@ -91,6 +94,10 @@ extraction:
     synthesis.lens-space-walls-need-more-rungs-than-the-mod-two-height, which also holds the all-k obstruction and
     the unbounded growth. Transport-absent: bundle algebra of symmetric forms, with the store's wall theory as the
     only series input.
+  maintainer_pass_2026_12_04:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Version 2 -> 3, at Leon''s decision of 4 December 2026 that tameness is a definition: sheaf.tameness moved from the assumes list to about; statement, proof and checks unchanged.'
 outside_ga:
   kind: imported
   why: 'The obstruction is a characteristic class in integral cohomology (the spin class q1 = p1/2 of the plane bundle L + L, read through the cohomology ring of a lens space), and the dimension-seven cross-check uses the complex K-theory ring of the lens space; the spin class is a classical input cited from memory, the cohomology ring and the K-ring are taken from the stored cohomology theorem. The group actions, the walls, the spin lift and the embeddings are computed in GA.'

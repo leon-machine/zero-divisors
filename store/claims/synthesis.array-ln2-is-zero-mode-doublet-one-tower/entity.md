@@ -34,7 +34,7 @@ derivations:
   - singularity.bosonisation-bridge-s-wave-sector@8
   - hawking.imported-s-wave-bosonic-sector@6
   - hawking.current-commutator-exactly-edge-split@4
-  - synthesis.residue-from-mode-entropy@5
+  - synthesis.residue-from-mode-entropy@6
   - hawking.helicity-lift-joints-itemised@8
   - synthesis.capacity-per-mode-independent-of-helicity@2
   - synthesis.imported-jacobi-triple-product@1

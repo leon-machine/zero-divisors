@@ -1,7 +1,7 @@
 ---
 id: sheaf.tame-walls-are-two-sided
 kind: claim
-version: 3
+version: 4
 title: Tame walls are two-sided
 status: proved
 region: sheaf
@@ -17,14 +17,18 @@ credit:
 - name: Claude Fable 5
   role: mathematics and drafting
   source: authorship disclosure of T04, deposited version
+- name: Claude Fable 5.2
+  role: maintainer pass, tameness moved from assumes to about (it is a definition)
+  version: 4
+  source: maintainer pass 2026-12-04
 review: typed
+about:
+- sheaf.tameness
 derivations:
 - name: main
   uses:
   - sheaf.imported-real-line-bundles@1
-  - sheaf.metrics-residue-square-root-twist@5
-  assumes:
-  - sheaf.tameness@1
+  - sheaf.metrics-residue-square-root-twist@6
   proof: proof-main.tex
 checked_by:
 - kind: proof
@@ -53,6 +57,10 @@ extraction:
     - sheaf.metrics-residue-square-root-twist
     - sheaf.tameness
     note: 'the assumed tameness postulate, not on the cite list, was also uncited; cited where the residue isomorphism is applied.'
+  maintainer_pass_2026_12_04:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Version 3 -> 4, at Leon''s decision of 4 December 2026 that tameness is a definition: sheaf.tameness moved from the assumes list to about; statement, proof and checks unchanged.'
 ---
 
 ## formal

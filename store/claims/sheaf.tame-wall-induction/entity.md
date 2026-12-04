@@ -1,7 +1,7 @@
 ---
 id: sheaf.tame-wall-induction
 kind: claim
-version: 5
+version: 6
 title: Tame wall induction
 status: proved
 region: sheaf
@@ -17,16 +17,19 @@ credit:
 - name: Claude Fable 5
   role: mathematics and drafting
   source: authorship disclosure of T04, deposited version
+- name: Claude Fable 5.2
+  role: maintainer pass, tameness moved from assumes to about (it is a definition)
+  version: 6
+  source: maintainer pass 2026-12-04
 review: typed
 about:
 - obj.sheaf.collar-data-coupling
+- sheaf.tameness
 derivations:
 - name: main
   uses:
   - sheaf.determinant-identity-blow-up-expansion@3
   - sheaf.invariant-form-t3@2
-  assumes:
-  - sheaf.tameness@1
   proof: proof-main.tex
 checked_by:
 - kind: proof
@@ -62,6 +65,10 @@ extraction:
     date: '2026-10-21'
     cited:
     - sheaf.tameness
+  maintainer_pass_2026_12_04:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Version 5 -> 6, at Leon''s decision of 4 December 2026 that tameness is a definition: sheaf.tameness moved from the assumes list to about; statement, proof and checks unchanged.'
 ---
 
 ## formal

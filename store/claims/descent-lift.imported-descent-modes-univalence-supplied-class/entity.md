@@ -1,7 +1,7 @@
 ---
 id: descent-lift.imported-descent-modes-univalence-supplied-class
 kind: claim
-version: 8
+version: 9
 title: 'Imported: the descent on modes, univalence, and the supplied class'
 status: proved
 region: descent-lift
@@ -17,6 +17,10 @@ credit:
 - name: Claude Fable 5
   role: mathematics and drafting
   source: 'authorship disclosure of T05-descent-lift, the series'' standard disclaimer'
+- name: Claude Fable 5.2
+  role: 'maintainer pass, the assumes edge to (P) moved to the scoped premise for a mode algebra taken alone'
+  version: 9
+  source: maintainer pass 2026-12-04
 review: typed
 derivations:
 - name: main
@@ -32,7 +36,7 @@ derivations:
   - singularity.schmidt-forcing-proved-outright@6
   assumes:
   - singularity.l-boundary-mode-locality@2
-  - singularity.p-univalence@2
+  - synthesis.premise-univalence-outside-the-edge-premise@1
   proof: proof-main.tex
 checked_by:
 - kind: proof
@@ -55,6 +59,10 @@ locators:
   label: fact:T5
   line: 155
 extraction:
+  maintainer_pass_2026_12_04:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Edge moved at Leon''s decision of 4 December 2026 (DP): Premise (P), singularity.p-univalence, is a theorem at its version 3 for the stationary and late-time states of a hole''s boundary modes, given the edge premise and the window reading, neither of which applies to the system of this result. Read before the edge was moved: the entry restates, for the descent-lift note, that on the algebra of nu modes physical states are even and the observable algebra is the even subalgebra; that is (P) for a finite mode algebra at one time, with no horizon generators and no Killing flow, where evenness does not follow from invariance and is the even-extension normal form. The assumes edge moves from singularity.p-univalence@2 to synthesis.premise-univalence-outside-the-edge-premise@1, clause (b); nothing is added to what the entry holds given. The proof names the scoped premise and coverage.yaml excuses it as it excused (P). Statement unchanged.'
   maintainer_pass_tests:
     by: maintainer-2026-10-23-tests
     date: '2026-10-23'

@@ -1,0 +1,24 @@
+[
+ {
+  "id": "field-theory.fock-space-maxwell-modes",
+  "title": "The Fock space and the Maxwell modes",
+  "kind": "claim",
+  "status": "proved",
+  "subject": "quantum-fields",
+  "one_liner": "With the unit $I_4$ the photon's Fock space is the polynomial CCR representation with one $I_4$-complex mode per null momentum, and positive frequency is positive helicity for every massless even field.",
+  "used_by": 11,
+  "past_cone_size": 0,
+  "future_cone_size": 95
+ },
+ {
+  "id": "synthesis.imported-maxwell-stress-spacetime-algebra",
+  "title": "Imported: the Maxwell stress in the spacetime algebra",
+  "kind": "claim",
+  "status": "imported",
+  "subject": "interior",
+  "one_liner": "The electromagnetic stress in the spacetime algebra is $T(a) = -\\tfrac12 FaF$: symmetric, trace-free, with energy density $\\tfrac12(E^{2} + B^{2})$ and, for an axis-aligned field, components $\\mathrm{diag}(\\rho, -\\rho, \\rho, \\rho)$ (Hestenes; Doran and Lasenby).",
+  "used_by": 7,
+  "past_cone_size": 0,
+  "future_cone_size": 71
+ }
+]

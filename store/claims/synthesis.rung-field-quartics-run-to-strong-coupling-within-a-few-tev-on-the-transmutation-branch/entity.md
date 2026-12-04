@@ -50,7 +50,7 @@ derivations:
   - synthesis.one-loop-running-coefficients-from-spacetime-algebra-spin-traces@3
   - synthesis.imported-general-quartic-running-and-two-doublet-renormalisation-group-equations@1
   assumes:
-  - synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@3
+  - synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@4
   proof: proof-main.tex
 checked_by:
 - kind: check

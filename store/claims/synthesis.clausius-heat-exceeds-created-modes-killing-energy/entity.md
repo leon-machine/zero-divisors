@@ -30,7 +30,7 @@ derivations:
 - name: main
   uses:
   - singularity.kms-uniqueness-factor@6
-  - synthesis.boundary-mode-thermal-entropy@3
+  - synthesis.boundary-mode-thermal-entropy@4
   - synthesis.boundary-mode-first-law-of-entanglement@7
   proof: proof-main.tex
 checked_by:

@@ -24,7 +24,7 @@ derivations:
 - name: main
   uses:
   - synthesis.sds-clausius-fixes-area-constant@5
-  - synthesis.quarter-from-temperature@2
+  - synthesis.quarter-from-temperature@3
   - synthesis.euler-term-horizon-entropy-shift@5
   - synthesis.imported-wald-noether-charge-entropy@3
   proof: proof-main.tex

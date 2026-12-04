@@ -1,7 +1,7 @@
 ---
 id: synthesis.de-sitter-temperature-mirror-and-status
 kind: claim
-version: 3
+version: 4
 title: The cosmological horizon's temperature in the mirror, and its status
 status: proved
 region: synthesis
@@ -17,19 +17,23 @@ credit:
 - name: Claude Opus 5.5
   role: proposal and drafting
   source: Co-Authored-By trailer of the commit that added it
+- name: Claude Fable 5.2
+  role: 'maintainer pass, the assumes edge to (P) moved to the scoped premise for the cosmological horizon'
+  version: 4
+  source: maintainer pass 2026-12-04
 review: draft
 about:
 - obj.synthesis.cosmological-horizon-boundary-modes
 derivations:
 - name: main
   uses:
-  - synthesis.de-sitter-temperature-frozen-point-norm@7
+  - synthesis.de-sitter-temperature-frozen-point-norm@8
   - synthesis.cosmological-horizon-completed-pair@4
   - odd-extensions.two-towers-one-curved-universe@6
   - singularity.rate-rigidity-temperature-not-algebra-intrinsic@6
   - dark-energy.under-action-written-norm-parameter-laws@4
   assumes:
-  - singularity.p-univalence@2
+  - synthesis.premise-univalence-outside-the-edge-premise@1
   - synthesis.r-lambda-regularity-cosmological-horizon@5
   proof: proof-main.tex
 checked_by:
@@ -40,6 +44,10 @@ checked_by:
 - kind: check
   ref: check.py::check_conversion_factor_is_the_frozen_point_norm
 extraction:
+  maintainer_pass_2026_12_04:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Edge moved at Leon''s decision of 4 December 2026 (DP): Premise (P), singularity.p-univalence, is a theorem at its version 3 for the stationary and late-time states of a hole''s boundary modes, given the edge premise and the window reading, neither of which applies to the system of this result. Read before the edge was moved: clause (b) takes (P) for the mirror''s modes at the cosmological horizon, so the assumes edge moves from singularity.p-univalence@2 to synthesis.premise-univalence-outside-the-edge-premise@1, clause (a), which names the mirror''s modes; nothing is added to what the result holds given. The formal level, the proof and coverage.yaml name the scoped premise. Statement unchanged.'
   maintainer_pass_tests:
     by: maintainer-2026-10-23-tests
     date: '2026-10-23'
@@ -55,7 +63,7 @@ extraction:
 ## formal
 Let $\Lambda > 0$ and let $T_{\Lambda} = \sqrt{Q(I_{\Lambda})}/2\pi$ be the temperature of Theorem \claimref{synthesis.de-sitter-temperature-frozen-point-norm}.
 \begin{enumerate}
-\item[(b)] The mirror's pair has the same rate and the same occupation boost, its ladder reversed (Theorem \claimref{synthesis.cosmological-horizon-completed-pair}(v)). So if (P) (Premise \claimref{singularity.p-univalence}) and (R$_{\Lambda}$) (Premise \claimref{synthesis.r-lambda-regularity-cosmological-horizon}) hold for the mirror's modes, which see the same Euclidean section because both towers are soldered to one manifold (Theorem \claimref{odd-extensions.two-towers-one-curved-universe}), the mirror's horizon temperature is the same $T_{\Lambda}$. This is a temperature of the horizon and says nothing about the ratio of the two sectors' plasma temperatures.
+\item[(b)] The mirror's pair has the same rate and the same occupation boost, its ladder reversed (Theorem \claimref{synthesis.cosmological-horizon-completed-pair}(v)). So if (P) (evenness of the states of the mirror's modes at this horizon, clause (a) of Premise \claimref{synthesis.premise-univalence-outside-the-edge-premise}) and (R$_{\Lambda}$) (Premise \claimref{synthesis.r-lambda-regularity-cosmological-horizon}) hold for the mirror's modes, which see the same Euclidean section because both towers are soldered to one manifold (Theorem \claimref{odd-extensions.two-towers-one-curved-universe}), the mirror's horizon temperature is the same $T_{\Lambda}$. This is a temperature of the horizon and says nothing about the ratio of the two sectors' plasma temperatures.
 \item[(c)] The one conversion factor that the algebra does not supply (Theorem \claimref{singularity.rate-rigidity-temperature-not-algebra-intrinsic}) is here $\kappa_{\Lambda} = \sqrt{Q(I_{\Lambda})}$, the frozen point's norm, which under the action as written is a parameter of the laws (Proposition \claimref{dark-energy.under-action-written-norm-parameter-laws}), so $T_{\Lambda}$ is undetermined within the series exactly as $\Lambda$ is.
 \end{enumerate}
 

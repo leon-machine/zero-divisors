@@ -24,7 +24,7 @@ derivations:
   uses:
   - sheaf.one-sided-completion-singularity@4
   - singularity.no-attic-derived-model@6
-  - tower.answers-iteration-question@5
+  - tower.answers-iteration-question@6
 checked_by:
 - kind: proof
   derivation: main

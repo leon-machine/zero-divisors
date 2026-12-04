@@ -1,7 +1,7 @@
 ---
 id: dark-energy.imported-walls-sphere-theorem
 kind: claim
-version: 6
+version: 7
 title: 'Imported: walls, and the sphere theorem'
 status: proved
 region: dark-energy
@@ -17,21 +17,25 @@ credit:
 - name: Claude Fable 5
   role: mathematics and drafting
   source: authorship disclosure of T10, deposited version
+- name: Claude Fable 5.2
+  role: maintainer pass, tameness moved from assumes to about (it is a definition)
+  version: 7
+  source: maintainer pass 2026-12-04
 review: typed
 about:
 - obj.sheaf.clifford-sheaf
+- sheaf.tameness
 derivations:
 - name: main
   uses:
   - scrambling.boundary-mode-space-matrix@4
   - scrambling.consistency-car-construction-i-states-insensitivity@5
   - scrambling.principality-indifference-sphere@4
-  - sheaf.degeneration-sheaf@6
+  - sheaf.degeneration-sheaf@7
   - sheaf.localised-transport@6
-  - sheaf.metrics-residue-square-root-twist@5
+  - sheaf.metrics-residue-square-root-twist@6
   - std-algebra.vector-squares@1
   assumes:
-  - sheaf.tameness@1
   - scrambling.indifference-structural-premise-series@2
   proof: proof-main.tex
 checked_by:
@@ -83,6 +87,10 @@ extraction:
       are comparisons and were left out. Hypothesis pass: moved scrambling.indifference-structural-premise-series
       from uses to assumes, now that it is a postulate. Levels pass: lay now names the tameness condition
       and the Indifference principle.'
+  maintainer_pass_2026_12_04:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Version 6 -> 7, at Leon''s decision of 4 December 2026 that tameness is a definition: sheaf.tameness moved from the assumes list to about; statement, proof and checks unchanged.'
 ---
 
 ## formal

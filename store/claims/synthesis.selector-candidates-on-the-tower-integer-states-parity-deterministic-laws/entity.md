@@ -31,7 +31,7 @@ derivations:
   - synthesis.integer-clifford-algebras-contain-no-switch@1
   - synthesis.records-keep-even-states-even-only-for-parity-homogeneous-observables@1
   - synthesis.state-of-a-new-rung-unique-symmetric-extension-is-the-half-weight@1
-  - tower.answers-iteration-question@5
+  - tower.answers-iteration-question@6
   assumes:
   - synthesis.premise-positivity-of-values@3
   proof: proof-main.tex

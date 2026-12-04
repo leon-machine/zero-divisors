@@ -21,4 +21,4 @@ functions:
     - "(v) two doublets with neutral aligned vacuum values (input): Goldstone map of rank 3 computed, 9 massless and 3 massive vectors, unbroken u(1) mixing T3 and Y; direct sum of the one-particle spaces (75 modes) Krein-self-adjoint, Q1^2 = 0, Q1 R1 + R1 Q1 = P, rank P = 48, physical span of Krein signature (27, 0, 0); 8 - 3 = 5 physical scalars"
 untouched_premises:
   synthesis.imported-brst-kugo-ojima-strocchi-and-gribov: "cited for the standard frame (the quartet mechanism and its interacting form under Kugo and Ojima's hypotheses); the check constructs its own charges and homotopies and computes nothing from the Fact"
-  synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields: "clauses (K1), (K2) are hypotheses; the check builds the forms they state (Gupta-Bleuler -u.w, ghost pairing 1) directly"
+  synthesis.free-krein-form-and-ghost-pair-forced-by-covariance-gauge-exactness-and-photon-energy: "cited for the form and the ghost pair of free gluons being forced; the check builds the forms (Gupta-Bleuler -u.w, ghost pairing 1) directly and computes nothing from that result"
