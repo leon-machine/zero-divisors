@@ -49243,18 +49243,23 @@
     "Claude Fable 5.2",
     "proposal, proof and drafting",
     null
+   ],
+   [
+    "Claude Opus 5.5",
+    "maintainer pass, postulate-table check accepts a listed postulate proved at a newer version",
+    2
    ]
   ],
-  "hash": "64045a9bba5f802a",
+  "hash": "fa1a2dcd7e04f303",
   "ledger": null,
   "parts": {
-   "checks": "eda57db98ef1ebe9",
+   "checks": "3bdd1ddf18676ec0",
    "proofs": "83abfb830b0177bc",
    "rest": "36880587349d3e5c",
    "statement": "f07ef58f5a8dd57a"
   },
   "status": "proved",
-  "version": 1
+  "version": 2
  },
  "synthesis.baryon-number-centraliser-in-the-five-mode-algebra": {
   "assumes": [],

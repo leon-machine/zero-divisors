@@ -1,7 +1,7 @@
 ---
 id: synthesis.band-data-of-the-descent-two-models-against-the-postulates-and-later-sources-on-a-scope
 kind: claim
-version: 1
+version: 2
 title: 'Band data of the descent: two models against the 74 postulates; later sources on a scope'
 status: proved
 region: synthesis
@@ -17,6 +17,10 @@ credit:
 - name: Claude Fable 5.2
   role: proposal, proof and drafting
   source: run 2026-11-30-three-biggest
+- name: Claude Opus 5.5
+  role: maintainer pass, postulate-table check accepts a listed postulate proved at a newer version
+  version: 2
+  source: maintainer pass 2026-12-04
 review: draft
 about:
 - obj.synthesis.gtg-flat-spacetime-gauge-fields
@@ -53,6 +57,10 @@ lineage:
   - synthesis.pati-salam-chain-defects-cannot-source-spectrum
   - synthesis.quasi-free-deposit-is-vacuum-plus-shot-noise
 extraction:
+  maintainer_pass_r_theorem:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: Version 1 -> 2. Premise (R) was proved at its version 5 (4 December 2026), so the table's check now accepts a listed postulate that is proved at a newer version, as its own comment already treated later versions; the table and the statement are unchanged.
   open_problem: op.descent-state-and-spectrum
   note: >-
     Filed against op.descent-state-and-spectrum, on its attack item of 24 November 2026 (a negative settlement by
