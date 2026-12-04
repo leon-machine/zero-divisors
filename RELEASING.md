@@ -45,7 +45,8 @@ taken when enough has been merged to be worth a new version.
 5. Nothing to do: publishing the release builds the public site from its tag and deploys it to
    zerodivisors.org (`.github/workflows/deploy-site.yml`), and redeploys the hosted MCP endpoint
    from the same tag (`deploy-mcp.yml`). Watch both on the Actions page; deploy-site ends by
-   checking that zerodivisors.org shows the new release. `site_url` in `store/config.yaml` must
+   checking that zero-divisors.pages.dev shows the new release (zerodivisors.org answers the
+   runner with 403, so it only gets a warning; check it in a browser). `site_url` in `store/config.yaml` must
    be the site's public address, so shared links and link previews use it and each result gets
    its share page `site/r/<id>.html`. If a run fails, fix the cause on `main` and release a
    PATCH version, or, if the tag itself is sound, run the workflow again (Actions, deploy-site,
