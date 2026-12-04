@@ -28,7 +28,7 @@ derivations:
 - name: main
   uses:
   - synthesis.imported-jacobson-clausius-1995@3
-  - synthesis.quarter-from-temperature@1
+  - synthesis.quarter-from-temperature@2
   - synthesis.de-sitter-entropy-pi-n-squared@6
   - synthesis.imported-kerr-surface-gravity-entropy@2
   - synthesis.clausius-route-newton-constant-is-residue@4

@@ -1,0 +1,19 @@
+synthesis.ladder-wording-of-r-on-window-modes-of-the-continuum-i-state  (store/claims/synthesis.ladder-wording-of-r-on-window-modes-of-the-continuum-i-state)
+  I400  check_another_period_moves_the_weight_out_of_the_window: pass in 0.04 s
+  I400  check_constant_of_the_variance_bound: pass in 0.04 s
+  I400  check_direction_of_the_effective_weight: pass in 0.04 s
+  I400  check_invariant_state_at_another_period_fails_on_a_window: pass in 0.04 s
+  I400  check_one_ladder_gluing_relation_is_the_fermi_value: pass in 0.05 s
+  I400  check_window_ladders_restrict_to_the_gibbs_product_at_the_same_period: pass in 0.13 s
+tp lint: 1 entities, 6 check functions run; 0 error(s), 0 warning(s), 6 info; 0.4 s
+synthesis.ladder-wording-of-r-on-window-modes-of-the-continuum-i-state (version 1): The ladder wording of (R) on window modes of the continuum I-state
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_one_ladder_gluing_relation_is_the_fermi_value
+  pass  check.py::check_window_ladders_restrict_to_the_gibbs_product_at_the_same_period
+  pass  check.py::check_direction_of_the_effective_weight
+  pass  check.py::check_constant_of_the_variance_bound
+  pass  check.py::check_another_period_moves_the_weight_out_of_the_window
+  pass  check.py::check_invariant_state_at_another_period_fails_on_a_window
+all 6 checks passed
+
+synthesis.ladder-wording-of-r-on-window-modes-of-the-continuum-i-state: 0 error(s), 0 other finding(s); check result: pass

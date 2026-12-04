@@ -21,9 +21,9 @@ review: draft
 derivations:
 - name: main
   uses:
-  - synthesis.residue-from-mode-entropy@4
+  - synthesis.residue-from-mode-entropy@5
   - synthesis.half-integer-weight-array-carries-half-ln2@5
-  - synthesis.boundary-mode-thermal-entropy@2
+  - synthesis.boundary-mode-thermal-entropy@3
   - synthesis.capacity-per-mode-independent-of-helicity@2
   - synthesis.slot-module-light-ray-arrays-are-weyl-components@3
   - synthesis.de-sitter-entropy-pi-n-squared@6

@@ -26,10 +26,10 @@ derivations:
   - hawking.i-state-continuum@5
   - synthesis.positive-null-energy-gives-r-premises@9
   - synthesis.half-integer-weight-array-carries-half-ln2@5
-  - synthesis.boundary-mode-thermal-entropy@2
+  - synthesis.boundary-mode-thermal-entropy@3
   - synthesis.null-ordering-of-counted-units-is-zeta-symmetric@4
   - synthesis.antiperiodic-array-against-the-light-ray-continuum-at-window-length-r@1
-  - synthesis.residue-from-mode-entropy@4
+  - synthesis.residue-from-mode-entropy@5
   - synthesis.q-splits-maximum-entropy-affine-weights@6
   proof: proof-main.tex
 checked_by:

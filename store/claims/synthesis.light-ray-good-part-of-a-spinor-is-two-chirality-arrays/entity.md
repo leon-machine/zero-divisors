@@ -38,7 +38,7 @@ derivations:
   - field-theory.where-each-lives@4
   - synthesis.null-vacuum-on-a-horizon-generator@1
   - synthesis.half-integer-weight-array-carries-half-ln2@5
-  - synthesis.residue-from-mode-entropy@4
+  - synthesis.residue-from-mode-entropy@5
   assumes:
   - singularity.q-joint-quasi-freeness-s-wave@3
   proof: proof-main.tex

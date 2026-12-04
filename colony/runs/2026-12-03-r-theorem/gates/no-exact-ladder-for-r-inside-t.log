@@ -1,0 +1,17 @@
+synthesis.no-exact-ladder-for-r-inside-the-continuum-mode-space  (store/claims/synthesis.no-exact-ladder-for-r-inside-the-continuum-mode-space)
+  I400  check_exact_ladder_wording_is_tuned_to_the_period: pass in 0.06 s
+  I400  check_half_line_packets_are_never_colder_than_their_state: pass in 0.06 s
+  I400  check_ladder_flow_is_a_phase_and_the_ladder_condition_is_one_scalar_equation: pass in 0.07 s
+  I400  check_odd_element_twisting_every_generator_is_zero: pass in 0.06 s
+  I400  check_packets_of_other_states_meet_the_ladder_wording_at_the_hawking_period: pass in 0.06 s
+tp lint: 1 entities, 5 check functions run; 0 error(s), 0 warning(s), 5 info; 0.4 s
+synthesis.no-exact-ladder-for-r-inside-the-continuum-mode-space (version 1): No exact ladder for (R) on a mode space of absolutely continuous spectrum
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_ladder_flow_is_a_phase_and_the_ladder_condition_is_one_scalar_equation
+  pass  check.py::check_exact_ladder_wording_is_tuned_to_the_period
+  pass  check.py::check_packets_of_other_states_meet_the_ladder_wording_at_the_hawking_period
+  pass  check.py::check_half_line_packets_are_never_colder_than_their_state
+  pass  check.py::check_odd_element_twisting_every_generator_is_zero
+all 5 checks passed
+
+synthesis.no-exact-ladder-for-r-inside-the-continuum-mode-space: 0 error(s), 0 other finding(s); check result: pass

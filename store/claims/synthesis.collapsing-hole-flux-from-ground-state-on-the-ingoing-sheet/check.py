@@ -62,7 +62,7 @@ def _taylor(rf, n):
 
 def check_regular_reparametrisation_keeps_the_ground_state_singularity():
     premise("synthesis.null-vacuum-singularity-under-reparametrisation-and-dilation")
-    premise("synthesis.positive-null-energy-gives-r-premises")
+    premise("synthesis.null-vacuum-on-a-horizon-generator")
     xis = ([F(0), F(1), F(1, 3)],
            [F(2), F(3), F(-1, 2), F(1, 5)],
            [F(0), F(1), F(0), F(1, 7)])
@@ -98,7 +98,7 @@ def check_regular_reparametrisation_keeps_the_ground_state_singularity():
 
 def check_scaling_limit_is_the_ground_state():
     premise("synthesis.null-vacuum-singularity-under-reparametrisation-and-dilation")
-    premise("synthesis.positive-null-energy-gives-r-premises")
+    premise("synthesis.null-vacuum-on-a-horizon-generator")
     premise("hawking.imported-quasi-free-kms-reduces-two")
     e = RF.var()
     # polynomial remainder R = 3 - 2U + (5/2)U' + 7UU' - (1/3)U^2; tabulated: 1/(U - U'), the eps^2
@@ -173,7 +173,6 @@ def check_kruskal_functions_in_the_painleve_gullstrand_gauge():
 def check_ingoing_generator_crosses_the_horizon_regularly():
     premise("synthesis.imported-gtg-dictionary")
     premise("singularity.euclidean-section-period")
-    premise("synthesis.r-loc-needs-sheet-labelled-modes")
     r = RF.var()
     for M, want in ((F(1), F(1, 4)), (F(3, 2), F(1, 6))):
         f = RF.const(1) - RF.const(2 * M) / r
@@ -212,7 +211,7 @@ def check_ingoing_generator_crosses_the_horizon_regularly():
 
 
 def check_exterior_half_is_the_i_state_at_the_hawking_temperature():
-    premise("synthesis.positive-null-energy-gives-r-premises")
+    premise("synthesis.null-vacuum-on-a-horizon-generator")
     premise("hawking.i-state-continuum")
     premise("hawking.imported-quasi-free-kms-reduces-two")
     premise("singularity.euclidean-section-period")

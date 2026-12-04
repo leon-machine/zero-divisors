@@ -27,10 +27,10 @@ about:
 derivations:
 - name: main
   uses:
-  - synthesis.quarter-from-temperature@1
+  - synthesis.quarter-from-temperature@2
   - synthesis.de-sitter-temperature-frozen-point-norm@7
   - standard-model.imported-frozen-point-dictionary@9
-  - synthesis.boundary-mode-thermal-entropy@2
+  - synthesis.boundary-mode-thermal-entropy@3
   - dark-energy.frozen-point-makes-stelle-west-vector@7
   - synthesis.imported-wald-noether-charge-entropy@3
   proof: proof-main.tex

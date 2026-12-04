@@ -325,6 +325,24 @@ POSTULATES = {
 }
 
 
+def store_versions_and_status():
+    """id -> (version, status) of every entity under store/claims, read from the front matter"""
+    base = os.path.join(tp_premise._STORE or "", "claims")
+    out = {}
+    for name in sorted(os.listdir(base)):
+        ent = os.path.join(base, name, "entity.md")
+        if not os.path.exists(ent):
+            continue
+        with open(ent, encoding="utf-8") as fh:
+            head = fh.read().split("\n## ", 1)[0]
+        pid = re.search(r"^id:\s*(\S+)", head, re.M)
+        ver = re.search(r"^version:\s*(\d+)", head, re.M)
+        st = re.search(r"^status:\s*(\S+)", head, re.M)
+        if pid and ver and st:
+            out[pid.group(1)] = (int(ver.group(1)), st.group(1))
+    return out
+
+
 def store_postulates():
     """id -> version of every entity of status postulate under store/claims, read from the front matter"""
     base = os.path.join(tp_premise._STORE or "", "claims")
@@ -346,8 +364,13 @@ def check_table_of_the_postulates_is_sorted_into_seven_classes():
     # one-sided on purpose: a postulate added to the store later, or a later version of a listed one, is
     # outside the table's scope and is reported by staleness, not by a failure of this check
     GA.check("the store holds at least the 74 postulates of the table", len(in_store) >= 74)
-    GA.check("every postulate of the table is a postulate of the store, at a version not below the listed one",
-             all(pid in in_store and in_store[pid] >= ver for pid, (ver, _) in POSTULATES.items()))
+    # a postulate of the table later proved (at a newer version) is also a change after the table's date
+    allv = store_versions_and_status()
+    GA.check("every postulate of the table is in the store at a version not below the listed one, still a "
+             "postulate there or proved at a newer version",
+             all(pid in allv and allv[pid][0] >= ver
+                 and (allv[pid][1] == "postulate" or (allv[pid][1] == "proved" and allv[pid][0] > ver))
+                 for pid, (ver, _) in POSTULATES.items()))
     count = {}
     for pid, (ver, cls) in POSTULATES.items():
         count[cls] = count.get(cls, 0) + 1

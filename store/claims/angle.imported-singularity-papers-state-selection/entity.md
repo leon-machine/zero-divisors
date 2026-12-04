@@ -1,7 +1,7 @@
 ---
 id: angle.imported-singularity-papers-state-selection
 kind: claim
-version: 13
+version: 14
 title: 'Imported: the singularity paper''s state selection'
 status: proved
 region: angle
@@ -29,20 +29,24 @@ credit:
   role: 'maintainer pass on Leon''s decisions, the weights kappa k labelled as version 2 of premise (Q)'
   version: 13
   source: maintainer pass 2026-11-07 (decisions)
+- name: Claude Opus 5.5
+  role: maintainer pass, pin of Premise (R) moved from assumes to uses after (R) became proved
+  version: 14
+  source: maintainer pass 2026-12-04
 review: typed
 derivations:
 - name: main
   uses:
   - singularity.euclidean-section-period@6
-  - singularity.modular-descent@8
+  - singularity.modular-descent@9
   - singularity.rate-rigidity-temperature-not-algebra-intrinsic@6
   - singularity.schmidt-forcing-proved-outright@6
   - singularity.class-relative-no-go-no-supplied@3
   - singularity.computed@5
+  - singularity.r-regularity-fixed-locus@5
   assumes:
   - singularity.l-boundary-mode-locality@2
   - singularity.q-joint-quasi-freeness-s-wave@3
-  - singularity.r-regularity-fixed-locus@4
   proof: proof-main.tex
 checked_by:
 - kind: proof
@@ -65,6 +69,10 @@ locators:
   label: fact:T5
   line: 116
 extraction:
+  maintainer_pass_r_theorem:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: Version 13 -> 14. Premise (R) became a proved claim at version 5 (holds given the window reading of the atom ladders and the edge-regularity premise), so its pin moved from assumes@4 to uses@5; statement and proof unchanged.
   maintainer_pass_decisions:
     by: maintainer-2026-11-07
     date: '2026-11-07'

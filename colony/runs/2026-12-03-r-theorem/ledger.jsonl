@@ -1,0 +1,1 @@
+{"t": 1796357080.3272064, "problem": "op.r-premises-external", "tokens": 3900000, "outcome": "proved-partial", "proposal": "singularity.r-regularity-fixed-locus", "verdict": "R proved v5 given (H_E) and the window reading; collapse derivation per-ray model only"}

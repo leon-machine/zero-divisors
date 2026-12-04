@@ -1,7 +1,7 @@
 ---
 id: one-relation.imported-single-mode-thermality-modular-period
 kind: claim
-version: 6
+version: 7
 title: 'Imported: the single-mode thermality and the modular period'
 status: proved
 region: one-relation
@@ -17,6 +17,10 @@ credit:
 - name: Claude Fable 5
   role: mathematics and drafting
   source: authorship disclosure of T16, deposited version
+- name: Claude Opus 5.5
+  role: maintainer pass, pin of Premise (R) moved from assumes to uses after (R) became proved
+  version: 7
+  source: maintainer pass 2026-12-04
 review: typed
 derivations:
 - name: main
@@ -24,13 +28,13 @@ derivations:
   - scrambling.clock-inventory-boundary-modes@6
   - sheaf.one-sided-completion-singularity@4
   - singularity.imported-descent-one-way-conditional-expectation@7
-  - singularity.modular-descent@8
+  - singularity.modular-descent@9
   - transport.door-one-way@5
   - transport.pinching-kernel@3
   - singularity.why-calibration-cannot-be-internal@6
+  - singularity.r-regularity-fixed-locus@5
   assumes:
   - singularity.p-univalence@2
-  - singularity.r-regularity-fixed-locus@4
   proof: proof-main.tex
 checked_by:
 - kind: proof
@@ -47,6 +51,10 @@ locators:
   label: fact:thermality
   line: 517
 extraction:
+  maintainer_pass_r_theorem:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: Version 6 -> 7. Premise (R) became a proved claim at version 5 (holds given the window reading of the atom ladders and the edge-regularity premise), so its pin moved from assumes@4 to uses@5; statement and proof unchanged.
   maintainer_pass_tests:
     by: maintainer-2026-10-23-tests
     date: '2026-10-23'

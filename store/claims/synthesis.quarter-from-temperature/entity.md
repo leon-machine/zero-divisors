@@ -1,7 +1,7 @@
 ---
 id: synthesis.quarter-from-temperature
 kind: claim
-version: 1
+version: 2
 title: The quarter from the series' temperature, by Hawking's argument
 status: proved
 region: synthesis
@@ -17,15 +17,19 @@ credit:
 - name: Claude Opus 5.5
   role: proposal and drafting
   source: Co-Authored-By trailer of the commit that added it
+- name: Claude Opus 5.5
+  role: maintainer pass, pin of Premise (R) moved from assumes to uses after (R) became proved
+  version: 2
+  source: maintainer pass 2026-12-04
 review: draft
 derivations:
 - name: main
   uses:
-  - singularity.rate-discharge-hypothesis-iii@6
+  - singularity.rate-discharge-hypothesis-iii@7
   - singularity.plane-rate@4
+  - singularity.r-regularity-fixed-locus@5
   assumes:
   - singularity.p-univalence@2
-  - singularity.r-regularity-fixed-locus@4
   proof: proof-main.tex
 checked_by:
 - kind: check
@@ -37,6 +41,10 @@ lineage:
   - scrambling.residue-each-convention
   - singularity.area-law-test
 extraction:
+  maintainer_pass_r_theorem:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: Version 1 -> 2. Premise (R) became a proved claim at version 5 (holds given the window reading of the atom ladders and the edge-regularity premise), so its pin moved from assumes@4 to uses@5; statement and proof unchanged.
   note: T08 records that deriving the calibration residue is equivalent to deriving Bekenstein-Hawking's quarter. This result shows the quarter is not an independent input once (R) fixes the temperature and the boundary modes are taken to be the hole's thermodynamic system; it is Hawking's own argument, run on the series' temperature.
 ---
 

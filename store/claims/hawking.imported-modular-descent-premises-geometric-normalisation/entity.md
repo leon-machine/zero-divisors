@@ -1,7 +1,7 @@
 ---
 id: hawking.imported-modular-descent-premises-geometric-normalisation
 kind: claim
-version: 8
+version: 9
 title: 'Imported: modular descent, its premises, and the geometric normalisation'
 status: proved
 region: hawking
@@ -25,6 +25,10 @@ credit:
   role: notation pass, imaginary units resolved by the unit principle
   version: 8
   source: maintainer pass 2026-11-07 (resolve units)
+- name: Claude Opus 5.5
+  role: maintainer pass, pin of Premise (R) moved from assumes to uses after (R) became proved
+  version: 9
+  source: maintainer pass 2026-12-04
 review: typed
 derivations:
 - name: main
@@ -35,12 +39,12 @@ derivations:
   - singularity.descended-form-state-independent@4
   - singularity.euclidean-section-period@6
   - singularity.matching-steps-4b-4c-join-equation@7
-  - singularity.modular-descent@8
-  - singularity.rate-discharge-hypothesis-iii@6
+  - singularity.modular-descent@9
+  - singularity.rate-discharge-hypothesis-iii@7
   - singularity.rate-rigidity-temperature-not-algebra-intrinsic@6
+  - singularity.r-regularity-fixed-locus@5
   assumes:
   - singularity.p-univalence@2
-  - singularity.r-regularity-fixed-locus@4
   proof: proof-main.tex
 checked_by:
 - kind: proof
@@ -57,6 +61,10 @@ locators:
   label: fact:descent
   line: 408
 extraction:
+  maintainer_pass_r_theorem:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: Version 8 -> 9. Premise (R) became a proved claim at version 5 (holds given the window reading of the atom ladders and the edge-regularity premise), so its pin moved from assumes@4 to uses@5; statement and proof unchanged.
   maintainer_pass_resolve_units:
     by: maintainer-2026-11-07
     date: '2026-11-07'
