@@ -2653,6 +2653,13 @@
     the wall's cohomology or K-theory is identified that carries that residue, so the question of which
     integral datum decides the definite side stays open in the form: name the invariant of $(\Sigma, \mathcal
     L)$ whose value on the quarter-turn lens walls is the level.
+    (4 December 2026.) Tameness is no longer a premise: by Leon's decision of that day sheaf.tameness is a
+    definition (\claimref{sheaf.tameness}, version 2), so the rung-count and wall-class results that carried
+    it as an assumes edge now name it under about, and those of them with no other postulate hold given the
+    foundation only. The definition now fixes the counting convention: first order is counted in a named
+    defining function, and the determinant criterion needs the Gram entries smooth in that function
+    (\claimref{synthesis.kerr-ring-in-the-corank-one-profile-two-tame-annuli-joined-at-corank-two-faces} gives
+    a corank-two zero with a simple determinant zero when the entries are smooth only in its square root).
   attack:
     - >-
       Answered in the negative (9 November) on lens-space walls, given the
@@ -3063,6 +3070,15 @@
     functional of value $4$ is non-negative on the dyadic atoms of three modes (proved for that
     functional; not decided for all weights on three modes). Nothing in it derives (P), and the problem is
     unchanged.
+    (4 December 2026.) Premise (P) is now a proved claim for stationary and late-time states of the
+    generators' modes (\claimref{singularity.p-univalence}, version 3), and a scoped premise
+    (\claimref{synthesis.premise-univalence-outside-the-edge-premise}) carries it elsewhere. Bearing on the
+    observables question above: on finite windows, two elements on disjoint modes commute exactly when one of
+    them is even, so local covariant observables are even, and with the stored even-extension result (P) costs
+    no observable where the stationary route is unavailable
+    (\claimref{synthesis.univalence-of-killing-stationary-states-of-the-generator-modes}, clause (vii)). This
+    does not decide whether the one-mode Klein-twisted realisation, which uses parity-odd elements, describes
+    a physical setting.
   attack:
     - >-
       Derive (P) from the series' structure, for instance from the record-chain account of measurement
