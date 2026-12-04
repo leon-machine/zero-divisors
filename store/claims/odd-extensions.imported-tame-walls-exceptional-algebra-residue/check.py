@@ -92,7 +92,6 @@ def gk(G, k):
 
 
 def check_tameness_conditions():
-    premise("sheaf.tameness")
     ok = True
     for G in [f[0] for f in FAMILIES] + [SCHW]:
         n = len(G)
@@ -129,7 +128,6 @@ def sig(M):
 
 
 def check_signatures_and_exceptional_fibre():
-    premise("sheaf.tameness")
     ok = True
     for G, D, P in FAMILIES:
         n = len(G)
@@ -163,7 +161,6 @@ K_SCALES = (F(1), F(3), F(-1, 2))
 
 
 def check_residue_is_inverse_transversality_datum():
-    premise("sheaf.tameness")
     ok = True
     for G in [f[0] for f in FAMILIES] + [SCHW]:
         n = len(G)
@@ -186,7 +183,6 @@ def check_residue_is_inverse_transversality_datum():
 
 
 def check_conservation_needs_constant_complement():
-    premise("sheaf.tameness")
     ok = True
     for G, D, P in FAMILIES:
         for K in ([F(1)], [F(-1), F(1)], [F(2), F(5)]):

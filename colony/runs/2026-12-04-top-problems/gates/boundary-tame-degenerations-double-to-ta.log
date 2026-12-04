@@ -1,0 +1,11 @@
+synthesis.boundary-tame-degenerations-double-to-tame-walls-and-the-painleve-gullstrand-class  (store/claims/synthesis.boundary-tame-degenerations-double-to-tame-walls-and-the-painleve-gullstrand-class)
+  I400  check_completion_on_the_schwarzschild_double: pass in 0.04 s
+  I400  check_cosmological_constant_of_either_sign: pass in 0.06 s
+  I400  check_gram_and_determinant_for_every_coefficient: pass in 0.07 s
+  I400  check_one_sided_limits_agree_with_the_tame_wall_data: pass in 0.04 s
+  I400  check_regular_centre_gives_the_same_determinant: pass in 0.04 s
+  I400  check_the_double_is_a_tame_wall_with_signature_jump: pass in 0.04 s
+  I400  check_wall_data_and_jacobi_formula: pass in 0.04 s
+tp lint: 1 entities, 7 check functions run; 0 error(s), 0 warning(s), 7 info; 0.4 s
+
+synthesis.boundary-tame-degenerations-double-to-tame-walls-and-the-painleve-gullstrand-class: 0 error(s), 0 other finding(s); check result: pass

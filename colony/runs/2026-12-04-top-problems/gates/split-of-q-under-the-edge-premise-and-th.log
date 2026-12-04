@@ -1,0 +1,9 @@
+synthesis.split-of-q-under-the-edge-premise-and-the-window-reading  (store/claims/synthesis.split-of-q-under-the-edge-premise-and-the-window-reading)
+  I400  check_joint_state_on_window_ladders_is_the_quasi_free_product: pass in 0.06 s
+  I400  check_offset_of_the_rates_is_the_boost_weight: pass in 0.04 s
+  I400  check_rates_read_as_real_weights_give_the_filled_sea_and_not_the_gibbs_state: pass in 0.05 s
+  I400  check_relaxation_rates_of_the_exterior_kernel_are_the_half_integers: pass in 0.04 s
+  I400  check_tuned_two_band_modes_meet_any_weight_inside_a_window: pass in 0.05 s
+tp lint: 1 entities, 5 check functions run; 0 error(s), 0 warning(s), 5 info; 0.3 s
+
+synthesis.split-of-q-under-the-edge-premise-and-the-window-reading: 0 error(s), 0 other finding(s); check result: pass

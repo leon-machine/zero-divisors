@@ -54,7 +54,6 @@ def det(M):
 
 
 def check_exterior_totals_differ():
-    premise("sheaf.tameness")
     count = 0
     for n in range(1, 6):
         for p in range(1, n + 1):
@@ -73,7 +72,6 @@ def check_exterior_totals_differ():
 
 
 def check_every_joining_path_degenerates():
-    premise("sheaf.tameness")
     for (p, q, (a, b)) in PATH_CASES:
         A, B = exterior(p, q, a, b, 1), exterior(p, q, a, b, -1)
         d = len(A)

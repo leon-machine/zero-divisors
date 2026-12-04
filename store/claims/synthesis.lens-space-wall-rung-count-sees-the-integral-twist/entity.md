@@ -1,7 +1,7 @@
 ---
 id: synthesis.lens-space-wall-rung-count-sees-the-integral-twist
 kind: claim
-version: 6
+version: 7
 title: 'Lens-space wall: the rung count sees the integral twist'
 status: proved
 region: synthesis
@@ -33,22 +33,25 @@ credit:
   role: lay and technical scope, the indefinite-side reading limited to dimension three
   version: 6
   source: maintainer pass of 2026-11-09
+- name: Claude Fable 5.2
+  role: maintainer pass, tameness moved from assumes to about (it is a definition)
+  version: 7
+  source: maintainer pass 2026-12-04
 review: draft
 about:
 - obj.sheaf.collar-data-coupling
+- sheaf.tameness
 derivations:
 - name: main
   uses:
-  - synthesis.wall-rung-count-is-height-of-dying-line-class@2
-  - synthesis.wall-class-one-rung-obstruction@3
-  - sheaf.one-sided-completion@4
-  - sheaf.degeneration-sheaf@6
+  - synthesis.wall-rung-count-is-height-of-dying-line-class@3
+  - synthesis.wall-class-one-rung-obstruction@4
+  - sheaf.one-sided-completion@5
+  - sheaf.degeneration-sheaf@7
   - sheaf.imported-real-line-bundles@1
   - std-algebra.spin-double-cover@1
   - std-algebra.radical-ideal-and-quotient@2
   - synthesis.imported-stiefel-connectivity-and-grassmannian-classification@1
-  assumes:
-  - sheaf.tameness@1
   proof: proof-main.tex
 checked_by:
 - kind: check
@@ -97,6 +100,10 @@ extraction:
     complexes of dimension below m-k (Milnor and Stasheff; Husemoller); c1 of the complexification of a
     real line bundle is the integral Bockstein of w1 (used only in a remark). Transport-absent: bundle
     algebra of symmetric forms, with the store's wall theory as the only series input.
+  maintainer_pass_2026_12_04:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Version 6 -> 7, at Leon''s decision of 4 December 2026 that tameness is a definition: sheaf.tameness moved from the assumes list to about; statement, proof and checks unchanged.'
 ---
 
 ## formal

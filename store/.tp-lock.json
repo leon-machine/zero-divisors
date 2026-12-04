@@ -82,7 +82,7 @@
  "angle.imported-singularity-papers-state-selection": {
   "assumes": [
    "singularity.l-boundary-mode-locality@2",
-   "singularity.q-joint-quasi-freeness-s-wave@3"
+   "singularity.q-joint-quasi-freeness-s-wave@4"
   ],
   "credit": [
    [
@@ -1644,7 +1644,7 @@
  },
  "dark-energy.imported-s-wave-current-algebra": {
   "assumes": [
-   "singularity.q-joint-quasi-freeness-s-wave@3"
+   "singularity.q-joint-quasi-freeness-s-wave@4"
   ],
   "credit": [
    [
@@ -1696,8 +1696,7 @@
  },
  "dark-energy.imported-walls-sphere-theorem": {
   "assumes": [
-   "scrambling.indifference-structural-premise-series@2",
-   "sheaf.tameness@1"
+   "scrambling.indifference-structural-premise-series@2"
   ],
   "credit": [
    [
@@ -1709,18 +1708,23 @@
     "Claude Fable 5",
     "mathematics and drafting",
     null
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, tameness moved from assumes to about (it is a definition)",
+    7
    ]
   ],
-  "hash": "dd23db0431b79096",
+  "hash": "1b9d3a066733be75",
   "ledger": null,
   "parts": {
-   "checks": "464e7f09b98950d7",
-   "proofs": "bdb535321700d158",
-   "rest": "5d9f2fccc699ae1a",
+   "checks": "33f37e0512d2a6df",
+   "proofs": "87305a00bf9b0e8e",
+   "rest": "fd649bfafabe1dbd",
    "statement": "1b507fd4ee232479"
   },
   "status": "proved",
-  "version": 6
+  "version": 7
  },
  "dark-energy.imported-weighted-limit-schwarzschild-singularity-matching": {
   "assumes": [],
@@ -1800,9 +1804,7 @@
   "version": 4
  },
  "dark-energy.sheaf-papers-wall-soldering-variables": {
-  "assumes": [
-   "sheaf.tameness@1"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -1818,18 +1820,23 @@
     "Claude Opus 5.5",
     "GA rewrite (coframe and metric components)",
     9
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, tameness moved from assumes to about (it is a definition)",
+    10
    ]
   ],
-  "hash": "54c9f2b5b733929a",
+  "hash": "619f1135eeba74b6",
   "ledger": null,
   "parts": {
-   "checks": "eef5fc88f16b5007",
-   "proofs": "f89ecdcb5eb26061",
-   "rest": "36880587349d3e5c",
+   "checks": "8511bebea0dca705",
+   "proofs": "477ebfcf4cb6ee26",
+   "rest": "513c808ee9e7a811",
    "statement": "7566ddf9918acde1"
   },
   "status": "proved",
-  "version": 9
+  "version": 10
  },
  "dark-energy.stelle-west-vector-frozen-point": {
   "assumes": [],
@@ -5058,7 +5065,7 @@
  "descent-lift.imported-descent-modes-univalence-supplied-class": {
   "assumes": [
    "singularity.l-boundary-mode-locality@2",
-   "singularity.p-univalence@2"
+   "synthesis.premise-univalence-outside-the-edge-premise@1"
   ],
   "credit": [
    [
@@ -5070,18 +5077,23 @@
     "Claude Fable 5",
     "mathematics and drafting",
     null
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, the assumes edge to (P) moved to the scoped premise for a mode algebra taken alone",
+    9
    ]
   ],
-  "hash": "9f9ccf0e09c8f957",
+  "hash": "4bc0aa65928d132d",
   "ledger": null,
   "parts": {
    "checks": "702ab6a967b2f099",
-   "proofs": "96ff72fd87de704d",
+   "proofs": "4e9f89061d85daab",
    "rest": "d3b65c89b700e77b",
    "statement": "67b07de51fe4bb29"
   },
   "status": "proved",
-  "version": 8
+  "version": 9
  },
  "descent-lift.imported-descent-modes-univalence-supplied-class-external": {
   "assumes": [],
@@ -7255,9 +7267,7 @@
   "version": 1
  },
  "hawking.imported-modular-descent-premises-geometric-normalisation": {
-  "assumes": [
-   "singularity.p-univalence@2"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -7283,18 +7293,23 @@
     "Claude Opus 5.5",
     "maintainer pass, pin of Premise (R) moved from assumes to uses after (R) became proved",
     9
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, the assumes edge to (P) at version 2 moved to a uses edge at version 3",
+    10
    ]
   ],
-  "hash": "946760700e0b1b2e",
+  "hash": "11a45bf8a4347c59",
   "ledger": null,
   "parts": {
    "checks": "73f60963d69f8dad",
-   "proofs": "372968df5c8f48c8",
+   "proofs": "be6a4beac6dd38e6",
    "rest": "d3b65c89b700e77b",
    "statement": "1cb138a6aceb1ca9"
   },
   "status": "proved",
-  "version": 9
+  "version": 10
  },
  "hawking.imported-modular-descent-premises-geometric-normalisation-external": {
   "assumes": [],
@@ -7403,7 +7418,7 @@
  },
  "hawking.imported-s-wave-bosonic-sector": {
   "assumes": [
-   "singularity.q-joint-quasi-freeness-s-wave@3"
+   "singularity.q-joint-quasi-freeness-s-wave@4"
   ],
   "credit": [
    [
@@ -34989,9 +35004,7 @@
   "version": 4
  },
  "odd-extensions.imported-tame-walls-exceptional-algebra-residue": {
-  "assumes": [
-   "sheaf.tameness@1"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -35002,18 +35015,23 @@
     "Claude Fable 5",
     "mathematics and drafting",
     null
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, tameness moved from assumes to about (it is a definition)",
+    5
    ]
   ],
-  "hash": "e7e7c80c15d89cbc",
+  "hash": "34613fbdf9157840",
   "ledger": null,
   "parts": {
-   "checks": "9a1ad2e6a8fe3cd3",
-   "proofs": "541e88e5f348ceaa",
-   "rest": "d3b65c89b700e77b",
+   "checks": "8751543d0af3fcde",
+   "proofs": "0ce099d29dac2db7",
+   "rest": "041e5e93613c38a1",
    "statement": "15e0829b419f2e17"
   },
   "status": "proved",
-  "version": 4
+  "version": 5
  },
  "odd-extensions.imported-towers-clock": {
   "assumes": [],
@@ -35636,9 +35654,7 @@
   "version": 5
  },
  "one-relation.imported-single-mode-thermality-modular-period": {
-  "assumes": [
-   "singularity.p-univalence@2"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -35654,18 +35670,23 @@
     "Claude Opus 5.5",
     "maintainer pass, pin of Premise (R) moved from assumes to uses after (R) became proved",
     7
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, the assumes edge to (P) at version 2 moved to a uses edge at version 3",
+    8
    ]
   ],
-  "hash": "1d5ccdc4ff8a07c9",
+  "hash": "62fdd6313b235f5e",
   "ledger": null,
   "parts": {
    "checks": "7e33585d4a2e63ab",
-   "proofs": "c3e23551ce3f9a3a",
+   "proofs": "6f6449fa9c27eddb",
    "rest": "d3b65c89b700e77b",
    "statement": "a7f13bac83ea5008"
   },
   "status": "proved",
-  "version": 7
+  "version": 8
  },
  "one-relation.imported-square-roots-real-clifford-algebras": {
   "assumes": [],
@@ -40706,9 +40727,7 @@
   "version": 2
  },
  "sheaf.conservation-degeneracy-absolute-form": {
-  "assumes": [
-   "sheaf.tameness@1"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -40719,18 +40738,23 @@
     "Claude Fable 5",
     "mathematics and drafting",
     null
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, tameness moved from assumes to about (it is a definition)",
+    5
    ]
   ],
-  "hash": "09276209658bcbbb",
+  "hash": "33f2a5df1231ee62",
   "ledger": null,
   "parts": {
-   "checks": "810f847bf39e8620",
-   "proofs": "6db96584cffa6d49",
-   "rest": "d3b65c89b700e77b",
+   "checks": "f4d6dd6aece5c9b9",
+   "proofs": "e8a8d76676997fc1",
+   "rest": "041e5e93613c38a1",
    "statement": "7cd6848d49696d81"
   },
   "status": "proved",
-  "version": 4
+  "version": 5
  },
  "sheaf.conservation-degeneracy-located": {
   "assumes": [],
@@ -40758,9 +40782,7 @@
   "version": 3
  },
  "sheaf.degeneration-sheaf": {
-  "assumes": [
-   "sheaf.tameness@1"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -40771,18 +40793,23 @@
     "Claude Fable 5",
     "mathematics and drafting",
     null
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, tameness moved from assumes to about (it is a definition)",
+    7
    ]
   ],
-  "hash": "587b50a766393a05",
+  "hash": "66d74279b3b4ceac",
   "ledger": null,
   "parts": {
-   "checks": "c4453143e152f40c",
-   "proofs": "be94996a2f5e9286",
-   "rest": "5d9f2fccc699ae1a",
+   "checks": "86972bdb7a585228",
+   "proofs": "0a40d449dbc8accd",
+   "rest": "fd649bfafabe1dbd",
    "statement": "c08dc4396f750637"
   },
   "status": "proved",
-  "version": 6
+  "version": 7
  },
  "sheaf.determinant-identity-blow-up-expansion": {
   "assumes": [],
@@ -40890,9 +40917,7 @@
   "version": 4
  },
  "sheaf.exceptional-algebra-deformation-normal-cone": {
-  "assumes": [
-   "sheaf.tameness@1"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -40903,18 +40928,23 @@
     "Claude Fable 5",
     "mathematics and drafting",
     null
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, tameness moved from assumes to about (it is a definition)",
+    6
    ]
   ],
-  "hash": "56070d6775be3475",
+  "hash": "e485789555fd82ac",
   "ledger": null,
   "parts": {
-   "checks": "270f9641371ad87d",
-   "proofs": "a2e79d023d0d6d4d",
-   "rest": "d3b65c89b700e77b",
+   "checks": "93412313da39c21d",
+   "proofs": "8d50dbc60e2b2f4c",
+   "rest": "041e5e93613c38a1",
    "statement": "36b495a3ab952122"
   },
   "status": "proved",
-  "version": 5
+  "version": 6
  },
  "sheaf.exponent-ratios-are-invariant": {
   "assumes": [],
@@ -41322,9 +41352,7 @@
   "version": 5
  },
  "sheaf.metrics-residue-square-root-twist": {
-  "assumes": [
-   "sheaf.tameness@1"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -41335,18 +41363,23 @@
     "Claude Fable 5",
     "mathematics and drafting",
     null
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, tameness moved from assumes to about (it is a definition)",
+    6
    ]
   ],
-  "hash": "5def162ff7ea4f16",
+  "hash": "ce78498f267ef56d",
   "ledger": null,
   "parts": {
-   "checks": "c2565d1b8f620aaf",
-   "proofs": "6b3c9b9754fedf14",
-   "rest": "d3b65c89b700e77b",
+   "checks": "1a3c95d2229cbc23",
+   "proofs": "124f8630109e9c46",
+   "rest": "041e5e93613c38a1",
    "statement": "7d447200eeb3a1c4"
   },
   "status": "proved",
-  "version": 5
+  "version": 6
  },
  "sheaf.no-equivariant-value-wall": {
   "assumes": [],
@@ -41374,9 +41407,7 @@
   "version": 5
  },
  "sheaf.one-sided-completion": {
-  "assumes": [
-   "sheaf.tameness@1"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -41387,18 +41418,23 @@
     "Claude Fable 5",
     "mathematics and drafting",
     null
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, tameness moved from assumes to about (it is a definition)",
+    5
    ]
   ],
-  "hash": "daeb333511226d57",
+  "hash": "313299f31368939e",
   "ledger": null,
   "parts": {
-   "checks": "b305ae5ad988944f",
-   "proofs": "460ab539a8a05590",
-   "rest": "8428bc93cb263500",
+   "checks": "61d1810518756de9",
+   "proofs": "2b66bb57c69b4bf0",
+   "rest": "d04b04c4f1089fca",
    "statement": "fbf70f55d7a9f6b5"
   },
   "status": "proved",
-  "version": 4
+  "version": 5
  },
  "sheaf.one-sided-completion-singularity": {
   "assumes": [],
@@ -41576,9 +41612,7 @@
   "version": 4
  },
  "sheaf.tame-wall-induction": {
-  "assumes": [
-   "sheaf.tameness@1"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -41589,23 +41623,26 @@
     "Claude Fable 5",
     "mathematics and drafting",
     null
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, tameness moved from assumes to about (it is a definition)",
+    6
    ]
   ],
-  "hash": "5208f8647face483",
+  "hash": "3d8567f9347c32bc",
   "ledger": null,
   "parts": {
-   "checks": "33e71854710b776f",
-   "proofs": "42d419171d54854e",
-   "rest": "8428bc93cb263500",
+   "checks": "0dc15b75b6352797",
+   "proofs": "b73637273633fb02",
+   "rest": "d04b04c4f1089fca",
    "statement": "681f2f13c4f72e18"
   },
   "status": "proved",
-  "version": 5
+  "version": 6
  },
  "sheaf.tame-walls-are-two-sided": {
-  "assumes": [
-   "sheaf.tameness@1"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -41616,18 +41653,23 @@
     "Claude Fable 5",
     "mathematics and drafting",
     null
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, tameness moved from assumes to about (it is a definition)",
+    4
    ]
   ],
-  "hash": "aa6d0098c718ed1f",
+  "hash": "f7014d1aaf881e13",
   "ledger": null,
   "parts": {
    "checks": "0a0fc2855036da45",
-   "proofs": "28b7f9217fec380f",
-   "rest": "d3b65c89b700e77b",
+   "proofs": "beec79641abb5dd8",
+   "rest": "041e5e93613c38a1",
    "statement": "01bdaf1a87c8a595"
   },
   "status": "proved",
-  "version": 3
+  "version": 4
  },
  "sheaf.tameness": {
   "assumes": [],
@@ -41641,18 +41683,28 @@
     "Claude Fable 5",
     "mathematics and drafting",
     null
+   ],
+   [
+    "Leon Butler",
+    "decision of 4 December 2026: tameness is a definition, with its scope",
+    2
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, re-kinded from postulate to definition, counting-function convention and scope note added",
+    2
    ]
   ],
-  "hash": "5adfc978f3cdd30e",
+  "hash": "1c576ee5d3f434e2",
   "ledger": null,
   "parts": {
    "checks": "c3f5c97be96adb97",
    "proofs": "2ced0a75ebab5a10",
-   "rest": "5b63229ea6eed232",
-   "statement": "a9211b59a9f52c48"
+   "rest": "3aebe3e7e0d64ee7",
+   "statement": "c7ec8e7b43c45534"
   },
-  "status": "postulate",
-  "version": 1
+  "status": "defined",
+  "version": 2
  },
  "sheaf.transversal-independence-wall": {
   "assumes": [],
@@ -42479,9 +42531,7 @@
   "version": 5
  },
  "singularity.ascended-marginals-are-diagonal": {
-  "assumes": [
-   "singularity.p-univalence@2"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -42492,18 +42542,23 @@
     "Claude Fable 5",
     "mathematics and drafting",
     null
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, the assumes edge to (P) removed: evenness is the stated hypothesis of the lemma",
+    6
    ]
   ],
-  "hash": "6ba150b7849c5b6e",
+  "hash": "5594bbcba632dbe5",
   "ledger": null,
   "parts": {
-   "checks": "58c8273a901094a3",
-   "proofs": "d73c110092b080b1",
+   "checks": "8828d3a95fb89311",
+   "proofs": "f2b9a59595d64287",
    "rest": "0da35d70dbcbeed4",
-   "statement": "6442bc921c9c27f2"
+   "statement": "d3275c606f6dcec1"
   },
   "status": "proved",
-  "version": 5
+  "version": 6
  },
  "singularity.assembled-page-curve-up-typicality": {
   "assumes": [],
@@ -42532,7 +42587,7 @@
  },
  "singularity.bosonisation-bridge-s-wave-sector": {
   "assumes": [
-   "singularity.q-joint-quasi-freeness-s-wave@3"
+   "singularity.q-joint-quasi-freeness-s-wave@4"
   ],
   "credit": [
    [
@@ -42694,8 +42749,7 @@
  },
  "singularity.chains-state-class-stability": {
   "assumes": [
-   "singularity.l-boundary-mode-locality@2",
-   "singularity.p-univalence@2"
+   "singularity.l-boundary-mode-locality@2"
   ],
   "credit": [
    [
@@ -42712,18 +42766,23 @@
     "Claude Opus 5.5",
     "maintainer pass, pin of Premise (R) moved from assumes to uses after (R) became proved",
     8
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, the assumes edge to (P) at version 2 moved to a uses edge at version 3",
+    9
    ]
   ],
-  "hash": "5142100153de4b22",
+  "hash": "5b8ba98baa158ed0",
   "ledger": null,
   "parts": {
    "checks": "16065927b43d2c31",
-   "proofs": "734a74f7b237cda1",
+   "proofs": "918c719a25aab166",
    "rest": "2949ff83db536858",
    "statement": "5e9a17ea8a36331a"
   },
   "status": "proved",
-  "version": 8
+  "version": 9
  },
  "singularity.class-relative-no-go-no-supplied": {
   "assumes": [],
@@ -43900,7 +43959,8 @@
  },
  "singularity.number-diagonal-dynamics-models-scrambling-derived": {
   "assumes": [
-   "singularity.l-boundary-mode-locality@2"
+   "singularity.l-boundary-mode-locality@2",
+   "synthesis.premise-univalence-outside-the-edge-premise@1"
   ],
   "credit": [
    [
@@ -43912,18 +43972,23 @@
     "Claude Fable 5",
     "mathematics and drafting",
     null
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, an assumes edge to the scoped univalence premise added (the lemma on ascended marginals no longer carries (P)), pin of the lemma moved",
+    5
    ]
   ],
-  "hash": "ac0634990538b4a4",
+  "hash": "027ad86a9c5e253a",
   "ledger": null,
   "parts": {
    "checks": "9e2170b86b1cc9a7",
-   "proofs": "9b5808fd52bbf0b1",
+   "proofs": "fa6a2de5c30fad7e",
    "rest": "d3b65c89b700e77b",
    "statement": "f6bfc8c697474ad8"
   },
   "status": "proved",
-  "version": 4
+  "version": 5
  },
  "singularity.p-reduced-metric-level-reading-many": {
   "assumes": [],
@@ -43956,7 +44021,10 @@
   "version": 7
  },
  "singularity.p-univalence": {
-  "assumes": [],
+  "assumes": [
+   "synthesis.premise-boundary-state-regular-at-the-edge@2",
+   "synthesis.premise-window-reading-of-the-atom-ladders@1"
+  ],
   "credit": [
    [
     "Leon Butler",
@@ -43967,18 +44035,28 @@
     "Claude Fable 5",
     "mathematics and drafting",
     null
+   ],
+   [
+    "Leon Butler",
+    "decision of 4 December 2026 (DP): (P) to become a theorem for stationary and late-time states, assuming the edge premise and the window reading, with a scoped premise for the cases the edge premise does not cover",
+    3
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer drafting of version 3: status postulate to proved, the derivation stationary-and-late-time-states from the univalence theorem for the generator modes, its proof and check, and the scope and status notes",
+    3
    ]
   ],
-  "hash": "331e221a77076a2e",
+  "hash": "3fef68106e833b15",
   "ledger": null,
   "parts": {
-   "checks": "c3f5c97be96adb97",
-   "proofs": "2ced0a75ebab5a10",
-   "rest": "4fcb822fe5f5708e",
-   "statement": "b74e2fadecc2b172"
+   "checks": "cc0ac9109a619955",
+   "proofs": "dcb08c99f4015856",
+   "rest": "bbbda14d63fd46c4",
+   "statement": "bfbb226d363a64df"
   },
-  "status": "postulate",
-  "version": 2
+  "status": "proved",
+  "version": 3
  },
  "singularity.parity-protection": {
   "assumes": [],
@@ -44147,22 +44225,32 @@
     "Claude Fable 5",
     "mathematics and drafting",
     null
+   ],
+   [
+    "Leon Butler",
+    "decision of 4 December 2026 (DQ): the state clause marked derived, the premise content the weight clause alone, the sentence 'adopted as a consequence of' corrected",
+    4
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, version 4: the two clauses separated, the state clause cited from the split of (Q) under the edge premise and the window reading, the weight clause stated as the grading at one period, the offset paragraph corrected",
+    4
    ]
   ],
-  "hash": "373d56c878e0de9d",
+  "hash": "847b45e7951e9679",
   "ledger": null,
   "parts": {
    "checks": "c3f5c97be96adb97",
    "proofs": "2ced0a75ebab5a10",
    "rest": "21420ed22109ede0",
-   "statement": "b379af6c01911f5b"
+   "statement": "ef9f779a1f2e2722"
   },
   "status": "postulate",
-  "version": 3
+  "version": 4
  },
  "singularity.r-regularity-fixed-locus": {
   "assumes": [
-   "synthesis.premise-boundary-state-regular-at-the-edge@1",
+   "synthesis.premise-boundary-state-regular-at-the-edge@2",
    "synthesis.premise-window-reading-of-the-atom-ladders@1"
   ],
   "credit": [
@@ -44190,23 +44278,26 @@
     "Claude Fable 5.2",
     "maintainer drafting of version 5: status postulate to proved, the derivation eternal-and-late-time from the edge-regularity premise and the window reading, its proof and check, and the notes on the ladder wording and on holes formed by collapse",
     5
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass",
+    6
    ]
   ],
-  "hash": "6355b4241465dcb7",
+  "hash": "3c7e6ebe5fb54e1f",
   "ledger": null,
   "parts": {
-   "checks": "4e7a66bd83444884",
-   "proofs": "2496b070c2301a86",
+   "checks": "b9fd95ad1de357ec",
+   "proofs": "75639e483d756377",
    "rest": "f3e4dea33f4dfed7",
    "statement": "9cd7b32eefcd67ce"
   },
   "status": "proved",
-  "version": 5
+  "version": 6
  },
  "singularity.rate-discharge-hypothesis-iii": {
-  "assumes": [
-   "singularity.p-univalence@2"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -44232,18 +44323,23 @@
     "Claude Opus 5.5",
     "maintainer pass, pin of Premise (R) moved from assumes to uses after (R) became proved",
     7
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, the assumes edge to (P) at version 2 moved to a uses edge at version 3",
+    8
    ]
   ],
-  "hash": "1fd21e2c9580e51a",
+  "hash": "4b62fbc34aee590f",
   "ledger": null,
   "parts": {
    "checks": "cd5289db226623d0",
-   "proofs": "d44c9ee683386554",
+   "proofs": "1fec95c9997c1763",
    "rest": "d3b65c89b700e77b",
    "statement": "e75aaf0f4e57338b"
   },
   "status": "proved",
-  "version": 7
+  "version": 8
  },
  "singularity.rate-models-kinematic-inputs-l-u": {
   "assumes": [],
@@ -47355,9 +47451,7 @@
   "version": 5
  },
  "state-selection.rate-discharge-hypothesis-iii": {
-  "assumes": [
-   "singularity.p-univalence@2"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -47378,18 +47472,23 @@
     "Claude Opus 5.5",
     "maintainer pass, pin of Premise (R) moved from assumes to uses after (R) became proved",
     11
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, the assumes edge to (P) at version 2 moved to a uses edge at version 3",
+    12
    ]
   ],
-  "hash": "e0b01be0f2b90484",
+  "hash": "57983480abaeb0ea",
   "ledger": null,
   "parts": {
    "checks": "cb1051787059125f",
-   "proofs": "27e406e00dc2b0b4",
+   "proofs": "8a53f7507b8ad382",
    "rest": "2949ff83db536858",
    "statement": "0996141f19c4ee84"
   },
   "status": "proved",
-  "version": 11
+  "version": 12
  },
  "state-selection.where-fermi-dirac-comes": {
   "assumes": [],
@@ -49248,18 +49347,23 @@
     "Claude Opus 5.5",
     "maintainer pass, postulate-table check accepts a listed postulate proved at a newer version",
     2
+   ],
+   [
+    "Claude Opus 5.5",
+    "maintainer pass, postulate-table check reads definitions and accepts a listed postulate re-kinded at a newer version",
+    3
    ]
   ],
-  "hash": "fa1a2dcd7e04f303",
+  "hash": "4ea25c919e21117d",
   "ledger": null,
   "parts": {
-   "checks": "3bdd1ddf18676ec0",
+   "checks": "6867d22cec8047c9",
    "proofs": "83abfb830b0177bc",
    "rest": "36880587349d3e5c",
    "statement": "f07ef58f5a8dd57a"
   },
   "status": "proved",
-  "version": 2
+  "version": 3
  },
  "synthesis.baryon-number-centraliser-in-the-five-mode-algebra": {
   "assumes": [],
@@ -49676,9 +49780,7 @@
   "version": 5
  },
  "synthesis.boundary-mode-thermal-entropy": {
-  "assumes": [
-   "singularity.p-univalence@2"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -49694,18 +49796,48 @@
     "Claude Opus 5.5",
     "maintainer pass, pin of Premise (R) moved from assumes to uses after (R) became proved",
     3
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, the assumes edge to (P) at version 2 moved to a uses edge at version 3",
+    4
    ]
   ],
-  "hash": "25b841bf5de32d9f",
+  "hash": "445d9732a73402b8",
   "ledger": null,
   "parts": {
    "checks": "265f906e154f12fb",
-   "proofs": "6ca81ffb47b8d36e",
+   "proofs": "d133d1a9c8999bfc",
    "rest": "d3b65c89b700e77b",
    "statement": "bbb6c7a9e3f1cdee"
   },
   "status": "proved",
-  "version": 3
+  "version": 4
+ },
+ "synthesis.boundary-tame-degenerations-double-to-tame-walls-and-the-painleve-gullstrand-class": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "0c8e89c67baac73d",
+  "ledger": null,
+  "parts": {
+   "checks": "82dd721ef292974a",
+   "proofs": "a0171b96ab6b3c94",
+   "rest": "d90fb50a4fb74b87",
+   "statement": "1954b5991877edb3"
+  },
+  "status": "proved",
+  "version": 1
  },
  "synthesis.bulk-hadamard-states-restrict-to-the-generator-condition-on-flat-null-planes": {
   "assumes": [],
@@ -50597,6 +50729,31 @@
   "status": "proved",
   "version": 3
  },
+ "synthesis.collapse-hole-dirac-modes-near-the-horizon-are-carried-between-ingoing-sheets": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "2e41a4056b77f8ae",
+  "ledger": null,
+  "parts": {
+   "checks": "effe3a67d2965769",
+   "proofs": "77a68c17e38789bc",
+   "rest": "f3e4dea33f4dfed7",
+   "statement": "1cecbdad3a9fb0aa"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.collapse-in-vacuum-regular-at-future-horizon-selects-hawking-temperature": {
   "assumes": [
    "hawking.joint-j3-s-wave-reduction@4"
@@ -51297,7 +51454,7 @@
  },
  "synthesis.counted-unit-energy-at-half-offset": {
   "assumes": [
-   "singularity.q-joint-quasi-freeness-s-wave@3"
+   "singularity.q-joint-quasi-freeness-s-wave@4"
   ],
   "credit": [
    [
@@ -51815,7 +51972,7 @@
  },
  "synthesis.de-sitter-temperature-frozen-point-norm": {
   "assumes": [
-   "singularity.p-univalence@2",
+   "synthesis.premise-univalence-outside-the-edge-premise@1",
    "synthesis.r-lambda-regularity-cosmological-horizon@5"
   ],
   "credit": [
@@ -51838,22 +51995,27 @@
     "Claude Opus 5.5",
     "unit resolution pass, the Killing flow written with the central unit of the odd extension",
     7
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, the assumes edge to (P) moved to the scoped premise for the cosmological horizon",
+    8
    ]
   ],
-  "hash": "b30668f48edabd82",
+  "hash": "f0f2266aea7adfc7",
   "ledger": null,
   "parts": {
-   "checks": "583895bc1a48fdfc",
-   "proofs": "253ad72395d1570f",
+   "checks": "e1f53539a4a78819",
+   "proofs": "fc0fffc5fbee0c35",
    "rest": "aeb6ec80bd03bb66",
-   "statement": "79b81ffe41e239fc"
+   "statement": "6a804e2132590b59"
   },
   "status": "proved",
-  "version": 7
+  "version": 8
  },
  "synthesis.de-sitter-temperature-mirror-and-status": {
   "assumes": [
-   "singularity.p-univalence@2",
+   "synthesis.premise-univalence-outside-the-edge-premise@1",
    "synthesis.r-lambda-regularity-cosmological-horizon@5"
   ],
   "credit": [
@@ -51866,23 +52028,26 @@
     "Claude Opus 5.5",
     "proposal and drafting",
     null
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, the assumes edge to (P) moved to the scoped premise for the cosmological horizon",
+    4
    ]
   ],
-  "hash": "09ecf30374c4118c",
+  "hash": "a8c1f8448b809168",
   "ledger": null,
   "parts": {
    "checks": "a138f4c875952a20",
-   "proofs": "69dfdfef367223a0",
+   "proofs": "7e4518534234f315",
    "rest": "aeb6ec80bd03bb66",
-   "statement": "bdae0b3d388d873a"
+   "statement": "5a74041d2a8212ad"
   },
   "status": "proved",
-  "version": 3
+  "version": 4
  },
  "synthesis.definite-side-rung-count-on-every-quarter-turn-lens-wall-is-the-level": {
-  "assumes": [
-   "sheaf.tameness@1"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -51893,23 +52058,26 @@
     "Claude Fable 5.2",
     "proposal and drafting",
     null
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, tameness moved from assumes to about (it is a definition)",
+    2
    ]
   ],
-  "hash": "71031e6d09ac9765",
+  "hash": "e2e08ec9951e50ba",
   "ledger": null,
   "parts": {
    "checks": "656fa7067fc38040",
-   "proofs": "6c74df9992dfc3fa",
-   "rest": "d3b65c89b700e77b",
+   "proofs": "f6bec7050079c447",
+   "rest": "041e5e93613c38a1",
    "statement": "346e0993577e208d"
   },
   "status": "proved",
-  "version": 1
+  "version": 2
  },
  "synthesis.definite-side-rung-count-on-the-quarter-turn-lens-wall-of-dimension-five": {
-  "assumes": [
-   "sheaf.tameness@1"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -51920,18 +52088,23 @@
     "Claude Fable 5.2",
     "proposal and drafting",
     null
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, tameness moved from assumes to about (it is a definition)",
+    2
    ]
   ],
-  "hash": "f01175273eb5e47c",
+  "hash": "11444c327abaa602",
   "ledger": null,
   "parts": {
    "checks": "4507fb259fec1261",
-   "proofs": "38e098d281f24e1d",
-   "rest": "d3b65c89b700e77b",
+   "proofs": "563a5f6bff96c8e2",
+   "rest": "041e5e93613c38a1",
    "statement": "a97554f5b9ae5d03"
   },
   "status": "proved",
-  "version": 1
+  "version": 2
  },
  "synthesis.density-modes-bosonise-only-along-one-null-direction": {
   "assumes": [],
@@ -52397,7 +52570,7 @@
  },
  "synthesis.electron-positron-to-muon-pairs-in-the-spacetime-algebra-lsz-tree-cross-section-and-one-loop-unitarity": {
   "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@3"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@4"
   ],
   "credit": [
    [
@@ -53455,6 +53628,31 @@
   "status": "proved",
   "version": 1
  },
+ "synthesis.free-krein-form-and-ghost-pair-forced-by-covariance-gauge-exactness-and-photon-energy": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction (the instruction to turn the most built-upon premises into theorems by any sound route, standard physics included)",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "192eb0eaec060d89",
+  "ledger": null,
+  "parts": {
+   "checks": "61ab0c0eaec9671e",
+   "proofs": "2394e019fc22e5ba",
+   "rest": "3ae2f3aba227a8a2",
+   "statement": "a7c8b708ca8a572e"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.frobenius-and-universality-in-clifford-algebras": {
   "assumes": [],
   "credit": [
@@ -54067,6 +54265,31 @@
    "proofs": "2222c2f7620c9972",
    "rest": "d3b65c89b700e77b",
    "statement": "9f9b1f4388308c9f"
+  },
+  "status": "proved",
+  "version": 1
+ },
+ "synthesis.ghost-quanta-are-unnecessary-for-free-gauge-fields-and-forced-with-odd-parity-at-second-order": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "63f30588c956d4aa",
+  "ledger": null,
+  "parts": {
+   "checks": "ff6aad4dcd5e9f95",
+   "proofs": "e8224b24510e333a",
+   "rest": "3ae2f3aba227a8a2",
+   "statement": "50349a64f06c7784"
   },
   "status": "proved",
   "version": 1
@@ -58276,9 +58499,7 @@
   "version": 1
  },
  "synthesis.interacting-fields-of-causal-perturbation-theory-keep-the-spin-statistics-connection-at-even-ghost-number": {
-  "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@3"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -58299,18 +58520,23 @@
     "Claude Opus 5.5",
     "GA rewrite (metric components as frame products)",
     4
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, the assumes edge to the Krein premise repointed to a uses edge of the free-Krein result (the one use was the free Feynman-gauge form)",
+    5
    ]
   ],
-  "hash": "0274839aee4e581a",
+  "hash": "7ec8280624dd28ea",
   "ledger": null,
   "parts": {
-   "checks": "143ac556e07ed0e9",
-   "proofs": "cd6a0b75043aa638",
+   "checks": "e051d8ca4e0280f2",
+   "proofs": "396c80db0e4c9503",
    "rest": "4879cd9d86c1b22a",
-   "statement": "e30a3321d23aba11"
+   "statement": "b9982bb2797d8321"
   },
   "status": "proved",
-  "version": 4
+  "version": 5
  },
  "synthesis.invariant-forms-on-spinor-ideal-factor-through-reversion": {
   "assumes": [],
@@ -58857,6 +59083,31 @@
   "status": "proved",
   "version": 3
  },
+ "synthesis.kerr-ring-in-the-corank-one-profile-two-tame-annuli-joined-at-corank-two-faces": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "1263503f289c6d6b",
+  "ledger": null,
+  "parts": {
+   "checks": "dd9215246e0adf33",
+   "proofs": "067f00948eaa0e8a",
+   "rest": "36880587349d3e5c",
+   "statement": "8fa97bdc8761282e"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.killing-clock-weights-binary-residue": {
   "assumes": [],
   "credit": [
@@ -59029,22 +59280,32 @@
     "Claude Opus 5.5",
     "GA rewrite (metric components as frame products)",
     3
+   ],
+   [
+    "Leon Butler",
+    "decision of 4 December 2026 (DK): the premise is split, the free clauses cited as proved, the premise keeping (K3) and the existence of the interacting charge with covariant propagators in loops",
+    4
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, restatement of the premise as (K3) and the interacting part of (K4), the free clauses cited from the results of 4 December 2026",
+    4
    ]
   ],
-  "hash": "89babb9ac7425fc6",
+  "hash": "60840a5b64d4bdb2",
   "ledger": null,
   "parts": {
    "checks": "c3f5c97be96adb97",
    "proofs": "2ced0a75ebab5a10",
    "rest": "fc42fa34a35160e7",
-   "statement": "1e4c254ff68fb4c9"
+   "statement": "f2e14ee27eaed209"
   },
   "status": "postulate",
-  "version": 3
+  "version": 4
  },
  "synthesis.krein-quartet-drops-from-the-induced-einstein-hilbert-coefficient-only-under-a-regulator-that-treats-it-alike": {
   "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@3"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@4"
   ],
   "credit": [
    [
@@ -59175,9 +59436,7 @@
   "version": 1
  },
  "synthesis.lens-space-wall-rung-count-sees-the-integral-twist": {
-  "assumes": [
-   "sheaf.tameness@1"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -59208,23 +59467,26 @@
     "Claude Opus 5.5",
     "lay and technical scope, the indefinite-side reading limited to dimension three",
     6
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, tameness moved from assumes to about (it is a definition)",
+    7
    ]
   ],
-  "hash": "fe40a7bd08c7368a",
+  "hash": "3306b9e684bf5b79",
   "ledger": null,
   "parts": {
-   "checks": "50b0703febde35ed",
-   "proofs": "d89fe48a7eb3288a",
-   "rest": "8428bc93cb263500",
+   "checks": "cf07c12c15f4bb6e",
+   "proofs": "bd84ce5134c6b594",
+   "rest": "d04b04c4f1089fca",
    "statement": "2b727a7277362874"
   },
   "status": "proved",
-  "version": 6
+  "version": 7
  },
  "synthesis.lens-space-walls-need-more-rungs-than-the-mod-two-height": {
-  "assumes": [
-   "sheaf.tameness@1"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -59245,18 +59507,23 @@
     "Claude Fable 5.2",
     "restatement of clause (2), the order of the doubled dying line given for every n by citation of the valuation result, in place of a lower bound for every n and an equality computed for n up to 8",
     3
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, tameness moved from assumes to about (it is a definition)",
+    4
    ]
   ],
-  "hash": "a2910c37df8f5b65",
+  "hash": "eb40b8ce0b70fa9e",
   "ledger": null,
   "parts": {
-   "checks": "64b53cec5e92350d",
-   "proofs": "186a59f3fd8146e4",
-   "rest": "8428bc93cb263500",
+   "checks": "493399e834104ce1",
+   "proofs": "1efa42df523baff9",
+   "rest": "d04b04c4f1089fca",
    "statement": "877102a3b1ed5233"
   },
   "status": "proved",
-  "version": 3
+  "version": 4
  },
  "synthesis.light-cone-koide-is-quarter-turn": {
   "assumes": [],
@@ -59370,7 +59637,7 @@
  },
  "synthesis.light-ray-good-part-of-a-spinor-is-two-chirality-arrays": {
   "assumes": [
-   "singularity.q-joint-quasi-freeness-s-wave@3"
+   "singularity.q-joint-quasi-freeness-s-wave@4"
   ],
   "credit": [
    [
@@ -59412,7 +59679,7 @@
  },
  "synthesis.light-ray-recurrence-test-verdict-on-generations-is-set-by-the-scalar-content": {
   "assumes": [
-   "singularity.q-joint-quasi-freeness-s-wave@3",
+   "singularity.q-joint-quasi-freeness-s-wave@4",
    "synthesis.window-reading-array-killing-energy@3"
   ],
   "credit": [
@@ -60723,7 +60990,7 @@
  },
  "synthesis.no-single-curvature-coupling-serves-the-sakharov-zero-and-the-kasner-tilt": {
   "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@3"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@4"
   ],
   "credit": [
    [
@@ -61237,7 +61504,7 @@
  },
  "synthesis.one-loop-qed-in-the-spacetime-algebra": {
   "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@3"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@4"
   ],
   "credit": [
    [
@@ -61279,7 +61546,7 @@
  },
  "synthesis.one-loop-running-coefficients-from-spacetime-algebra-spin-traces": {
   "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@3"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@4"
   ],
   "credit": [
    [
@@ -61316,7 +61583,7 @@
  },
  "synthesis.one-loop-self-energy-and-vertex-extend-with-the-ward-identity-holding-at-a-common-cut-off-length": {
   "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@3"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@4"
   ],
   "credit": [
    [
@@ -61343,7 +61610,7 @@
  },
  "synthesis.one-loop-vacuum-polarisation-extends-without-a-regulator-and-ward-preserving-extensions-differ-only-by-the-renormalisation-constants": {
   "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@3"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@4"
   ],
   "credit": [
    [
@@ -61415,7 +61682,7 @@
  },
  "synthesis.one-window-parity-recurrence-of-the-light-ray-sea-needs-twenty-four-arrays": {
   "assumes": [
-   "singularity.q-joint-quasi-freeness-s-wave@3",
+   "singularity.q-joint-quasi-freeness-s-wave@4",
    "synthesis.window-reading-array-killing-energy@3"
   ],
   "credit": [
@@ -61650,6 +61917,31 @@
   },
   "status": "proved",
   "version": 2
+ },
+ "synthesis.order-of-the-central-wall-in-the-killing-profile-charge-makes-it-second-order": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "5a15705b7c114055",
+  "ledger": null,
+  "parts": {
+   "checks": "09d150e100d67318",
+   "proofs": "cfc5361efbaafc7a",
+   "rest": "36880587349d3e5c",
+   "statement": "950fab7092d64cbf"
+  },
+  "status": "proved",
+  "version": 1
  },
  "synthesis.order-of-the-doubled-dying-line-on-quarter-turn-lens-walls-is-a-valuation-in-the-ring-of-the-quarter-turn": {
   "assumes": [],
@@ -62235,6 +62527,31 @@
   "status": "proved",
   "version": 9
  },
+ "synthesis.positive-physical-space-is-a-rank-condition-kept-by-formal-deformations-and-lost-at-rank-drops": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "fd71fa1db4e0a3b8",
+  "ledger": null,
+  "parts": {
+   "checks": "6f8fefc9489e229f",
+   "proofs": "16b9393d255121a5",
+   "rest": "3ae2f3aba227a8a2",
+   "statement": "55a9743b0dacfaa9"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.positive-rationals-are-the-squares-of-the-even-subalgebra-of-cl-three": {
   "assumes": [],
   "credit": [
@@ -62434,18 +62751,28 @@
     "Claude Fable 5.2",
     "maintainer drafting",
     null
+   ],
+   [
+    "Leon Butler",
+    "decision of 4 December 2026 (DP, with the bridge report's item C1): one version 2 in which the class clause is a hypothesis of the Hadamard form only and the collapse scope cites the field-level theorem",
+    2
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, version 2: clause (H1) moved from a standing clause to a hypothesis of forms (b) and (d) of (H3), scope (2) restated on the modes scaled into the crossing",
+    2
    ]
   ],
-  "hash": "adc9fa9f861ac4af",
+  "hash": "4fb4b91756b3828a",
   "ledger": null,
   "parts": {
    "checks": "c3f5c97be96adb97",
    "proofs": "2ced0a75ebab5a10",
    "rest": "c0df8cdcc9eedc62",
-   "statement": "351428efd34d26c6"
+   "statement": "0ed4cbe7ef8a0a7c"
   },
   "status": "postulate",
-  "version": 1
+  "version": 2
  },
  "synthesis.premise-canonical-pair-on-the-two-null-directions": {
   "assumes": [],
@@ -62596,6 +62923,31 @@
   },
   "status": "postulate",
   "version": 2
+ },
+ "synthesis.premise-univalence-outside-the-edge-premise": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "decision (4 December 2026, that (P) become a theorem for stationary and late-time states and that a scoped premise keep the cases the edge premise does not cover)",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer drafting",
+    null
+   ]
+  ],
+  "hash": "47b93c36c01f5f03",
+  "ledger": null,
+  "parts": {
+   "checks": "c3f5c97be96adb97",
+   "proofs": "2ced0a75ebab5a10",
+   "rest": "f8ce3136a40df8d6",
+   "statement": "ee7536e63715e289"
+  },
+  "status": "postulate",
+  "version": 1
  },
  "synthesis.premise-window-reading-of-the-atom-ladders": {
   "assumes": [],
@@ -62853,9 +63205,7 @@
   "version": 1
  },
  "synthesis.quarter-from-temperature": {
-  "assumes": [
-   "singularity.p-univalence@2"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -62871,18 +63221,23 @@
     "Claude Opus 5.5",
     "maintainer pass, pin of Premise (R) moved from assumes to uses after (R) became proved",
     2
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, the assumes edge to (P) at version 2 moved to a uses edge at version 3",
+    3
    ]
   ],
-  "hash": "a1ac59ca299728a5",
+  "hash": "79bbb272d31b6864",
   "ledger": null,
   "parts": {
    "checks": "b4d0977a954b4547",
-   "proofs": "c931d946c4764e5e",
+   "proofs": "2a21eed5ea7addeb",
    "rest": "d3b65c89b700e77b",
    "statement": "5e605e142aa15d0e"
   },
   "status": "proved",
-  "version": 2
+  "version": 3
  },
  "synthesis.quarter-turn-rotors-of-the-even-subalgebra-form-a-state-design-of-order-three": {
   "assumes": [],
@@ -62910,9 +63265,7 @@
   "version": 1
  },
  "synthesis.quartet-homotopy-makes-gluon-and-massive-vector-physical-states-positive-at-every-number-of-quanta": {
-  "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@3"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -62933,18 +63286,23 @@
     "Claude Opus 5.5",
     "maintainer pass on Leon's decisions, the unit named as I_4 in place of 'i = I_4' (wording)",
     4
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, the assumes edge to the Krein premise repointed to a uses edge of the free-Krein result, the Reading restated, 'nonzero' added to the null momenta",
+    5
    ]
   ],
-  "hash": "198af8b7579ef28f",
+  "hash": "99e5a2f94b6b4383",
   "ledger": null,
   "parts": {
    "checks": "7626e6a0b5a4fc24",
-   "proofs": "eae23b2ed06e4071",
+   "proofs": "a0bfb1e971f76562",
    "rest": "3ae2f3aba227a8a2",
-   "statement": "641f4beb433df0cf"
+   "statement": "92f367fa17df3093"
   },
   "status": "proved",
-  "version": 4
+  "version": 5
  },
  "synthesis.quartic-ordering-tensor-locally-trivial": {
   "assumes": [],
@@ -63197,9 +63555,7 @@
   "version": 1
  },
  "synthesis.radical-normal-tame-wall-is-a-regular-initial-surface-whose-smoothness-selects-no-state": {
-  "assumes": [
-   "sheaf.tameness@1"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -63225,18 +63581,23 @@
     "Claude Fable 5.2",
     "dated note: the clauses are about prescribed fields; the radiation-type descent hypothesis is stated for a Cauchy collar only; reference to the trace-anomaly result with its hypotheses (A) and (E); no clause changed",
     4
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, tameness moved from assumes to about (it is a definition)",
+    5
    ]
   ],
-  "hash": "bbed55c83f7c0cdd",
+  "hash": "2833c1203dfefe31",
   "ledger": null,
   "parts": {
-   "checks": "06d535394956ca82",
-   "proofs": "7cd8986783e76bc0",
-   "rest": "36880587349d3e5c",
+   "checks": "717cd60929854c3d",
+   "proofs": "9248d80095d5e1e4",
+   "rest": "513c808ee9e7a811",
    "statement": "dc28fb3d42279ebd"
   },
   "status": "proved",
-  "version": 4
+  "version": 5
  },
  "synthesis.real-structure-breaks-source-stabiliser-to-z2": {
   "assumes": [],
@@ -63444,7 +63805,7 @@
  },
  "synthesis.residue-from-mode-entropy": {
   "assumes": [
-   "singularity.p-univalence@2",
+   "synthesis.premise-univalence-outside-the-edge-premise@1",
    "synthesis.r-lambda-regularity-cosmological-horizon@5"
   ],
   "credit": [
@@ -63462,18 +63823,23 @@
     "Claude Opus 5.5",
     "maintainer pass, pin of Premise (R) moved from assumes to uses after (R) became proved",
     5
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, the assumes edge to (P) at version 2 moved to a uses edge at version 3 for the hole and to an assumes edge to the scoped premise for clause (iv)",
+    6
    ]
   ],
-  "hash": "c41231044e0b6482",
+  "hash": "eb0a88c47fa9520c",
   "ledger": null,
   "parts": {
-   "checks": "615194d62dd04a7c",
-   "proofs": "3c401951094c1da7",
+   "checks": "342810c9be793dcc",
+   "proofs": "c5b70360a259ff2f",
    "rest": "aeb6ec80bd03bb66",
-   "statement": "dc6bf2638430dbf5"
+   "statement": "4b4bf3ea0ff75ae2"
   },
   "status": "proved",
-  "version": 5
+  "version": 6
  },
  "synthesis.residues-zero-four-real-chirality-anomaly": {
   "assumes": [],
@@ -63581,6 +63947,31 @@
    "proofs": "e2ffc94e5590aa1f",
    "rest": "6a0d4959093a994c",
    "statement": "688bbba803dad8c5"
+  },
+  "status": "proved",
+  "version": 1
+ },
+ "synthesis.rotation-weight-of-the-slot-operators-and-the-spin-route-to-slot-statistics": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "bee4aabfe03d2af9",
+  "ledger": null,
+  "parts": {
+   "checks": "8551006fcd78a161",
+   "proofs": "0a945d3d55d5ef9c",
+   "rest": "d3b65c89b700e77b",
+   "statement": "ea2f4272f773dbf4"
   },
   "status": "proved",
   "version": 1
@@ -63899,7 +64290,7 @@
  },
  "synthesis.rung-field-quartics-run-to-strong-coupling-within-a-few-tev-on-the-transmutation-branch": {
   "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@3"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@4"
   ],
   "credit": [
    [
@@ -64339,9 +64730,7 @@
   "version": 1
  },
  "synthesis.self-adjoint-brst-charge-needs-a-krein-form-and-the-tower-supplies-the-ghosts": {
-  "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@3"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -64362,18 +64751,23 @@
     "Claude Opus 5.5",
     "GA rewrite (metric components as frame products)",
     4
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, the assumes edge to the Krein premise repointed to a uses edge of the free-Krein result, the Reading restated, 'nonzero' added to the null momentum",
+    5
    ]
   ],
-  "hash": "a5fa9cd30c2259c9",
+  "hash": "7de19cca586925fc",
   "ledger": null,
   "parts": {
    "checks": "a11d11de9d6ac4b7",
-   "proofs": "245ba521f72d8965",
+   "proofs": "2bac4a646ebc565f",
    "rest": "3ae2f3aba227a8a2",
-   "statement": "380226a3ad371456"
+   "statement": "e32afa2d51611302"
   },
   "status": "proved",
-  "version": 4
+  "version": 5
  },
  "synthesis.series-content-induces-a-newton-coupling-only-through-an-unfixed-cut-off": {
   "assumes": [],
@@ -64715,7 +65109,7 @@
  "synthesis.slot-module-makes-the-faces-separate-composites-and-leaves-the-generation-number-free": {
   "assumes": [
    "standard-model.slot-module-hypothesis@5",
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@3"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@4"
   ],
   "credit": [
    [
@@ -64955,6 +65349,31 @@
   "status": "proved",
   "version": 2
  },
+ "synthesis.split-of-q-under-the-edge-premise-and-the-window-reading": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction (the request that the most built-upon premises be turned into theorems by any sound route, the question of what in Premise (Q) is a theorem and what a choice, and the kill condition that the weights are a choice of window family)",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "6a941fa719641f32",
+  "ledger": null,
+  "parts": {
+   "checks": "c175b926c7157b47",
+   "proofs": "66a3254c7ffaeb76",
+   "rest": "22cd46a92ec6fa2c",
+   "statement": "8410718be995c339"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.splits-adapted-to-the-null-pairs-and-the-states-common-to-all-of-them": {
   "assumes": [
    "synthesis.premise-positivity-of-values@3"
@@ -65148,6 +65567,31 @@
   },
   "status": "proved",
   "version": 6
+ },
+ "synthesis.stationary-states-regular-at-the-edge-are-the-null-vacuum-among-all-states": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction (the request that the most built-upon premises be turned into theorems by any sound route, standard physics included, and the question of what in Premise (Q) is then a theorem)",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "fca0218facb7cf19",
+  "ledger": null,
+  "parts": {
+   "checks": "e87d0d71235c599d",
+   "proofs": "77cf0904eb6c395a",
+   "rest": "22cd46a92ec6fa2c",
+   "statement": "d0a0f0f67814757c"
+  },
+  "status": "proved",
+  "version": 1
  },
  "synthesis.stelle-west-norm-is-no-local-output": {
   "assumes": [],
@@ -65447,7 +65891,7 @@
  "synthesis.the-residue-requires-two-arrays-per-unit-on-average-and-fixes-no-grouping": {
   "assumes": [
    "singularity.c2-cell-density@4",
-   "singularity.q-joint-quasi-freeness-s-wave@3",
+   "singularity.q-joint-quasi-freeness-s-wave@4",
    "synthesis.window-reading-array-killing-energy@3"
   ],
   "credit": [
@@ -65616,9 +66060,7 @@
   "version": 1
  },
  "synthesis.three-rungs-do-not-complete-the-quarter-turn-lens-walls-on-any-side": {
-  "assumes": [
-   "sheaf.tameness@1"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -65629,18 +66071,23 @@
     "Claude Fable 5.2",
     "proposal and drafting",
     null
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, tameness moved from assumes to about (it is a definition)",
+    2
    ]
   ],
-  "hash": "26d95603dbce9cbb",
+  "hash": "bc97f66b23b8aafc",
   "ledger": null,
   "parts": {
    "checks": "9ab354ef7b9b0b64",
-   "proofs": "143889562a0c8238",
-   "rest": "8428bc93cb263500",
+   "proofs": "54f8517973f10149",
+   "rest": "d04b04c4f1089fca",
    "statement": "d4717a3f37842e50"
   },
   "status": "proved",
-  "version": 1
+  "version": 2
  },
  "synthesis.three-twistor-composites-massive": {
   "assumes": [],
@@ -66093,9 +66540,7 @@
   "version": 1
  },
  "synthesis.twisted-wall-induction-conserves-dying-line-class": {
-  "assumes": [
-   "sheaf.tameness@1"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -66111,18 +66556,23 @@
     "Claude Opus 5.5",
     "GA rewrite (wording of proof (3) aligned with the cited rung result, at reader R09's request)",
     2
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, tameness moved from assumes to about (it is a definition)",
+    3
    ]
   ],
-  "hash": "536d2b88274b309b",
+  "hash": "b2984fcee6ebbd4a",
   "ledger": null,
   "parts": {
-   "checks": "b4103ff41a8e01b4",
-   "proofs": "2fb975c954838604",
-   "rest": "8428bc93cb263500",
+   "checks": "650124cbd4447b10",
+   "proofs": "2f29f62805c3afe8",
+   "rest": "d04b04c4f1089fca",
    "statement": "6cd9dae5c508ff23"
   },
   "status": "proved",
-  "version": 2
+  "version": 3
  },
  "synthesis.twistor-flat-fields-give-nordstrom-not-einstein": {
   "assumes": [],
@@ -66261,7 +66711,7 @@
  },
  "synthesis.two-loop-qed-in-the-spacetime-algebra-continued-in-dimension-gives-the-second-beta-coefficient": {
   "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@3"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@4"
   ],
   "credit": [
    [
@@ -66327,9 +66777,7 @@
   "version": 2
  },
  "synthesis.two-rungs-need-the-doubled-dying-line-stably-trivial": {
-  "assumes": [
-   "sheaf.tameness@1"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -66345,18 +66793,23 @@
     "Claude Fable 5.2",
     "restatement, the lens-space hypotheses (L1) and (L3) replaced by citations of the stored cohomology theorem, the result left conditional on the spin class (L2)",
     2
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, tameness moved from assumes to about (it is a definition)",
+    3
    ]
   ],
-  "hash": "62f780bf9bdba9ae",
+  "hash": "869c751a537577d4",
   "ledger": null,
   "parts": {
-   "checks": "fc80a10dcc43c0f5",
-   "proofs": "14d7493abdd0314e",
-   "rest": "8428bc93cb263500",
+   "checks": "4439f6ac6c4da441",
+   "proofs": "06821f2607d39776",
+   "rest": "d04b04c4f1089fca",
    "statement": "4668edf8c77b9378"
   },
   "status": "proved",
-  "version": 2
+  "version": 3
  },
  "synthesis.two-species-floor-pairing-has-a-gapped-doublet-pair-mode-that-closes-where-it-condenses": {
   "assumes": [],
@@ -66600,6 +67053,31 @@
   "status": "proved",
   "version": 5
  },
+ "synthesis.univalence-of-killing-stationary-states-of-the-generator-modes": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction (the question, the admissible inputs and the kill condition)",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "241054df57385594",
+  "ledger": null,
+  "parts": {
+   "checks": "ec245b9e2a4896cf",
+   "proofs": "90536a9cb801a651",
+   "rest": "217b8f3b71476fb7",
+   "statement": "2d970cabedb4671b"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.untuned-fit-caps-lightest-heavy-neutrino": {
   "assumes": [
    "neutrino.r-descent-reheats-below-lower-heavy@1"
@@ -66713,9 +67191,7 @@
   "version": 2
  },
  "synthesis.wall-class-one-rung-obstruction": {
-  "assumes": [
-   "sheaf.tameness@1"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -66731,18 +67207,23 @@
     "Claude Opus 5.5",
     "maintainer pass, references to the conjecture's clause (a) dated at Leon's decisions",
     3
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, tameness moved from assumes to about (it is a definition)",
+    4
    ]
   ],
-  "hash": "4b1b46f100fe3b11",
+  "hash": "1a1de3b17ecf2a35",
   "ledger": null,
   "parts": {
-   "checks": "44b7cece4723d840",
-   "proofs": "5e953e10b6f6370f",
-   "rest": "8428bc93cb263500",
+   "checks": "6ae11bf6fec65568",
+   "proofs": "8871e07c425fcfbb",
+   "rest": "d04b04c4f1089fca",
    "statement": "6ce6599fd7b956c2"
   },
   "status": "proved",
-  "version": 3
+  "version": 4
  },
  "synthesis.wall-conjugation-invariance-on-a-radiation-type-descent-floors-the-dirac-deposit-and-selects-none": {
   "assumes": [],
@@ -66770,9 +67251,7 @@
   "version": 1
  },
  "synthesis.wall-rung-count-is-height-of-dying-line-class": {
-  "assumes": [
-   "sheaf.tameness@1"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -66788,18 +67267,23 @@
     "Claude Opus 5.5",
     "consistency pass, torus-wall half-angle sine renamed sigma, freeing s for G^{-1}(u,u)",
     2
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, tameness moved from assumes to about (it is a definition)",
+    3
    ]
   ],
-  "hash": "e1fa09d707e3700b",
+  "hash": "b654c60666ccccbc",
   "ledger": null,
   "parts": {
-   "checks": "8c18e72768b07051",
-   "proofs": "0f84314a187883b6",
-   "rest": "8428bc93cb263500",
+   "checks": "c4d7267e5af7712e",
+   "proofs": "0314cc1a189509a3",
+   "rest": "d04b04c4f1089fca",
    "statement": "64030bc7eeecb5ec"
   },
   "status": "proved",
-  "version": 2
+  "version": 3
  },
  "synthesis.weak-factor-rotor-lattice-strong-coupling-area-law": {
   "assumes": [],
@@ -67517,9 +68001,7 @@
   "version": 3
  },
  "tower.answers-iteration-question": {
-  "assumes": [
-   "sheaf.tameness@1"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -67530,18 +68012,23 @@
     "Claude Fable 5",
     "mathematics and drafting",
     null
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, tameness moved from assumes to about (it is a definition)",
+    6
    ]
   ],
-  "hash": "0e6421408d903abf",
+  "hash": "0db8d1e00972eaeb",
   "ledger": null,
   "parts": {
    "checks": "4abbd39f89fe193b",
-   "proofs": "dbc1e1718eb05f60",
-   "rest": "33009deb10105397",
+   "proofs": "c44fa4e6d721fe5f",
+   "rest": "e6fde1cda201ffdb",
    "statement": "70ba90546d28388a"
   },
   "status": "proved",
-  "version": 5
+  "version": 6
  },
  "tower.car-limit-even-charge": {
   "assumes": [],
@@ -67879,9 +68366,7 @@
   "version": 5
  },
  "tower.wall-package": {
-  "assumes": [
-   "sheaf.tameness@1"
-  ],
+  "assumes": [],
   "credit": [
    [
     "Leon Butler",
@@ -67892,18 +68377,23 @@
     "Claude Fable 5",
     "mathematics and drafting",
     null
+   ],
+   [
+    "Claude Fable 5.2",
+    "maintainer pass, tameness moved from assumes to about (it is a definition)",
+    6
    ]
   ],
-  "hash": "1945a067ad2df569",
+  "hash": "99482f41a13bdbce",
   "ledger": null,
   "parts": {
-   "checks": "cc0a6b121d3a1fab",
-   "proofs": "c976231c9782cc1e",
-   "rest": "8428bc93cb263500",
+   "checks": "9ff462630d3dfebf",
+   "proofs": "a9cc82a50f4bebfa",
+   "rest": "d04b04c4f1089fca",
    "statement": "f25fa5aff556d72c"
   },
   "status": "proved",
-  "version": 5
+  "version": 6
  },
  "tower.witt-index-quantum-capacity": {
   "assumes": [],

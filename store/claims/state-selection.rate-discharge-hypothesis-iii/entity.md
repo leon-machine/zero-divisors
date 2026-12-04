@@ -1,7 +1,7 @@
 ---
 id: state-selection.rate-discharge-hypothesis-iii
 kind: claim
-version: 11
+version: 12
 title: The rate under the geometric modular condition, with hypothesis (iii) presupposed
 status: proved
 region: state-selection
@@ -25,6 +25,10 @@ credit:
   role: maintainer pass, pin of Premise (R) moved from assumes to uses after (R) became proved
   version: 11
   source: maintainer pass 2026-12-04
+- name: Claude Fable 5.2
+  role: 'maintainer pass, the assumes edge to (P) at version 2 moved to a uses edge at version 3'
+  version: 12
+  source: maintainer pass 2026-12-04
 review: typed
 about:
 - obj.singularity.geometric-modular-condition-g
@@ -35,9 +39,8 @@ derivations:
   - state-selection.euclidean-partner-curvature-selected@5
   - singularity.kms-uniqueness-factor@6
   - singularity.universality-temperature-under-g@4
-  - singularity.r-regularity-fixed-locus@5
-  assumes:
-  - singularity.p-univalence@2
+  - singularity.r-regularity-fixed-locus@6
+  - singularity.p-univalence@3
   proof: proof-main.tex
 checked_by:
 - kind: proof
@@ -56,6 +59,10 @@ locators:
   label: thm:rate
   line: 282
 extraction:
+  maintainer_pass_2026_12_04:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Edge moved at Leon''s decision of 4 December 2026 (DP): Premise (P), singularity.p-univalence, is a theorem at its version 3 for the stationary and late-time states of a hole''s boundary modes, given clauses (H0), (H2) of the edge premise and clauses (W1), (W3) of the window reading; this result uses (P) on a hole''s boundary modes together with (R) version 5, which already rests on those two premises, so its assumes edge to (P) at version 2 becomes a uses edge at version 3 and nothing is added to what it holds given. Statement, proof and check unchanged; where the text says ''Premise'' of (P) it now refers to a theorem with named hypotheses.'
   maintainer_pass_r_theorem:
     by: maintainer-2026-12-04
     date: '2026-12-04'

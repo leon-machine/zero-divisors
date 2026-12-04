@@ -23,7 +23,7 @@ about:
 derivations:
 - name: main
   uses:
-  - descent-lift.imported-descent-modes-univalence-supplied-class@8
+  - descent-lift.imported-descent-modes-univalence-supplied-class@9
   - descent-lift.lift-costs-one-rung-per-mode@4
   proof: proof-main.tex
 checked_by:

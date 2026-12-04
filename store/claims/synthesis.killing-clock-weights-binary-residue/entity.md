@@ -36,8 +36,8 @@ derivations:
   - hawking.modular-structure-completed-pair@4
   - scrambling.boundary-mode-space-matrix@4
   - singularity.plane-rate@4
-  - synthesis.boundary-mode-thermal-entropy@3
-  - synthesis.residue-from-mode-entropy@5
+  - synthesis.boundary-mode-thermal-entropy@4
+  - synthesis.residue-from-mode-entropy@6
   - synthesis.residue-common-weight-particle-hole@5
   proof: proof-main.tex
 checked_by:

@@ -1,7 +1,7 @@
 ---
 id: odd-extensions.imported-tame-walls-exceptional-algebra-residue
 kind: claim
-version: 4
+version: 5
 title: 'Imported: tame walls, the exceptional algebra, the residue, and conservation'
 status: proved
 region: odd-extensions
@@ -17,16 +17,20 @@ credit:
 - name: Claude Fable 5
   role: mathematics and drafting
   source: authorship disclosure of T14a, deposited version
+- name: Claude Fable 5.2
+  role: maintainer pass, tameness moved from assumes to about (it is a definition)
+  version: 5
+  source: maintainer pass 2026-12-04
 review: typed
+about:
+- sheaf.tameness
 derivations:
 - name: main
   uses:
-  - sheaf.conservation-degeneracy-absolute-form@4
-  - sheaf.exceptional-algebra-deformation-normal-cone@5
+  - sheaf.conservation-degeneracy-absolute-form@5
+  - sheaf.exceptional-algebra-deformation-normal-cone@6
   - sheaf.invariant-form-t3@2
-  - sheaf.metrics-residue-square-root-twist@5
-  assumes:
-  - sheaf.tameness@1
+  - sheaf.metrics-residue-square-root-twist@6
   proof: proof-main.tex
 checked_by:
 - kind: proof
@@ -63,6 +67,10 @@ extraction:
       the remark on signatures in its provenance has no separate store entity. Levels pass: all three
       plain levels now name the tameness hypothesis, and the lay level and one-liner keep the both-sides-nonempty
       condition on conservation.'
+  maintainer_pass_2026_12_04:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Version 4 -> 5, at Leon''s decision of 4 December 2026 that tameness is a definition: sheaf.tameness moved from the assumes list to about; statement, proof and checks unchanged.'
 ---
 
 ## formal

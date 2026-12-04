@@ -34,7 +34,7 @@ derivations:
 - name: main
   uses:
   - dark-energy.frozen-point-makes-stelle-west-vector@7
-  - dark-energy.imported-walls-sphere-theorem@6
+  - dark-energy.imported-walls-sphere-theorem@7
   proof: proof-main.tex
 checked_by:
 - kind: legacy

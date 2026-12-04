@@ -1,7 +1,7 @@
 ---
 id: tower.answers-iteration-question
 kind: claim
-version: 5
+version: 6
 title: Answers to the iteration question
 status: proved
 region: tower
@@ -17,18 +17,21 @@ credit:
 - name: Claude Fable 5
   role: mathematics and drafting
   source: authorship disclosure of T03, deposited version
+- name: Claude Fable 5.2
+  role: maintainer pass, tameness moved from assumes to about (it is a definition)
+  version: 6
+  source: maintainer pass 2026-12-04
 review: typed
 about:
 - obj.tower.tower
+- sheaf.tameness
 derivations:
 - name: main
   uses:
-  - tower.wall-package@5
+  - tower.wall-package@6
   - tower.rigidity-clock-frozen@5
   - tower.algebraic-limit-even-charge@3
   - tower.car-limit-even-charge@6
-  assumes:
-  - sheaf.tameness@1
   proof: proof-main.tex
 checked_by:
 - kind: check
@@ -71,6 +74,10 @@ extraction:
     - tower.car-limit-even-charge
     - tower.rigidity-clock-frozen
     - sheaf.tameness
+  maintainer_pass_2026_12_04:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Version 5 -> 6, at Leon''s decision of 4 December 2026 that tameness is a definition: sheaf.tameness moved from the assumes list to about; statement, proof and checks unchanged.'
 ---
 
 ## formal

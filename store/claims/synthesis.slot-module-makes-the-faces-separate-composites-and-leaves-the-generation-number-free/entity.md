@@ -30,7 +30,7 @@ derivations:
   - synthesis.imported-witten-global-su2-anomaly@1
   assumes:
   - standard-model.slot-module-hypothesis@5
-  - synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@3
+  - synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@4
   proof: proof-main.tex
 checked_by:
 - kind: check

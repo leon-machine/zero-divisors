@@ -21,8 +21,8 @@ review: draft
 derivations:
 - name: main
   uses:
-  - sheaf.conservation-degeneracy-absolute-form@4
-  - synthesis.wall-class-one-rung-obstruction@3
+  - sheaf.conservation-degeneracy-absolute-form@5
+  - synthesis.wall-class-one-rung-obstruction@4
   - odd-extensions.imported-minimal-completion-degenerate-algebra-rule@5
   - std-algebra.periodicity@2
   proof: proof-main.tex

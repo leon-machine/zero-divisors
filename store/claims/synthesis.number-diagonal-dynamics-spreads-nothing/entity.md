@@ -30,7 +30,7 @@ derivations:
 - name: main
   uses:
   - singularity.modular-structure-completed-pair@5
-  - singularity.number-diagonal-dynamics-models-scrambling-derived@4
+  - singularity.number-diagonal-dynamics-models-scrambling-derived@5
   - synthesis.phase-flow-is-time-rotor-flow-kms-continuation@4
   proof: proof-main.tex
 checked_by:

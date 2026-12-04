@@ -1,7 +1,7 @@
 ---
 id: synthesis.band-data-of-the-descent-two-models-against-the-postulates-and-later-sources-on-a-scope
 kind: claim
-version: 2
+version: 3
 title: 'Band data of the descent: two models against the 74 postulates; later sources on a scope'
 status: proved
 region: synthesis
@@ -20,6 +20,10 @@ credit:
 - name: Claude Opus 5.5
   role: maintainer pass, postulate-table check accepts a listed postulate proved at a newer version
   version: 2
+  source: maintainer pass 2026-12-04
+- name: Claude Opus 5.5
+  role: maintainer pass, postulate-table check reads definitions and accepts a listed postulate re-kinded at a newer version
+  version: 3
   source: maintainer pass 2026-12-04
 review: draft
 about:
@@ -57,6 +61,10 @@ lineage:
   - synthesis.pati-salam-chain-defects-cannot-source-spectrum
   - synthesis.quasi-free-deposit-is-vacuum-plus-shot-noise
 extraction:
+  maintainer_pass_2026_12_04_version_3:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: Version 2 -> 3. Premise (P) was proved at its version 3 and sheaf.tameness re-kinded as a definition (moved to store/objects) on 4 December 2026, so the table's check now reads store/objects as well and accepts a listed postulate proved or defined at a newer version; the table and the statement are unchanged.
   maintainer_pass_r_theorem:
     by: maintainer-2026-12-04
     date: '2026-12-04'

@@ -1,7 +1,7 @@
 ---
 id: synthesis.lens-space-walls-need-more-rungs-than-the-mod-two-height
 kind: claim
-version: 3
+version: 4
 title: Lens-space walls need more rungs than the mod-2 height, without bound
 status: proved
 region: synthesis
@@ -25,6 +25,10 @@ credit:
   role: restatement of clause (2), the order of the doubled dying line given for every n by citation of the valuation result, in place of a lower bound for every n and an equality computed for n up to 8
   version: 3
   source: run 2026-11-24-number-theory
+- name: Claude Fable 5.2
+  role: maintainer pass, tameness moved from assumes to about (it is a definition)
+  version: 4
+  source: maintainer pass 2026-12-04
 amendments:
 - version: 3
   kind: restatement
@@ -33,17 +37,16 @@ amendments:
 review: draft
 about:
 - obj.sheaf.collar-data-coupling
+- sheaf.tameness
 derivations:
 - name: main
   uses:
-  - synthesis.wall-rung-count-is-height-of-dying-line-class@2
-  - synthesis.lens-space-wall-rung-count-sees-the-integral-twist@6
-  - sheaf.degeneration-sheaf@6
+  - synthesis.wall-rung-count-is-height-of-dying-line-class@3
+  - synthesis.lens-space-wall-rung-count-sees-the-integral-twist@7
+  - sheaf.degeneration-sheaf@7
   - sheaf.imported-real-line-bundles@1
   - synthesis.cohomology-of-the-quarter-turn-lens-spaces-from-the-equivariant-cell-structure@1
   - synthesis.order-of-the-doubled-dying-line-on-quarter-turn-lens-walls-is-a-valuation-in-the-ring-of-the-quarter-turn@1
-  assumes:
-  - sheaf.tameness@1
   proof: proof-main.tex
 checked_by:
 - kind: check
@@ -101,6 +104,10 @@ extraction:
     proves k >= 3 on L^5(4) and L^7(4) by the spin class q1, so the failure
     of k = ht on indefinite sides starts in dimension five, and builds walls of physical type (1, 2n+1) for every n; this
     result owns the general K obstruction and the unbounded excess. Transport-absent: the result is bundle topology of the stored wall setting.
+  maintainer_pass_2026_12_04:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Version 3 -> 4, at Leon''s decision of 4 December 2026 that tameness is a definition: sheaf.tameness moved from the assumes list to about; statement, proof and checks unchanged.'
 outside_ga:
   kind: other
   why: 'Clauses (1) and (2) compute in the complex K-ring of the wall, a ring of stable classes of complex vector bundles with its lambda-operations; the lambda-operations are taken from the literature as the explicit hypothesis (L1) of the statement (cited from memory, not in the store) and the K-ring of the lens spaces from the stored cohomology theorem. The complex structure of the doubled dying line is the unit bivector of each fibre plane of L + L, as in the parent lens-space result; the K-ring itself and the ring map to the Gaussian integers (written with the GA unit I = e1e2, I^2 = -1) are not geometric-algebra statements.'

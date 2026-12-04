@@ -1,7 +1,7 @@
 ---
 id: synthesis.three-rungs-do-not-complete-the-quarter-turn-lens-walls-on-any-side
 kind: claim
-version: 1
+version: 2
 title: 'Three rungs fail on quarter-turn lens walls from dimension five (five given spin class)'
 status: proved
 region: synthesis
@@ -17,21 +17,24 @@ credit:
 - name: Claude Fable 5.2
   role: proposal and drafting
   source: run 2026-11-09-bridges
+- name: Claude Fable 5.2
+  role: maintainer pass, tameness moved from assumes to about (it is a definition)
+  version: 2
+  source: maintainer pass 2026-12-04
 review: draft
 about:
 - obj.sheaf.collar-data-coupling
+- sheaf.tameness
 derivations:
 - name: main
   uses:
-  - synthesis.wall-rung-count-is-height-of-dying-line-class@2
-  - synthesis.two-rungs-need-the-doubled-dying-line-stably-trivial@2
-  - synthesis.lens-space-walls-need-more-rungs-than-the-mod-two-height@3
+  - synthesis.wall-rung-count-is-height-of-dying-line-class@3
+  - synthesis.two-rungs-need-the-doubled-dying-line-stably-trivial@3
+  - synthesis.lens-space-walls-need-more-rungs-than-the-mod-two-height@4
   - synthesis.cohomology-of-the-quarter-turn-lens-spaces-from-the-equivariant-cell-structure@1
   - synthesis.imported-atiyah-hirzebruch-filtration-of-complex-k-theory@1
   - synthesis.imported-whitney-product-formula-and-projective-space@2
   - sheaf.imported-real-line-bundles@1
-  assumes:
-  - sheaf.tameness@1
   proof: proof-main.tex
 checked_by:
 - kind: check
@@ -77,6 +80,10 @@ extraction:
     theorem extended by cohomology with local coefficients and the obstruction to a section of a circle bundle
     that need not be orientable; the extension is stated in the formal level and is not in the store. Transport-absent:
     bundle topology of the stored wall setting.
+  maintainer_pass_2026_12_04:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Version 1 -> 2, at Leon''s decision of 4 December 2026 that tameness is a definition: sheaf.tameness moved from the assumes list to about; statement, proof and checks unchanged.'
 outside_ga:
   kind: other
   why: 'Clauses (1) to (3) are statements about real vector bundles over the wall, their Stiefel-Whitney classes, cohomology with twisted integer coefficients and the complex K-ring; none is a geometric-algebra identity. The algebra enters in the quarter turn v -> v . B of the stored lens walls, in the embedding of the dying line by a map that anticommutes with it, and in the ring map of the K-ring to span{1, e1e2}.'

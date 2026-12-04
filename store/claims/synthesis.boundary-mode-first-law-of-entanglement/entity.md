@@ -35,7 +35,7 @@ derivations:
   uses:
   - hawking.i-state@4
   - state-selection.partner-purification-are-canonical@5
-  - synthesis.boundary-mode-thermal-entropy@3
+  - synthesis.boundary-mode-thermal-entropy@4
   - angle.imported-theorems-deliver-their-hypotheses@3
   - synthesis.imported-jacobson-entanglement-equilibrium-2016@2
   proof: proof-main.tex

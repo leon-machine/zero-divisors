@@ -31,6 +31,7 @@ EDGE_PREMISE_ID = "synthesis.premise-boundary-state-regular-at-the-edge"
 READING_ID = "synthesis.premise-window-reading-of-the-atom-ladders"
 ETERNAL_ID = "synthesis.r-on-the-eternal-hole-from-boost-stationarity-and-a-local-condition-at-the-edge"
 WINDOW_ID = "synthesis.ladder-wording-of-r-on-window-modes-of-the-continuum-i-state"
+ALL_STATES_ID = "synthesis.stationary-states-regular-at-the-edge-are-the-null-vacuum-among-all-states"
 
 # rational points (cos, sin) of the unit circle: the half angles t w / 2 of the flow at sample times
 PHASES = ((F(1), F(0)), (F(3, 5), F(4, 5)), (F(5, 13), F(-12, 13)), (F(-7, 25), F(24, 25)))
@@ -156,6 +157,7 @@ def atom_is_the_ladder_of_the_reading():
 
 def check_displayed_relation_on_atom_ladders_from_the_edge_premise_and_the_window_reading():
     premise(EDGE_PREMISE_ID)
+    premise(ALL_STATES_ID)
     premise(READING_ID)
     premise(ETERNAL_ID)
     premise(WINDOW_ID)
@@ -211,6 +213,7 @@ def check_displayed_relation_fails_off_the_period_the_weight_and_the_orientation
 
 def check_state_at_another_period_puts_the_weight_outside_the_window():
     premise(EDGE_PREMISE_ID)
+    premise(ALL_STATES_ID)
     premise(ETERNAL_ID)
     premise(WINDOW_ID)
     # a stationary quasi-free state that is not the one the edge premise gives: the Fermi state at

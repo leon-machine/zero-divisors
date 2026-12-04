@@ -26,7 +26,7 @@ derivations:
 - name: main
   uses:
   - singularity.modular-descent@9
-  - singularity.chains-state-class-stability@8
+  - singularity.chains-state-class-stability@9
   proof: proof-main.tex
 checked_by:
 - kind: check

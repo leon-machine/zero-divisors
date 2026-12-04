@@ -47,7 +47,6 @@ def model(i):
 
 
 def check_soldering_form_acquires_half_power_pole():
-    premise("sheaf.tameness")
     premise("sheaf.metrics-residue-square-root-twist")
     for i in range(3):
         G, lam, G1 = model(i)
@@ -86,7 +85,6 @@ def in_span(vec, basis):
 
 
 def check_weighted_chart_and_seven_dim_stabiliser():
-    premise("sheaf.tameness")
     for i in range(3):
         G, lam, G1 = model(i)
         eta0 = [[G[a][c].eval(0) for c in range(4)] for a in range(4)]

@@ -26,7 +26,7 @@ functions:
 untouched_premises:
   descent-lift.imported-descent-modes-univalence-supplied-class-external: "external literature record for the cited results; no computable content"
   singularity.l-boundary-mode-locality: "hypothesis that the boundary-mode dynamics is local; no computable content (the check only shows pairing is outside the supplied class)"
-  singularity.p-univalence: "the univalence premise itself; the check computes only the even subalgebra dimension, the rule being a physical postulate"
+  synthesis.premise-univalence-outside-the-edge-premise: "the univalence premise for a mode algebra taken alone (clause (b)); the check computes only the even subalgebra dimension, the rule being a postulate"
 judge:
   by: coverage-judge-2026-10-23
   date: '2026-10-23'

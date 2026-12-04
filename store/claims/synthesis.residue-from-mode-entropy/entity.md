@@ -1,7 +1,7 @@
 ---
 id: synthesis.residue-from-mode-entropy
 kind: claim
-version: 5
+version: 6
 title: The calibration residue re-expressed as a reciprocal mode entropy
 status: proved
 region: synthesis
@@ -21,20 +21,25 @@ credit:
   role: maintainer pass, pin of Premise (R) moved from assumes to uses after (R) became proved
   version: 5
   source: maintainer pass 2026-12-04
+- name: Claude Fable 5.2
+  role: 'maintainer pass, the assumes edge to (P) at version 2 moved to a uses edge at version 3 for the hole and to an assumes edge to the scoped premise for clause (iv)'
+  version: 6
+  source: maintainer pass 2026-12-04
 review: draft
 about:
 - obj.synthesis.cosmological-horizon-boundary-modes
 derivations:
 - name: main
   uses:
-  - synthesis.boundary-mode-thermal-entropy@3
-  - synthesis.quarter-from-temperature@2
+  - synthesis.boundary-mode-thermal-entropy@4
+  - synthesis.quarter-from-temperature@3
   - synthesis.de-sitter-entropy-pi-n-squared@6
-  - synthesis.de-sitter-temperature-frozen-point-norm@7
-  - singularity.r-regularity-fixed-locus@5
+  - synthesis.de-sitter-temperature-frozen-point-norm@8
+  - singularity.r-regularity-fixed-locus@6
+  - singularity.p-univalence@3
   assumes:
-  - singularity.p-univalence@2
   - synthesis.r-lambda-regularity-cosmological-horizon@5
+  - synthesis.premise-univalence-outside-the-edge-premise@1
   proof: proof-main.tex
 checked_by:
 - kind: check
@@ -49,6 +54,10 @@ lineage:
   - singularity.q-joint-quasi-freeness-s-wave
   - synthesis.de-sitter-mode-count
 extraction:
+  maintainer_pass_2026_12_04:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Edge moved at Leon''s decision of 4 December 2026 (DP): Premise (P), singularity.p-univalence, is a theorem at its version 3 for the stationary and late-time states of a hole''s boundary modes, given clauses (H0), (H2) of the edge premise and clauses (W1), (W3) of the window reading; this result uses (P) on a hole''s boundary modes together with (R) version 5, which already rests on those two premises, so its assumes edge to (P) at version 2 becomes a uses edge at version 3 and nothing is added to what it holds given. Statement, proof and check unchanged; where the text says ''Premise'' of (P) it now refers to a theorem with named hypotheses. Clause (iv) uses (P) on the cosmological horizon''s boundary modes, to which the edge premise does not apply; for it an assumes edge to synthesis.premise-univalence-outside-the-edge-premise@1 is added (clause (a) there), named in the formal level and the proof and excused in coverage.yaml. That premise is (P) as it was, restricted to those modes, and it was already in this result''s past cone through the de Sitter temperature result.'
   maintainer_pass_r_theorem:
     by: maintainer-2026-12-04
     date: '2026-12-04'
@@ -71,7 +80,7 @@ Write $\kappa_{c} := |J|/A$ for the residue, the counted modes per Planck area o
 \item[(i)] $\kappa_{c} = 1/(4\langle s\rangle)$: the residue is the reciprocal of four times the counted modes' mean thermal entropy;
 \item[(ii)] $\kappa_{c} \ge 1/(4\ln 2)$, with equality if and only if every counted mode has zero Killing weight. The capacity-convention residue of T08, and with it the registered value $\nu = 1/(16\pi\ln 2)$ of the boundary-mode prediction, is therefore, under this hypothesis, equivalent to the counted modes being at zero weight, maximally mixed; a count that includes modes of nonzero weight needs more of them;
 \item[(iii)] $\ln 2$ enters the residue as the entropy of a maximally mixed fermion, as T08's own remark on $\nu$ records, not through any count, which is consistent with T08's proof that no rational recount of the exceptional set reaches $1/(4\ln 2)$;
-\item[(iv)] the same holds at the cosmological horizon under (P) and (R$_{\Lambda}$) (Premise \claimref{synthesis.r-lambda-regularity-cosmological-horizon}), with $S_{\Lambda} = \pi N^{2}$ (Theorem \claimref{synthesis.de-sitter-entropy-pi-n-squared}) and the temperature $\kappa_{\Lambda}/2\pi$ (Theorem \claimref{synthesis.de-sitter-temperature-frozen-point-norm}) in place of the hole's: if the cosmological horizon's counted modes carry its entropy, $|J| > \pi N^{2}/\ln 2$, strictly, since the Definition \claimref{obj.synthesis.cosmological-horizon-boundary-modes} requires $\omega_{j} > 0$; under the hypothesis the capacity value of Theorem \claimref{synthesis.de-sitter-mode-count} is then excluded;
+\item[(iv)] the same holds at the cosmological horizon under (P) for that horizon's modes (clause (a) of Premise \claimref{synthesis.premise-univalence-outside-the-edge-premise}; the theorem (P) covers a hole's stationary and late-time states only) and (R$_{\Lambda}$) (Premise \claimref{synthesis.r-lambda-regularity-cosmological-horizon}), with $S_{\Lambda} = \pi N^{2}$ (Theorem \claimref{synthesis.de-sitter-entropy-pi-n-squared}) and the temperature $\kappa_{\Lambda}/2\pi$ (Theorem \claimref{synthesis.de-sitter-temperature-frozen-point-norm}) in place of the hole's: if the cosmological horizon's counted modes carry its entropy, $|J| > \pi N^{2}/\ln 2$, strictly, since the Definition \claimref{obj.synthesis.cosmological-horizon-boundary-modes} requires $\omega_{j} > 0$; under the hypothesis the capacity value of Theorem \claimref{synthesis.de-sitter-mode-count} is then excluded;
 \item[(v)] (the energy tension) for $x > 0$, $\beta\omega n < s(x)$, so the counted modes' Killing excitation energy $E$ satisfies $\beta E < \sum_{j} s(x_{j}) = A/4$, that is $E < TS = M/2$, and $E = 0$ in the equality case of (ii): the internal energy $M$ of Theorem \claimref{synthesis.quarter-from-temperature} is not the counted modes' energy, and read literally the two hypotheses together exclude the equality case of (ii);
 \item[(vi)] (Premise (Q) taken literally) with the weights $\omega_{k} = \kappa k$ of (Q), one zero-weight mode per array and the rest at $x = 2\pi|k|$, an array carries $\ln 2 + \varepsilon$ nats, $\varepsilon = 2\sum_{k \ge 1} s(2\pi k) \in (0.02724, 0.02726)$, so $\ln 2 + \varepsilon \in (0.7203, 0.7205)$. Counting every mode of an array drives $\langle s\rangle$ to $0$ and $\kappa_{c}$ upwards; counting arrays gives $1/(4(\ln 2 + \varepsilon)) \in (0.3469, 0.3471)$ arrays per Planck area per period, against the registered $1/(4\ln 2) = 0.3607$; counting only the zero-weight modes leaves $\varepsilon$ nats per array outside $A/4$. So no reading of (Q) reproduces the registered value.
 \end{enumerate}

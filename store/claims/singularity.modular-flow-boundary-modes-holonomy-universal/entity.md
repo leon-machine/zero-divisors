@@ -29,7 +29,7 @@ derivations:
   - singularity.imported-interior-collar-kasner-form@7
   - singularity.modular-structure-completed-pair@5
   - singularity.plane-rate@4
-  - singularity.r-regularity-fixed-locus@5
+  - singularity.r-regularity-fixed-locus@6
   proof: proof-main.tex
 checked_by:
 - kind: legacy

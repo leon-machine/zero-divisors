@@ -196,7 +196,7 @@ def check_interaction_monomials_are_lorentz_scalars_even_in_spinors_and_ghosts()
 
 def check_feynman_gauge_potential_is_local_only_in_the_krein_form():
     premise("synthesis.locality-of-the-attached-free-fields-fixes-their-statistics")
-    premise("synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields")  # (K1): the Gupta-Bleuler form of the potential
+    premise("synthesis.free-krein-form-and-ghost-pair-forced-by-covariance-gauge-exactness-and-photon-energy")  # the Gupta-Bleuler form of the potential, forced for the free field (its clause (iii))
     premise("synthesis.self-adjoint-brst-charge-needs-a-krein-form-and-the-tower-supplies-the-ghosts")
     # Gupta-Bleuler: [a_mu, a_nu^dagger] = -g_mu nu; polarisation sum on test vectors a, b is
     # sum_mu (-g_mu mu)(a.g_mu)(g_mu.b) / g_mu mu^2 = -a.b, independent of k: degree 0

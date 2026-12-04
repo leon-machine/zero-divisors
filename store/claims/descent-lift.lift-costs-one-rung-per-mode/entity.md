@@ -23,7 +23,7 @@ about:
 derivations:
 - name: main
   uses:
-  - descent-lift.imported-descent-modes-univalence-supplied-class@8
+  - descent-lift.imported-descent-modes-univalence-supplied-class@9
   - descent-lift.imported-stinespring-kraus-choi@1
   - descent-lift.imported-thouless-states-witt-vacua@5
   - descent-lift.kraus-form-descent-even-states@6

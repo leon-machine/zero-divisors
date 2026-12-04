@@ -1,7 +1,7 @@
 ---
 id: sheaf.metrics-residue-square-root-twist
 kind: claim
-version: 5
+version: 6
 title: The metric's residue, and the square-root twist
 status: proved
 region: sheaf
@@ -17,14 +17,18 @@ credit:
 - name: Claude Fable 5
   role: mathematics and drafting
   source: authorship disclosure of T04, deposited version
+- name: Claude Fable 5.2
+  role: maintainer pass, tameness moved from assumes to about (it is a definition)
+  version: 6
+  source: maintainer pass 2026-12-04
 review: typed
+about:
+- sheaf.tameness
 derivations:
 - name: main
   uses:
   - sheaf.invariant-form-t3@2
   - sheaf.localised-transport@6
-  assumes:
-  - sheaf.tameness@1
   proof: proof-main.tex
 checked_by:
 - kind: legacy
@@ -66,6 +70,10 @@ extraction:
     date: '2026-10-21'
     cited:
     - sheaf.tameness
+  maintainer_pass_2026_12_04:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Version 5 -> 6, at Leon''s decision of 4 December 2026 that tameness is a definition: sheaf.tameness moved from the assumes list to about; statement, proof and checks unchanged.'
 ---
 
 ## formal

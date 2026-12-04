@@ -22,8 +22,8 @@ derivations:
 - name: main
   uses:
   - synthesis.strict-completions-exist-exactly-when-the-signature-does-not-jump@1
-  - synthesis.wall-class-one-rung-obstruction@3
-  - synthesis.wall-rung-count-is-height-of-dying-line-class@2
+  - synthesis.wall-class-one-rung-obstruction@4
+  - synthesis.wall-rung-count-is-height-of-dying-line-class@3
   - synthesis.imported-whitney-product-formula-and-projective-space@2
   - sheaf.imported-real-line-bundles@1
   proof: proof-main.tex

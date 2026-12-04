@@ -1,7 +1,7 @@
 ---
 id: singularity.r-regularity-fixed-locus
 kind: claim
-version: 5
+version: 6
 title: '(R): regularity at the fixed locus'
 status: proved
 region: singularity
@@ -29,7 +29,14 @@ credit:
   role: 'maintainer drafting of version 5: status postulate to proved, the derivation eternal-and-late-time from the edge-regularity premise and the window reading, its proof and check, and the notes on the ladder wording and on holes formed by collapse'
   version: 5
   source: maintainer pass of 2026-12-04
+- name: Claude Fable 5.2
+  role: maintainer pass
+  version: 6
+  source: maintainer pass 2026-12-04
 amendments:
+- version: 6
+  kind: correction
+  defect: 'the derivation pinned version 1 of the edge-regularity premise and took clause (H1) (gauge-invariant, quasi-free) from it as a standing clause; in version 2 of the premise (H1) is a hypothesis of forms (b) and (d) of (H3) only, and in forms (a), (c) and the normality form it follows from (H2) and (H3) by a theorem that the derivation did not use'
 - version: 5
   kind: restatement
   defect: 'the statement was held as a postulate with no derivation, and its notes said that the ladder wording is recovered only for modes of vanishing Mellin width and that for a hole formed by collapse (R) remains a premise; the displayed relation is kept verbatim, the two hypotheses it now holds under are named in the formal level, and the two notes are replaced by the position of the results of 3 December 2026'
@@ -43,8 +50,9 @@ derivations:
   uses:
   - synthesis.r-on-the-eternal-hole-from-boost-stationarity-and-a-local-condition-at-the-edge@1
   - synthesis.ladder-wording-of-r-on-window-modes-of-the-continuum-i-state@1
+  - synthesis.stationary-states-regular-at-the-edge-are-the-null-vacuum-among-all-states@1
   assumes:
-  - synthesis.premise-boundary-state-regular-at-the-edge@1
+  - synthesis.premise-boundary-state-regular-at-the-edge@2
   - synthesis.premise-window-reading-of-the-atom-ladders@1
   proof: proof-eternal-and-late-time.tex
 checked_by:
@@ -66,6 +74,10 @@ locators:
   line: 1870
 extraction:
   open_problem: op.r-premises-external
+  maintainer_pass_2026_12_04_version_6:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Version 5 -> 6: the derivation pins the edge-regularity premise at version 2 and uses synthesis.stationary-states-regular-at-the-edge-are-the-null-vacuum-among-all-states, which supplies gauge invariance and quasi-freeness from (H2) and (H3) in forms (a), (c) and the normality form, (H1) remaining a hypothesis of the premise in forms (b) and (d); one sentence added to Step 1 of the proof and a premise() call to the first and third checks; statement unchanged.'
   maintainer_pass_2026_12_04:
     by: maintainer-2026-12-04
     date: '2026-12-04'

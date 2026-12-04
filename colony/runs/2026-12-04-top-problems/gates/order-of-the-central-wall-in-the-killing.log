@@ -1,0 +1,13 @@
+synthesis.order-of-the-central-wall-in-the-killing-profile-charge-makes-it-second-order  (store/claims/synthesis.order-of-the-central-wall-in-the-killing-profile-charge-makes-it-second-order)
+  I400  check_charged_centre_is_second_order_in_the_killing_profile: pass in 0.07 s
+  I400  check_cometric_of_the_null_gauge_field: pass in 0.48 s
+  I400  check_counted_in_the_dying_entry_the_same_module_is_first_order: pass in 0.14 s
+  I400  check_exceptional_weights_are_off_the_kasner_variety: pass in 0.07 s
+  I400  check_first_order_at_a_charged_centre_changes_the_type_of_the_wall: pass in 0.42 s
+  I400  check_killing_time_covector_diagonalises: pass in 0.19 s
+  I400  check_no_unit_lapse_time_near_a_charged_centre: pass in 0.10 s
+  I400  check_reparametrisation_instance: pass in 0.07 s
+  I400  check_three_cases_of_the_order_table: pass in 0.19 s
+tp lint: 1 entities, 9 check functions run; 0 error(s), 0 warning(s), 9 info; 1.8 s
+
+synthesis.order-of-the-central-wall-in-the-killing-profile-charge-makes-it-second-order: 0 error(s), 0 other finding(s); check result: pass

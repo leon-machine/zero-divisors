@@ -33,7 +33,7 @@ derivations:
   - synthesis.imported-brst-kugo-ojima-strocchi-and-gribov@1
   - synthesis.imported-ikeda-taniguchi-spectra-of-the-hodge-laplacian-on-spheres@1
   assumes:
-  - synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@3
+  - synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@4
   proof: proof-main.tex
 checked_by:
 - kind: check

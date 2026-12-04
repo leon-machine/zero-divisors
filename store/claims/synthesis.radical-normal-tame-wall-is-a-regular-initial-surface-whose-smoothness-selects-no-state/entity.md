@@ -1,7 +1,7 @@
 ---
 id: synthesis.radical-normal-tame-wall-is-a-regular-initial-surface-whose-smoothness-selects-no-state
 kind: claim
-version: 4
+version: 5
 title: 'A radical-normal tame wall is a regular initial surface that selects no state'
 status: proved
 region: synthesis
@@ -29,6 +29,10 @@ credit:
   role: 'dated note: the clauses are about prescribed fields; the radiation-type descent hypothesis is stated for a Cauchy collar only; reference to the trace-anomaly result with its hypotheses (A) and (E); no clause changed'
   version: 4
   source: 'maintainer pass of 2026-11-24 (run 2026-11-24-three-routes)'
+- name: Claude Fable 5.2
+  role: maintainer pass, tameness moved from assumes to about (it is a definition)
+  version: 5
+  source: maintainer pass 2026-12-04
 amendments:
 - version: 4
   kind: restatement
@@ -37,18 +41,17 @@ amendments:
 review: draft
 about:
 - obj.synthesis.gtg-flat-spacetime-gauge-fields
+- sheaf.tameness
 derivations:
 - name: main
   uses:
-  - dark-energy.imported-walls-sphere-theorem@6
-  - sheaf.metrics-residue-square-root-twist@5
+  - dark-energy.imported-walls-sphere-theorem@7
+  - sheaf.metrics-residue-square-root-twist@6
   - synthesis.imported-propagation-of-hadamard-form@1
   - transport.pinching-kernel@3
   - synthesis.imported-bochner-theorem-moment-lemma-and-whitney-even-functions@2
   - synthesis.imported-conformal-covariance-of-massless-fields-and-local-conformal-flatness@1
   - synthesis.imported-hadamard-stress-tensor-diverges-at-the-reissner-nordstrom-de-sitter-cauchy-horizon@1
-  assumes:
-  - sheaf.tameness@1
   proof: proof-main.tex
 checked_by:
 - kind: check
@@ -117,6 +120,10 @@ extraction:
   - 'aligned models only: the cometric is diagonal with the degeneration in one coordinate; tame walls whose radical is neither the conormal nor tangent are not classified here'
   - 'flat transverse block in the proved clauses; transverse metrics depending on t are treated in argued remarks only'
   - 'smoothness in t is coordinate- and weight-dependent: tameness of a power-law bracket holds in cosmic time only, and which solutions are smooth in t depends on the conformal weight and, for spinors, on the frame'
+  maintainer_pass_2026_12_04:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Version 4 -> 5, at Leon''s decision of 4 December 2026 that tameness is a definition: sheaf.tameness moved from the assumes list to about; statement, proof and checks unchanged.'
 ---
 
 ## formal

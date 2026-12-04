@@ -1,7 +1,7 @@
 ---
 id: synthesis.twisted-wall-induction-conserves-dying-line-class
 kind: claim
-version: 2
+version: 3
 title: The twisted wall induction carries the dying line's class to every shadow wall
 status: proved
 region: synthesis
@@ -21,20 +21,23 @@ credit:
   role: 'GA rewrite (wording of proof (3) aligned with the cited rung result, at reader R09''s request)'
   version: 2
   source: maintainer pass 2026-11-07 (consistency)
+- name: Claude Fable 5.2
+  role: maintainer pass, tameness moved from assumes to about (it is a definition)
+  version: 3
+  source: maintainer pass 2026-12-04
 review: draft
 about:
 - obj.sheaf.collar-data-coupling
+- sheaf.tameness
 derivations:
 - name: main
   uses:
-  - sheaf.tame-wall-induction@5
-  - synthesis.wall-class-one-rung-obstruction@3
-  - sheaf.one-sided-completion@4
+  - sheaf.tame-wall-induction@6
+  - synthesis.wall-class-one-rung-obstruction@4
+  - sheaf.one-sided-completion@5
   - sheaf.infinite-wall-sequence@4
   - sheaf.imported-real-line-bundles@1
   - sheaf.determinant-identity-blow-up-expansion@3
-  assumes:
-  - sheaf.tameness@1
   proof: proof-main.tex
 checked_by:
 - kind: check
@@ -66,6 +69,10 @@ extraction:
     class (T^2 x R, dying line rotating by pi around one circle), on which untwisted one-rung
     completions are obstructed and the twisted one exists. Transport-absent: bundle algebra of symmetric
     forms. Clause (a) stays unattainable as posed (the earlier result) and clause (c) is not addressed.
+  maintainer_pass_2026_12_04:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Version 2 -> 3, at Leon''s decision of 4 December 2026 that tameness is a definition: sheaf.tameness moved from the assumes list to about; statement, proof and checks unchanged.'
 ---
 
 ## formal

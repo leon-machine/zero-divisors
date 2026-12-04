@@ -22,7 +22,7 @@ derivations:
 - name: main
   uses:
   - sheaf.invariant-form-t3@2
-  - sheaf.metrics-residue-square-root-twist@5
+  - sheaf.metrics-residue-square-root-twist@6
   - sheaf.schwarzschild-degeneration-boundary-tame@6
   proof: proof-main.tex
 checked_by:

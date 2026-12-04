@@ -121,7 +121,6 @@ def bil(M, u, v):
 
 
 def check_indefinite_lens_wall_form_has_trivial_negative_bundle():
-    premise("sheaf.tameness")
     premise("sheaf.degeneration-sheaf")
     premise("synthesis.wall-rung-count-is-height-of-dying-line-class")
     premise("std-algebra.spin-double-cover")
@@ -176,7 +175,6 @@ def coupled_form(G, l, k, beta, mu, nu):
 
 def check_definite_lens_wall_three_rungs():
     premise("synthesis.wall-class-one-rung-obstruction")
-    premise("sheaf.tameness")
     premise("sheaf.one-sided-completion")
     premise("synthesis.wall-rung-count-is-height-of-dying-line-class")
     mu, nu = F(-1, 3), F(1)

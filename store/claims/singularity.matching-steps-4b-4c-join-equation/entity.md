@@ -30,7 +30,7 @@ derivations:
 - name: main
   uses:
   - sheaf.localised-transport@6
-  - sheaf.one-sided-completion@4
+  - sheaf.one-sided-completion@5
   - singularity.curvature-gauge-field-exact-shape-decoupling@5
   - singularity.degeneration-exactly@2
   - singularity.modular-structure-completed-pair@5

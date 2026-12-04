@@ -27,8 +27,8 @@ derivations:
   - synthesis.half-integer-weight-array-carries-half-ln2@5
   - synthesis.counted-unit-energy-at-half-offset@3
   - synthesis.null-ordering-of-counted-units-is-zeta-symmetric@4
-  - synthesis.boundary-mode-thermal-entropy@3
-  - synthesis.residue-from-mode-entropy@5
+  - synthesis.boundary-mode-thermal-entropy@4
+  - synthesis.residue-from-mode-entropy@6
   - synthesis.the-residue-requires-two-arrays-per-unit-on-average-and-fixes-no-grouping@1
   - synthesis.de-sitter-mode-count@3
   - synthesis.q-splits-maximum-entropy-affine-weights@6

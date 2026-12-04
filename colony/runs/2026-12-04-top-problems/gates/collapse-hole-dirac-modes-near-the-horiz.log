@@ -1,0 +1,9 @@
+synthesis.collapse-hole-dirac-modes-near-the-horizon-are-carried-between-ingoing-sheets  (store/claims/synthesis.collapse-hole-dirac-modes-near-the-horizon-are-carried-between-ingoing-sheets)
+  I400  check_channel_pair_in_null_labels_preserves_norms_and_conserves_the_two_fluxes: pass in 0.09 s
+  I400  check_constants_of_the_estimate_and_the_dilations: pass in 0.04 s
+  I400  check_exact_unitary_lattice_instance_of_the_leak_bound: pass in 0.04 s
+  I400  check_flux_through_an_ingoing_sheet_is_the_norm_of_the_outgoing_mover: pass in 0.06 s
+  I400  check_leak_integrals_are_rational_in_the_radius: pass in 0.04 s
+tp lint: 1 entities, 5 check functions run; 0 error(s), 0 warning(s), 5 info; 0.4 s
+
+synthesis.collapse-hole-dirac-modes-near-the-horizon-are-carried-between-ingoing-sheets: 0 error(s), 0 other finding(s); check result: pass

@@ -227,7 +227,6 @@ def check_gaussian_bound_on_powers():
 
 
 def check_lens_walls_exist_with_both_sides():
-    premise("sheaf.tameness")
     premise("sheaf.degeneration-sheaf")
     premise("sheaf.imported-real-line-bundles")
     BC = mul(B, C, E3)

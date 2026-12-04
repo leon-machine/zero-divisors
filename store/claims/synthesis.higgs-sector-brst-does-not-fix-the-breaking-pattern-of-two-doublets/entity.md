@@ -23,7 +23,7 @@ derivations:
   uses:
   - standard-model.gauge-algebra-minimal-massive-composite@4
   - synthesis.field-level-brst-differential-of-the-derived-gauge-fields-is-nilpotent@3
-  - synthesis.quartet-homotopy-makes-gluon-and-massive-vector-physical-states-positive-at-every-number-of-quanta@4
+  - synthesis.quartet-homotopy-makes-gluon-and-massive-vector-physical-states-positive-at-every-number-of-quanta@5
   - synthesis.rung-field-on-the-lift-locus@5
   - synthesis.rung-field-d-term-action-and-tree-masses-on-the-lift-locus@6
   - synthesis.imported-brst-kugo-ojima-strocchi-and-gribov@1

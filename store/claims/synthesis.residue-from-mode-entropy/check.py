@@ -21,6 +21,7 @@ def check_residue():
     premise("synthesis.de-sitter-entropy-pi-n-squared")
     premise("synthesis.de-sitter-temperature-frozen-point-norm")
     premise("singularity.p-univalence")
+    premise("synthesis.premise-univalence-outside-the-edge-premise")   # (P) for the cosmological horizon, clause (iv)
     premise("singularity.r-regularity-fixed-locus")
     premise("synthesis.r-lambda-regularity-cosmological-horizon")
     kcs = []

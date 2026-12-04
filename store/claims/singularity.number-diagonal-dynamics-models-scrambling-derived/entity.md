@@ -1,7 +1,7 @@
 ---
 id: singularity.number-diagonal-dynamics-models-scrambling-derived
 kind: claim
-version: 4
+version: 5
 title: Number-diagonal dynamics; the model's scrambling derived
 status: proved
 region: singularity
@@ -17,13 +17,18 @@ credit:
 - name: Claude Fable 5
   role: mathematics and drafting
   source: authorship disclosure of T05, deposited version
+- name: Claude Fable 5.2
+  role: 'maintainer pass, an assumes edge to the scoped univalence premise added (the lemma on ascended marginals no longer carries (P)), pin of the lemma moved'
+  version: 5
+  source: maintainer pass 2026-12-04
 review: typed
 derivations:
 - name: main
   uses:
-  - singularity.ascended-marginals-are-diagonal@5
+  - singularity.ascended-marginals-are-diagonal@6
   assumes:
   - singularity.l-boundary-mode-locality@2
+  - synthesis.premise-univalence-outside-the-edge-premise@1
   proof: proof-main.tex
 checked_by:
 - kind: legacy
@@ -42,6 +47,10 @@ locators:
   label: prop:diagonal
   line: 1976
 extraction:
+  maintainer_pass_2026_12_04:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Edge added at Leon''s decision of 4 December 2026 (DP). Up to its version 5 the lemma singularity.ascended-marginals-are-diagonal carried an assumes edge to (P), and this result held given (P) through it; at version 6 the lemma takes evenness as the hypothesis of its statement and carries no edge, each result that applies it naming what supplies the evenness. This result applies the lemma to the state of the boundary modes at any time of the internal dynamics, from injection on, which is not a stationary or late-time state, so the theorem (P) version 3 does not supply it; it is clause (b) of synthesis.premise-univalence-outside-the-edge-premise (states at one time). An assumes edge to that premise at version 1 is added, named in the proof and excused in coverage.yaml; the pin of the lemma moves to @6. This keeps what the result held given (it was (P), it is (P) restricted to such states). Statement and check unchanged. The entity is not a direct dependant of (P); it was edited because the change to the lemma would otherwise have left its use of evenness unrecorded.'
   maintainer_pass_tests:
     by: maintainer-2026-10-23-tests
     date: '2026-10-23'

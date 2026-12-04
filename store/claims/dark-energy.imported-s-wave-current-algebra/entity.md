@@ -25,7 +25,7 @@ derivations:
   - singularity.bosonisation-bridge-s-wave-sector@8
   - hawking.current-commutator-exactly-edge-split@4
   assumes:
-  - singularity.q-joint-quasi-freeness-s-wave@3
+  - singularity.q-joint-quasi-freeness-s-wave@4
   proof: proof-main.tex
 checked_by:
 - kind: proof

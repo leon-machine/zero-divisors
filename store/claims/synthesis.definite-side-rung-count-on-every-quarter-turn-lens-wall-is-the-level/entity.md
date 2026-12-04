@@ -1,7 +1,7 @@
 ---
 id: synthesis.definite-side-rung-count-on-every-quarter-turn-lens-wall-is-the-level
 kind: claim
-version: 1
+version: 2
 title: 'Definite-side rung count on every quarter-turn lens wall: the level, given Stolz'
 status: proved
 region: synthesis
@@ -17,20 +17,24 @@ credit:
 - name: Claude Fable 5.2
   role: proposal and drafting
   source: run 2026-11-24-number-theory
+- name: Claude Fable 5.2
+  role: maintainer pass, tameness moved from assumes to about (it is a definition)
+  version: 2
+  source: maintainer pass 2026-12-04
 review: draft
 outside_ga:
   kind: other
   why: "The result combines a stored reduction (the rung count on a definite side as the least number of components of a map that changes sign under the quarter turn, written in geometric algebra there) with an imported theorem of equivariant homotopy theory; what is added here is integer arithmetic on the imported formula."
+about:
+- sheaf.tameness
 derivations:
 - name: main
   uses:
-  - synthesis.definite-side-rung-count-on-the-quarter-turn-lens-wall-of-dimension-five@1
+  - synthesis.definite-side-rung-count-on-the-quarter-turn-lens-wall-of-dimension-five@2
   - synthesis.imported-stolz-level-of-real-projective-spaces-under-the-quarter-turn@1
-  - synthesis.lens-space-walls-need-more-rungs-than-the-mod-two-height@3
-  - synthesis.wall-rung-count-is-height-of-dying-line-class@2
-  - synthesis.three-rungs-do-not-complete-the-quarter-turn-lens-walls-on-any-side@1
-  assumes:
-  - sheaf.tameness@1
+  - synthesis.lens-space-walls-need-more-rungs-than-the-mod-two-height@4
+  - synthesis.wall-rung-count-is-height-of-dying-line-class@3
+  - synthesis.three-rungs-do-not-complete-the-quarter-turn-lens-walls-on-any-side@2
   proof: proof-main.tex
 checked_by:
 - kind: proof
@@ -62,6 +66,10 @@ extraction:
     modulo $8$; no datum of the wall's cohomology ring is identified that carries that residue, and the general
     question of the open problem stays open. On indefinite sides nothing new is obtained beyond the upper bound.
     Ledger: transport-convenient (it prices a completion in rungs), given a transport-absent import.
+  maintainer_pass_2026_12_04:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Version 1 -> 2, at Leon''s decision of 4 December 2026 that tameness is a definition: sheaf.tameness moved from the assumes list to about; statement, proof and checks unchanged.'
 ---
 
 ## formal

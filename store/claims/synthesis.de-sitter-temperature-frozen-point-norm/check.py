@@ -28,7 +28,7 @@ def tr(A):
 
 def check_de_sitter_temperature():
     premise("synthesis.cosmological-horizon-completed-pair")
-    premise("singularity.p-univalence")                         # the marginal is diagonal
+    premise("synthesis.premise-univalence-outside-the-edge-premise")   # (P) for the cosmological horizon: the marginal is diagonal
     premise("synthesis.r-lambda-regularity-cosmological-horizon")   # the gluing r n = 1 - n
     premise("synthesis.de-sitter-static-boost-frozen-point")
     premise("singularity.ascended-marginals-are-diagonal")

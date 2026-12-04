@@ -95,7 +95,6 @@ def hat(G0, Gd):
 
 
 def check_rescaled_limit_and_signature():
-    premise("sheaf.tameness")              # Gdot(k, k) != 0 (T3)
     premise("sheaf.degeneration-sheaf")    # G0 | V1 nondegenerate of signature (p - 1, q)
     ok = True
     for (p, q) in SIGS:
@@ -148,7 +147,6 @@ def check_special_fibre_is_the_limit_algebra():
 
 
 def check_limit_independent_of_choices():
-    premise("sheaf.tameness")
     ok = True
     for (p, q) in SIGS:
         G0, Gd, G2 = family(p, q, F(3))

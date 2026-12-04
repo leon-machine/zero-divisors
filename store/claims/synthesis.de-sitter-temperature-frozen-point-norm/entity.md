@@ -1,7 +1,7 @@
 ---
 id: synthesis.de-sitter-temperature-frozen-point-norm
 kind: claim
-version: 7
+version: 8
 title: The cosmological horizon's descent temperature is the frozen point's norm over 2 pi
 status: proved
 region: synthesis
@@ -25,6 +25,10 @@ credit:
   role: 'unit resolution pass, the Killing flow written with the central unit of the odd extension'
   version: 7
   source: maintainer pass 2026-11-07 (resolve units)
+- name: Claude Fable 5.2
+  role: 'maintainer pass, the assumes edge to (P) moved to the scoped premise for the cosmological horizon'
+  version: 8
+  source: maintainer pass 2026-12-04
 review: draft
 about:
 - obj.synthesis.cosmological-horizon-boundary-modes
@@ -33,11 +37,11 @@ derivations:
   uses:
   - synthesis.cosmological-horizon-completed-pair@4
   - synthesis.de-sitter-static-boost-frozen-point@6
-  - singularity.ascended-marginals-are-diagonal@5
+  - singularity.ascended-marginals-are-diagonal@6
   - singularity.descended-form-state-independent@4
   - singularity.kms-uniqueness-factor@6
   assumes:
-  - singularity.p-univalence@2
+  - synthesis.premise-univalence-outside-the-edge-premise@1
   - synthesis.r-lambda-regularity-cosmological-horizon@5
   proof: proof-main.tex
 checked_by:
@@ -53,6 +57,10 @@ lineage:
   - mass.de-sitter-scale-frozen-point
   - standard-model.what
 extraction:
+  maintainer_pass_2026_12_04:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Edge moved at Leon''s decision of 4 December 2026 (DP): Premise (P), singularity.p-univalence, is a theorem at its version 3 for the stationary and late-time states of a hole''s boundary modes, given the edge premise and the window reading, neither of which applies to the system of this result. Read before the edge was moved: the result assumes (P) for the boundary modes of the cosmological horizon, so its assumes edge moves from singularity.p-univalence@2 to synthesis.premise-univalence-outside-the-edge-premise@1, clause (a), which is (P) as it was, restricted to those modes; nothing is added to what the result holds given. The formal level, the proof and the check name the scoped premise. Statement unchanged.'
   maintainer_pass_resolve_units:
     by: maintainer-2026-11-07
     date: '2026-11-07'
@@ -73,7 +81,7 @@ extraction:
 ---
 
 ## formal
-Let $\Lambda = 3H^{2} > 0$ and fix a static observer. Assume (P) (Premise \claimref{singularity.p-univalence}) for the boundary modes of the cosmological horizon (Definition \claimref{obj.synthesis.cosmological-horizon-boundary-modes}) and (R$_{\Lambda}$) (Premise \claimref{synthesis.r-lambda-regularity-cosmological-horizon}). Then at every mode $j$ the marginal is the Gibbs state of $K_{j}$ at one and the same inverse temperature in static Killing time,
+Let $\Lambda = 3H^{2} > 0$ and fix a static observer. Assume (P) for the boundary modes of the cosmological horizon (Definition \claimref{obj.synthesis.cosmological-horizon-boundary-modes}), that is, that their states are even: clause (a) of Premise \claimref{synthesis.premise-univalence-outside-the-edge-premise} (for a hole's stationary and late-time states (P) is a theorem, \claimref{singularity.p-univalence}, whose hypotheses are not stored for this horizon) and (R$_{\Lambda}$) (Premise \claimref{synthesis.r-lambda-regularity-cosmological-horizon}). Then at every mode $j$ the marginal is the Gibbs state of $K_{j}$ at one and the same inverse temperature in static Killing time,
 \[
 \beta \;=\; \frac{2\pi}{\kappa_{\Lambda}} \;=\; \frac{2\pi}{\sqrt{Q(I_{\Lambda})}} , \qquad
 T_{\Lambda} \;=\; \frac{\kappa_{\Lambda}}{2\pi} \;=\; \frac{\sqrt{Q(I_{\Lambda})}}{2\pi} \;=\; \frac{1}{2\pi}\sqrt{\frac{\Lambda}{3}} ,

@@ -27,7 +27,7 @@ derivations:
 - name: main
   uses:
   - synthesis.massive-dirac-instantaneous-vacuum-and-non-smooth-descents-are-not-hadamard@5
-  - synthesis.radical-normal-tame-wall-is-a-regular-initial-surface-whose-smoothness-selects-no-state@4
+  - synthesis.radical-normal-tame-wall-is-a-regular-initial-surface-whose-smoothness-selects-no-state@5
   - synthesis.imported-dirac-hadamard-form-propagates-and-adiabatic-states-are-hadamard@3
   - synthesis.imported-microlocal-hadamard-condition@2
   - synthesis.deposit-over-the-conformal-vacuum-is-hadamard-exactly-when-every-occupation-moment-is-finite@4

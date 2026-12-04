@@ -101,7 +101,6 @@ def s_of(G, e):
 def check_signature_constant_on_physical_side():
     premise("sheaf.wall-gram")
     premise("sheaf.determinant-identity-blow-up-expansion")
-    premise("sheaf.tameness")
     ok = True
     points = 0
     for (p, q) in SIGS:

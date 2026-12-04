@@ -23,8 +23,8 @@ about:
 derivations:
 - name: main
   uses:
-  - sheaf.one-sided-completion@4
-  - sheaf.tame-wall-induction@5
+  - sheaf.one-sided-completion@5
+  - sheaf.tame-wall-induction@6
   proof: proof-main.tex
 checked_by:
 - kind: proof

@@ -1,7 +1,7 @@
 ---
 id: synthesis.wall-rung-count-is-height-of-dying-line-class
 kind: claim
-version: 2
+version: 3
 title: 'A tame wall''s rung count and the height of its dying line''s class'
 status: proved
 region: synthesis
@@ -21,21 +21,24 @@ credit:
   role: consistency pass, torus-wall half-angle sine renamed sigma, freeing s for G^{-1}(u,u)
   version: 2
   source: maintainer pass 2026-11-07 (consistency)
+- name: Claude Fable 5.2
+  role: maintainer pass, tameness moved from assumes to about (it is a definition)
+  version: 3
+  source: maintainer pass 2026-12-04
 review: draft
 about:
 - obj.sheaf.collar-data-coupling
+- sheaf.tameness
 derivations:
 - name: main
   uses:
-  - synthesis.wall-class-one-rung-obstruction@3
-  - synthesis.twisted-wall-induction-conserves-dying-line-class@2
-  - sheaf.one-sided-completion@4
-  - sheaf.tame-wall-induction@5
-  - sheaf.degeneration-sheaf@6
+  - synthesis.wall-class-one-rung-obstruction@4
+  - synthesis.twisted-wall-induction-conserves-dying-line-class@3
+  - sheaf.one-sided-completion@5
+  - sheaf.tame-wall-induction@6
+  - sheaf.degeneration-sheaf@7
   - sheaf.wall-gram@4
   - sheaf.imported-real-line-bundles@1
-  assumes:
-  - sheaf.tameness@1
   proof: proof-main.tex
 checked_by:
 - kind: check
@@ -70,6 +73,10 @@ extraction:
     undecided when it is not). That the Clifford class sees exactly w1(L)^2 in general is the
     Donovan-Karoubi remark, from memory; it is proved here only on the torus wall, where the jump is trivial. Transport-absent: bundle algebra of
     symmetric forms, with the store's wall theory as the only series input.
+  maintainer_pass_2026_12_04:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Version 2 -> 3, at Leon''s decision of 4 December 2026 that tameness is a definition: sheaf.tameness moved from the assumes list to about; statement, proof and checks unchanged.'
 ---
 
 ## formal

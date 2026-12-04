@@ -21,7 +21,7 @@ review: typed
 derivations:
 - name: main
   uses:
-  - descent-lift.imported-descent-modes-univalence-supplied-class@8
+  - descent-lift.imported-descent-modes-univalence-supplied-class@9
   - descent-lift.imported-stinespring-kraus-choi@1
   proof: proof-main.tex
 checked_by:

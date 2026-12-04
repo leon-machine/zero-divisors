@@ -35,7 +35,7 @@ derivations:
   - hawking.imported-algebra-boundary-modes-car-algebra@6
   - scrambling.clock-inventory-boundary-modes@6
   - synthesis.phase-flow-is-time-rotor-flow-kms-continuation@4
-  - singularity.number-diagonal-dynamics-models-scrambling-derived@4
+  - singularity.number-diagonal-dynamics-models-scrambling-derived@5
   proof: proof-main.tex
 checked_by:
 - kind: check

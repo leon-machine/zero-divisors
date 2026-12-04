@@ -29,14 +29,14 @@ review: draft
 derivations:
 - name: main
   uses:
-  - synthesis.boundary-mode-thermal-entropy@3
+  - synthesis.boundary-mode-thermal-entropy@4
   - synthesis.half-integer-weight-array-carries-half-ln2@5
   - synthesis.imported-theta-function-identities@2
-  - synthesis.residue-from-mode-entropy@5
-  - synthesis.quarter-from-temperature@2
+  - synthesis.residue-from-mode-entropy@6
+  - synthesis.quarter-from-temperature@3
   - synthesis.hole-mass-is-ground-energy-label@3
   assumes:
-  - singularity.q-joint-quasi-freeness-s-wave@3
+  - singularity.q-joint-quasi-freeness-s-wave@4
   proof: proof-main.tex
 checked_by:
 - kind: check

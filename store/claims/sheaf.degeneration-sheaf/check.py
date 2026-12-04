@@ -34,7 +34,6 @@ def blade_el(I):
 
 
 def check_wall_fibre_ideal_and_quotient():
-    premise("sheaf.tameness")
     premise("sheaf.blade-basis-degenerate-forms-included")
     count = 0
     for n in range(1, 6):

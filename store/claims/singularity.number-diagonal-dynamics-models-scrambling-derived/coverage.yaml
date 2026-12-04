@@ -12,6 +12,7 @@ functions:
     clauses: ["the controlled-Z circuit is the general form of what (L_E) permits (CZ lies in the algebra)"]
     omits: "CZ_jk = (1 - sigma_j - sigma_k - sigma_j sigma_k)/2 verified for all three pairs of three modes; the control (a hop is outside the algebra and moves a population, 9/25 to 11881/15625) is one product state at one angle; 'general form' means the algebra, i.e. all diagonal unitaries, which follows from the first function"
 untouched_premises:
+  synthesis.premise-univalence-outside-the-edge-premise: "supplies evenness of the state, the hypothesis of the lemma on ascended marginals; no computable content"
   singularity.ascended-marginals-are-diagonal: "cited as the context for diagonal marginals; the check derives the diagonal dynamics directly from the sigma algebra"
 judge:
   by: coverage-judge-2026-10-23

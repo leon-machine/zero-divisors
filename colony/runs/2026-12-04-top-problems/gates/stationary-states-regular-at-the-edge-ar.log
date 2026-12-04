@@ -1,0 +1,9 @@
+synthesis.stationary-states-regular-at-the-edge-are-the-null-vacuum-among-all-states  (store/claims/synthesis.stationary-states-regular-at-the-edge-are-the-null-vacuum-among-all-states)
+  I400  check_graded_commutant_of_all_modes_is_the_scalars: pass in 0.04 s
+  I400  check_homogeneous_remainder_has_the_same_weight_on_every_dyadic_square: pass in 0.03 s
+  I400  check_mixture_across_the_edge_is_stationary_and_not_quasi_free: pass in 0.04 s
+  I400  check_thermal_two_point_function_does_not_give_quasi_freeness_on_the_half: pass in 0.04 s
+  I400  check_two_point_function_of_a_fock_state_fixes_the_state: pass in 0.04 s
+tp lint: 1 entities, 5 check functions run; 0 error(s), 0 warning(s), 5 info; 0.3 s
+
+synthesis.stationary-states-regular-at-the-edge-are-the-null-vacuum-among-all-states: 0 error(s), 0 other finding(s); check result: pass

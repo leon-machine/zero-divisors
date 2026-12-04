@@ -12,7 +12,6 @@ functions:
 untouched_premises:
   tower.wall-package: clause (1) is geometric (tame degeneration, shadow walls) with no finite algebraic core; the check docstring says it is not checked
   tower.algebraic-limit-even-charge: clause (3) limit identification is delegated to the cited theorem; the check tests only the CAR modes on finite floors
-  sheaf.tameness: hypothesis on the geometric degeneration with no computable content for the algebraic checks
 judge:
   by: coverage-judge-2026-10-23
   date: '2026-10-23'

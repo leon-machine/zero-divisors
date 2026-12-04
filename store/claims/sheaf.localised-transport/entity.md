@@ -29,11 +29,11 @@ derivations:
 - name: main
   uses:
   - sheaf.blade-basis-degenerate-forms-included@5
-  - sheaf.degeneration-sheaf@6
+  - sheaf.degeneration-sheaf@7
   - sheaf.determinant-identity-blow-up-expansion@3
   - sheaf.resolution-ideal-theoretically@4
   - sheaf.wall-gram@4
-  - sheaf.one-sided-completion@4
+  - sheaf.one-sided-completion@5
   - std-algebra.existence-uniqueness@1
   - synthesis.completion-recovers-the-real-clifford-algebras@2
   proof: proof-main.tex
