@@ -1,0 +1,13 @@
+synthesis.current-boson-identification-and-partial-wave-lift-on-a-horizon  (store/claims/synthesis.current-boson-identification-and-partial-wave-lift-on-a-horizon)
+  I400  check_boost_weight_and_half_line_restriction: pass in 0.05 s
+  I400  check_channel_null_datum_has_the_fermion_current_bracket_and_sugawara_energy: pass in 0.06 s
+  I400  check_connected_correlators_of_bilinears_are_minus_the_cycle_sums_of_contractions: pass in 0.26 s
+  I400  check_connected_current_functions_of_the_null_vacuum_vanish_from_three_points: pass in 0.09 s
+  I400  check_octahedral_cells_carry_exact_partial_waves_to_degree_one_only: pass in 0.05 s
+  I400  check_orthonormal_combinations_of_generator_densities_are_independent_currents: pass in 0.32 s
+  I400  check_schwinger_cocycle_on_the_circle_band_is_i4_over_2pi_times_f_dg: pass in 0.07 s
+  I400  check_schwinger_term_does_not_depend_on_a_finite_rank_change_of_the_sea: pass in 0.08 s
+  I400  check_sphere_harmonics_orthogonal_and_one_form_channels_have_norm_l_l_plus_one: pass in 0.21 s
+tp lint: 1 entities, 9 check functions run; 0 error(s), 0 warning(s), 9 info; 1.3 s
+
+synthesis.current-boson-identification-and-partial-wave-lift-on-a-horizon: 0 error(s), 0 other finding(s); check result: pass

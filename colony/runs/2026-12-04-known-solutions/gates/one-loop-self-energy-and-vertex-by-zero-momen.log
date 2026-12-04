@@ -1,0 +1,15 @@
+synthesis.one-loop-self-energy-and-vertex-by-zero-momentum-subtraction-need-no-regulator-field  (store/claims/synthesis.one-loop-self-energy-and-vertex-by-zero-momentum-subtraction-need-no-regulator-field)
+  I400  check_gauge_parameter_change_leaves_no_magnetic_part: pass in 0.07 s
+  I400  check_magnetic_part_is_untouched_and_its_parameter_integral_is_one: pass in 0.05 s
+  I400  check_radial_integrals_of_the_subtracted_parts_converge: pass in 0.06 s
+  I400  check_subtracted_integrands_fall_as_the_fifth_power_and_are_mild_at_zero: pass in 0.31 s
+  I400  check_subtraction_terms_are_the_taylor_terms_at_zero_momentum: pass in 0.05 s
+  I400  check_subtraction_terms_lie_in_the_stored_freedom_space: pass in 1.30 s
+  I400  check_unit_inside_the_product_leaves_a_remainder_that_is_not_a_polynomial: pass in 0.04 s
+  I400  check_vertex_numerator_between_projectors_has_magnetic_coefficient_b: pass in 0.07 s
+  I400  check_ward_takahashi_identity_of_the_subtracted_integrands: pass in 0.13 s
+tp lint: 1 entities, 9 check functions run; 0 error(s), 0 warning(s), 9 info; 2.2 s
+W413  synthesis.one-loop-self-energy-and-vertex-by-zero-momentum-subtraction-need-no-regulator-field
+      5 of 8 perturbations of check_subtracted_integrands_fall_as_the_fifth_power_and_are_mild_at_zero's literals still pass: the check is weak
+
+synthesis.one-loop-self-energy-and-vertex-by-zero-momentum-subtraction-need-no-regulator-field: 0 error(s), 1 other finding(s); check result: pass

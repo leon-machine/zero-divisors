@@ -320,6 +320,21 @@ on the radial atom, $I_5$ and $I_7$ for complexifications):
   right factor $I\sigma_3 = \gamma_2\gamma_1$. They are not identified; the store relates them only
   on massless modes, $L_{I_4} = -\Gamma R_{I\sigma_3}$
   (`synthesis.massless-frequency-sign-relative-to-i4-is-not-the-chirality` (ii)).
+  *The massive Dirac field in the even form (Leon's decision, 4 December 2026).* For the
+  massive Dirac field written as an even multivector field, $D\psi\,I\sigma_3 = m\psi e_0$
+  (Hestenes' form), the complex unit is right multiplication by $I\sigma_3$, not $I_4$. Right
+  $I\sigma_3$ commutes with the Dirac operator and the mass term and with every left action (rotors,
+  the projectors of a null direction), so $\psi \mapsto \psi e^{I\sigma_3\theta}$ is a symmetry. On
+  even values left and right multiplication by $I_4$ agree, and either maps solutions of mass $m$ to
+  solutions of mass $-m$, so $\psi e^{I_4\theta}$ is not a symmetry for $m > 0$ (it is the chiral
+  rotation). At $m = 0$ $I_4$ also serves. The computation is recorded with
+  `synthesis.gauge-covariance-of-the-generator-field-and-of-the-hadamard-scaling-limit` (its
+  extraction note, decision (3), recomputed in review; every map in that result is a left multiplication or a
+  displacement, so it holds with either unit). The rule above for a massive Dirac line in a loop,
+  the unit as a coefficient in front of the product with numerator $k + m$, concerns the numbers
+  of amplitudes and is not changed by this decision. Stored results that read the numbers of the massive even field
+  in $\mathrm{span}\{1, I_4\}$ are not restated here; they are listed for audit in
+  `op.massive-dirac-unit-audit`.
 - **Chiral loops (2 November 2026).** The chirality element of a chiral loop is
   $\gamma_5 = iI_4$: the $I_4$ is the four-dimensional pseudoscalar
   $\gamma_0\gamma_1\gamma_2\gamma_3$ acting by left multiplication inside the

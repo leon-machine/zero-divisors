@@ -1,0 +1,11 @@
+synthesis.every-array-has-the-matsubara-frequencies-and-the-weight-clause-is-their-real-time-copy  (store/claims/synthesis.every-array-has-the-matsubara-frequencies-and-the-weight-clause-is-their-real-time-copy)
+  I400  check_binomial_coefficients_give_no_multiplicative_anomaly: pass in 0.03 s
+  I400  check_euclidean_determinant_ratio_against_cosh_within_brackets: pass in 0.05 s
+  I400  check_every_array_has_the_matsubara_set_and_self_duality_holds_only_at_the_weight_clause: pass in 0.12 s
+  I400  check_kms_on_one_mode_gives_fermi_and_an_antiperiodic_imaginary_time_function: pass in 0.04 s
+  I400  check_only_matsubara_frequencies_occur_each_with_a_nonzero_coefficient: pass in 0.06 s
+  I400  check_regularised_matsubara_determinant_of_a_zero_weight_mode_is_two: pass in 0.04 s
+  I400  check_the_entropy_separates_two_arrays_with_one_matsubara_set: pass in 0.05 s
+tp lint: 1 entities, 7 check functions run; 0 error(s), 0 warning(s), 7 info; 0.5 s
+
+synthesis.every-array-has-the-matsubara-frequencies-and-the-weight-clause-is-their-real-time-copy: 0 error(s), 0 other finding(s); check result: pass

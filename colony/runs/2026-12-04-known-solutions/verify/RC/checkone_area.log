@@ -1,0 +1,17 @@
+synthesis.area-radius-is-the-removal-function-at-the-spherical-scalar-field-cauchy-horizon (version 1): The area radius as removal function at the spherical scalar-field Cauchy horizon
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_store_sign
+  pass  check.py::check_radial_frame_parallel
+  pass  check.py::check_schouten_split
+  pass  check.py::check_area_radius_solves_removal
+  pass  check.py::check_hawking_mass_identity
+  pass  check.py::check_wave_identity
+  pass  check.py::check_matter_components
+  pass  check.py::check_integral_identities
+  pass  check.py::check_profile_bookkeeping
+  pass  check.py::check_label_invariance
+all 10 checks passed
+
+real	0m13.686s
+user	0m6.584s
+sys	0m0.110s

@@ -1,7 +1,7 @@
 ---
 id: synthesis.one-loop-qed-in-the-spacetime-algebra
 kind: claim
-version: 5
+version: 6
 title: 'One-loop electrodynamics in the spacetime algebra'
 status: proved
 region: synthesis
@@ -29,6 +29,14 @@ credit:
   role: 'GA rewrite (photon propagator as a linear map)'
   version: 5
   source: maintainer pass 2026-11-07 (consistency)
+- name: Claude Opus 5.5
+  role: 'maintainer pass, note that clauses (2) to (5) need no regulator field'
+  version: 6
+  source: maintainer pass 2026-12-04
+amendments:
+- version: 6
+  kind: correction
+  defect: 'the proof presented the Pauli-Villars fields, clause (K3) of the Krein-form premise, as an input of clauses (3) to (5), although the zero-momentum subtraction of the self-energy and vertex gives clauses (3) to (5) with no regulator field (and the regulator-free vacuum polarisation gives clause (2)); a dated remark in the proof says so, citing that result by mention; the statement and its computations stand'
 review: draft
 about:
 - obj.field-theory.single-algebra-field
@@ -40,7 +48,7 @@ derivations:
   - field-theory.coupled-system-tree-level@4
   - synthesis.imported-one-loop-integrals-and-pauli-villars-regulators@3
   assumes:
-  - synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@4
+  - synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@5
   proof: proof-main.tex
 checked_by:
 - kind: check
@@ -64,6 +72,10 @@ outside_ga:
   kind: bridge
   why: 'the levels and proof set the Dirac-matrix reading beside the algebra (the check''s Dirac matrices, with their complex scalar read as I_5, the Gordon term in sigma^{mu nu} form); the mathematics is done in the spacetime algebra'
 extraction:
+  maintainer_pass_2026_12_04_ks:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Version 5 -> 6: a dated remark in the proof that clauses (3), (4) and (5) hold with no regulator field by the zero-momentum subtraction result (and clause (2) by the regulator-free vacuum polarisation), cited by mention and not pinned, at Leon''s decision of 4 December 2026 retiring clause (K3) of the Krein-form premise; the Pauli-Villars regularisation of the statement is kept as a stated alternative, the statement is unchanged, and the assumes edge to the premise stays for the covariant photon line inside the loop, its pin @4 to be moved by the repin.'
   maintainer_pass_ga_rewrite:
     by: maintainer-2026-11-07
     date: '2026-11-07'

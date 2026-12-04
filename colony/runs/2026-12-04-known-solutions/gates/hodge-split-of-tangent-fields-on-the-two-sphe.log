@@ -1,0 +1,12 @@
+synthesis.hodge-split-of-tangent-fields-on-the-two-sphere-derived  (store/claims/synthesis.hodge-split-of-tangent-fields-on-the-two-sphere-derived)
+  I400  check_degree_minus_one_extension_of_a_tangent_field: pass in 0.15 s
+  I400  check_green_identities_and_channel_norms: pass in 0.73 s
+  I400  check_no_nonzero_polynomial_tangent_field_has_zero_divergence_and_curl: pass in 0.27 s
+  I400  check_orthonormal_sum_of_squares_is_constant_and_gradient_norm: pass in 0.12 s
+  I400  check_polynomial_tangent_fields_split_into_gradient_and_quarter_turned_gradient: pass in 0.81 s
+  I400  check_quarter_turn_exchanges_divergence_and_curl: pass in 0.22 s
+  I400  check_sphere_laplacian_is_the_angular_part_of_grad_squared: pass in 0.21 s
+  I400  check_surface_operators_do_not_depend_on_the_extension: pass in 0.20 s
+tp lint: 1 entities, 8 check functions run; 0 error(s), 0 warning(s), 8 info; 2.8 s
+
+synthesis.hodge-split-of-tangent-fields-on-the-two-sphere-derived: 0 error(s), 0 other finding(s); check result: pass

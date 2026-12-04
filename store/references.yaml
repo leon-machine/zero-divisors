@@ -2180,7 +2180,7 @@ Lounesto2001:
 LukOh2019a:
   citation: J. Luk and S.-J. Oh, Strong cosmic censorship in spherical symmetry for two-ended asymptotically
     flat initial data I. The interior of the black hole region, Ann. of Math. (2) 190 (2019), 1--111.
-  doi: null
+  doi: 10.4007/annals.2019.190.1.1
   first_in: T06
   latex: 'J.~Luk and S.-J.~Oh,
 
@@ -4059,3 +4059,43 @@ Kapner2007:
   doi: 10.1103/PhysRevLett.98.021101
   first_in: synthesis
   latex: 'D. J. Kapner et al., Tests of the gravitational inverse-square law below the dark-energy length scale, Phys. Rev. Lett. 98 (2007), 021101; arXiv:hep-ph/0611184.'
+MartelPoisson2005:
+  citation: 'K. Martel and E. Poisson, Gravitational perturbations of the Schwarzschild spacetime: a practical covariant and gauge-invariant formalism, Phys. Rev. D 71 (2005), 104003; arXiv:gr-qc/0502028.'
+  doi: 10.1103/PhysRevD.71.104003
+  first_in: synthesis
+  latex: 'K. Martel and E. Poisson, Gravitational perturbations of the Schwarzschild spacetime: a practical covariant and gauge-invariant formalism, Phys. Rev. D 71 (2005), 104003; arXiv:gr-qc/0502028.'
+Dafermos2005:
+  citation: 'M. Dafermos, The interior of charged black holes and the problem of uniqueness in general relativity, Comm. Pure Appl. Math. 58 (2005), 445--504; arXiv:gr-qc/0307013.'
+  doi: 10.1002/cpa.20071
+  first_in: synthesis
+  latex: 'M. Dafermos, The interior of charged black holes and the problem of uniqueness in general relativity, Comm. Pure Appl. Math. 58 (2005), 445--504; arXiv:gr-qc/0307013.'
+Zimmermann1969:
+  citation: 'W. Zimmermann, Convergence of Bogoliubov''s method of renormalization in momentum space, Commun. Math. Phys. 15 (1969), 208--234.'
+  doi: 10.1007/BF01645676
+  first_in: synthesis
+  latex: 'W. Zimmermann, Convergence of Bogoliubov''s method of renormalization in momentum space, Commun. Math. Phys. 15 (1969), 208--234.'
+AxlerBourdonRamey2001:
+  citation: 'S. Axler, P. Bourdon and W. Ramey, Harmonic Function Theory, 2nd edition, Graduate Texts in Mathematics 137, Springer, New York, 2001.'
+  doi: null
+  first_in: synthesis
+  latex: 'S. Axler, P. Bourdon and W. Ramey, \emph{Harmonic Function Theory}, 2nd edition, Graduate Texts in Mathematics 137, Springer, New York, 2001.'
+Warner1983:
+  citation: 'F. W. Warner, Foundations of Differentiable Manifolds and Lie Groups, Graduate Texts in Mathematics 94, Springer, New York, 1983.'
+  doi: 10.1007/978-1-4757-1799-0
+  first_in: synthesis
+  latex: 'F. W. Warner, \emph{Foundations of Differentiable Manifolds and Lie Groups}, Graduate Texts in Mathematics 94, Springer, New York, 1983.'
+Hurth1995:
+  citation: 'T. Hurth, Nonabelian gauge theories: the causal approach, Ann. Phys. (N.Y.) 244 (1995), no. 2, 340--425; arXiv:hep-th/9411080.'
+  doi: 10.1006/aphy.1995.1117
+  first_in: synthesis
+  latex: 'T. Hurth, Nonabelian gauge theories: the causal approach, Ann. Phys. (N.Y.) 244 (1995), no. 2, 340--425; arXiv:hep-th/9411080.'
+Haefner2009:
+  citation: 'D. Häfner, Creation of fermions by rotating charged black holes, Mém. Soc. Math. Fr. (N.S.) 117 (2009), 160 pp.; arXiv:math/0612501.'
+  doi: 10.24033/msmf.429
+  first_in: synthesis
+  latex: 'D. H\"afner, Creation of fermions by rotating charged black holes, M\''em. Soc. Math. Fr. (N.S.) 117 (2009), 160 pp.; arXiv:math/0612501.'
+GerardStoskopf2022:
+  citation: 'C. Gérard and T. Stoskopf, Hadamard states for quantized Dirac fields on Lorentzian manifolds of bounded geometry, Rev. Math. Phys. (2022); arXiv:2108.11630.'
+  doi: 10.1142/S0129055X22500088
+  first_in: synthesis
+  latex: 'C. G\''erard and T. Stoskopf, Hadamard states for quantized Dirac fields on Lorentzian manifolds of bounded geometry, Rev. Math. Phys. (2022); arXiv:2108.11630.'

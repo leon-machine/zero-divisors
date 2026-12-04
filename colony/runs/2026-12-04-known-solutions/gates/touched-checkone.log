@@ -1,0 +1,53 @@
+angle.imported-singularity-papers-state-selection: all 6 checks passed
+dark-energy.imported-s-wave-current-algebra: all 4 checks passed
+hawking.imported-s-wave-bosonic-sector: all 4 checks passed
+hawking.joint-j3-s-wave-reduction:   no checks recorded
+interior.filtration-cauchy-horizon-read-literature: all 3 checks passed
+interior.imported-mass-inflation-stability:   no checks recorded
+singularity.bosonisation-bridge-s-wave-sector: all 11 checks passed
+singularity.p-univalence: all 3 checks passed
+singularity.q-joint-quasi-freeness-s-wave:   no checks recorded
+singularity.r-regularity-fixed-locus: all 3 checks passed
+synthesis.area-law-repointed-to-the-noether-charge-entropy: all 6 checks passed
+synthesis.area-radius-is-the-removal-function-at-the-spherical-scalar-field-cauchy-horizon: all 10 checks passed
+synthesis.collapse-hole-dirac-modes-near-the-horizon-are-carried-between-ingoing-sheets: all 5 checks passed
+synthesis.collapse-hole-transport-bound-over-all-channels-and-a-smooth-collapse-field: all 6 checks passed
+synthesis.counted-unit-energy-at-half-offset: all 4 checks passed
+synthesis.current-boson-identification-and-partial-wave-lift-on-a-horizon: all 9 checks passed
+synthesis.electron-positron-to-muon-pairs-in-the-spacetime-algebra-lsz-tree-cross-section-and-one-loop-unitarity: all 6 checks passed
+synthesis.every-array-has-the-matsubara-frequencies-and-the-weight-clause-is-their-real-time-copy: all 7 checks passed
+synthesis.gauge-change-of-the-photon-line-dresses-the-dirac-line-and-shifts-closed-loops: all 6 checks passed
+synthesis.gauge-covariance-of-the-generator-field-and-of-the-hadamard-scaling-limit: all 6 checks passed
+synthesis.ghost-quanta-are-unnecessary-for-free-gauge-fields-and-forced-with-odd-parity-at-second-order: all 4 checks passed
+synthesis.h-e-on-the-eternal-hole-from-the-hadamard-condition-in-a-kruskal-gauge: all 5 checks passed
+synthesis.hadamard-state-gives-the-late-time-hawking-state-of-a-collapse-hole: all 6 checks passed
+synthesis.hodge-split-of-tangent-fields-on-the-two-sphere-derived: all 8 checks passed
+synthesis.horizon-channels-of-scalar-dirac-and-maxwell-fields-are-two-dimensional: all 5 checks passed
+synthesis.horizon-channels-of-the-linearised-gravitational-field-are-two-dimensional: all 5 checks passed
+synthesis.imported-dafermos-c0-extension-and-mass-inflation-in-spherical-symmetry:   no checks recorded
+synthesis.imported-gerard-stoskopf-dirac-hadamard-states-exist-on-globally-hyperbolic-fields:   no checks recorded
+synthesis.imported-luk-oh-blow-up-of-the-radial-derivative-at-the-spherical-cauchy-horizon:   no checks recorded
+synthesis.imported-perturbative-gauge-invariance-and-physical-unitarity-of-causal-yang-mills:   no checks recorded
+synthesis.interacting-fields-of-causal-perturbation-theory-keep-the-spin-statistics-connection-at-even-ghost-number: all 5 checks passed
+synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields:   no checks recorded
+synthesis.krein-quartet-drops-from-the-induced-einstein-hilbert-coefficient-only-under-a-regulator-that-treats-it-alike: all 6 checks passed
+synthesis.light-ray-good-part-of-a-spinor-is-two-chirality-arrays: all 6 checks passed
+synthesis.light-ray-recurrence-test-verdict-on-generations-is-set-by-the-scalar-content: all 6 checks passed
+synthesis.no-single-curvature-coupling-serves-the-sakharov-zero-and-the-kasner-tilt: all 3 checks passed
+synthesis.one-loop-qed-in-the-spacetime-algebra: all 6 checks passed
+synthesis.one-loop-running-coefficients-from-spacetime-algebra-spin-traces: all 4 checks passed
+synthesis.one-loop-self-energy-and-vertex-by-zero-momentum-subtraction-need-no-regulator-field: all 9 checks passed
+synthesis.one-loop-self-energy-and-vertex-extend-with-the-ward-identity-holding-at-a-common-cut-off-length: all 5 checks passed
+synthesis.one-loop-vacuum-polarisation-extends-without-a-regulator-and-ward-preserving-extensions-differ-only-by-the-renormalisation-constants: all 6 checks passed
+synthesis.one-window-parity-recurrence-of-the-light-ray-sea-needs-twenty-four-arrays: all 5 checks passed
+synthesis.premise-boundary-state-regular-at-the-edge:   no checks recorded
+synthesis.regge-wheeler-gauge-reached-uniquely-and-algebraically-for-l-at-least-two: all 8 checks passed
+synthesis.rung-field-quartics-run-to-strong-coupling-within-a-few-tev-on-the-transmutation-branch: all 8 checks passed
+synthesis.scale-slot-of-null-tractor-transport-and-the-semiclassical-rnds-cauchy-horizon: all 4 checks passed
+synthesis.slot-module-makes-the-faces-separate-composites-and-leaves-the-generation-number-free: all 5 checks passed
+synthesis.spherical-harmonics-of-the-two-sphere-derived-with-their-completeness: all 5 checks passed
+synthesis.the-residue-requires-two-arrays-per-unit-on-average-and-fixes-no-grouping: all 3 checks passed
+synthesis.tree-tensor-of-a-scalar-line-with-two-gauge-quanta-from-the-stored-density: all 3 checks passed
+synthesis.triangle-anomaly-in-the-spacetime-algebra-is-the-pseudoscalar-part-of-the-field-square-and-cancels-per-generation: all 8 checks passed
+synthesis.two-loop-qed-in-the-spacetime-algebra-continued-in-dimension-gives-the-second-beta-coefficient: all 8 checks passed
+synthesis.yang-mills-with-dirac-fermions-gauge-invariance-at-first-order-and-at-second-order-tree-level: all 8 checks passed

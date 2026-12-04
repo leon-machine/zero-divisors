@@ -55,7 +55,7 @@ derivations:
   - synthesis.locality-of-the-attached-free-fields-fixes-their-statistics@5
   - field-theory.second-quantisation@6
   - field-theory.imported-tower-limit@3
-  - synthesis.one-loop-qed-in-the-spacetime-algebra@5
+  - synthesis.one-loop-qed-in-the-spacetime-algebra@6
   - synthesis.self-adjoint-brst-charge-needs-a-krein-form-and-the-tower-supplies-the-ghosts@5
   - synthesis.imported-epstein-glaser-extension-theorem-and-ward-preserving-time-ordered-products@2
   - synthesis.free-krein-form-and-ghost-pair-forced-by-covariance-gauge-exactness-and-photon-energy@1

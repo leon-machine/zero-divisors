@@ -1,0 +1,7 @@
+synthesis.scale-slot-of-null-tractor-transport-and-the-semiclassical-rnds-cauchy-horizon (version 1): Scale slot of null tractor transport, and the RNdS Cauchy horizon given (SC)
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_scale_slot_obeys_the_null_jacobi_equation
+  pass  check.py::check_scale_equation_profiles
+  pass  check.py::check_rnds_radial_null_rays_have_zero_null_null_schouten
+  pass  check.py::check_quantum_term_dominates_every_classical_exponential_tail
+all 4 checks passed

@@ -1,0 +1,12 @@
+synthesis.yang-mills-with-dirac-fermions-gauge-invariance-at-first-order-and-at-second-order-tree-level  (store/claims/synthesis.yang-mills-with-dirac-fermions-gauge-invariance-at-first-order-and-at-second-order-tree-level)
+  I400  check_antighost_ghost_ghost_sector_is_a_divergence: pass in 0.26 s
+  I400  check_dirac_line_antisymmetric_part_is_closed_exactly_at_minus_one_with_ghost_components: pass in 0.15 s
+  I400  check_dirac_line_symmetric_part_is_closed_without_ghost_and_without_contact_term: pass in 0.07 s
+  I400  check_fermion_current_divergence_is_the_mass_difference: pass in 0.06 s
+  I400  check_first_order_forces_total_antisymmetry_at_zero_total_momentum: pass in 0.31 s
+  I400  check_first_order_gauge_ghost_sector_is_a_divergence_on_shell: pass in 1.20 s
+  I400  check_four_gauge_quanta_ward_identity_fixes_the_quartic_term_and_needs_jacobi: pass in 0.19 s
+  I400  check_two_quantum_rank_condition_and_closed_dirac_vector_norm: pass in 0.20 s
+tp lint: 1 entities, 8 check functions run; 0 error(s), 0 warning(s), 8 info; 2.5 s
+
+synthesis.yang-mills-with-dirac-fermions-gauge-invariance-at-first-order-and-at-second-order-tree-level: 0 error(s), 0 other finding(s); check result: pass

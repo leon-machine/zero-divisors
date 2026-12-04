@@ -40,7 +40,7 @@ derivations:
   - synthesis.half-integer-weight-array-carries-half-ln2@5
   - synthesis.residue-from-mode-entropy@6
   assumes:
-  - singularity.q-joint-quasi-freeness-s-wave@4
+  - singularity.q-joint-quasi-freeness-s-wave@5
   proof: proof-main.tex
 checked_by:
 - kind: check

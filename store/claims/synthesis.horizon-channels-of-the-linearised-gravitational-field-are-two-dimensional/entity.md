@@ -52,6 +52,10 @@ lineage:
   - hawking.joint-j3-s-wave-reduction
   - hawking.helicity-lift-joints-itemised
 extraction:
+  maintainer_pass_2026_12_04_ks:
+    by: maintainer-2026-12-04
+    date: '2026-12-04'
+    note: 'Dated note (4 December 2026), statement unchanged: the cited fact (C2), reachability of the Regge-Wheeler gauge for l >= 2 by a first-order displacement with a local rotation of the frame, is proved in Gauge Theory Gravity for fields in channel form by synthesis.regge-wheeler-gauge-reached-uniquely-and-algebraically-for-l-at-least-two: the displacement and rotation are explicit, algebraic and unique whenever P'''' - cot(theta)P'' is not identically zero, the representative''s functions have gauge-invariant closed forms, and the exact reason for l = 0, 1 is given. So, given (C1), (C2) holds channel by channel and for every finite sum of channels; for the full field it holds given also the convergence of the summed displacement, which is not settled. The statement is on r > 2M: the displacement carries a factor 1/f and is not uniform up to the horizon, and the gauge-invariant closed forms are what the near-horizon limit can use. What remains cited from memory is (C1), the completeness of the tensor harmonics on the sphere (with the scalar and tangent-field decompositions now derived in the store, synthesis.spherical-harmonics-of-the-two-sphere-derived-with-their-completeness and synthesis.hodge-split-of-tangent-fields-on-the-two-sphere-derived, it reduces, apart from the reduction to the axisymmetric form, to the absence of nonzero transverse trace-free symmetric 2-tensors on the sphere; argued, cited from memory). No pin is added; the formal level keeps its wording.'
   maintainer_pass_2026_11_18_leads:
     by: maintainer-2026-11-18
     date: '2026-11-18'

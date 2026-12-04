@@ -52,7 +52,7 @@ derivations:
   - synthesis.ladder-wording-of-r-on-window-modes-of-the-continuum-i-state@1
   - synthesis.stationary-states-regular-at-the-edge-are-the-null-vacuum-among-all-states@1
   assumes:
-  - synthesis.premise-boundary-state-regular-at-the-edge@2
+  - synthesis.premise-boundary-state-regular-at-the-edge@3
   - synthesis.premise-window-reading-of-the-atom-ladders@1
   proof: proof-eternal-and-late-time.tex
 checked_by:

@@ -1,0 +1,14 @@
+synthesis.area-radius-is-the-removal-function-at-the-spherical-scalar-field-cauchy-horizon  (store/claims/synthesis.area-radius-is-the-removal-function-at-the-spherical-scalar-field-cauchy-horizon)
+  I400  check_area_radius_solves_removal: pass in 0.13 s
+  I400  check_hawking_mass_identity: pass in 0.13 s
+  I400  check_integral_identities: pass in 0.05 s
+  I400  check_label_invariance: pass in 0.08 s
+  I400  check_matter_components: pass in 0.06 s
+  I400  check_profile_bookkeeping: pass in 0.04 s
+  I400  check_radial_frame_parallel: pass in 0.12 s
+  I400  check_schouten_split: pass in 0.13 s
+  I400  check_store_sign: pass in 0.06 s
+  I400  check_wave_identity: pass in 0.14 s
+tp lint: 1 entities, 10 check functions run; 0 error(s), 0 warning(s), 10 info; 1.1 s
+
+synthesis.area-radius-is-the-removal-function-at-the-spherical-scalar-field-cauchy-horizon: 0 error(s), 0 other finding(s); check result: pass

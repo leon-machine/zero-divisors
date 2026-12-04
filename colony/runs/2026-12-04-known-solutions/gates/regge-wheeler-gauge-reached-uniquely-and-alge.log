@@ -1,0 +1,12 @@
+synthesis.regge-wheeler-gauge-reached-uniquely-and-algebraically-for-l-at-least-two  (store/claims/synthesis.regge-wheeler-gauge-reached-uniquely-and-algebraically-for-l-at-least-two)
+  I400  check_even_parity_channel_functions_under_a_displacement_of_the_channel: pass in 0.10 s
+  I400  check_even_parity_field_reaches_the_stored_representative_by_one_displacement_and_one_rotation: pass in 0.17 s
+  I400  check_first_order_ricci_vectors_of_a_pure_gauge_field_vanish: pass in 0.53 s
+  I400  check_low_multipoles_trace_free_harmonic_vanishes_and_leftover_displacements_are_counted: pass in 0.11 s
+  I400  check_odd_parity_channel_functions_under_a_displacement_of_the_channel: pass in 0.10 s
+  I400  check_odd_parity_field_reaches_the_stored_representative_by_one_displacement_and_one_rotation: pass in 0.13 s
+  I400  check_representative_functions_are_invariant_under_every_displacement_of_the_channel: pass in 0.14 s
+  I400  check_rotation_removing_the_antisymmetric_part_is_half_the_reciprocal_wedge: pass in 0.09 s
+tp lint: 1 entities, 8 check functions run; 0 error(s), 0 warning(s), 8 info; 1.5 s
+
+synthesis.regge-wheeler-gauge-reached-uniquely-and-algebraically-for-l-at-least-two: 0 error(s), 0 other finding(s); check result: pass

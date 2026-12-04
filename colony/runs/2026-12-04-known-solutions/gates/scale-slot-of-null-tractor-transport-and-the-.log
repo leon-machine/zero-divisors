@@ -1,0 +1,8 @@
+synthesis.scale-slot-of-null-tractor-transport-and-the-semiclassical-rnds-cauchy-horizon  (store/claims/synthesis.scale-slot-of-null-tractor-transport-and-the-semiclassical-rnds-cauchy-horizon)
+  I400  check_quantum_term_dominates_every_classical_exponential_tail: pass in 0.03 s
+  I400  check_rnds_radial_null_rays_have_zero_null_null_schouten: pass in 0.04 s
+  I400  check_scale_equation_profiles: pass in 0.03 s
+  I400  check_scale_slot_obeys_the_null_jacobi_equation: pass in 0.17 s
+tp lint: 1 entities, 4 check functions run; 0 error(s), 0 warning(s), 4 info; 0.3 s
+
+synthesis.scale-slot-of-null-tractor-transport-and-the-semiclassical-rnds-cauchy-horizon: 0 error(s), 0 other finding(s); check result: pass

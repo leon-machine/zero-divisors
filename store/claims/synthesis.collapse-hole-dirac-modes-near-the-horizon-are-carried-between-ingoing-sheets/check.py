@@ -153,6 +153,7 @@ def check_channel_pair_in_null_labels_preserves_norms_and_conserves_the_two_flux
 
 def check_flux_through_an_ingoing_sheet_is_the_norm_of_the_outgoing_mover():
     premise(RESTRICT_ID)
+    premise("synthesis.gauge-covariance-of-the-generator-field-and-of-the-hadamard-scaling-limit")  # the gauge step: the radial boost acts as the identity on flux-normalised profiles
     premise(CHANNEL_ID)
     ok = True
     for c in (F(1), F(2, 3), F(7)):

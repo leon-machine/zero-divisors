@@ -1,0 +1,7 @@
+synthesis.tree-tensor-of-a-scalar-line-with-two-gauge-quanta-from-the-stored-density  (store/claims/synthesis.tree-tensor-of-a-scalar-line-with-two-gauge-quanta-from-the-stored-density)
+  I400  check_born_tensor_of_the_stored_lagrangian_is_the_stored_tree_tensor: pass in 1.33 s
+  I400  check_coefficients_are_forced_by_the_lagrangian: pass in 1.87 s
+  I400  check_module_and_algebra_are_the_stored_ones: pass in 0.07 s
+tp lint: 1 entities, 3 check functions run; 0 error(s), 0 warning(s), 3 info; 3.3 s
+
+synthesis.tree-tensor-of-a-scalar-line-with-two-gauge-quanta-from-the-stored-density: 0 error(s), 0 other finding(s); check result: pass

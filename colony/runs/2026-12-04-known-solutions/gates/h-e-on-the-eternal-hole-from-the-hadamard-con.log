@@ -1,0 +1,9 @@
+synthesis.h-e-on-the-eternal-hole-from-the-hadamard-condition-in-a-kruskal-gauge  (store/claims/synthesis.h-e-on-the-eternal-hole-from-the-hadamard-condition-in-a-kruskal-gauge)
+  I400  check_dilations_are_unitary_move_profiles_into_the_edge_and_fix_the_null_vacuum: pass in 0.04 s
+  I400  check_killing_flow_acts_on_the_horizon_generator_field_as_the_boost: pass in 0.07 s
+  I400  check_killing_flow_is_a_displacement_and_a_radial_boost_gauge_change: pass in 0.17 s
+  I400  check_kruskal_field_has_the_kruskal_metric_and_is_invertible: pass in 0.05 s
+  I400  check_kruskal_metric_identity_and_monotone_radius: pass in 0.04 s
+tp lint: 1 entities, 5 check functions run; 0 error(s), 0 warning(s), 5 info; 0.4 s
+
+synthesis.h-e-on-the-eternal-hole-from-the-hadamard-condition-in-a-kruskal-gauge: 0 error(s), 0 other finding(s); check result: pass

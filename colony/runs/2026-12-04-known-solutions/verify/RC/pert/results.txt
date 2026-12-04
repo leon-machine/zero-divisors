@@ -1,0 +1,71 @@
+=== a1_signflip
+FAIL check_area_radius_solves_removal
+PASS check_hawking_mass_identity   
+PASS check_integral_identities   
+PASS check_label_invariance   
+FAIL check_matter_components
+PASS check_profile_bookkeeping   
+PASS check_radial_frame_parallel   
+FAIL check_schouten_split
+FAIL check_store_sign
+PASS check_wave_identity   
+=== a2_nonaffine
+FAIL check_area_radius_solves_removal
+PASS check_hawking_mass_identity   
+PASS check_integral_identities   
+PASS check_label_invariance   
+PASS check_matter_components   
+PASS check_profile_bookkeeping   
+FAIL check_radial_frame_parallel
+FAIL check_schouten_split
+PASS check_store_sign   
+PASS check_wave_identity   
+=== a3_guv
+PASS check_area_radius_solves_removal   
+FAIL check_hawking_mass_identity
+PASS check_integral_identities   
+PASS check_label_invariance   
+PASS check_matter_components   
+PASS check_profile_bookkeeping   
+FAIL check_radial_frame_parallel
+FAIL check_schouten_split
+PASS check_store_sign   
+FAIL check_wave_identity
+=== a4_wave
+PASS check_area_radius_solves_removal   
+PASS check_hawking_mass_identity   
+PASS check_integral_identities   
+PASS check_label_invariance   
+PASS check_matter_components   
+PASS check_profile_bookkeeping   
+PASS check_radial_frame_parallel   
+PASS check_schouten_split   
+PASS check_store_sign   
+FAIL check_wave_identity
+=== b1_Nsign
+PASS  quantum C/V^2 dominates every classical exponential tail; classical tails are Tipler-finite
+PASS check_quantum_term_dominates_every_classical_exponential_tail   
+PASS  RNdS: radial null rays have Sch(k,k) = 0; dust gives -(m'/r^2)(k.N)^2
+PASS check_rnds_radial_null_rays_have_zero_null_null_schouten   
+PASS  scale equation: Euler exponents, dyadic invariance, power profile
+PASS check_scale_equation_profiles   
+FAIL  scale slot: sigma'' = Sch(k,k) sigma on null worldlines for any Schouten value
+FAIL check_scale_slot_obeys_the_null_jacobi_equation   (returned False)
+=== b2_timelike
+PASS  quantum C/V^2 dominates every classical exponential tail; classical tails are Tipler-finite
+PASS check_quantum_term_dominates_every_classical_exponential_tail   
+PASS  RNdS: radial null rays have Sch(k,k) = 0; dust gives -(m'/r^2)(k.N)^2
+PASS check_rnds_radial_null_rays_have_zero_null_null_schouten   
+PASS  scale equation: Euler exponents, dyadic invariance, power profile
+PASS check_scale_equation_profiles   
+FAIL  scale slot: sigma'' = Sch(k,k) sigma on null worldlines for any Schouten value
+FAIL check_scale_slot_obeys_the_null_jacobi_equation   (returned False)
+=== b3_maxwellsign
+PASS  quantum C/V^2 dominates every classical exponential tail; classical tails are Tipler-finite
+PASS check_quantum_term_dominates_every_classical_exponential_tail   
+FAIL  RNdS: radial null rays have Sch(k,k) = 0; dust gives -(m'/r^2)(k.N)^2
+FAIL check_rnds_radial_null_rays_have_zero_null_null_schouten   (returned False)
+PASS  scale equation: Euler exponents, dyadic invariance, power profile
+PASS check_scale_equation_profiles   
+PASS  scale slot: sigma'' = Sch(k,k) sigma on null worldlines for any Schouten value
+PASS check_scale_slot_obeys_the_null_jacobi_equation   

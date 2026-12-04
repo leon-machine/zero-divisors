@@ -29,7 +29,7 @@ derivations:
   - synthesis.linear-rung-field-has-a-neutral-normal-pair-in-the-scalon-sum@5
   - synthesis.capacity-and-sakharov-readings-leave-the-generation-number-free@2
   assumes:
-  - synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@4
+  - synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@5
   proof: proof-main.tex
 checked_by:
 - kind: check

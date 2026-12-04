@@ -31,7 +31,7 @@ about:
 derivations:
 - name: main
   uses:
-  - synthesis.one-loop-qed-in-the-spacetime-algebra@5
+  - synthesis.one-loop-qed-in-the-spacetime-algebra@6
   - synthesis.imported-one-loop-integrals-and-pauli-villars-regulators@3
   - synthesis.anomaly-freedom-forces-slot-content@3
   - synthesis.imported-adler-bell-jackiw-axial-anomaly@2

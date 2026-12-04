@@ -23,6 +23,7 @@ import GA
 from tp_premise import premise
 
 FREE_KREIN_ID = "synthesis.free-krein-form-and-ghost-pair-forced-by-covariance-gauge-exactness-and-photon-energy"
+TREE_TENSOR_ID = "synthesis.tree-tensor-of-a-scalar-line-with-two-gauge-quanta-from-the-stored-density"
 
 SQ = GA.sig(1, 3)
 
@@ -296,6 +297,7 @@ def check_two_quantum_closed_vectors_and_their_norm():
 
 
 def check_tree_vector_of_a_scalar_line_is_closed_only_with_its_ghost_components():
+    premise(TREE_TENSOR_ID)
     V, Q = two_momenta()
     p, pp = vec((5, 1, 2, 2)), vec((-5, 1, 2, 2))
     ok = dot(p, p) == 16 == dot(pp, pp) and GA.eq(GA.sub(p, pp), GA.add(K1, K2)) and dot(K2, K2) == 0
