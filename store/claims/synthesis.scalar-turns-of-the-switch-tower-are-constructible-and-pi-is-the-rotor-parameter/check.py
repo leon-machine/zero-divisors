@@ -6,7 +6,6 @@ later planes are dressed by the product of the earlier planes' pseudoscalars so 
 components built in those planes.
 """
 from fractions import Fraction as F
-from math import gcd
 
 import GA
 from tp_premise import premise
@@ -124,6 +123,12 @@ def check_a_seventh_turn_exists_without_scalar_components():
     ok = ok and 0 < GA.field_rank(ap1) < n
     GA.check("a seventh turn R^7 = -1 in M_8(Q) without scalar components", ok)
     return ok
+
+
+def gcd(a, b):
+    while b:
+        a, b = b, a % b
+    return a
 
 
 def totient(n):

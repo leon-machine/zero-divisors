@@ -876,9 +876,22 @@ def lam_bounds_iv(X):
     return max(v.absmin() for v in vals), max(v.absmax() for v in vals)
 
 
+def isqrt(n):
+    """Integer square root, floor(sqrt(n)) for an integer n >= 0, by Newton's method in integers."""
+    if n < 0:
+        raise ValueError("isqrt of a negative integer")
+    if n < 2:
+        return n
+    x = 1 << ((n.bit_length() + 1) // 2)
+    while True:
+        y = (x + n // x) // 2
+        if y >= x:
+            return x
+        x = y
+
+
 def isqrt_iv(x):
     """Outward enclosure of sqrt of a nonnegative IV."""
-    from math import isqrt
     lo = isqrt(max(x.lo, 0) << PB)
     hi_n = x.hi << PB
     hi = isqrt(hi_n)
