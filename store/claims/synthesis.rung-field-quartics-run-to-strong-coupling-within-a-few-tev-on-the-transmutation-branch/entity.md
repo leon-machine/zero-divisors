@@ -1,7 +1,7 @@
 ---
 id: synthesis.rung-field-quartics-run-to-strong-coupling-within-a-few-tev-on-the-transmutation-branch
 kind: claim
-version: 3
+version: 4
 title: 'On the transmutation branch the rung quartics turn strong within a few TeV'
 status: proved
 region: synthesis
@@ -21,6 +21,15 @@ credit:
   role: notation pass, imaginary unit written as the geometric-algebra pseudoscalar
   version: 3
   source: maintainer pass 2026-11-07 (GA units)
+- name: Claude Opus 5.5
+  role: 'restatement of clause (v): the floating-point range replaced by validated (interval) brackets at four spectra and a certified floor, the range of the scan corrected; two validated checks added'
+  version: 4
+  source: run 2026-12-05-rung-quartics-validated (follow-up of run 2026-12-04-constructive-reexpression)
+amendments:
+- version: 4
+  kind: restatement
+  defect: 'clause (v) gave the strong-coupling range as between about 0.8 and 4 TeV from a floating-point scan with no error control; the two endpoint spectra of that scan are not the extremes of the surface (validated enclosures put the first passage at (730, 738] GeV and (4118, 4161] GeV at spectra the scan had not sampled), so the stated range was too narrow, and the clause had no proof'
+  evidence: check.py::check_validated_first_passage_at_the_scan_extremes
 review: draft
 about:
 - obj.field-theory.single-algebra-field
@@ -53,6 +62,10 @@ derivations:
   - synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@5
   proof: proof-main.tex
 checked_by:
+- kind: check
+  ref: check.py::check_validated_first_passage_at_the_scan_extremes
+- kind: check
+  ref: check.py::check_validated_first_passage_at_the_stored_endpoints
 - kind: check
   ref: check.py::check_rung_field_generators_and_form_from_the_clifford_algebra
 - kind: check
@@ -106,12 +119,13 @@ extraction:
     the normal pair is the stored sum; and the strong-coupling scale of the transmutation branch. The gauge coefficients (7, -3, -7) are the stored two-doublet coefficients (21/5, -3, -7) of
     synthesis.one-loop-running-coefficients-from-spacetime-algebra-spin-traces with g' in the non-GUT
     normalisation. See also synthesis.covariant-rung-coupling-gives-the-normal-pair-tree-level-b-meson-mixing-that-excludes-the-transmutation-branch,
-    which excludes the same branch under the same coupling reading by B mixing. The range of
-    clause (v) is from a floating-point scan in the proof text (fourth-order Runge-Kutta in floating point, labelled computed); the
+    which excludes the same branch under the same coupling reading by B mixing. Clause (v) was
+    restated on 5 December 2026: the floating-point range of version 3 (0.8 to 4 TeV) was too narrow; part (a) is now
+    certified by validated interval integration, part (b) stays computed; the
     initial gauge and top couplings at m_t are from memory. Transport-convenient: the field, the generators as
     rung bivectors and the coupling reading are the series'; the running is standard field theory.
   flags:
-  - 'clause (v) is computed, not proved: the check brackets the one-loop crossing at the two endpoint spectra by an exact-rational Runge-Kutta flow; the full range comes from a floating-point scan in the proof text. The two-loop pure-quartic terms are already 30 to 70 percent of the one-loop terms at the crossing, so the two-loop shift (to 1 to 15 TeV) is not a controlled estimate; it marks strong coupling. The two-loop gauge and Yukawa terms are omitted'
+  - 'clause (v)(a) is certified by validated interval integration (exact integer interval arithmetic with outward rounding, interval Taylor method with an a priori enclosure): the four point brackets are re-run by check.py; the floor of 499.99 GeV for every spectrum comes from a box covering of the surface in run 2026-12-05-rung-quartics-validated (400 boxes, logarithmic-norm tube; certificate log in that run) and is not re-run here; a certified upper bound for every spectrum is not available (the tube method fails there). Clause (v)(b) is computed: the location of the extremes and the divergence scales come from floating-point scans. The two-loop pure-quartic terms are already 30 to 70 percent of the one-loop terms at the crossing, so the two-loop shift (to 1 to 15 TeV) is not a controlled estimate; it marks strong coupling. The two-loop gauge and Yukawa terms are omitted'
   - 'the general one-loop (effective-potential) and two-loop pure-quartic formulas are cited from memory; the check tests them on the standard one-doublet and O(N) cases'
   - 'the gauge terms (internal gauge lines, Landau gauge) hold under the Krein premise (synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields), as the stored one-loop running coefficients do'
   - 'the bottom, charm and lighter couplings are neglected (Y_33 = m_b/v small); with them, couplings odd under alpha -> -alpha (k4 to k7) are generated at order y_t^3 y_b'
@@ -144,16 +158,18 @@ and $\dot k_{2}^{(2)}$ is $\dot k_{1}^{(2)}$ with $k_{1} \to k_{2}$. The two-loo
 2v^{4}\cdot16\pi^{2}\dot k_{2} = 6M_{W}^{4} + 3M_{Z}^{4} + 2m_{\pm}^{4} + m_{H}^{4} + m_{A}^{4} - 12m_{t}^{4},
 \]
 so the Gildener-Weinberg scalon mass of \claimref{synthesis.linear-rung-field-has-a-neutral-normal-pair-in-the-scalon-sum}(4) is $m_{h}^{2} = 4v^{2}\dot k_{2}$: the scalon sum is the one-loop running of the flat-direction quartic (standard, Fact \claimref{synthesis.imported-coleman-weinberg-gildener-weinberg-scalon-mass}). Along the ray the one-loop potential $B\rho^{4}(\ln(\rho^{2}/v^{2}) - \tfrac12)$ gives $V''(v) = 8Bv^{2} = m_{h}^{2}$ and $V'''(v) = 40Bv = \tfrac53\cdot3m_{h}^{2}/v$ (standard for Gildener-Weinberg potentials).
-\item[(v)] \emph{(Strong coupling; computed.)} If the Gildener-Weinberg formula holds and the Majorana and Pati-Salam sectors decouple (the hypotheses of \claimref{synthesis.linear-rung-field-has-a-neutral-normal-pair-in-the-scalon-sum}(4)), then starting at $\mu_{0} = m_{t}$ on the scalon-sum surface $2m_{\pm}^{4} + m_{H}^{4} + m_{A}^{4} \in (2\cdot450^{4}, 2\cdot456^{4})$ GeV$^{4}$ with $k_{1}(\mu_{0}) = k_{2}(\mu_{0}) = 0$, the gauge couplings running with the stored two-doublet coefficients of \claimref{synthesis.one-loop-running-coefficients-from-spacetime-algebra-spin-traces}, the largest of $|\lambda_{1}|, \ldots, |\lambda_{5}|$ reaches $4\pi$ between about $0.8$ and $4$ TeV with the one-loop equations, and the one-loop couplings diverge between about $2$ and $11$ TeV; a larger $k_{1}(\mu_{0}) \ge 0$ lowers these scales. At the crossing the two-loop pure-quartic terms of (iii) are already $30$ to $70$ percent of the one-loop terms; adding them moves the crossing to between about $1$ and $15$ TeV, a shift that marks strong coupling rather than a controlled estimate.
+\item[(v)] \emph{(Strong coupling; certified in part, computed in part.)} If the Gildener-Weinberg formula holds and the Majorana and Pati-Salam sectors decouple (the hypotheses of \claimref{synthesis.linear-rung-field-has-a-neutral-normal-pair-in-the-scalon-sum}(4)), start at $\mu_{0} = m_{t}$ on the scalon-sum surface $2m_{\pm}^{4} + m_{H}^{4} + m_{A}^{4} \in (2\cdot450^{4}, 2\cdot456^{4})$ GeV$^{4}$ with $k_{1}(\mu_{0}) = k_{2}(\mu_{0}) = 0$, the gauge couplings running with the stored two-doublet coefficients of \claimref{synthesis.one-loop-running-coefficients-from-spacetime-algebra-spin-traces}, and let $\mu_{*}$ be the scale at which the largest of $|\lambda_{1}|, \ldots, |\lambda_{5}|$ first reaches $4\pi$ under the one-loop equations.
+(a) \emph{(Certified, validated interval integration.)} At $(m_{\pm}, m_{H}, m_{A}) = (80, 528, 305)$ GeV, $\mu_{*} \in (790, 799]$ GeV; at $(320, 418, 418)$ GeV, $\mu_{*} \in (3996, 4038]$ GeV; at $(80, 542.1, 45.6)$ GeV (the sum at $2\cdot456^{4}$), $\mu_{*} \in (730, 738]$ GeV; at $m_{\pm} = 349$ GeV with $m_{H} = m_{A} = (450^{4} - 349^{4})^{1/4} = 402.2$ GeV, $\mu_{*} \in (4118, 4161]$ GeV. For every spectrum with $m_{\pm} \ge 80$ GeV and $0 \le m_{A} \le m_{H}$ on the surface, $\mu_{*} > 499.99$ GeV. So the range of $\mu_{*}$ over the surface contains $[0.738, 4.118]$ TeV.
+(b) \emph{(Computed, not certified.)} A floating-point scan puts the lowest and highest $\mu_{*}$ at the two spectra of (a) at $730$ and $4119$ GeV, so $\mu_{*}$ ranges over about $0.73$ to $4.2$ TeV; the one-loop couplings diverge between about $2$ and $11$ TeV; a larger $k_{1}(\mu_{0}) \ge 0$ lowers these scales. At the crossing the two-loop pure-quartic terms of (iii) are already $30$ to $70$ percent of the one-loop terms; adding them moves the crossing to between about $1$ and $15$ TeV, a shift that marks strong coupling rather than a controlled estimate.
 \end{enumerate}
 
 ## technical
 Quantised as an elementary field, the series' rung field is a two-doublet scalar field, and on its scale-free branch the measured Higgs mass fixes the fourth powers of the other scalar masses through the scalon sum, which forces large quartic couplings. This result gives the running of those couplings in the series' own variables. The gauge generators are commutators with bivectors of the two rung planes (with $I_{4}$ as the unit), the quartic is the stored ten-invariant potential, and the top coupling is the series' covariant reading, under which the doublet without a vacuum value couples to the top with full strength, like the other doublet.
 
-The one-loop equations follow from the renormalisation-group invariance of the one-loop effective potential and coincide with the standard two-doublet equations under an explicit dictionary; the two-loop pure-quartic terms follow from the general formula. Both are checked in exact arithmetic against the field's own fourth-derivative tensor. On the flat direction the running of the vanishing quartic reproduces the stored scalon sum with the neutral normal pair, so the stored Higgs mass relation is a statement about running. Integrating the one-loop equations from the top mass on the scalon-sum surface, some quartic reaches $4\pi$ between about $0.8$ and $4$ TeV, where the two-loop terms are already a large fraction of the one-loop ones: the transmutation branch of the elementary rung field is a strongly coupled theory not far above the weak scale. The gauge contributions come from internal gauge lines and hold under the Krein premise, as the stored running coefficients do. With the same coupling reading the branch is also excluded by $B$-meson mixing (\claimref{synthesis.covariant-rung-coupling-gives-the-normal-pair-tree-level-b-meson-mixing-that-excludes-the-transmutation-branch}).
+The one-loop equations follow from the renormalisation-group invariance of the one-loop effective potential and coincide with the standard two-doublet equations under an explicit dictionary; the two-loop pure-quartic terms follow from the general formula. Both are checked in exact arithmetic against the field's own fourth-derivative tensor. On the flat direction the running of the vanishing quartic reproduces the stored scalon sum with the neutral normal pair, so the stored Higgs mass relation is a statement about running. Integrating the one-loop equations from the top mass on the scalon-sum surface, some quartic reaches $4\pi$ between about $0.73$ and $4.2$ TeV (certified at four spectra by validated interval integration, with a certified floor of $0.5$ TeV for every spectrum; the location of the extremes is from a floating-point scan), where the two-loop terms are already a large fraction of the one-loop ones: the transmutation branch of the elementary rung field is a strongly coupled theory not far above the weak scale. The gauge contributions come from internal gauge lines and hold under the Krein premise, as the stored running coefficients do. With the same coupling reading the branch is also excluded by $B$-meson mixing (\claimref{synthesis.covariant-rung-coupling-gives-the-normal-pair-tree-level-b-meson-mixing-that-excludes-the-transmutation-branch}).
 
 ## lay
 The series' Higgs field, read as an elementary quantum field, has eight components and, on the branch where all masses come from quantum effects, must have its extra particles near 400 to 500 GeV. That needs strong self-interactions. This result computes how those interactions change with energy, using the series' own description of the field, and finds that, under the approximations assumed for that branch, they grow too strong for ordinary calculation within a few TeV.
 
 ## one-liner
-For the scale-free linear rung field (generators as rung bivectors with the unit $I_{4}$, covariant top coupling giving both doublets top strength) the one-loop running of all ten quartics (gauge terms under the Krein premise) is the standard two-doublet system under $\lambda_{1,2} = 8k_{1,2}$, $\lambda_{3} = 4k_{3}$, $\lambda_{4} = 4k_{10}$, $\lambda_{5} = 4(k_{8} - I_{4}k_{9})$, the two-loop pure-quartic part is given exactly, $m_{h}^{2} = 4v^{2}\beta_{k_{2}}$ is the stored scalon sum and the scalon self-coupling is $\tfrac53$ of tree; under Gildener-Weinberg and decoupling the quartics reach $4\pi$ at $0.8$ to $4$ TeV at one loop (computed); the two-loop quartic terms are already 30 to 70 percent of the one-loop terms there, so perturbation theory has failed at that scale.
+For the scale-free linear rung field (generators as rung bivectors with the unit $I_{4}$, covariant top coupling giving both doublets top strength) the one-loop running of all ten quartics (gauge terms under the Krein premise) is the standard two-doublet system under $\lambda_{1,2} = 8k_{1,2}$, $\lambda_{3} = 4k_{3}$, $\lambda_{4} = 4k_{10}$, $\lambda_{5} = 4(k_{8} - I_{4}k_{9})$, the two-loop pure-quartic part is given exactly, $m_{h}^{2} = 4v^{2}\beta_{k_{2}}$ is the stored scalon sum and the scalon self-coupling is $\tfrac53$ of tree; under Gildener-Weinberg and decoupling the quartics reach $4\pi$ at about $0.73$ to $4.2$ TeV at one loop (certified at four spectra, with a certified floor of $0.5$ TeV); the two-loop quartic terms are already 30 to 70 percent of the one-loop terms there, so perturbation theory has failed at that scale.

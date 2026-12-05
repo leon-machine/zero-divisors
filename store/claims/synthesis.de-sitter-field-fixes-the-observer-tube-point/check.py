@@ -158,6 +158,70 @@ def check_field_symmetries_commuting_with_the_boost():
     return ok
 
 
+def _symmetry_rows(L):
+    I = I_of(L)
+    rows = []
+    for B in BIV:
+        cb = comm(B, K)
+        rows.append(cv(comm(B, I)) + [cb.get(t, F(0)) for t in BL])
+    return rows
+
+
+def _det(M):
+    M = [r[:] for r in M]
+    n, d = len(M), F(1)
+    for i in range(n):
+        p = next((r for r in range(i, n) if M[r][i] != 0), None)
+        if p is None:
+            return F(0)
+        if p != i:
+            M[i], M[p] = M[p], M[i]
+            d = -d
+        d *= M[i][i]
+        for r in range(i + 1, n):
+            f = M[r][i] / M[i][i]
+            if f:
+                M[r] = [a - f * b for a, b in zip(M[r], M[i])]
+    return d
+
+
+# 11 x 11 minors of the map B -> ([B, I_L], [B, K]) (rows: the fifteen bivectors in the order BL;
+# columns: the six vector and fifteen bivector coordinates), found by pivoting at L = 12 and L = -12.
+MINOR_PLUS = ([3, 7, 10, 12, 14, 5, 6, 8, 1, 2, 4], [0, 1, 2, 3, 5, 7, 8, 10, 11, 12, 14])
+MINOR_MINUS = ([4, 8, 11, 13, 14, 5, 6, 7, 1, 2, 3], [0, 1, 2, 3, 4, 7, 8, 9, 11, 12, 13])
+
+
+def check_kernel_is_four_dimensional_for_every_real_lambda():
+    """(i) for every real L, not only sampled values.  Every entry of the map is affine in L, so an
+    11 x 11 minor is a polynomial of degree at most 11, fixed by its values at 12 points.  The two minors
+    are -2(L + 12)^5/243 and -2(L - 12)^5/243 (checked at 13 points each): every real L has L > -1, where
+    the first is nonzero, or L < 0, where the second is, so the rank is at least 11 for every L.  The four
+    kernel generators K, e3e4, e3W, e4W are affine in L and their commutators with I_L and K have degree at
+    most 2, so the four sampled values below prove those identities for every L; their Gram determinant in
+    the bivector coordinates is (L^2 + 144)^2/5184 >= 4 (degree at most 8, checked at 9 points), so they are
+    independent for every L.  Hence the kernel is exactly four-dimensional for every real L."""
+    premise("synthesis.de-sitter-horizon-translation-is-conformal-null-rotation")
+    ok = True
+    pts = [F(k) for k in range(-6, 7)]
+    for (rows, cols), sgn in ((MINOR_PLUS, 1), (MINOR_MINUS, -1)):
+        for L in pts:
+            M = _symmetry_rows(L)
+            sub = [[M[r][c] for c in cols] for r in rows]
+            ok &= _det(sub) == F(-2, 243) * (L + 12 * sgn) ** 5
+    for L in (F(5), F(-2), F(0), F(1, 7)):
+        W = W_of(L)
+        I = I_of(L)
+        for B in (K, mul(e3, e4), mul(e3, W), mul(e4, W)):
+            ok &= g.is_zero(comm(B, I)) and g.is_zero(comm(B, K))
+    for L in [F(k) for k in range(-4, 5)]:
+        W = W_of(L)
+        V = [[B.get(t, F(0)) for t in BL] for B in (K, mul(e3, e4), mul(e3, W), mul(e4, W))]
+        G = [[sum(a * b for a, b in zip(V[i], V[j])) for j in range(4)] for i in range(4)]
+        ok &= _det(G) == (L * L + 144) ** 2 / 5184
+    g.check("kernel of B -> ([B, I_L], [B, K]) is four-dimensional for every real L (two minors, Gram)", ok)
+    return ok
+
+
 def check_fixed_tube_point_is_the_frozen_point():
     """(ii): among compatible tube points, those fixed by the transverse symmetries form the one boost
     orbit x_perp = 0, rho^2 = 12/L, and there Re X(m) is a multiple of I_L."""

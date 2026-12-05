@@ -59,6 +59,13 @@ functions:
     omits: One Schwarzschild-de Sitter example (Lambda = M = 3/7, horizons 1 and 2) and the de Sitter limit M =
       0; the general statement that two horizons of one static region have different surface gravities away from
       the Nariai limit is not computed
+  check_kernel_is_four_dimensional_for_every_real_lambda:
+    kind: complete
+    clauses:
+    - (i)
+    omits: The two 11 x 11 minors are fixed as polynomials of degree at most 11 by their values at 13 points; the
+      commutation of the kernel generators is at four values and the Gram determinant at nine, both polynomial in
+      Lambda of low degree, so the sampled values determine them
 untouched_premises:
   synthesis.tube-point-clause-invariant-under-boost-commuting-symmetries: a costed clause used only in the reading
     that adopts the selected point; the checks verify the selection and its properties directly

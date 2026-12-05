@@ -24,7 +24,7 @@ derivations:
 - name: main
   uses:
   - synthesis.wick-rotated-boost-selects-observer-tube-point@2
-  - synthesis.de-sitter-field-fixes-the-observer-tube-point@5
+  - synthesis.de-sitter-field-fixes-the-observer-tube-point@6
   - pairing.imported-schwarzschild-connection-curvature@7
   - synthesis.imported-gtg-dictionary@2
   proof: proof-main.tex

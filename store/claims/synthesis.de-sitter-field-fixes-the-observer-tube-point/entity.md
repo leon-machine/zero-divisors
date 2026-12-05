@@ -1,7 +1,7 @@
 ---
 id: synthesis.de-sitter-field-fixes-the-observer-tube-point
 kind: claim
-version: 5
+version: 6
 title: 'The de Sitter field fixes the observer''s tube point'
 status: proved
 region: synthesis
@@ -29,10 +29,18 @@ credit:
   role: 'correction of the quoted reach of the adopted clause in the technical level, the lay level, the one-liner and the proof''s reading (the clause as restated: rotations, the boost being the horizon''s flow; silent on black-hole fields); clauses (i) to (viii) and the formal level unchanged'
   version: 5
   source: 'maintainer pass of 2026-11-18 (run 2026-11-18-leads)'
+- name: Claude Opus 5.5
+  role: 'correction: clause (i) checked for every real Lambda (two 11 x 11 minors with roots only at -12 and 12, and the Gram determinant of the four kernel generators), in place of seven sampled values'
+  version: 6
+  source: run 2026-12-04-constructive-reexpression
 amendments:
 - version: 5
   kind: correction
   defect: 'the technical level and the proof''s reading said that the adopted clause decides fields with one horizon only, a sentence of the clause''s first wording that was not computed for the Schwarzschild field and is false there; the one-liner said the field''s symmetries commuting with the boost fix the tube points, where clause (ii) proves it for the three transverse ones'
+- version: 6
+  kind: correction
+  defect: 'clause (i) is stated for every real Lambda, but its check confirmed the kernel dimension only at seven sampled values; the new check proves it for every real Lambda (the minors are polynomials of degree at most 11 with roots only at -12 and 12, and the kernel generators are independent for every Lambda)'
+  evidence: check.py::check_kernel_is_four_dimensional_for_every_real_lambda
 review: draft
 derivations:
 - name: main
@@ -51,6 +59,8 @@ derivations:
 checked_by:
 - kind: check
   ref: check.py::check_field_symmetries_commuting_with_the_boost
+- kind: check
+  ref: check.py::check_kernel_is_four_dimensional_for_every_real_lambda
 - kind: check
   ref: check.py::check_fixed_tube_point_is_the_frozen_point
 - kind: check

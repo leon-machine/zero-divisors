@@ -1,0 +1,9 @@
+functions:
+  check_a_non_constructible_quartic_field_sits_unitally_in_rung_two:
+    kind: sampled
+    clauses: ["(ii)"]
+    omits: "one field of degree 4 with group S4 in A_2; the general embedding of a field of degree 2^m in A_m is the regular representation in the proof; clause (i) is proved, not computed"
+  check_a_cube_root_of_two_sits_in_a_corner_of_size_three_quarters:
+    kind: exact
+    clauses: ["(iii)"]
+untouched_premises: {}
