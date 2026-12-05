@@ -663,6 +663,305 @@ def check_one_loop_quartics_reach_four_pi_within_a_few_tev():
     GA.check("one-loop crossing of 4 pi: (80, 528, 305) GeV in (0.75, 0.85) TeV, (320, 418, 418) GeV in (3.8, 4.2) TeV", ok)
     GA.check("control: the gauge coefficient 7 of g' is the stored 21/5 times 5/3", F(21, 5) * F(5, 3) == 7)
 
+
+
+# ---------------------------------------------------------------------------
+# Validated enclosure (run 2026-12-04-constructive-reexpression, follow-up of 5 December 2026).
+# Interval arithmetic on integers: a number is an integer interval [lo, hi] in units of 2^-PB, every
+# operation rounded outward (floor for lower ends, ceiling for upper ends), so every enclosure is exact
+# rational arithmetic with directed rounding.  Moore's interval Taylor method of order NV = 10 with step HV = 1/100:
+# on each step an a priori box B with X0 + [0, h] f(B) inside int B (epsilon-inflation; the
+# Picard-Lindelof certificate that every solution from X0 stays in B on the step), the Taylor
+# coefficients of the solution by automatic differentiation of the polynomial right-hand side, and the
+# Lagrange remainder from the coefficient of order NV + 1 over B.
+# ---------------------------------------------------------------------------
+PB = 80
+ONE_PB = 1 << PB
+
+
+class IV:
+    """Closed interval [lo, hi] * 2^-PB with integer ends."""
+    __slots__ = ("lo", "hi")
+
+    def __init__(self, lo, hi):
+        self.lo, self.hi = lo, hi
+
+    @staticmethod
+    def of(x):
+        if isinstance(x, IV):
+            return x
+        x = F(x)
+        n = x.numerator << PB
+        d = x.denominator
+        return IV(n // d, -((-n) // d))
+
+    def __add__(self, o):
+        o = IV.of(o)
+        return IV(self.lo + o.lo, self.hi + o.hi)
+    __radd__ = __add__
+
+    def __neg__(self):
+        return IV(-self.hi, -self.lo)
+
+    def __sub__(self, o):
+        return self + (-IV.of(o))
+
+    def __rsub__(self, o):
+        return IV.of(o) - self
+
+    def __mul__(self, o):
+        if isinstance(o, int) and not isinstance(o, bool):
+            return IV(self.lo * o, self.hi * o) if o >= 0 else IV(self.hi * o, self.lo * o)
+        o = IV.of(o)
+        p = (self.lo * o.lo, self.lo * o.hi, self.hi * o.lo, self.hi * o.hi)
+        return IV(min(p) >> PB, -((-max(p)) >> PB))
+    __rmul__ = __mul__
+
+    def recip(self):
+        assert self.lo > 0
+        num = 1 << (2 * PB)
+        return IV(num // self.hi, -((-num) // self.lo))
+
+    def __truediv__(self, o):
+        if isinstance(o, int) and o > 0:
+            return IV(self.lo // o, -((-self.hi) // o))
+        return self * IV.of(o).recip()
+
+    def __pow__(self, n):
+        r = self
+        for _ in range(n - 1):
+            r = r * self
+        return r
+
+    def contains_strictly(self, o):
+        return self.lo < o.lo and o.hi < self.hi
+
+    def hull(self, o):
+        return IV(min(self.lo, o.lo), max(self.hi, o.hi))
+
+    def width(self):
+        return self.hi - self.lo
+
+    def absmax(self):
+        return max(abs(self.lo), abs(self.hi))
+
+    def absmin(self):
+        return 0 if self.lo <= 0 <= self.hi else min(abs(self.lo), abs(self.hi))
+
+
+class SV:
+    """Truncated Taylor series with IV coefficients."""
+    __slots__ = ("c",)
+
+    def __init__(self, c):
+        self.c = c
+
+    def _co(self, o):
+        if isinstance(o, SV):
+            return o
+        return SV([IV.of(o)] + [IV(0, 0)] * (len(self.c) - 1))
+
+    def __add__(self, o):
+        o = self._co(o)
+        n = min(len(self.c), len(o.c))
+        return SV([self.c[i] + o.c[i] for i in range(n)])
+    __radd__ = __add__
+
+    def __neg__(self):
+        return SV([-a for a in self.c])
+
+    def __sub__(self, o):
+        return self + (-self._co(o))
+
+    def __rsub__(self, o):
+        return self._co(o) - self
+
+    def __mul__(self, o):
+        if not isinstance(o, SV):
+            if isinstance(o, int) and not isinstance(o, bool):
+                return SV([a * o for a in self.c])
+            v = IV.of(o)
+            return SV([a * v for a in self.c])
+        n = min(len(self.c), len(o.c))
+        out = []
+        for i in range(n):
+            s = self.c[0] * o.c[i]
+            for j in range(1, i + 1):
+                s = s + self.c[j] * o.c[i - j]
+            out.append(s)
+        return SV(out)
+    __rmul__ = __mul__
+
+    def __truediv__(self, o):
+        if isinstance(o, int) and o > 0:
+            return SV([a / o for a in self.c])
+        r = IV.of(o).recip()
+        return SV([a * r for a in self.c])
+
+    def __pow__(self, n):
+        r = self
+        for _ in range(n - 1):
+            r = r * self
+        return r
+
+
+def machin_pi(terms=40):
+    """Rational lo < pi < hi from Machin's formula with alternating-series bounds."""
+    def atan_br(x):
+        s, parts = F(0), []
+        for k in range(terms):
+            s += F((-1) ** k) * x ** (2 * k + 1) / (2 * k + 1)
+            parts.append(s)
+        return min(parts[-2:]), max(parts[-2:])
+    a_lo, a_hi = atan_br(F(1, 5))
+    b_lo, b_hi = atan_br(F(1, 239))
+    return 16 * a_lo - 4 * b_hi, 16 * a_hi - 4 * b_lo
+
+
+_PIB = machin_pi()
+PI_IV = IV(IV.of(_PIB[0]).lo, IV.of(_PIB[1]).hi)
+NV, HV = 10, F(1, 100)
+H_IV = IV.of(HV)
+H01 = IV(0, H_IV.hi)                       # the interval [0, h]
+FOUR_PI = PI_IV * 4
+
+
+def taylor_iv(X, N):
+    coeffs = [[x] for x in X]
+    for n in range(N):
+        f = flow([SV(c) for c in coeffs], PI_IV)
+        for i in range(len(X)):
+            coeffs[i].append(f[i].c[n] / (n + 1))
+    return coeffs
+
+
+def f_iv(X):
+    return [s.c[0] for s in flow([SV([x]) for x in X], PI_IV)]
+
+
+def apriori_iv(X0):
+    B = [x + H01 * fx for x, fx in zip(X0, f_iv(X0))]
+    for _ in range(40):
+        Bw = [IV(b.lo - (b.width() >> 3) - 1, b.hi + (b.width() >> 3) + 1) for b in B]
+        new = [x + H01 * fx for x, fx in zip(X0, f_iv(Bw))]
+        if all(b.contains_strictly(n) for n, b in zip(new, Bw)):
+            return Bw
+        B = new
+    return None
+
+
+def step_iv(X0):
+    B = apriori_iv(X0)
+    if B is None:
+        return None
+    c0, cB = taylor_iv(X0, NV), taylor_iv(B, NV + 1)
+    X1, T = [], []
+    for i in range(len(X0)):
+        x1, tr = IV(0, 0), IV(0, 0)
+        hp, hr = IV.of(1), IV.of(1)
+        for n in range(NV + 1):
+            x1 = x1 + c0[i][n] * hp
+            tr = tr + c0[i][n] * hr
+            hp, hr = hp * H_IV, hr * H01
+        x1 = x1 + cB[i][NV + 1] * hp
+        tr = tr + cB[i][NV + 1] * hr
+        X1.append(x1)
+        T.append(IV(max(tr.lo, B[i].lo), min(tr.hi, B[i].hi)))
+    return X1, T
+
+
+def lam_bounds_iv(X):
+    k = X[:10]
+    vals = [k[0] * 8, k[1] * 8, k[2] * 4, k[9] * 4, k[7] * 4]
+    return max(v.absmin() for v in vals), max(v.absmax() for v in vals)
+
+
+def isqrt_iv(x):
+    """Outward enclosure of sqrt of a nonnegative IV."""
+    from math import isqrt
+    lo = isqrt(max(x.lo, 0) << PB)
+    hi_n = x.hi << PB
+    hi = isqrt(hi_n)
+    if hi * hi < hi_n:
+        hi += 1
+    return IV(lo, hi)
+
+
+def initial_iv(mpm, mA, S):
+    """k3, r = |k8|, k10 from m_pm, m_A and the scalon sum S = 2 m_pm^4 + m_H^4 + m_A^4 (GeV)."""
+    v2 = IV.of(V_EW) ** 2
+    m2, a2 = IV.of(F(mpm) ** 2), IV.of(F(mA) ** 2)
+    h2 = isqrt_iv(IV.of(F(S) - 2 * F(mpm) ** 4 - F(mA) ** 4))
+    k3 = m2 / (v2 * 2)
+    k10 = (h2 + a2 - m2 * 2) / (v2 * 4)
+    r = (h2 - a2) / (v2 * 4)
+    Z = IV(0, 0)
+    return [Z, Z, k3, Z, Z, Z, Z, r, Z, k10] + [IV.of(x) for x in G0]
+
+
+def certified_crossing(X, tmax=F(4)):
+    """Steps n_lo, n_hi: max|lambda| < 4 pi on the whole trajectory up to t = n_lo h (certified on every
+    step's trajectory enclosure), and > 4 pi at t = n_hi h (certified)."""
+    n, n_lo = 0, None
+    while n * HV < tmax:
+        res = step_iv(X)
+        if res is None:
+            return None
+        X1, T = res
+        if n_lo is None and not (lam_bounds_iv(T)[1] < FOUR_PI.lo):
+            n_lo = n
+        n += 1
+        X = X1
+        if lam_bounds_iv(X)[0] > FOUR_PI.hi:
+            return n_lo, n
+    return None
+
+
+def _bracket_ok(X, lo_gev, hi_gev):
+    res = certified_crossing(X)
+    if res is None or res[0] is None:
+        return False
+    e_lo, _ = exp_bounds(res[0] * HV)
+    _, e_hi = exp_bounds(res[1] * HV)
+    return MT0 * e_lo >= lo_gev and MT0 * e_hi <= hi_gev
+
+
+def _degenerate(mpm):
+    """m_H = m_A on S = 2 * 450^4, so m_H^4 = m_A^4 = 450^4 - m_pm^4."""
+    v2 = IV.of(V_EW) ** 2
+    h2 = isqrt_iv(IV.of(F(450) ** 4 - F(mpm) ** 4))
+    m2 = IV.of(F(mpm) ** 2)
+    Z = IV(0, 0)
+    return [Z, Z, m2 / (v2 * 2), Z, Z, Z, Z, Z, Z, (h2 * 2 - m2 * 2) / (v2 * 4)] + [IV.of(x) for x in G0]
+
+
+def check_validated_first_passage_at_the_scan_extremes():
+    """Clause (v)(a), certified: the spectra at which the floating-point scan found the lowest and the highest
+    first passage.  (m_pm, m_A) = (80, 45.6) GeV on S = 2 * 456^4 (m_H = 542.1 GeV) crosses 4 pi in
+    (730, 738] GeV; m_pm = 349 GeV with H and A degenerate on S = 2 * 450^4 in (4118, 4161] GeV."""
+    premise("synthesis.linear-rung-field-has-a-neutral-normal-pair-in-the-scalon-sum")
+    premise("synthesis.one-loop-running-coefficients-from-spacetime-algebra-spin-traces")
+    ok = _bracket_ok(initial_iv(80, F(456, 10), 2 * F(456) ** 4), 730, 738)
+    ok = ok and _bracket_ok(_degenerate(349), 4118, 4161)
+    GA.check("validated first passage of 4 pi at the scan's extremes: (80, 542.1, 45.6) GeV in (730, 738] GeV, "
+             "(349, degenerate) in (4118, 4161] GeV", ok)
+    return ok
+
+
+def check_validated_first_passage_at_the_stored_endpoints():
+    """Clause (v)(a), certified: the two stored endpoint spectra, (80, 528, 305) GeV in (790, 799] GeV and
+    (320, 418, 418) GeV in (3996, 4038] GeV (S = 2 m_pm^4 + m_H^4 + m_A^4 for each)."""
+    premise("synthesis.linear-rung-field-has-a-neutral-normal-pair-in-the-scalon-sum")
+    premise("synthesis.one-loop-running-coefficients-from-spacetime-algebra-spin-traces")
+    s1 = 2 * F(80) ** 4 + F(528) ** 4 + F(305) ** 4
+    s2 = 2 * F(320) ** 4 + 2 * F(418) ** 4
+    ok = _bracket_ok(initial_iv(80, 305, s1), 790, 799)
+    ok = ok and _bracket_ok(initial_iv(320, 418, s2), 3996, 4038)
+    GA.check("validated first passage of 4 pi at the stored endpoints: (80, 528, 305) GeV in (790, 799] GeV, "
+             "(320, 418, 418) GeV in (3996, 4038] GeV", ok)
+    return ok
+
+
 if __name__ == "__main__":
     for fn in [check_rung_field_generators_and_form_from_the_clifford_algebra,
                check_method_reproduces_one_doublet_and_on_coefficients,
@@ -671,6 +970,8 @@ if __name__ == "__main__":
                check_flat_direction_running_is_the_scalon_sum,
                check_dictionary_to_the_standard_two_doublet_equations,
                check_scalon_trilinear_is_five_thirds,
-               check_one_loop_quartics_reach_four_pi_within_a_few_tev]:
+               check_one_loop_quartics_reach_four_pi_within_a_few_tev,
+               check_validated_first_passage_at_the_scan_extremes,
+               check_validated_first_passage_at_the_stored_endpoints]:
         fn()
     print("FAILURES:", GA.FAILURES)

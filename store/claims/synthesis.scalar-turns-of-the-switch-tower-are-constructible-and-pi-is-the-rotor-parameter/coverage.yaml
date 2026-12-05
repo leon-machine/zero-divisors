@@ -1,0 +1,14 @@
+functions:
+  check_third_and_fifth_turn_rotors_with_scalar_components:
+    kind: sampled
+    clauses: ["(i)"]
+    omits: "the third and fifth turns only; the general constructible n is the Gauss criterion in the proof"
+  check_a_seventh_turn_exists_without_scalar_components:
+    kind: sampled
+    clauses: ["(ii)"]
+    omits: "one non-constructible turn, n = 7 in M_8(Q); the general block construction is in the proof"
+  check_gauss_condition_on_the_turns_up_to_sixty_four:
+    kind: sampled
+    clauses: ["(i)"]
+    omits: "the arithmetic criterion for n up to 64; clause (iii), the real one-parameter group and Niven's theorem, is proved, not computed"
+untouched_premises: {}

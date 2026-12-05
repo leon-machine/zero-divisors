@@ -30,5 +30,13 @@ functions:
     kind: sampled
     clauses: ["(v)"]
     omits: "the two endpoint spectra of the range at one loop, with k1(mu0) = 0; the interior of the surface, the divergence scale and the two-loop shift are from the floating-point scan in the proof text"
+  check_validated_first_passage_at_the_scan_extremes:
+    kind: sampled
+    clauses: ["(v)(a)"]
+    omits: "validated one-loop brackets at the two scan-extreme spectra only; the certified global floor of 0.5 TeV over the scanned region is from the tube cover in the run record, not re-run in CI"
+  check_validated_first_passage_at_the_stored_endpoints:
+    kind: sampled
+    clauses: ["(v)(a)"]
+    omits: "validated one-loop brackets at the two stored endpoint spectra only; clause (v)(b) stays floating point"
 untouched_premises:
   synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields: "the premise licenses the Landau-gauge internal gauge lines of the gauge terms, as for the stored running coefficients; nothing in the check computes from the form"

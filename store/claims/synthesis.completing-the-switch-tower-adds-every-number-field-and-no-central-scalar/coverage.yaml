@@ -1,0 +1,12 @@
+functions:
+  check_companion_matrices_of_t_n_minus_two_converge_in_size:
+    kind: sampled
+    clauses: ["(ii)"]
+    omits: "the rank bound for n = 2 to 64; the general n is the column count in the proof"
+  check_polynomials_in_the_companion_matrix_are_invertible:
+    kind: sampled
+    clauses: ["(ii)"]
+    omits: "p(C_8) for fourteen polynomials; the general statement is Eisenstein's criterion in the proof; clauses (i) and (iii) rest on the imported Fact and are not computed"
+untouched_premises:
+  synthesis.imported-rank-completion-of-the-doubled-matrix-algebra: "an imported Fact about the completion; the check computes only in finite rungs"
+  synthesis.unital-fields-of-the-switch-tower-have-two-power-degree: "cited for the contrast in (i), that no finite rung contains a cube root of 2 unitally; nothing in the check computes from it"
