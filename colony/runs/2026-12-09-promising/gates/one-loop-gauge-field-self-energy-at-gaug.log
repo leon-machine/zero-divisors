@@ -1,0 +1,4 @@
+  I400  check_three_point_logarithms_and_the_slavnov_taylor_relation: pass in 1.55 s
+tp lint: 1 entities, 5 check functions run; 0 error(s), 0 warning(s), 5 info; 4.8 s
+
+synthesis.one-loop-gauge-field-self-energy-at-gauge-parameter-one-ghost-loop-and-slavnov-taylor-logarithms: 0 error(s), 0 other finding(s); check result: pass

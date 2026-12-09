@@ -968,6 +968,21 @@
     a stationary Hadamard state of the Dirac field on the Kruskal field is not known (for the linear scalar
     field it exists and is unique, \claimref{synthesis.imported-kay-wald-uniqueness-and-no-go}(a)). The
     success clause is not met. Transport-absent.
+
+    (9 December 2026.) The state condition of item (ii) is satisfied on both horizons of the eternal hole by the
+    restriction of an explicit Killing-stationary state of the bulk Dirac field, the double-wedge state at $8\pi
+    M$, whose restriction to each horizon is the null vacuum, so the affine null translations are positive on it
+    (\claimref{synthesis.double-wedge-state-of-the-dirac-field-on-the-kruskal-field-is-the-null-vacuum-on-both-horizons});
+    this is existence of a bulk state with the property, not a derivation that the series' state has it. (H$_{E}$)
+    for the eternal hole is now (Stat) with a bounded remainder at the edge (version 4,
+    \claimref{synthesis.premise-boundary-state-regular-at-the-edge}); its sufficient condition (Had-K) holds for
+    the double-wedge state if (HHI-D) does, which is open for the Dirac field and proved for the Klein-Gordon
+    field (\claimref{synthesis.imported-hartle-hawking-israel-state-of-the-klein-gordon-field-is-hadamard}). On
+    the de Sitter static patch every state invariant under the static flow that is gauge-invariant, quasi-free and
+    Hadamard near the edge is the null vacuum on the generators, and at mass zero such a state exists, the
+    conformal vacuum
+    (\claimref{synthesis.edge-premise-and-univalence-on-the-de-sitter-static-patch-from-a-stationary-hadamard-state}).
+    The success clause is not met. Transport-absent.
   attack:
     - >-
       Derive local normality at the bifurcation surface of the eternal hole
@@ -992,6 +1007,8 @@
     - synthesis.de-sitter-horizon-translation-is-conformal-null-rotation
     - synthesis.positive-conformal-energy-gives-positive-null-translations
     - synthesis.h-e-on-the-eternal-hole-from-the-hadamard-condition-in-a-kruskal-gauge
+    - synthesis.double-wedge-state-of-the-dirac-field-on-the-kruskal-field-is-the-null-vacuum-on-both-horizons
+    - synthesis.edge-premise-and-univalence-on-the-de-sitter-static-patch-from-a-stationary-hadamard-state
   added: '2026-10-23'
 
 - id: op.qft-loops-and-renormalisation
@@ -1182,6 +1199,20 @@
     given the standard Coulomb-gauge loop rules
     (\claimref{synthesis.gauge-change-of-the-photon-line-dresses-the-dirac-line-and-shifts-closed-loops}; see
     op.qft-non-abelian-gauge-fields).
+
+    (9 December 2026.) The non-abelian one-loop two- and three-point logarithms in the ordinary covariant gauge at
+    gauge parameter one are computed exactly, as finite rational sums of averages over the 24 roots of $D_{4}$ (a
+    design of strength five), with no regulator field, given Hypotheses (R) and (Sh); at $C = 0$ the two-point
+    logarithm reproduces the stored $e^{2}/(12\pi^{2})$, a third route beside the regulator and the extension
+    routes
+    (\claimref{synthesis.one-loop-gauge-field-self-energy-at-gauge-parameter-one-ghost-loop-and-slavnov-taylor-logarithms}).
+    For chiral matter the Dirac loop with insertions $u(v + ae)$ falls short of transversality by
+    $-8a^{2}m^{2}(k\cdot w)/(DD')$
+    (\claimref{synthesis.chiral-couplings-at-first-order-goldstone-couplings-from-the-masses-and-vector-like-massless-fields},
+    clause (iv)); and the one stored scheme that has (Sh) for the gauge loop is dimensional continuation, where
+    chiral loops need the stored finite counterterms
+    (\claimref{synthesis.chiral-abelian-loops-with-i4-as-the-bmhv-gamma5-need-finite-symmetry-restoring-counterterms})
+    (argued). The Krein premise no longer asserts the adiabatic limit (version 6).
   attack:
     - >-
       Extension of distributions beyond one loop: the two-loop vacuum polarisation by extension, whose sharp
@@ -1227,7 +1258,7 @@
     of distributions or a covariant regulator built from its objects), with the
     existence of Ward-preserving extensions proved in the store, or a no-go
     naming the missing input.
-  entities: [synthesis.one-loop-vacuum-polarisation-extends-without-a-regulator-and-ward-preserving-extensions-differ-only-by-the-renormalisation-constants, synthesis.two-loop-qed-in-the-spacetime-algebra-continued-in-dimension-gives-the-second-beta-coefficient, synthesis.electron-positron-to-muon-pairs-in-the-spacetime-algebra-lsz-tree-cross-section-and-one-loop-unitarity, synthesis.chiral-abelian-loops-with-i4-as-the-bmhv-gamma5-need-finite-symmetry-restoring-counterterms, synthesis.triangle-anomaly-in-the-spacetime-algebra-is-the-pseudoscalar-part-of-the-field-square-and-cancels-per-generation, synthesis.floor-regulator-keeps-the-charge-and-the-central-term-below-the-cut-off, synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields, synthesis.one-loop-qed-in-the-spacetime-algebra, synthesis.vacuum-polarisation-kernel-on-a-gravitational-field-has-the-flat-leading-part-and-no-weyl-term-of-degree-four, synthesis.imported-local-covariance-with-scaling-of-time-ordered-products, synthesis.protraction-identity-of-the-curvature-operator-from-vanishing-torsion, synthesis.curved-field-vacuum-polarisation-freedom-is-five-local-covariant-constants-of-which-one-is-transverse, synthesis.one-loop-self-energy-and-vertex-extend-with-the-ward-identity-holding-at-a-common-cut-off-length, note.synthesis.scope-of-the-quantum-field-theory-perturbative-on-a-classical-field, synthesis.free-krein-form-and-ghost-pair-forced-by-covariance-gauge-exactness-and-photon-energy, synthesis.one-loop-self-energy-and-vertex-by-zero-momentum-subtraction-need-no-regulator-field, synthesis.gauge-change-of-the-photon-line-dresses-the-dirac-line-and-shifts-closed-loops]
+  entities: [synthesis.one-loop-vacuum-polarisation-extends-without-a-regulator-and-ward-preserving-extensions-differ-only-by-the-renormalisation-constants, synthesis.two-loop-qed-in-the-spacetime-algebra-continued-in-dimension-gives-the-second-beta-coefficient, synthesis.electron-positron-to-muon-pairs-in-the-spacetime-algebra-lsz-tree-cross-section-and-one-loop-unitarity, synthesis.chiral-abelian-loops-with-i4-as-the-bmhv-gamma5-need-finite-symmetry-restoring-counterterms, synthesis.triangle-anomaly-in-the-spacetime-algebra-is-the-pseudoscalar-part-of-the-field-square-and-cancels-per-generation, synthesis.floor-regulator-keeps-the-charge-and-the-central-term-below-the-cut-off, synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields, synthesis.one-loop-qed-in-the-spacetime-algebra, synthesis.vacuum-polarisation-kernel-on-a-gravitational-field-has-the-flat-leading-part-and-no-weyl-term-of-degree-four, synthesis.imported-local-covariance-with-scaling-of-time-ordered-products, synthesis.protraction-identity-of-the-curvature-operator-from-vanishing-torsion, synthesis.curved-field-vacuum-polarisation-freedom-is-five-local-covariant-constants-of-which-one-is-transverse, synthesis.one-loop-self-energy-and-vertex-extend-with-the-ward-identity-holding-at-a-common-cut-off-length, note.synthesis.scope-of-the-quantum-field-theory-perturbative-on-a-classical-field, synthesis.free-krein-form-and-ghost-pair-forced-by-covariance-gauge-exactness-and-photon-energy, synthesis.one-loop-self-energy-and-vertex-by-zero-momentum-subtraction-need-no-regulator-field, synthesis.gauge-change-of-the-photon-line-dresses-the-dirac-line-and-shifts-closed-loops, synthesis.one-loop-gauge-field-self-energy-at-gauge-parameter-one-ghost-loop-and-slavnov-taylor-logarithms]
   added: 2026-11-01
 
 - id: op.qft-non-abelian-gauge-fields
@@ -1413,48 +1444,106 @@
     result of causal perturbation theory no longer assume the premise. Standard physics in the store's language;
     transport-absent.
 
-    (4 December 2026, second entry.) Tree rules: the second-order Born source of a scalar line emitting two
-    gauge quanta, from the stored density (the Yang-Mills term, a covariant gauge fixing and $\tfrac12\langle
-    D\phi, D\phi\rangle - \tfrac{m^{2}}{2}\langle\phi, \phi\rangle$), is the tensor of clause (iv) of
+    (4 December 2026, second entry.) Tree rules: the second-order Born source of a scalar line emitting two gauge
+    quanta, from the stored density (the Yang-Mills term, a covariant gauge fixing and $\tfrac12\langle D\phi,
+    D\phi\rangle - \tfrac{m^{2}}{2}\langle\phi, \phi\rangle$), is the tensor of clause (iv) of
     \claimref{synthesis.ghost-quanta-are-unnecessary-for-free-gauge-fields-and-forced-with-odd-parity-at-second-order}
-    with cubic self-coupling $\lambda = -1$, for every gauge parameter on the mass shell and independent of
-    the invariant form and of the normalisation
-    (\claimref{synthesis.tree-tensor-of-a-scalar-line-with-two-gauge-quanta-from-the-stored-density}); that
-    clause now pins it in place of its hypothesis (T) (version 2), the identification of the classical Born
-    source with the quantum tree amplitude being the one standard step left. For Yang-Mills with Dirac
-    fermions the first-order coupling is gauge invariant under the free charge exactly when the structure
-    constants are totally antisymmetric and the mass matrix commutes with the generators, and at second order
-    on tree level the free charge closes the Dirac two-quantum vector at self-coupling $-1$ with no contact
-    term and the four-quantum Ward identity holds with the Jacobi identity and the quartic term
+    with cubic self-coupling $\lambda = -1$, for every gauge parameter on the mass shell and independent of the
+    invariant form and of the normalisation
+    (\claimref{synthesis.tree-tensor-of-a-scalar-line-with-two-gauge-quanta-from-the-stored-density}); that clause
+    now pins it in place of its hypothesis (T) (version 2), the identification of the classical Born source with
+    the quantum tree amplitude being the one standard step left. For Yang-Mills with Dirac fermions the
+    first-order coupling is gauge invariant under the free charge exactly when the structure constants are totally
+    antisymmetric and the mass matrix commutes with the generators, and at second order on tree level the free
+    charge closes the Dirac two-quantum vector at self-coupling $-1$ with no contact term and the four-quantum
+    Ward identity holds with the Jacobi identity and the quartic term
     (\claimref{synthesis.yang-mills-with-dirac-fermions-gauge-invariance-at-first-order-and-at-second-order-tree-level}).
     The interacting charge: the stored import of the interacting Yang-Mills charge (clause (v) of
     \claimref{synthesis.imported-epstein-glaser-extension-theorem-and-ward-preserving-time-ordered-products},
-    Hollands 2008) is for pure Yang-Mills. For Yang-Mills with Dirac fermions coupled by a vector current, in
-    the Feynman gauge, the time-ordered products of causal perturbation theory can be normalised so that the
-    free charge commutes with each up to divergences at every order, with no regulator (the four-gluon term is
-    generated at second order), and the scattering operator restricted to the physical subspace is unitary up
-    to divergence terms, as formal series with the switching function kept and the adiabatic limit not taken
+    Hollands 2008) is for pure Yang-Mills. For Yang-Mills with Dirac fermions coupled by a vector current, in the
+    Feynman gauge, the time-ordered products of causal perturbation theory can be normalised so that the free
+    charge commutes with each up to divergences at every order, with no regulator (the four-gluon term is
+    generated at second order), and the scattering operator restricted to the physical subspace is unitary up to
+    divergence terms, as formal series with the switching function kept and the adiabatic limit not taken
     (\claimref{synthesis.imported-perturbative-gauge-invariance-and-physical-unitarity-of-causal-yang-mills},
-    Hurth 1995); so there the charge of the Krein premise exists in that formal sense, with no terms beyond
-    the free one. For the series' scalar matter (the two doublets) and chiral couplings nothing is imported;
-    the one-loop obstruction with chiral matter is the gauge anomaly, which cancels per generation
+    Hurth 1995); so there the charge of the Krein premise exists in that formal sense, with no terms beyond the
+    free one. For the series' scalar matter (the two doublets) and chiral couplings nothing is imported; the
+    one-loop obstruction with chiral matter is the gauge anomaly, which cancels per generation
     (\claimref{synthesis.triangle-anomaly-in-the-spacetime-algebra-is-the-pseudoscalar-part-of-the-field-square-and-cancels-per-generation}).
     Abelian loops: for one internal photon line the covariant and the stored Coulomb line differ by $(k\cdot
     a)(c\cdot b) + (c\cdot a)(k\cdot b)$ with $c$ odd in $k$, so the self-energy and the three-point function
     change by a dressing of the Dirac legs and closed loops by a shift of the loop momentum; the mass shift,
-    $Z_{1} = Z_{2}$ and the two-loop vacuum polarisation (in a shift-invariant scheme) are line independent,
-    and so is $F_{2}(0)$ (with an infrared regulator that keeps the change along the momentum, a Stueckelberg
-    photon mass for the covariant family; argued for the Coulomb line), given the standard loop rules of the
+    $Z_{1} = Z_{2}$ and the two-loop vacuum polarisation (in a shift-invariant scheme) are line independent, and
+    so is $F_{2}(0)$ (with an infrared regulator that keeps the change along the momentum, a Stueckelberg photon
+    mass for the covariant family; argued for the Coulomb line), given the standard loop rules of the
     Coulomb-gauge theory, a named hypothesis
     (\claimref{synthesis.gauge-change-of-the-photon-line-dresses-the-dirac-line-and-shifts-closed-loops}).
-    Contracting the cubic vertex with its momentum leaves $(p\cdot b)(p\cdot c) - (q\cdot b)(q\cdot c)$ beyond
-    the abelian telescoping (computed, not stored), so the abelian argument does not extend to the stored
-    non-abelian one-loop results. The Krein premise is narrowed again at its version 5
-    (\claimref{synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields}): the regulator clause
-    is retired, and what remains premised is the existence of the interacting charge with covariant gauge
-    lines inside loops for the series' matter content (chiral couplings, the two doublets, gauge fields with
-    matter on gravitational backgrounds, the adiabatic limit). Standard physics in the store's language;
-    transport-absent.
+    Contracting the cubic vertex with its momentum leaves $(p\cdot b)(p\cdot c) - (q\cdot b)(q\cdot c)$ beyond the
+    abelian telescoping (now stored, clause (i) of the one-loop self-energy result below), so the abelian argument
+    does not extend to the non-abelian loops; at one loop the ghost loop supplies what is missing (below). The
+    Krein premise is narrowed again at its version 5
+    (\claimref{synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields}): the regulator clause is
+    retired, and what remained premised at version 5 was the existence of the interacting charge with covariant
+    gauge lines inside loops for the series' matter content (chiral couplings, the two doublets, gauge fields with
+    matter on gravitational backgrounds, the adiabatic limit); see the entry of 9 December for version 6. Standard
+    physics in the store's language; transport-absent.
+
+    (9 December 2026, one loop in the ordinary covariant gauge.) For the one-loop expressions that the covariant
+    rules define at gauge parameter one (Hypothesis (R), the premised part of (K4)), with an integration invariant
+    under shifts and reflection of the loop momentum (Hypothesis (Sh), which dimensional continuation has and no
+    four-dimensional cut-off has on the one-line terms), the gauge-field two-point integrand contracted with its
+    momentum is a shift difference exactly when the ghost loop has the stored coupling and sign: the ghost loop
+    restores transversality. Its logarithm is $-\tfrac53 C + \tfrac43 T$ times the transverse form (gauge loop
+    with the quartic term $-\tfrac{19}{12}$ and $\tfrac{11}{6}$ on the two forms, ghost loop $-\tfrac{1}{12}$ and
+    $-\tfrac16$, a Dirac field coupled through a vector current $\tfrac43$ per unit index); the three-quantum,
+    ghost two-point and ghost-vertex logarithms are $-\tfrac23 C + \tfrac43 T$, $-\tfrac12 C$ and $\tfrac12 C$, so
+    the Slavnov-Taylor relation of the logarithms holds (both sides equal $C$, zero in the abelian case), and
+    either vertex gives the running coefficient $-\tfrac{11}{3}C + \tfrac43 T$ of the stored background-gauge
+    result
+    (\claimref{synthesis.one-loop-gauge-field-self-energy-at-gauge-parameter-one-ghost-loop-and-slavnov-taylor-logarithms}).
+    Scope: massless gauge fields in unbroken directions, Dirac fields coupled through a vector current with one
+    mass, no scalars; the loop rules stay premised.
+
+    (9 December 2026, chiral couplings at first order.) For a Dirac line with chiral generators $V_{a} + A_{a}e$
+    ($e$ the vector of the odd extension) and a massive vector with its Goldstone mode, the Dirac sector of the
+    first-order coupling is a divergence under the free differential, on free solutions, exactly when the
+    Goldstone couplings are $\mu_{a}S_{a} = [M, V_{a}]$, $\mu_{a}P_{a} = \{M, A_{a}\}$: they are fixed by the
+    masses, and a massless gauge field must be vector-like on massive fields (necessity at points with
+    coefficients in $\mathrm{span}\{1, I_{5}\}$; real kinematics has no such point). On the stored generation the
+    only gauge-invariant mass form is the neutral singlet's square, no Dirac mass form is gauge invariant, the
+    colour-invariant ones are weak doublets of hypercharge $\pm\tfrac12$ (two of each), and a nonzero one is
+    annihilated by nine generators (colour and $T_{3} + Y$) when aligned and eight otherwise, so any Dirac mass
+    forces three massive vectors with Goldstone couplings fixed by the masses: the count $9 + 3$ of the stored
+    quartet result, reached from the fermion side. At one loop the chiral Dirac loop contracted with its momentum
+    is a shift difference minus $8a^{2}m^{2}(k\cdot w)/(DD')$, transverse exactly when $am = 0$, the first-order
+    condition again (identity proved, reading argued)
+    (\claimref{synthesis.chiral-couplings-at-first-order-goldstone-couplings-from-the-masses-and-vector-like-massless-fields}).
+    So the stored vector-like theorem and the Hurth Fact reach, of the series' content, the colour sector with the
+    stored quarks taken alone, and nothing in the weak and hypercharge directions once a charged field has a mass;
+    there the chiral couplings and the scalar sector are one item. Standard physics in the store's variables
+    (Duetsch and Scharf, hep-th/9612091, section 5, looked up); transport-absent.
+
+    (9 December 2026, the anomaly recount; computed, not filed.) From the stored charges: $\mathrm{tr}\,X = 0$ for
+    all twelve generators, and $\mathrm{tr}(X\{Y, Z\}) = 0$ on all 1728 ordered triples of a basis of the
+    complexified gauge algebra, which covers $SU(3)^{3}$, $SU(3)^{2}U(1)$, $SU(2)^{2}U(1)$, $U(1)^{3}$ and every
+    mixed component; four left-handed weak doublets per generation (three colours of the quark doublet and the
+    lepton doublet), so the global $SU(2)$ count is even for every number of generations
+    (\claimref{synthesis.imported-witten-global-su2-anomaly}). The one-loop obstruction to the interacting charge
+    vanishes on the stored content, as clause (vi) of
+    \claimref{synthesis.triangle-anomaly-in-the-spacetime-algebra-is-the-pseudoscalar-part-of-the-field-square-and-cancels-per-generation}
+    already says; that result does not state the global count, and its gauge-gravitational coefficient is a trace
+    count (no gauge-gravitational triangle is computed in the store).
+
+    (9 December 2026, version 6 of the Krein premise, Leon's decision.) Chiral couplings and the two doublets are
+    one item; the colour sector with the stored quarks, taken alone, is within the Hurth Fact, since colour
+    annihilates every Dirac mass form; the adiabatic limit is no longer asserted, (K4) stating the commutation
+    with the scattering operator as formal series with the switching function kept, up to divergence terms
+    (\claimref{synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields}). What stays premised: the
+    existence of the interacting charge in that formal sense, with covariant lines and ghost loops inside loops,
+    for the weak and hypercharge directions with their chiral couplings and the two doublets in the 't Hooft gauge
+    (the bosonic sectors with massive vectors, the couplings of the physical scalars, higher orders and loops are
+    not stored) and for the whole gauge algebra acting together, colour included; for gauge fields with matter on
+    gravitational backgrounds; and the Coulomb-gauge loop rules of the abelian comparison.
   attack:
     - >-
       The interacting charge: the operator BRST charge of the interacting theory on the Krein space
@@ -1465,12 +1554,17 @@
       anomaly) and its commuting with the scattering operator; given that, positivity follows in the sense of
       formal series from the free result
       (synthesis.positive-physical-space-is-a-rank-condition-kept-by-formal-deformations-and-lost-at-rank-drops,
-      clause (iii)), so positivity is no longer a separate task at that level. (4 December 2026, second
-      entry.) Reached for Yang-Mills with vector-coupled Dirac fermions, as formal series up to divergence
-      terms and before the adiabatic limit
+      clause (iii)), so positivity is no longer a separate task at that level. (4 December 2026, second entry.)
+      Reached for Yang-Mills with vector-coupled Dirac fermions, as formal series up to divergence terms and
+      before the adiabatic limit
       (\claimref{synthesis.imported-perturbative-gauge-invariance-and-physical-unitarity-of-causal-yang-mills});
-      left: chiral couplings, the two doublets in the 't Hooft gauge, gauge fields with matter on
-      gravitational backgrounds, and the adiabatic limit.
+      left: chiral couplings, the two doublets in the 't Hooft gauge, gauge fields with matter on gravitational
+      backgrounds, and the adiabatic limit. (9 December 2026.) Left at one loop: the Dirac line's self-energy and
+      vertex with a gauge quantum ($Z_{1F}/Z_{2}$), a general gauge parameter, and the massive vectors with their
+      Goldstone functions in the 't Hooft-Feynman gauge. Left beyond: the weak and hypercharge directions with the
+      two doublets beyond the Dirac sector at first order, the whole algebra together, and gauge fields with
+      matter on gravitational backgrounds. Not imported, looked up by abstract only: Kraus, hep-th/9709154
+      (electroweak theory to all orders by algebraic renormalisation; its hypotheses not read).
     - >-
       Higgs-sector BRST in the interacting theory: the free differential with the Goldstone and doublet terms, the
       't Hooft gauge and the common masses at a stationary vacuum are stored, and the breaking pattern is an output
@@ -1513,7 +1607,7 @@
     gauge-invariant non-perturbative definition) and a positive physical space,
     with the scalar sector's BRST included, or a proof that the series cannot
     carry them.
-  entities: [synthesis.field-level-brst-differential-of-the-derived-gauge-fields-is-nilpotent, synthesis.quartet-homotopy-makes-gluon-and-massive-vector-physical-states-positive-at-every-number-of-quanta, synthesis.non-abelian-gauge-fixing-has-gribov-copies-and-the-weak-rotor-lattice-with-doublets-has-a-perimeter-law, synthesis.clifford-conjugation-is-the-twistor-adjoint-and-its-trace-form-is-the-one-particle-gupta-bleuler-form, synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields, synthesis.self-adjoint-brst-charge-needs-a-krein-form-and-the-tower-supplies-the-ghosts, synthesis.weak-factor-rotor-lattice-strong-coupling-area-law, standard-model.gauge-algebra-minimal-massive-composite, synthesis.colour-centre-flux-bounds-polyakov-lines-and-the-leading-glueball-tube, synthesis.a-finite-subgroup-of-colour-shares-its-strong-coupling-expansion-through-link-degree-three, synthesis.colour-triplets-give-the-fundamental-colour-loop-a-perimeter-law-at-strong-coupling, synthesis.gauge-factor-sugawara-parts-satisfy-virasoro-relations-on-the-band, synthesis.field-level-brst-of-the-two-doublets-and-the-thooft-feynman-gauge, synthesis.higgs-sector-brst-does-not-fix-the-breaking-pattern-of-two-doublets, synthesis.exact-window-sugawara-splits-as-lie-brackets-and-the-algebra-of-the-sixteen-channels, synthesis.free-krein-form-and-ghost-pair-forced-by-covariance-gauge-exactness-and-photon-energy, synthesis.ghost-quanta-are-unnecessary-for-free-gauge-fields-and-forced-with-odd-parity-at-second-order, synthesis.positive-physical-space-is-a-rank-condition-kept-by-formal-deformations-and-lost-at-rank-drops, synthesis.tree-tensor-of-a-scalar-line-with-two-gauge-quanta-from-the-stored-density, synthesis.yang-mills-with-dirac-fermions-gauge-invariance-at-first-order-and-at-second-order-tree-level, synthesis.imported-perturbative-gauge-invariance-and-physical-unitarity-of-causal-yang-mills, synthesis.gauge-change-of-the-photon-line-dresses-the-dirac-line-and-shifts-closed-loops]
+  entities: [synthesis.field-level-brst-differential-of-the-derived-gauge-fields-is-nilpotent, synthesis.quartet-homotopy-makes-gluon-and-massive-vector-physical-states-positive-at-every-number-of-quanta, synthesis.non-abelian-gauge-fixing-has-gribov-copies-and-the-weak-rotor-lattice-with-doublets-has-a-perimeter-law, synthesis.clifford-conjugation-is-the-twistor-adjoint-and-its-trace-form-is-the-one-particle-gupta-bleuler-form, synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields, synthesis.self-adjoint-brst-charge-needs-a-krein-form-and-the-tower-supplies-the-ghosts, synthesis.weak-factor-rotor-lattice-strong-coupling-area-law, standard-model.gauge-algebra-minimal-massive-composite, synthesis.colour-centre-flux-bounds-polyakov-lines-and-the-leading-glueball-tube, synthesis.a-finite-subgroup-of-colour-shares-its-strong-coupling-expansion-through-link-degree-three, synthesis.colour-triplets-give-the-fundamental-colour-loop-a-perimeter-law-at-strong-coupling, synthesis.gauge-factor-sugawara-parts-satisfy-virasoro-relations-on-the-band, synthesis.field-level-brst-of-the-two-doublets-and-the-thooft-feynman-gauge, synthesis.higgs-sector-brst-does-not-fix-the-breaking-pattern-of-two-doublets, synthesis.exact-window-sugawara-splits-as-lie-brackets-and-the-algebra-of-the-sixteen-channels, synthesis.free-krein-form-and-ghost-pair-forced-by-covariance-gauge-exactness-and-photon-energy, synthesis.ghost-quanta-are-unnecessary-for-free-gauge-fields-and-forced-with-odd-parity-at-second-order, synthesis.positive-physical-space-is-a-rank-condition-kept-by-formal-deformations-and-lost-at-rank-drops, synthesis.tree-tensor-of-a-scalar-line-with-two-gauge-quanta-from-the-stored-density, synthesis.yang-mills-with-dirac-fermions-gauge-invariance-at-first-order-and-at-second-order-tree-level, synthesis.imported-perturbative-gauge-invariance-and-physical-unitarity-of-causal-yang-mills, synthesis.gauge-change-of-the-photon-line-dresses-the-dirac-line-and-shifts-closed-loops, synthesis.one-loop-gauge-field-self-energy-at-gauge-parameter-one-ghost-loop-and-slavnov-taylor-logarithms, synthesis.chiral-couplings-at-first-order-goldstone-couplings-from-the-masses-and-vector-like-massless-fields]
   added: 2026-11-01
 
 - id: op.qft-bosons-and-the-rung-field
@@ -2634,120 +2728,6 @@
   added: 2026-11-01
 
 
-- id: op.massive-dirac-unit-audit
-  title: >-
-    The unit of the massive Dirac field in the even form, audited across the stored results
-  area: quantum-fields
-  kind: consistency
-  difficulty: tractable
-  status: open
-  source: >-
-    Leon's decision of 4 December 2026 on the unit of the massive Dirac field in the even form, after the review
-    of the gauge-covariance result of that day; recorded in store/conventions.md, "Where the unit stands"
-  statement: >-
-    For the massive Dirac field written as an even multivector field, $D\psi\,I\sigma_{3} = m\psi e_{0}$, the
-    complex unit is right multiplication by $I\sigma_{3}$; $I_{4}$ (left or right multiplication, equal on even
-    values) maps solutions of mass $m$ to solutions of mass $-m$, so $\psi e^{I_{4}\theta}$ is the chiral rotation
-    and not a symmetry for $m > 0$, and $I_{4}$ serves only at $m = 0$. Audit the stored results that read the
-    numbers of that field in $\mathrm{span}\{1, I_{4}\}$ with $m > 0$, and restate each with the right unit, or
-    restrict its $I_{4}$ reading to $m = 0$, saying which.
-  why: >-
-    A result that takes $\psi e^{I_{4}\theta}$ as the phase symmetry of the massive field, or calls its
-    one-particle space a Hilbert space over $\mathrm{span}\{1, I_{4}\}$, defines gauge invariance and quasi-free
-    states with a map that is not an automorphism of the massive field algebra. Its conclusions may survive with
-    the right unit, since every left multiplication commutes with it, but that has to be checked result by result.
-  known: >-
-    The gauge-covariance result is written so that either unit leaves it valid, every map in it being a left
-    multiplication or a displacement
-    (\claimref{synthesis.gauge-covariance-of-the-generator-field-and-of-the-hadamard-scaling-limit}). Candidates,
-    found by a grep for results on the Dirac field that name a mass $m_{0}$ and read numbers with $I_{4}$, not yet
-    read for this question: the Hadamard scaling-limit theorem
-    (\claimref{synthesis.hadamard-scaling-limit-premise}), the restriction theorem
-    (\claimref{synthesis.dirac-states-restrict-to-null-hypersurfaces-through-the-flux-contraction-and-are-thin-layer-limits-under-the-generator-car}),
-    the cancellation theorem
-    (\claimref{synthesis.field-strength-cancels-from-the-leading-null-singularity-of-hadamard-dirac-states-on-null-hypersurfaces}),
-    the Dimock Fact (\claimref{synthesis.imported-dimock-dirac-car-algebra-on-a-gravitational-field}),
-    \claimref{synthesis.bulk-hadamard-states-restrict-to-the-generator-condition-on-flat-null-planes},
-    \claimref{synthesis.dirac-causal-propagator-between-nearby-null-leaves-tends-to-the-generator-car-on-every-geodesic-null-hypersurface},
-    \claimref{synthesis.hadamard-dirac-states-scale-to-the-flat-massless-vacuum-at-every-point-of-a-gravitational-field},
-    \claimref{synthesis.restricted-dirac-hadamard-parametrix-on-a-null-hypersurface-is-the-null-vacuum-plus-a-bounded-kernel},
-    \claimref{synthesis.hadamard-state-gives-the-late-time-hawking-state-of-a-collapse-hole},
-    \claimref{synthesis.h-e-on-the-eternal-hole-from-the-hadamard-condition-in-a-kruskal-gauge} and
-    \claimref{synthesis.collapse-hole-transport-bound-over-all-channels-and-a-smooth-collapse-field}; and
-    \claimref{synthesis.imported-dirac-hadamard-form-propagates-and-adiabatic-states-are-hadamard}, which has one
-    $I_{4}$. Several of them use $I_{4}$ on the null vacuum kernel $W_{0} = \tfrac{I_{4}}{2\pi}(u - u' +
-    I_{4}0)^{-1}$ and on regularising shifts of a time function; whether each also uses $I_{4}$ as the phase or
-    the complex structure of the massive field is what the audit decides. On the range of the projector of a null
-    direction, left $I_{4}$ and right $I\sigma_{3}$ agree on a real two-dimensional half and are opposite on the
-    other (computed in review, not stored).
-
-    (4 December 2026, the candidate list widened.) The list above came from results on the Dirac field that name a
-    mass and the Hadamard condition. A grep of every claim's entity.md and proof-main.tex for $e^{I_{4}\theta}$
-    (and $\alpha$, $\phi$, $\chi$ in place of $\theta$) and $\mathrm{span}\{1, I_{4}\}$ finds 128 claims. Among them
-    are results on masses and mixing
-    (\claimref{synthesis.series-family-structures-give-no-lopsided-second-stage},
-    \claimref{synthesis.theta23-at-s3-s2-direction},
-    \claimref{synthesis.residual-s2-decouples-first-family-from-ckm-and-pmns},
-    \claimref{synthesis.complex-neutrino-stages-keep-the-solar-sum-rule},
-    \claimref{synthesis.circulant-charged-leptons-excluded-with-real-neutrino-sectors},
-    \claimref{synthesis.pair-singlet-mass-form-is-floor-plus-face-density},
-    \claimref{synthesis.phase-of-the-quark-mass-determinant-on-the-covariant-completion}), on the matter flag
-    (\claimref{synthesis.flag-conjugate-antilinear-on-one-chirality-and-conjugation-reverses-jarlskog}) and on the
-    descent spectrum (\claimref{synthesis.kasner-approach-gives-horizon-exit-and-index-three},
-    \claimref{synthesis.kasner-approach-coupled-modes-reach-measured-tilt-only-by-a-fitted-curvature-coupling},
-    \claimref{synthesis.weight-zero-scalars-against-the-anomaly-weights-the-count-and-the-order-of-the-equation}).
-    Most of these are expected to use $I_{4}$ on mass matrices, on phases of couplings or on the slot module, which
-    the decision leaves unaffected; the flag result was read and uses $I_{4}$ on the slot module only. The others
-    are not yet read for this question. A chiral rotation $\psi e^{I_{4}\theta}$ that moves the phase of a mass
-    term is the correct reading of $I_{4}$ for $m > 0$, not an error.
-  attack:
-  - >-
-    For each candidate, decide whether $I_{4}$ acts on the massive field's values (as a phase, as the complex
-    structure of the one-particle space, or in the definition of gauge invariance) or only on the numbers of
-    kernels and on regularising shifts; restate the first kind with right multiplication by $I\sigma_{3}$, or
-    restrict it to $m = 0$, and record the second kind as unaffected, with a dated note.
-  - >-
-    Where a result relates the null vacuum kernel's unit to the field's unit, state the relation on the range of
-    the null projector (the two units agree on one half and are opposite on the other), and store it as a result
-    if a restatement needs it.
-  - >-
-    After the audit, grep again for $e^{I_{4}\theta}$, $\mathrm{span}\{1, I_{4}\}$ and "gauge-invariant
-    quasi-free" in results on the massive Dirac field, so that no reading is missed.
-  - >-
-    Sort the 128 claims found by the widened grep into the two kinds of the first item, starting with those on
-    masses, mixing, the matter flag and the descent spectrum named under known.
-  success: >-
-    Every stored result on the massive Dirac field in the even form either reads that field's numbers with right
-    multiplication by $I\sigma_{3}$ or restricts its $I_{4}$ reading to $m = 0$, with a note saying which; or a
-    stored counter-example showing that a stored conclusion fails with the right unit.
-  entities:
-  - synthesis.gauge-covariance-of-the-generator-field-and-of-the-hadamard-scaling-limit
-  - synthesis.hadamard-scaling-limit-premise
-  - synthesis.dirac-states-restrict-to-null-hypersurfaces-through-the-flux-contraction-and-are-thin-layer-limits-under-the-generator-car
-  - synthesis.field-strength-cancels-from-the-leading-null-singularity-of-hadamard-dirac-states-on-null-hypersurfaces
-  - synthesis.imported-dimock-dirac-car-algebra-on-a-gravitational-field
-  - synthesis.bulk-hadamard-states-restrict-to-the-generator-condition-on-flat-null-planes
-  - synthesis.dirac-causal-propagator-between-nearby-null-leaves-tends-to-the-generator-car-on-every-geodesic-null-hypersurface
-  - synthesis.hadamard-dirac-states-scale-to-the-flat-massless-vacuum-at-every-point-of-a-gravitational-field
-  - synthesis.restricted-dirac-hadamard-parametrix-on-a-null-hypersurface-is-the-null-vacuum-plus-a-bounded-kernel
-  - synthesis.hadamard-state-gives-the-late-time-hawking-state-of-a-collapse-hole
-  - synthesis.h-e-on-the-eternal-hole-from-the-hadamard-condition-in-a-kruskal-gauge
-  - synthesis.collapse-hole-transport-bound-over-all-channels-and-a-smooth-collapse-field
-  - synthesis.imported-dirac-hadamard-form-propagates-and-adiabatic-states-are-hadamard
-  - synthesis.series-family-structures-give-no-lopsided-second-stage
-  - synthesis.theta23-at-s3-s2-direction
-  - synthesis.residual-s2-decouples-first-family-from-ckm-and-pmns
-  - synthesis.complex-neutrino-stages-keep-the-solar-sum-rule
-  - synthesis.circulant-charged-leptons-excluded-with-real-neutrino-sectors
-  - synthesis.pair-singlet-mass-form-is-floor-plus-face-density
-  - synthesis.phase-of-the-quark-mass-determinant-on-the-covariant-completion
-  - synthesis.flag-conjugate-antilinear-on-one-chirality-and-conjugation-reverses-jarlskog
-  - synthesis.kasner-approach-gives-horizon-exit-and-index-three
-  - synthesis.kasner-approach-coupled-modes-reach-measured-tilt-only-by-a-fitted-curvature-coupling
-  - synthesis.weight-zero-scalars-against-the-anomaly-weights-the-count-and-the-order-of-the-equation
-  added: '2026-12-04'
-# ---------------------------------------------------------------- walls
-
 - id: op.wall-class-invariant
   title: The torsion-sensitive invariant of tame walls of dimension four and more
   area: walls
@@ -2984,6 +2964,32 @@
     defining function, and the determinant criterion needs the Gram entries smooth in that function
     (\claimref{synthesis.kerr-ring-in-the-corank-one-profile-two-tame-annuli-joined-at-corank-two-faces} gives
     a corank-two zero with a simple determinant zero when the entries are smooth only in its square root).
+
+    (9 December 2026.) The construction of the indefinite side of the $L(4,1)$ result is general: with $s(\mathcal
+    L)$ the least $k$ such that $\mathcal L \oplus B$ is stably trivial for some bundle $B$ of rank $k - 1$,
+    $s(\mathcal L) \le k(\Sigma) \le \max(s(\mathcal L), p, \lfloor\dim\Sigma/2\rfloor + 1)$ on a side with $p$
+    positive directions, so $k(\Sigma) = s(\mathcal L)$ when $p \le s(\mathcal L)$ and $\dim\Sigma < 2s(\mathcal
+    L)$, given the imported connectivity of Stiefel manifolds; the dividing datum is $p$ against $k$, not definite
+    against indefinite. On $L^{5}(4)$ and $L^{7}(4)$ four copies of the dying line are stably trivial, by an
+    explicit isomorphism (Clifford multiplication by the position vector between the even and odd halves of a left
+    ideal of $\Cl(2N,0)$, the quarter turn's rotor twisted by a right phase; $\underline\R^{6} \oplus 2\mathcal L
+    \cong \underline\R^{2} \oplus 6\mathcal L$ on $L^{5}(4)$, $\underline\R^{12} \oplus 4\mathcal L \cong
+    \underline\R^{8} \oplus 8\mathcal L$ on $L^{7}(4)$), so $k(\Sigma) = 4$ on every side with $p \le 4$: the
+    types $(1,5)$, $(2,4)$, $(3,3)$, $(4,2)$ and $(1,7)$, $(2,6)$, $(3,5)$, $(4,4)$, for tame walls with
+    cross-section exactly these lens spaces, the dying line the sign line, in the stored orientation and on the
+    stored background (G+); the lower bound is as stored, on $L^{5}(4)$ given the spin class (hypothesis (L2)) and
+    on $L^{7}(4)$ given the stored K-ring; on $L^{7}(4)$ with $p = 5$ the new upper bound gives $4 \le k \le 5$.
+    Against five, and six given the imported theorem of Stolz (the flagged residue), on the definite sides
+    (\claimref{synthesis.rung-count-on-sides-with-few-positive-directions-is-a-stable-invariant-of-the-dying-line}).
+    On these walls the count on sides with few positive directions is a function of the stable class of $\mathcal
+    L$ ($2(\mathcal L - 1) \neq 0$, stored; $4(\mathcal L - 1) = 0$, new), not of the cohomology ring data as
+    such. Open: the type $(5,1)$ on $L^{5}(4)$ (4 or 5), $p = 5$ on $L^{7}(4)$ (4 or 5), $p = 6, 7$ on $L^{7}(4)$
+    (4 to 6); the value 6 on the definite side of $L^{7}(4)$ is neither confirmed nor refuted (the paper again not
+    read). Argued, not filed: on $L^{7}(4)$ the Steenrod-square obstruction to a five-component odd map vanishes,
+    so the value 6 rests on the top-cell obstruction in $H^{7}(L^{7}(4); \pi_{6}(S^{4}))$ alone and a cup-two
+    computation in the cell model cannot decide it. The conjectured secondary obstruction $x \cup \rho(a)^{2}$ is
+    a statement about definite sides only: on $L^{5}(4)$ that class is not zero, yet four rungs complete every
+    side with $p \le 4$.
   attack:
     - >-
       Answered in the negative (9 November) on lens-space walls, given the
@@ -3029,18 +3035,18 @@
       the cellular background of that derivation (cellular cohomology, the
       comparison theorem, obstruction classes) stays a stated hypothesis.
     - >-
-      Done as a reduction (10 November): on a definite side the exact rung count is the least number of
-      components of a map of the sphere that changes sign under the quarter turn (proved,
-      \claimref{synthesis.definite-side-rung-count-on-the-quarter-turn-lens-wall-of-dimension-five}, clause
-      (1)), and on the $L^{5}(4)$ walls it is $5$ (the explicit five-component map; no four-component map, given
-      the imported Steenrod Fact,
-      \claimref{synthesis.no-quarter-turn-odd-map-from-the-five-sphere-to-four-components}). What remains: the
-      indefinite sides of the $L^{5}(4)$ walls, where $k$ is $4$ or $5$ (whether four rungs suffice is an
-      unstable question about a bundle of rank three, which $w_{1}$ does not fix); the $L^{7}(4)$ walls, $4 \le
-      k \le 6$, on the definite side $5$ or $6$ ($6$ by Stolz 1989 as prior art, not derived), where a
-      computation in the stored cell model needs a cup-two product; the conjectured secondary obstruction $x
-      \cup \rho(a)^{2}$ for $2a = \beta x$ on general walls; and the rung count as a function of the ring data
-      in general.
+      Done as a reduction (10 November): on a definite side the exact rung count is the least number of components
+      of a map of the sphere that changes sign under the quarter turn (proved,
+      \claimref{synthesis.definite-side-rung-count-on-the-quarter-turn-lens-wall-of-dimension-five}, clause (1)),
+      and on the $L^{5}(4)$ walls it is $5$ (the explicit five-component map; no four-component map, given the
+      imported Steenrod Fact,
+      \claimref{synthesis.no-quarter-turn-odd-map-from-the-five-sphere-to-four-components}). What remains (9
+      December 2026): the sides with five or more positive directions that are not definite (type $(5,1)$ on
+      $L^{5}(4)$, $4$ or $5$; $p = 5$ on $L^{7}(4)$, $4$ or $5$; $p = 6, 7$ on $L^{7}(4)$, $4$ to $6$), an
+      unstable comparison; the definite side of $L^{7}(4)$, $5$ or $6$ ($6$ given Stolz, imported, the paper not
+      read), which no Steenrod-square computation decides (argued); the conjectured secondary obstruction $x \cup
+      \rho(a)^{2}$ for $2a = \beta x$ on general walls (definite sides); and the rung count as a function of the
+      ring data in general.
   success: >-
     The exact rung count $k(\Sigma)$ of every tame wall of dimension at least
     four as a function of the ring data of the wall: the integral cohomology
@@ -3070,6 +3076,7 @@
     - synthesis.order-of-the-doubled-dying-line-on-quarter-turn-lens-walls-is-a-valuation-in-the-ring-of-the-quarter-turn
     - synthesis.definite-side-rung-count-on-every-quarter-turn-lens-wall-is-the-level
     - synthesis.imported-stolz-level-of-real-projective-spaces-under-the-quarter-turn
+    - synthesis.rung-count-on-sides-with-few-positive-directions-is-a-stable-invariant-of-the-dying-line
   added: "2026-10-22"
 
 # ---------------------------------------------------------------- conformal spacetime
@@ -3403,6 +3410,17 @@
     (\claimref{synthesis.univalence-of-killing-stationary-states-of-the-generator-modes}, clause (vii)). This
     does not decide whether the one-mode Klein-twisted realisation, which uses parity-odd elements, describes
     a physical setting.
+
+    (9 December 2026.) The scoped premise named above
+    (\claimref{synthesis.premise-univalence-outside-the-edge-premise}) is restated at Leon's decision of 9
+    December 2026 (version 2). Its clause (a), the cosmological horizon, now asks only for a window reading
+    (W$_{\Lambda}$) of that horizon's boundary modes, the mirror tower's included, together with invariance of the
+    field's state under the static flow for one nonzero time or a static-time mean: on the de Sitter static patch
+    every such state is even on the generators of the horizon, with no condition of class, Hadamard form or mass
+    (\claimref{synthesis.edge-premise-and-univalence-on-the-de-sitter-static-patch-from-a-stationary-hadamard-state},
+    clauses (v), (viii); the mirror part argued). Clause (b), a state at one time or a finite mode algebra taken
+    alone, is unchanged and is not reached by this route. Nothing here bears on positivity of values beyond the
+    univalence part already recorded; the problem is unchanged.
   attack:
     - >-
       Derive (P) from the series' structure, for instance from the record-chain account of measurement
@@ -3562,6 +3580,7 @@
     - synthesis.under-rp-record-weights-bound-the-chsh-sum-of-correlators-on-two-modes
     - synthesis.local-records-give-the-chsh-bound-without-positivity-and-reversal-on-one-party-keeps-them
     - synthesis.dyadic-atoms-of-two-modes-and-the-three-notions-of-state-that-separate-there
+    - synthesis.edge-premise-and-univalence-on-the-de-sitter-static-patch-from-a-stationary-hadamard-state
   added: "2026-11-10"
 
 # ---------------------------------------------------------------- completion
@@ -4213,6 +4232,50 @@
     give a lower bound per channel, argued); fields other than the Dirac field. All of this is
     transport-absent. The success clause is not met, since no principle of the series is supplied; the status
     stays reformulated.
+
+    (9 December 2026, the eternal hole.) On the stored Kruskal field the Dirac field has, for every period $\beta$
+    and a sign $\epsilon$, a pure, Killing-stationary, gauge-invariant, quasi-free double-wedge state, thermal at
+    $\beta$ on each wedge, built from the lift of the wedge reflection by the radial bivector $\sigma =
+    e_{\rho}e_{t}$ (not a rotor; it keeps the mass), with the field's unit, right $I\sigma_{3}$ for $m_{0} > 0$,
+    in the cross block. Its restriction to either horizon is the null vacuum exactly at $\beta = 8\pi M$ and
+    $\epsilon = +1$ (relative to that choice of $\sigma$), so every carrier clause of (H$_{E}$) holds for the
+    restriction of an explicit state of the bulk field, with no Hadamard condition, and among the double-wedge
+    states only that one can satisfy (Had-K)
+    (\claimref{synthesis.double-wedge-state-of-the-dirac-field-on-the-kruskal-field-is-the-null-vacuum-on-both-horizons}).
+    The double-wedge states are a subfamily: a cross block with any unitary commuting with the wedge generator and
+    the unit gives further pure stationary states with the same wedge restrictions, and the two horizons fix that
+    unitary only on the span of the ranges of the two horizon maps; whether that span is the whole wedge space is
+    not shown. What remains for existence is (HHI-D): that the double-wedge state $\omega_{*}$ has the Hadamard
+    form near the bifurcation sphere, read on the bispinor form of the field through clause (iii) of
+    \claimref{synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share}. For the
+    Klein-Gordon field with mass bounded below the corresponding statement is a theorem (Fact
+    \claimref{synthesis.imported-hartle-hawking-israel-state-of-the-klein-gordon-field-is-hadamard}, K. Sanders
+    2015 and C. G\'erard 2016); for the Dirac field no proof was found in print. A route: the Dirac counterpart of
+    the Calder\'on-projector argument on the Wick-rotated Kruskal gauge. By Leon's decision of 9 December 2026
+    Premise (H$_{E}$) is restated (version 4, \claimref{synthesis.premise-boundary-state-regular-at-the-edge}):
+    for the eternal hole its content is (Stat) with a bounded remainder at the edge for the carrier state, (Had-K)
+    being a sufficient condition and not the premise, so the branch is satisfiable; (HHI-D) is recorded here as
+    its residue; the collapse branch is unchanged; where the carrier is the restriction of a massive Dirac field
+    its unit is the restricted right unit. Clause (v) of
+    \claimref{synthesis.h-e-on-the-eternal-hole-from-the-hadamard-condition-in-a-kruskal-gauge} (version 2) now
+    says that its conclusion is realised by the double-wedge state.
+
+    (9 December 2026, the cosmological horizon.) In the dilation gauge of the de Sitter field the static flow of a
+    patch acts on the generator field of its horizon as the carrier's boost with $\kappa = H$, exactly and with no
+    premise; the flux trace is isometric, so every state of the Dirac field induces a state of the carrier; every
+    state invariant under the static flow for one nonzero time, and every static-time mean, is even on the
+    generators; and a state that is also gauge-invariant, quasi-free and of Hadamard form near the edge is the
+    null vacuum there, KMS at $2\pi/H$ on the exterior half, its symbols read with the right unit for $m_{0} > 0$
+    (\claimref{synthesis.edge-premise-and-univalence-on-the-de-sitter-static-patch-from-a-stationary-hadamard-state}).
+    At mass zero such a state exists in the store (the conformal vacuum), a positive control for (HHI-D); for
+    positive mass existence is prior art (the spinor Bunch-Davies state), not imported. By Leon's decision of 9
+    December 2026 clause (a) of the scoped univalence premise is restated to that residue (version 2,
+    \claimref{synthesis.premise-univalence-outside-the-edge-premise}): the window reading (W$_{\Lambda}$) of the
+    cosmological horizon's boundary modes, the mirror tower's included, with invariance of the field's state under
+    the static flow or a static-time mean; no new postulate; clause (b) is unchanged. Open: whether a window
+    reading for the cosmological horizon is adopted; (R$_{\Lambda}$) as a theorem given it; the positive-mass
+    state as an import; fields other than the Dirac field; the Schwarzschild-de Sitter field. The success clause
+    is not met, since no principle of the series is supplied; the status stays reformulated. Transport-absent.
   attack:
     - >-
       The remaining target (6 November): derive field-level geometric
@@ -4286,6 +4349,14 @@
       (\claimref{synthesis.collapse-hole-transport-bound-over-all-channels-and-a-smooth-collapse-field}(ii),
       (v)). Still open: an operator-norm bound uniform in the channel, or a proof that none holds at fixed
       radius; the premise-free split of the boost computation for collapse holes.
+    - >-
+      (9 December 2026.) Prove (HHI-D): the double-wedge state of the Dirac field on the Kruskal field at $8\pi M$
+      has the Hadamard form near the bifurcation sphere, by the Dirac counterpart of the Calder\'on-projector
+      argument on the Wick-rotated Kruskal gauge (the reflection's lift, real analyticity of the gauge and the
+      antiperiod of the fibre factor are in place); test the formulas first on the de Sitter static patch at mass
+      zero, where the answer is known. Separately, decide whether the span of the two horizon maps' ranges is the
+      whole wedge space, which would make the double-wedge state the only pure stationary state with these wedge
+      restrictions that restricts to the null vacuum.
   success: >-
     A theorem deriving local normality at the edge, or a stationarity-free
     form of (N$_{+}$), from a principle of the series with no thermal input;
@@ -4328,6 +4399,9 @@
     - synthesis.gauge-covariance-of-the-generator-field-and-of-the-hadamard-scaling-limit
     - synthesis.h-e-on-the-eternal-hole-from-the-hadamard-condition-in-a-kruskal-gauge
     - synthesis.collapse-hole-transport-bound-over-all-channels-and-a-smooth-collapse-field
+    - synthesis.double-wedge-state-of-the-dirac-field-on-the-kruskal-field-is-the-null-vacuum-on-both-horizons
+    - synthesis.edge-premise-and-univalence-on-the-de-sitter-static-patch-from-a-stationary-hadamard-state
+    - synthesis.imported-hartle-hawking-israel-state-of-the-klein-gordon-field-is-hadamard
   added: '2026-10-22'
 
 - id: op.helicity-per-boundary-mode
@@ -5822,6 +5896,16 @@
     three; the mass term of the right-handed neutrino breaks the $\Z_{4}$; inside a $U(1)$ the condition
     follows from the local ones); Hsieh, arXiv:1808.02881, equation (2.47). Tachikawa and Yonekura stays cited
     from memory.
+
+    (9 December 2026; computed, not filed.) With $X = 5 - 2N$ adjoined to the twelve stored generators (inside
+    $\uu(5)$), the mixed sums $\mathrm{tr}(X^{2}Y)$, $\mathrm{tr}(XY^{2})$, $[SU(2)]^{2}X$, $[SU(3)]^{2}X$ vanish
+    on the sixteen with the empty state as the neutral singlet, on fifteen, and with the full state as the
+    singlet, while $(\mathrm{tr}X, \mathrm{tr}X^{3})$ is $(0, 0)$, $(-5, -125)$ and $(-10, -250)$ (the first two
+    pairs and $-10$ are clause (vi) of
+    \claimref{synthesis.order-four-structure-on-real-projective-walls-and-the-signed-count-modulo-sixteen}): so
+    the triangle sums of a gauged $X$ fix both the sixteenth component and which neutral state is the singlet,
+    while with the twelve stored generators alone no perturbative or global condition distinguishes sixteen from
+    fifteen.
   attack:
     - >-
       Answered in the negative (10 November;
@@ -8249,42 +8333,3 @@
     - synthesis.audited-scale-relations-under-the-rescaling-that-moves-n-at-fixed-g
     - synthesis.de-sitter-rate-and-frozen-point-norm-differ-by-the-vacuum-value-of-the-rung-potential
   added: 2026-11-18
-- id: op.charged-centre
-  title: "The charged centre: which function counts the order, and which wall it is"
-  area: walls
-  kind: research
-  difficulty: substantial
-  status: open
-  source: "The tameness results and Leon's decision of 4 December 2026 (tameness a definition; the charged centre counted in the background radius is outside it)"
-  statement: >-
-    At the centre of a static spherical gauge field with charge parameter $q \neq 0$ the unweighted
-    Killing-time entry of the cometric is of order two in the background radius $r$, so the centre is not
-    a tame corank-one degeneration counted in $r$ (Definition \claimref{sheaf.tameness}, scope). Counted
-    in the dying entry itself the same module is first order, with quotient signature $(0,3)$ and far
-    side $(0,4)$, a wall of another type than the neutral centre's $(1,2)$ and $(2,2)$
-    (\claimref{synthesis.order-of-the-central-wall-in-the-killing-profile-charge-makes-it-second-order}).
-    Decide whether that wall is admitted as a wall of the series, and by what selection.
-  why: >-
-    The tame-wall theorems are applied at neutral centres only. No stored result applies one at a charged
-    centre, and the rule for the counting function decides whether any can.
-  known: >-
-    (4 December 2026.) Order two counted in $r$, determinant $-r^{2}$; first order counted in the dying
-    entry, type $(0,3)\,|\,(0,4)$; within frames whose angular generators are a pure power of the collar
-    coordinate no coordinate makes the unweighted profile first order when $Mq \neq 0$; no
-    Painlev\'e-Gullstrand gauge exists there; the exceptional weights are $(-\tfrac12, \tfrac12,
-    \tfrac12)$, off the Kasner variety (all in the result cited in the statement). The charge is a
-    parameter of the field; no electromagnetic field is treated.
-  attack:
-    - >-
-      The weighted limit of the rotation-gauge field at a charged centre and its residue relations (the
-      analogue of $\sum p = \sum p^{2} = 1$ with the Maxwell stress as source).
-    - >-
-      Whether a principle replacing rain-boundedness selects the module in which the centre is first
-      order, and whether the wall of type $(0,3)\,|\,(0,4)$ has a completion with the stated far side.
-  success: >-
-    A stored result that either admits the charged centre as a wall of a stated type with its completion,
-    or shows that no selection principle of the series reaches it.
-  entities:
-    - synthesis.order-of-the-central-wall-in-the-killing-profile-charge-makes-it-second-order
-    - sheaf.tameness
-  added: '2026-12-04'

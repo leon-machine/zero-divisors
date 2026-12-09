@@ -1,0 +1,4 @@
+  I400  check_restriction_to_both_horizons_is_the_null_vacuum_only_at_one_period_and_sign: pass in 0.07 s
+tp lint: 1 entities, 5 check functions run; 0 error(s), 0 warning(s), 5 info; 0.6 s
+
+synthesis.double-wedge-state-of-the-dirac-field-on-the-kruskal-field-is-the-null-vacuum-on-both-horizons: 0 error(s), 0 other finding(s); check result: pass

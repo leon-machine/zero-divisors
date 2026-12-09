@@ -1,7 +1,7 @@
 ---
 id: synthesis.r-on-the-eternal-hole-from-boost-stationarity-and-a-local-condition-at-the-edge
 kind: claim
-version: 1
+version: 2
 title: 'Continuum form of (R) on the eternal hole from boost stationarity and an edge condition'
 status: proved
 region: synthesis
@@ -17,6 +17,15 @@ credit:
 - name: Claude Fable 5.2
   role: proposal, proof and drafting
   source: run 2026-12-03-r-theorem
+- name: Claude Fable 5.2
+  role: 'restatement of the carrier unit under hypothesis (d) with a massive field: the restriction of right multiplication by I sigma_3, not left I_4; a check added; no clause changed'
+  version: 2
+  source: run 2026-12-09-promising
+amendments:
+- version: 2
+  kind: restatement
+  defect: 'the carrier was given the unit I_4 while hypothesis (d) feeds it the flux-trace restriction of a gauge-invariant quasi-free Hadamard state of the Dirac field of any mass; for m_0 > 0 the field unit is right multiplication by I sigma_3 and left I_4 is minus it on one chirality half of the classes and plus it on the other, so gauge invariance for I_4 is not what the restricted state has'
+  evidence: 'check.py::check_carrier_unit_of_a_massive_field_is_the_right_unit'
 review: draft
 about:
 - obj.hawking.continuum-mode-space
@@ -27,12 +36,14 @@ derivations:
   - synthesis.stationary-generator-states-and-the-edge-scaling@2
   - synthesis.local-normality-at-the-edge-gives-the-null-ground-state@4
   - synthesis.microlocal-condition-on-a-generator-gives-the-local-null-ground-state@6
-  - synthesis.hadamard-scaling-limit-premise@8
+  - synthesis.hadamard-scaling-limit-premise@9
   - synthesis.null-vacuum-on-a-horizon-generator@1
   - synthesis.ladder-wording-of-r-on-window-modes-of-the-continuum-i-state@1
   - singularity.euclidean-section-period@6
   proof: proof-main.tex
 checked_by:
+- kind: check
+  ref: check.py::check_carrier_unit_of_a_massive_field_is_the_right_unit
 - kind: proof
   derivation: main
 - kind: check
@@ -52,6 +63,10 @@ lineage:
   - synthesis.stationary-horizon-state-is-its-own-edge-scaling-limit
   - synthesis.imported-kay-wald-uniqueness-and-no-go
 extraction:
+  unit_audit_2026_12_09:
+    by: run 2026-12-09-promising
+    date: '2026-12-09'
+    note: 'Version 1 -> 2 (op.massive-dirac-unit-audit, kind (a)). One parenthesis in the formal statement and one paragraph at the head of the proof say which unit the carrier has when its modes are the restriction of a massive Dirac field (hypothesis (d)): the restriction of right multiplication by I sigma_3. Clauses (i) to (iv) use only a unit of square -1 commuting with the translations, the boost and the operators on K, so every clause and number is unchanged.'
   open_problem: op.r-premises-external
   note: >-
     Filed against op.r-premises-external, for the request of 3 December 2026 that Premise (R) be derived as
@@ -102,7 +117,7 @@ extraction:
 ---
 
 ## formal
-Units $\hbar = c = 1$. Take the continuum mode space $\CAR(L^{2}(\R, du)\otimes K)$ of Definition \claimref{obj.hawking.continuum-mode-space} on the generators of a horizon with an edge: $u \in \R$ the affine parameter of a generator with $u = 0$ at its edge point, $K$ the transverse and internal labels, $\{\psi(u), \psi^{*}(v)\} = \delta(u - v)\otimes\id_{K}$, the unit $I_{4}$, and the boost $\beta_{t}(\psi(u)) = e^{\kappa t/2}\psi(e^{\kappa t}u)$ with $\kappa > 0$ (Theorem \claimref{synthesis.stationary-generator-states-and-the-edge-scaling}). For the eternal hole of mass $M$ (the Schwarzschild gravitational field with its extension through the bifurcation surface) the generators are those of the Killing horizon, the edge is the bifurcation surface and $\kappa = 1/(4M)$. Let $\omega$ be a gauge-invariant quasi-free state on this algebra, $W_{\omega}(u, v) = \omega(\psi^{*}(v)\psi(u))$, $\omega_{0}$ the null vacuum, $W_{0}(u, v) = \tfrac{I_{4}}{2\pi}(u - v + I_{4}0)^{-1}\otimes\id_{K}$, and $R = W_{\omega} - W_{0}$. Hypotheses, none of which names a temperature, a period or a KMS condition:
+Units $\hbar = c = 1$. Take the continuum mode space $\CAR(L^{2}(\R, du)\otimes K)$ of Definition \claimref{obj.hawking.continuum-mode-space} on the generators of a horizon with an edge: $u \in \R$ the affine parameter of a generator with $u = 0$ at its edge point, $K$ the transverse and internal labels, $\{\psi(u), \psi^{*}(v)\} = \delta(u - v)\otimes\id_{K}$, the unit $I_{4}$ (the unit of the abstract carrier; where the carrier's modes are the flux-trace restriction of a Dirac field of mass $m_{0} > 0$, as in (d) below, the carrier's unit is the restriction of that field's unit, right multiplication by $I\sigma_{3} = \gamma_{2}\gamma_{1}$ on the even-form field (conventions, the massive Dirac field in the even form): it acts on the classes modulo the kernel of the null tangent and commutes with the translations along the generators, with the boost and with every left multiplication, gauge invariance of $\omega$ is meant for it, and $I_{4}$ in the kernels below is read as it. On those classes left multiplication by $I_{4}$ is minus the right unit on one chirality half and plus it on the other, so a state is gauge-invariant for both readings exactly when its symbol commutes with the chirality $\Gamma$, that is, does not correlate the two halves (\claimref{synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share}(v)); at $m_{0} = 0$ either unit may be chosen as the carrier's, for $m_{0} > 0$ only the right unit), and the boost $\beta_{t}(\psi(u)) = e^{\kappa t/2}\psi(e^{\kappa t}u)$ with $\kappa > 0$ (Theorem \claimref{synthesis.stationary-generator-states-and-the-edge-scaling}). For the eternal hole of mass $M$ (the Schwarzschild gravitational field with its extension through the bifurcation surface) the generators are those of the Killing horizon, the edge is the bifurcation surface and $\kappa = 1/(4M)$. Let $\omega$ be a gauge-invariant quasi-free state on this algebra, $W_{\omega}(u, v) = \omega(\psi^{*}(v)\psi(u))$, $\omega_{0}$ the null vacuum, $W_{0}(u, v) = \tfrac{I_{4}}{2\pi}(u - v + I_{4}0)^{-1}\otimes\id_{K}$, and $R = W_{\omega} - W_{0}$. Hypotheses, none of which names a temperature, a period or a KMS condition:
 \begin{itemize}
 \item[(E0)] \emph{(the Killing flow is the carrier's boost; a hypothesis, argued and not proved here)} the Killing flow of the eternal hole, $t$ the Killing time, acts on the generator field as $\beta_{t}$, mapping each generator to itself and acting trivially on $K$ (computed in Theorem \claimref{synthesis.positive-null-energy-gives-r-premises}(iii)(a), a clause that does not use that theorem's premise; not pinned here, because that theorem's past cone holds (N$_{+}$)). Clauses (i) to (iv) are statements about the carrier and $\beta_{t}$ and do not use (E0); it is what makes them statements about the eternal hole;
 \item[(E1)] \emph{(boost stationarity)} $\omega\circ\beta_{t} = \omega$ for all $t$;

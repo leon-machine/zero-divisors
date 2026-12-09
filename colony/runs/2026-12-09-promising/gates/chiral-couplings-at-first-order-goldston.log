@@ -1,0 +1,4 @@
+  I400  check_vector_like_generators_of_a_mass_form_nine_aligned_eight_misaligned: pass in 0.31 s
+tp lint: 1 entities, 6 check functions run; 0 error(s), 0 warning(s), 6 info; 1.1 s
+
+synthesis.chiral-couplings-at-first-order-goldstone-couplings-from-the-masses-and-vector-like-massless-fields: 0 error(s), 0 other finding(s); check result: pass

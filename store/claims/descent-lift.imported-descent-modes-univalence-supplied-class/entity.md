@@ -36,7 +36,7 @@ derivations:
   - singularity.schmidt-forcing-proved-outright@6
   assumes:
   - singularity.l-boundary-mode-locality@2
-  - synthesis.premise-univalence-outside-the-edge-premise@1
+  - synthesis.premise-univalence-outside-the-edge-premise@2
   proof: proof-main.tex
 checked_by:
 - kind: proof

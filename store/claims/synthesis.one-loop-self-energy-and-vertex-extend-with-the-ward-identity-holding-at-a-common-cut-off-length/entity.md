@@ -28,7 +28,7 @@ derivations:
   - synthesis.imported-epstein-glaser-extension-theorem-and-ward-preserving-time-ordered-products@2
   - synthesis.one-loop-vacuum-polarisation-extends-without-a-regulator-and-ward-preserving-extensions-differ-only-by-the-renormalisation-constants@5
   assumes:
-  - synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@5
+  - synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@6
   proof: proof-main.tex
 checked_by:
 - kind: check

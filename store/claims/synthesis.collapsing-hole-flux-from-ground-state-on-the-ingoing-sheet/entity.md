@@ -72,7 +72,7 @@ derivations:
   - synthesis.imported-gtg-dictionary@2
   - singularity.euclidean-section-period@6
   assumes:
-  - hawking.joint-j3-s-wave-reduction@4
+  - hawking.joint-j3-s-wave-reduction@5
   proof: proof-main.tex
 checked_by:
 - kind: check

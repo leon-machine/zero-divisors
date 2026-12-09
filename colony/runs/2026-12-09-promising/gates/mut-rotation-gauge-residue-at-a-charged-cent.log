@@ -1,0 +1,21 @@
+synthesis.rotation-gauge-residue-at-a-charged-centre-and-its-relations-with-the-maxwell-stress
+  check_static_gauge_has_the_stored_cometric: 0 of 8 sampled perturbations survive (19 literals; 8 killed by an exception, not an assert) ok
+  check_maxwell_stress_is_the_source_of_the_charged_field: 3 of 8 sampled perturbations survive (35 literals; 5 killed by an exception, not an assert) ok
+   *survives  line 125 col 53: 2 -> 3   ok = ok and not GA.eq(maxwell_stress(GA.scal(2, SIGMA), GAM[a]), maxwell_stress(SIGMA, GAM[a]))
+   *survives  line 137 col 40: 0 -> 1   div, curl = div_and_curl(fld, {(0, 1): -(1 / (r * r))})
+   *survives  line 140 col 47: 1 -> 2   div3, _ = div_and_curl(fld, {(0, 1): -(1 / (r * r * r))})
+  check_rotation_gauge_field_in_the_killing_frame: 0 of 8 sampled perturbations survive (16 literals; 8 killed by an exception, not an assert) ok
+  check_weighted_limit_and_the_square_of_the_residue: 3 of 8 sampled perturbations survive (70 literals; 5 killed by an exception, not an assert) ok
+   *survives  line 187 col 25: 1 -> 2   for (M, c, L) in [(F(1), F(1, 2), F(0)), (F(5, 4), F(3, 2), F(3, 7)), (F(-2, 3), F(1), F(-1, 2)),
+   *survives  line 187 col 78: 2 -> 3   for (M, c, L) in [(F(1), F(1, 2), F(0)), (F(5, 4), F(3, 2), F(3, 7)), (F(-2, 3), F(1), F(-1, 2)),
+   *survives  line 188 col 54: 3 -> 4   (F(0), F(1), F(0)), (F(0), F(2, 3), F(3))]:
+  check_curvature_of_power_law_fields_with_a_spacelike_normal: 3 of 8 sampled perturbations survive (61 literals; 5 killed by an exception, not an assert) ok
+   *survives  line 236 col 48: 1 -> 2   for p in [(F(-1, 2), F(1, 2), F(1, 2)), (F(-1, 3), F(2, 3), F(2, 3)), (F(1, 2), F(1, 3), F(-1, 2)),
+   *survives  line 236 col 86: 1 -> 2   for p in [(F(-1, 2), F(1, 2), F(1, 2)), (F(-1, 3), F(2, 3), F(2, 3)), (F(1, 2), F(1, 3), F(-1, 2)),
+   *survives  line 237 col 50: 1 -> 2   (F(1), F(0), F(0)), (F(2), F(1), F(-1)), (F(3, 2), F(-1, 2), F(1))]:
+  check_maxwell_relations_pin_the_exponents: 1 of 8 sampled perturbations survive (36 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 300 col 45: 1 -> 2   div, curl = div_and_curl(fld, {(0, 1): -(1 / (2 * s))})
+  check_other_alignments_and_the_timelike_normal_give_no_residue: 3 of 8 sampled perturbations survive (41 literals; 5 killed by an exception, not an assert) ok
+   *survives  line 330 col 30: 2 -> 3   for p in [(F(-1, 2), F(1, 2), F(1, 2)), (F(-1, 3), F(2, 3), F(2, 3)), (F(1), F(1, 2), F(-1, 2))]:
+   *survives  line 330 col 60: 3 -> 4   for p in [(F(-1, 2), F(1, 2), F(1, 2)), (F(-1, 3), F(2, 3), F(2, 3)), (F(1), F(1, 2), F(-1, 2))]:
+   *survives  line 330 col 93: 1 -> 2   for p in [(F(-1, 2), F(1, 2), F(1, 2)), (F(-1, 3), F(2, 3), F(2, 3)), (F(1), F(1, 2), F(-1, 2))]:

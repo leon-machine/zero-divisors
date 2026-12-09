@@ -1,7 +1,7 @@
 ---
 id: synthesis.bulk-hadamard-states-restrict-to-the-generator-condition-on-flat-null-planes
 kind: claim
-version: 5
+version: 6
 title: 'Flat-field Hadamard states meet the generator condition on null planes'
 status: proved
 region: synthesis
@@ -29,6 +29,15 @@ credit:
   role: unit conventions per Leon's rulings of 7 November 2026 (R2, R4)
   version: 5
   source: maintainer pass 2026-11-07 (unit rulings)
+- name: Claude Fable 5.2
+  role: 'restatement of the unit on the generator field values of the massive field: right multiplication by I sigma_3, with the definition of gauge invariance (audit of op.massive-dirac-unit-audit)'
+  version: 6
+  source: run 2026-12-09-promising
+amendments:
+- version: 6
+  kind: restatement
+  defect: 'version 5 read the unit of the compressed kernels of the mass-m_0 field as left multiplication by I_4 on the even values (proof, (ii): "on the compressed, even kernels below it is the same as the left unit") and did not say for which phase its states are gauge-invariant; for m_0 > 0 left I_4 reverses the sign of the mass and is not a unit of the field'
+  evidence: synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share::check.py::check_left_i4_reverses_the_mass_and_right_i_sigma3_keeps_it
 review: draft
 about:
 - obj.hawking.continuum-mode-space
@@ -42,6 +51,7 @@ derivations:
   - synthesis.microlocal-condition-on-a-generator-gives-the-local-null-ground-state@6
   - synthesis.imported-microlocal-hadamard-condition@2
   - synthesis.imported-null-plane-restriction-of-free-fields-is-mass-independent@1
+  - synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share@1
   proof: proof-main.tex
 checked_by:
 - kind: check
@@ -60,6 +70,10 @@ lineage:
   - synthesis.n-plus-null-ground-state
   - synthesis.attachment-conformal-energy-is-generated-by-z
 extraction:
+  unit_audit_2026_12_09:
+    by: run 2026-12-09-promising
+    date: '2026-12-09'
+    note: 'Audit of op.massive-dirac-unit-audit (Leon''s decision of 4 December 2026). Kind (a): the stored text gave the unit I_4 to the values of the Dirac field of mass m_0 >= 0. Restated with right multiplication by I sigma_3 (not a restriction to m_0 = 0): the formal statement names the unit of V_Lambda and K as right multiplication by I sigma_3 and gauge invariance as invariance under psi -> psi e^{I sigma_3 theta}; the proof of (ii) no longer identifies the right unit of the bispinor kernels with left multiplication by I_4 on the compressed kernels; at m_0 = 0 left I_4 may still be used. The stored conclusion survives unchanged, because every map used is a left multiplication or acts on the affine parameter, and the null vacuum of a generator is the same state for both units (synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share, clauses (i), (iii), (iv)). No number or verdict changes; check.py gains one premise() call for the new pin.'
   maintainer_pass_unit_rulings:
     by: maintainer-2026-11-07
     date: '2026-11-07'
@@ -113,7 +127,7 @@ extraction:
 ---
 
 ## formal
-Units $\hbar = c = 1$. On the flat gravitational field ($\hb = 1$, $\Omega = 0$; Definition \claimref{obj.synthesis.gtg-flat-spacetime-gauge-fields}) let $N = \{x_{0} + \lambda k + y\}$ be a null plane with generators along $k = e_{0} + e_{3}$, $y$ in the span of $e_{1}, e_{2}$, $m = e_{0} - e_{3}$, and $\Lambda(m) = \tfrac12(1 + e_{0}e_{3})$ the projector onto the canonical part on $N$ (Theorem \claimref{synthesis.canonical-part-of-a-spinor-on-a-null-plane}), with two-channel image $V_{\Lambda}$. For the free Dirac field of mass $m_{0} \ge 0$ (Proposition \claimref{field-theory.second-quantisation}) put $\psi_{N}(\lambda, y) = \sqrt{2}\,\Lambda(m)\psi(x_{0} + \lambda k + y)$ and $K = L^{2}(\R^{2}, d^{2}y)\otimes V_{\Lambda}$.
+Units $\hbar = c = 1$. On the flat gravitational field ($\hb = 1$, $\Omega = 0$; Definition \claimref{obj.synthesis.gtg-flat-spacetime-gauge-fields}) let $N = \{x_{0} + \lambda k + y\}$ be a null plane with generators along $k = e_{0} + e_{3}$, $y$ in the span of $e_{1}, e_{2}$, $m = e_{0} - e_{3}$, and $\Lambda(m) = \tfrac12(1 + e_{0}e_{3})$ the projector onto the canonical part on $N$ (Theorem \claimref{synthesis.canonical-part-of-a-spinor-on-a-null-plane}), with two-channel image $V_{\Lambda}$. For the free Dirac field of mass $m_{0} \ge 0$ (Proposition \claimref{field-theory.second-quantisation}) put $\psi_{N}(\lambda, y) = \sqrt{2}\,\Lambda(m)\psi(x_{0} + \lambda k + y)$ and $K = L^{2}(\R^{2}, d^{2}y)\otimes V_{\Lambda}$. The unit of the field of mass $m_{0}$ on its even values, and so of $V_{\Lambda}$, of $K$ and of the kernels below, is right multiplication by $I\sigma_{3}$ ($I\sigma_{3} = e_{2}e_{1}$), and a gauge-invariant state is one invariant under the charge phase $\psi \mapsto \psi e^{I\sigma_{3}\theta}$; numbers are written in $\mathrm{span}\{1, I_{4}\}$ and act on $V_{\Lambda}$ through that unit. At $m_{0} = 0$ left multiplication by $I_{4}$ may be used instead; on $V_{\Lambda}$ the two agree on one half and are opposite on the other, and the null vacuum is the same state for both (Theorem \claimref{synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share}(i), (iv)).
 \begin{enumerate}
 \item[(i)] \emph{(The plane carries the generator CAR; computed.)} $\{\psi_{N}(\lambda, y), \psi_{N}^{*}(\lambda', y')\} = \delta(\lambda - \lambda')\,\delta^{2}(y - y')\,\Lambda(m)$: the continuum mode space $\CAR(L^{2}(\R, d\lambda)\otimes K)$ of Definition \claimref{obj.hawking.continuum-mode-space}, with $u = \lambda$ an affine parameter on each generator.
 \item[(ii)] \emph{(Every vacuum restricts to the null vacuum; computed exactly.)} $\Lambda(m)(p \pm m_{0})e_{0}\Lambda(m) = \ip{p}{k}\Lambda(m)$ for every vector $p$ and mass $m_{0}$, the positive-energy shell has $\ip{p}{k} > 0$, and in the variables $(\ip{p}{k}, p_{\perp})$ the compressed shell density is $\tfrac12$ for every $m_{0}$ and $p_{\perp}$. Hence for every $m_{0} \ge 0$ the bulk vacuum restricts (the restriction defined by this momentum-space computation with transverse smearing, not as a pullback of distributions, since the wave-front set of the vacuum kernel meets the conormal of $N\times N$ along the generators) to $\omega_{m_{0}}(\psi_{N}^{*}(v)\psi_{N}(u)) = W_{0}(u, v)\otimes\id_{K}$, $W_{0}(u, v) = \tfrac{I_{4}}{2\pi}(u - v + I_{4}0)^{-1}$: the null vacuum $\omega_{0}$ of Theorem \claimref{synthesis.null-vacuum-on-a-horizon-generator}(ii) on every generator, in every affine parameter.

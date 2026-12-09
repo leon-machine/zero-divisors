@@ -1,0 +1,4 @@
+  I400  check_weighted_limit_and_the_square_of_the_residue: pass in 0.07 s
+tp lint: 1 entities, 7 check functions run; 0 error(s), 0 warning(s), 7 info; 0.9 s
+
+synthesis.rotation-gauge-residue-at-a-charged-centre-and-its-relations-with-the-maxwell-stress: 0 error(s), 0 other finding(s); check result: pass

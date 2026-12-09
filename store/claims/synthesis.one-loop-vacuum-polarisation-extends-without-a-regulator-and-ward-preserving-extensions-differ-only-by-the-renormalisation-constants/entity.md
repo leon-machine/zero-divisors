@@ -55,10 +55,10 @@ derivations:
   - field-theory.twistor-attachment@6
   - synthesis.floor-regulator-keeps-the-charge-and-the-central-term-below-the-cut-off@3
   - synthesis.imported-hadamard-parametrix-of-the-squared-dirac-operator-leads-with-van-vleck-root-times-spin-transport@5
-  - synthesis.hadamard-dirac-states-scale-to-the-flat-massless-vacuum-at-every-point-of-a-gravitational-field@6
+  - synthesis.hadamard-dirac-states-scale-to-the-flat-massless-vacuum-at-every-point-of-a-gravitational-field@7
   - synthesis.imported-epstein-glaser-extension-theorem-and-ward-preserving-time-ordered-products@2
   assumes:
-  - synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@5
+  - synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@6
   proof: proof-main.tex
 checked_by:
 - kind: check

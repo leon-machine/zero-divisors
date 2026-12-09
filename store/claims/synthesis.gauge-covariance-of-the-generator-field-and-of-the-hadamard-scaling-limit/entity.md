@@ -27,12 +27,12 @@ about:
 derivations:
 - name: main
   uses:
-  - synthesis.hadamard-scaling-limit-premise@8
-  - synthesis.dirac-states-restrict-to-null-hypersurfaces-through-the-flux-contraction-and-are-thin-layer-limits-under-the-generator-car@4
-  - synthesis.field-strength-cancels-from-the-leading-null-singularity-of-hadamard-dirac-states-on-null-hypersurfaces@6
+  - synthesis.hadamard-scaling-limit-premise@9
+  - synthesis.dirac-states-restrict-to-null-hypersurfaces-through-the-flux-contraction-and-are-thin-layer-limits-under-the-generator-car@5
+  - synthesis.field-strength-cancels-from-the-leading-null-singularity-of-hadamard-dirac-states-on-null-hypersurfaces@7
   - synthesis.imported-gtg-dictionary@2
   - synthesis.imported-microlocal-hadamard-condition@2
-  - synthesis.imported-dimock-dirac-car-algebra-on-a-gravitational-field@3
+  - synthesis.imported-dimock-dirac-car-algebra-on-a-gravitational-field@4
   - synthesis.null-vacuum-on-a-horizon-generator@1
   proof: proof-main.tex
 checked_by:

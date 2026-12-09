@@ -1,7 +1,7 @@
 ---
 id: synthesis.hadamard-state-gives-the-late-time-hawking-state-of-a-collapse-hole
 kind: claim
-version: 2
+version: 3
 title: 'Collapse hole: Hadamard scaling limit at the horizon, and the per-ray late-time state'
 status: proved
 region: synthesis
@@ -21,10 +21,18 @@ credit:
   role: 'maintainer pass, version 2: hypothesis (G) deleted at every level and the stored gauge-covariance theorem pinned and cited in its place'
   version: 2
   source: maintainer pass 2026-12-04
+- name: Claude Fable 5.2
+  role: 'one sentence defining gauge invariance for the Dirac field of mass m_0 > 0 by the charge phase of right multiplication by I sigma_3 (audit of op.massive-dirac-unit-audit)'
+  version: 3
+  source: run 2026-12-09-promising
 amendments:
 - version: 2
   kind: restatement
   defect: 'the statement carried the gauge covariance of the stored scaling-limit theorem as a hypothesis (G), saying the store held no result for it; that covariance is a stored theorem (synthesis.gauge-covariance-of-the-generator-field-and-of-the-hadamard-scaling-limit, clause (iv)), so clauses (ii), (iii-a) and (iii-b) hold without (G)'
+- version: 3
+  kind: restatement
+  defect: 'the statement quantifies over gauge-invariant quasi-free states of a Dirac field whose mass may be positive and writes its numbers with the field theory unit I_4, without saying for which phase the states are invariant; for m_0 > 0 the phase psi -> psi e^{I_4 theta} does not preserve the solutions'
+  evidence: synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share::check.py::check_left_i4_reverses_the_mass_and_right_i_sigma3_keeps_it
 review: draft
 about:
 - obj.synthesis.gtg-flat-spacetime-gauge-fields
@@ -32,7 +40,7 @@ about:
 derivations:
 - name: main
   uses:
-  - synthesis.hadamard-scaling-limit-premise@8
+  - synthesis.hadamard-scaling-limit-premise@9
   - synthesis.null-vacuum-singularity-under-reparametrisation-and-dilation@1
   - synthesis.null-vacuum-on-a-horizon-generator@1
   - hawking.i-state-continuum@5
@@ -65,6 +73,10 @@ lineage:
   - synthesis.collapsing-hole-flux-from-ground-state-on-the-ingoing-sheet
   - synthesis.collapse-in-vacuum-regular-at-future-horizon-selects-hawking-temperature
 extraction:
+  unit_audit_2026_12_09:
+    by: run 2026-12-09-promising
+    date: '2026-12-09'
+    note: 'Audit of op.massive-dirac-unit-audit (Leon''s decision of 4 December 2026). I_4 stands in this entity only on numbers of kernels, logarithms and regularising shifts, or as the right unit on bispinor values; the defect was that gauge invariance was not defined for m_0 > 0. Restated with right multiplication by I sigma_3 (not a restriction to m_0 = 0) by one sentence at the end of the formal statement. The stored conclusion survives unchanged (synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share, clauses (i), (iii), (iv), cited in text, not pinned). No number, check or verdict changes; check.py is unchanged.'
   maintainer_pass_2026_12_04_ks:
     by: maintainer-2026-12-04
     date: '2026-12-04'
@@ -157,6 +169,8 @@ at the rate $\varepsilon$ on the two-point functions of (ii). The dilations $\de
 \emph{What is not claimed.} (1) The ladder wording of (R), on the point spectrum of the radial atom with the unit $J = e_{2}e_{3}$ and a phase-acting flow: (iii-a) and (iii-b) are continuum statements with the unit $I_{4}$ and the dilation flow itself; the passage to a ladder is a discretisation and is a separate statement. (2) The late-time state of the field: see (T) and (iii-c); the mass term is absent from the model too. (3) The flux at infinity and greybody factors. (4) Fields other than the free Dirac field in (ii); (i), (iii-b) given the class, and (iv) are statements on the carrier and hold for any multiplicity space. (5) The eternal hole, and any statement at finite time: the equality with the I-state holds in the limit only. (6) That the state of the world is Hadamard: that is the hypothesis (Had); for the series' deposited state it is Premise \claimref{synthesis.hadamard-deposit-premise}, not used here.
 
 \emph{Beyond one flat chart.} The Painlev\'e-Gullstrand chart covers both sides of $\mathcal{H}^{+}$, so (ii), (iii-a) and (iii-b) are statements on one flat chart with one gravitational field near $N$; the region before the collapse and past null infinity in (iv) are reached through the propagation Fact and the ray-tracing map and are not carried by that chart.
+
+\emph{The unit and gauge invariance.} A gauge-invariant state is one invariant under the charge phase $\psi \mapsto \psi e^{I\sigma_{3}\theta}$, right multiplication by the unit that commutes with the massive Dirac operator ($I\sigma_{3} = \gamma_{2}\gamma_{1}$; on bispinor values it is the right unit $x \mapsto xI_{4}$); numbers are written in $\mathrm{span}\{1, I_{4}\}$ and act on the even values of the generator field through that unit. At $m_{0} = 0$ left multiplication by $I_{4}$ may be used instead; the null vacuum is the same state for both (Theorem \claimref{synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share}(i), (iii), (iv)).
 
 ## technical
 Premise (R) fixes the Hawking temperature by asking that each boundary mode be thermal at the period $2\pi/\kappa$. For a hole formed by collapse the store had a condition from which that follows (the short-distance ground-state condition on the ingoing light rays at the future horizon), an exact model in which the condition holds (the collapse of a null shell), and the statement that (R) remains a premise. This result joins them to the Hadamard theorem. Take any gauge-invariant quasi-free state of the free Dirac field that has the Hadamard form near one Cauchy surface, for instance before the collapse; no stationarity and no temperature is asked of it. The Hadamard form propagates (imported), and the stored Hadamard scaling-limit theorem then gives, on the ingoing null sheet through a late point of the future horizon, a two-point function equal to the null vacuum plus a bounded function, in the affine parameter $r$ and hence in the Kruskal-type parameter $U$, which is analytic in $r$ with nonzero derivative at the crossing. The stored theorem is stated in a gauge with $\hb = 1$ at the point; its use in the Painlev\'e-Gullstrand gauge rests on the stored theorem on the gauge covariance of the generator field and of the scaling limit (a named hypothesis, (G), in the first version of this result). The partition-of-unity step that carries the kernel from small pieces of the sheet to the whole sphere of generators uses only that distinct generators of the sheet are not causally related.

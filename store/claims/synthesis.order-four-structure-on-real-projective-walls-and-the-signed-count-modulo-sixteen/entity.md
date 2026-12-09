@@ -1,7 +1,7 @@
 ---
 id: synthesis.order-four-structure-on-real-projective-walls-and-the-signed-count-modulo-sixteen
 kind: claim
-version: 2
+version: 3
 title: 'Order-four structure on real projective walls; the signed count is defined modulo 16'
 status: proved
 region: synthesis
@@ -21,10 +21,17 @@ credit:
   role: 'hypothesis (H1) of the Reading replaced by a uses edge to the stored spectral-asymmetry result; no clause changed'
   version: 2
   source: maintainer pass 2026-11-16 (anomaly)
+- name: Claude Opus 5.5
+  role: 'maintainer pass, cross-reference in the proof of clause (v) to the stable rung-count result'
+  version: 3
+  source: maintainer pass 2026-12-09
 amendments:
 - version: 2
   kind: restatement
   defect: 'the Reading entered half the spectral asymmetry on real projective five-space as hypothesis (H1), a proposal not yet stored; that result is now stored, so the text called a stored result a hypothesis and the derivation carried no edge to it. The formal level now cites it as (H1) and the derivation uses it; clauses (i) to (vi) and the conclusions of the Reading are unchanged, and (H2) stays a hypothesis.'
+- version: 3
+  kind: correction
+  defect: 'the proof of clause (v) records that the rotor lift of the quarter turn on L^5(4) has fourth power -1 but did not point to the later stored result in which a right phase gives that lift order four on the spinor halves and its flat bundles give the stable relations used for the rung count; a cross-reference added to the proof, no step and no clause changed'
 review: draft
 derivations:
 - name: main
@@ -53,6 +60,10 @@ lineage:
   - synthesis.slot-module-light-ray-arrays-are-weyl-components
 extraction:
   open_problem: op.order-four-anomaly-and-sixteen
+  maintainer_pass_2026_12_09:
+    by: maintainer-2026-12-09
+    date: '2026-12-09'
+    note: 'Version 2 -> 3: a dated remark in the proof of clause (v) cites, by mention, synthesis.rung-count-on-sides-with-few-positive-directions-is-a-stable-invariant-of-the-dying-line (clauses (2), (3)), where a right phase containing the eighth root 2^{-1/2}(1 - B_1) gives the order-eight rotor lift order four on the spinor halves of a left ideal of Cl(6,0), so that its flat bundles yield the stable relations of the rung count; not a premise, and clause (v) is unchanged.'
   maintainer_pass_2026_11_16:
     by: maintainer-2026-11-16
     date: '2026-11-16'

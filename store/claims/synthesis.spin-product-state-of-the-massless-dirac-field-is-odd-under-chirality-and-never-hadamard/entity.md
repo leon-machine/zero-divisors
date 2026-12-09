@@ -1,7 +1,7 @@
 ---
 id: synthesis.spin-product-state-of-the-massless-dirac-field-is-odd-under-chirality-and-never-hadamard
 kind: claim
-version: 3
+version: 4
 title: 'The massless Dirac spin-product state is never Hadamard'
 status: proved
 region: synthesis
@@ -21,6 +21,15 @@ credit:
   role: notation pass, imaginary unit written as the geometric-algebra pseudoscalar
   version: 3
   source: maintainer pass 2026-11-07 (GA units)
+- name: Claude Fable 5.2
+  role: 'one sentence fixing the ideal on which the right unit acts, so that it is the unit of the massive field (right I sigma_3 on the even form); no clause changed'
+  version: 4
+  source: run 2026-12-09-promising
+amendments:
+- version: 4
+  kind: restatement
+  defect: 'the right unit psi -> psi I_4 was stated on spinor values without saying on which left ideal; on Cl(1,3)(1 + e_3 e_0)/2 it is right multiplication by I sigma_3, the unit of the massive field in the even form, and on the complementary ideal it is minus it, so gauge invariance was not defined for m > 0'
+  evidence: 'synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share: check.py::check_right_i4_on_the_bispinor_ideal_is_right_i_sigma3_on_the_even_field'
 review: draft
 about:
 - obj.synthesis.gtg-flat-spacetime-gauge-fields
@@ -35,9 +44,9 @@ imported_from:
 derivations:
 - name: main
   uses:
-  - synthesis.imported-dimock-dirac-car-algebra-on-a-gravitational-field@3
+  - synthesis.imported-dimock-dirac-car-algebra-on-a-gravitational-field@4
   - synthesis.imported-microlocal-hadamard-condition@2
-  - synthesis.massive-dirac-instantaneous-vacuum-and-non-smooth-descents-are-not-hadamard@5
+  - synthesis.massive-dirac-instantaneous-vacuum-and-non-smooth-descents-are-not-hadamard@6
   - synthesis.deposit-over-the-conformal-vacuum-is-hadamard-exactly-when-every-occupation-moment-is-finite@4
   - synthesis.imported-conformal-covariance-of-massless-fields-and-local-conformal-flatness@1
   - synthesis.attachment-conformal-energy-is-generated-by-z@5
@@ -64,6 +73,10 @@ lineage:
   - synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields
   - synthesis.radical-normal-tame-wall-is-a-regular-initial-surface-whose-smoothness-selects-no-state
 extraction:
+  unit_audit_2026_12_09:
+    by: run 2026-12-09-promising
+    date: '2026-12-09'
+    note: 'Version 3 -> 4 (op.massive-dirac-unit-audit, kind (a)). One sentence in the formal statement names the left ideal of the spinor values, on which the right unit I_4 is the massive field''s unit. Clauses (i) and (ii) use only a right unit commuting with left multiplications and the chirality I_4 psi I_4; clause (iii) uses the two-level system whose unit is that right unit. No clause, number or check changed.'
   maintainer_pass_ga_units:
     by: maintainer-2026-11-07
     date: '2026-11-07'
@@ -92,7 +105,7 @@ extraction:
 ---
 
 ## formal
-Units $\hbar = c = 1$; $\Cl(1,3)$ with $e_{0}^{2} = 1$, $e_{i}^{2} = -1$, $I_{4} = e_{0}e_{1}e_{2}e_{3}$; spinors acted on by left multiplication, the field theory's unit the right unit $\psi \mapsto \psi I_{4}$ (numbers read in $\mathrm{span}\{1, I_{4}\}$); matrix forms are parenthetical readings. Let $N$ be a globally hyperbolic region of a gravitational field $(\hb, \Omega)$ (Definition \claimref{obj.synthesis.gtg-flat-spacetime-gauge-fields}) with a time function $t$, $\mathcal{H}$ the solutions of the Dirac equation of mass $m \ge 0$ with the conserved current product $(\psi|\phi)$ (Fact \claimref{synthesis.imported-dimock-dirac-car-algebra-on-a-gravitational-field}), and $F \ge 0$ a weight in $t$ for which $\langle\psi|\phi\rangle_{F} = \int_{N}F\,\bar\psi\phi\,\mathrm{dvol}$ is bounded on $\mathcal{H}$, with $\bar\psi\phi$ read as $\langle e_{0}\tilde\psi\phi\rangle_{0}$ plus its unit part. Let $A_{F}$ be the self-adjoint operator with $(\psi|A_{F}\phi) = \langle\psi|\phi\rangle_{F}$, $\Pi_{F}$ the projection onto its kernel, and $\omega_{F}$ the gauge-invariant quasi-free state with one-particle projection $Q_{F} = \chi_{(0,\infty)}(A_{F})$: the Fewster-Lang weighted spin-product state (Fact \claimref{synthesis.imported-fewster-lang-spin-product-states-of-the-dirac-field}), the finite-time form of the fermionic projector state. Let $\Gamma\psi = I_{4}\psi I_{4}$ (the matrix $\gamma_{5}$).
+Units $\hbar = c = 1$; $\Cl(1,3)$ with $e_{0}^{2} = 1$, $e_{i}^{2} = -1$, $I_{4} = e_{0}e_{1}e_{2}e_{3}$; spinors acted on by left multiplication, the field theory's unit the right unit $\psi \mapsto \psi I_{4}$ (numbers read in $\mathrm{span}\{1, I_{4}\}$; the spinor values lie in the left ideal $\Cl(1,3)\tfrac12(1 + e_{3}e_{0})$, on which this right unit is right multiplication by $I_{4}e_{3}e_{0}$, the unit of the Dirac field of mass $m > 0$ in the even form, \claimref{synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share}(iii), and gauge invariance of a state is meant for its phases); matrix forms are parenthetical readings. Let $N$ be a globally hyperbolic region of a gravitational field $(\hb, \Omega)$ (Definition \claimref{obj.synthesis.gtg-flat-spacetime-gauge-fields}) with a time function $t$, $\mathcal{H}$ the solutions of the Dirac equation of mass $m \ge 0$ with the conserved current product $(\psi|\phi)$ (Fact \claimref{synthesis.imported-dimock-dirac-car-algebra-on-a-gravitational-field}), and $F \ge 0$ a weight in $t$ for which $\langle\psi|\phi\rangle_{F} = \int_{N}F\,\bar\psi\phi\,\mathrm{dvol}$ is bounded on $\mathcal{H}$, with $\bar\psi\phi$ read as $\langle e_{0}\tilde\psi\phi\rangle_{0}$ plus its unit part. Let $A_{F}$ be the self-adjoint operator with $(\psi|A_{F}\phi) = \langle\psi|\phi\rangle_{F}$, $\Pi_{F}$ the projection onto its kernel, and $\omega_{F}$ the gauge-invariant quasi-free state with one-particle projection $Q_{F} = \chi_{(0,\infty)}(A_{F})$: the Fewster-Lang weighted spin-product state (Fact \claimref{synthesis.imported-fewster-lang-spin-product-states-of-the-dirac-field}), the finite-time form of the fermionic projector state. Let $\Gamma\psi = I_{4}\psi I_{4}$ (the matrix $\gamma_{5}$).
 \begin{enumerate}
 \item[(i)] \emph{(Chirality.)} $\Gamma$ is an involution commuting with the unit, minus the grade involution on the algebra, anticommuting with the left action of vectors and commuting with that of bivectors; the spin product is odd and the current even under it. Hence for $m = 0$, $\Gamma A_{F}\Gamma = -A_{F}$ and $Q_{F} + \Gamma Q_{F}\Gamma = 1 - \Pi_{F}$.
 \item[(ii)] \emph{(Massless no-go.)} If $m = 0$ and $A_{F}$ is injective, $\omega_{F}$ is Hadamard on no open subset of $N$: Hadamard would give $C^{+} = C^{-}$ (Fact \claimref{synthesis.imported-microlocal-hadamard-condition}(b)).

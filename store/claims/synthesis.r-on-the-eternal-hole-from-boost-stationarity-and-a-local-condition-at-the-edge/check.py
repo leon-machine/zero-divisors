@@ -91,6 +91,61 @@ def check_homogeneous_remainder_bounded_at_the_edge_vanishes():
     return GA.check("edge: a degree -1 remainder grows like 2^k towards the edge; half coefficient zero only at c = 1; cross block 1/3 at (1,-2)", ok)
 
 
+def check_carrier_unit_of_a_massive_field_is_the_right_unit():
+    """On the classes modulo the kernel of the null tangent, right multiplication by I sigma_3 acts, commutes with
+    left multiplications, and left I_4 is minus it on one chirality half and plus it on the other."""
+    sq = GA.sig(1, 3)
+    g = [gen(i) for i in range(4)]
+
+    def prod(*xs):
+        r = xs[0]
+        for x in xs[1:]:
+            r = mul(r, x, sq)
+        return r
+
+    one = sc(1)
+    I4 = prod(g[0], g[1], g[2], g[3])
+    unit = prod(g[2], g[1])                                  # I sigma_3
+    even = [one, I4] + [prod(g[a], g[b]) for a in range(4) for b in range(a + 1, 4)]
+    lam = scal(F(1, 2), sub(one, prod(g[3], g[0])))          # projector along the generator k = g0 + g3
+    kvec = add(g[0], g[3])
+    ok = GA.eq(prod(unit, unit), sc(-1)) and GA.eq(prod(lam, lam), lam)
+    # the kernel of the null tangent is the range of 1 - lam: k (1 - lam) = 0, and k lam x = k x
+    ok = ok and GA.is_zero(prod(kvec, sub(one, lam)))
+
+    def gam(x):
+        return prod(I4, x, unit)
+
+    rng = [prod(lam, e) for e in even]
+    keys = sorted(set().union(*[set(x.keys()) for x in rng + [gam(x) for x in rng]]))
+
+    def rank(vs):
+        return GA.mat_rank([[F(v.get(k, 0)) for k in keys] for v in vs])
+
+    plus = [scal(F(1, 2), add(x, gam(x))) for x in rng]
+    minus = [scal(F(1, 2), sub(x, gam(x))) for x in rng]
+    ok = ok and rank(rng) == 4 and rank(plus) == 2 and rank(minus) == 2
+    for x in rng:
+        # the right unit stays in the range of lam (acts on classes) and commutes with left multiplications
+        ok = ok and GA.eq(prod(lam, prod(x, unit)), prod(x, unit))
+        ok = ok and GA.eq(prod(prod(g[1], g[0]), prod(x, unit)), prod(prod(g[1], g[0], x), unit))
+    for x in plus:
+        ok = ok and GA.eq(prod(I4, x), GA.neg(prod(x, unit)))
+    for x in minus:
+        ok = ok and GA.eq(prod(I4, x), prod(x, unit))
+    # a solution at rest with spin transverse to the generator: psi0 = 1 + I sigma_2 commutes with g0
+    psi0 = add(one, prod(I4, g[2], g[0]))
+    ok = ok and GA.commutes(psi0, g[0], sq)
+    cl = prod(lam, psi0)
+    line = [cl, prod(cl, unit)]
+    ok = ok and rank(line) == 2 and rank(line + [prod(I4, cl), prod(I4, cl, unit)]) == 4
+    # spin along the generator: one chirality, and there the two units give the same line
+    cl1 = prod(lam, one)
+    ok = ok and rank([cl1, prod(cl1, unit), prod(I4, cl1)]) == 2
+    GA.check("carrier unit of a massive field: right I sigma_3 on classes; left I_4 is -+ it on the two halves", ok)
+    return ok
+
+
 def check_surface_gravity_and_killing_period():
     premise(PERIOD_ID)
     r = GA.RF.var()

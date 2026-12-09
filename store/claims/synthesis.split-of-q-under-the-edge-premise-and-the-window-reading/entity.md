@@ -23,7 +23,7 @@ about:
 derivations:
 - name: main
   uses:
-  - synthesis.r-on-the-eternal-hole-from-boost-stationarity-and-a-local-condition-at-the-edge@1
+  - synthesis.r-on-the-eternal-hole-from-boost-stationarity-and-a-local-condition-at-the-edge@2
   - synthesis.ladder-wording-of-r-on-window-modes-of-the-continuum-i-state@1
   - synthesis.null-vacuum-on-a-horizon-generator@1
   proof: proof-main.tex

@@ -223,6 +223,7 @@ def check_killing_flow_acts_on_the_horizon_generator_field_as_the_boost():
 
 
 def check_dilations_are_unitary_move_profiles_into_the_edge_and_fix_the_null_vacuum():
+    premise("synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share")  # the unit of the generator field values and the one null vacuum
     premise(NULLVAC_ID)
     premise(HS_ID)
     premise(ETERNAL_ID)

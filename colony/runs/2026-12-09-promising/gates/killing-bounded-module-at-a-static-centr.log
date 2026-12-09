@@ -1,0 +1,4 @@
+  I400  check_realisation_in_cl24_and_the_ladder_pair: pass in 0.07 s
+tp lint: 1 entities, 6 check functions run; 0 error(s), 0 warning(s), 6 info; 0.5 s
+
+synthesis.killing-bounded-module-at-a-static-centre-wall-type-and-completion: 0 error(s), 0 other finding(s); check result: pass

@@ -1,0 +1,18 @@
+synthesis.killing-bounded-module-at-a-static-centre-wall-type-and-completion
+  check_killing_frame_normal_form_and_wall_type: 2 of 8 sampled perturbations survive (94 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 112 col 25: 1 -> 2   for (r, w, L) in [(F(1, 2), F(3), F(0)), (F(1, 3), F(2), F(3, 7))]:
+   *survives  line 130 col 16: 1 -> 2   for r in (F(1, 3), F(1), F(2), F(7)):               # Q2 > M^2: no horizon
+  check_l_is_a_boundary_coordinate_and_the_generators_are_forced: 4 of 8 sampled perturbations survive (92 literals; 4 killed by an exception, not an assert) ok
+   *survives  line 140 col 26: 1 -> 2   for (M, Q2, L) in [(F(1), F(1, 4), F(0)), (F(5, 4), F(2), F(3, 7)), (F(-2, 3), F(9, 4), F(-1, 2)), (
+   *survives  line 140 col 95: 1 -> 2   for (M, Q2, L) in [(F(1), F(1, 4), F(0)), (F(5, 4), F(2), F(3, 7)), (F(-2, 3), F(9, 4), F(-1, 2)), (
+   *survives  line 146 col 48: 7 -> 8   for (M, L) in [(F(1), F(0)), (F(5, 4), F(3, 7)), (F(-2, 3), F(-1, 2))]:
+   *survives  line 162 col 49: 0 -> 1   for (a, b, c) in [(0, 0, 0), (1, 0, 0), (0, 1, 0), (0, 0, 1), (1, 1, 1)]:
+  check_at_the_schwarzschild_centre_it_is_the_stored_weighted_module: 0 of 8 sampled perturbations survive (38 literals; 8 killed by an exception, not an assert) ok
+  check_completion_signature_and_shadow_wall: 4 of 8 sampled perturbations survive (104 literals; 4 killed by an exception, not an assert) ok
+   *survives  line 229 col 48: 5 -> 6   for s in (F(1, 9), F(1, 4), F(1), F(5)):
+   *survives  line 235 col 66: 2 -> 3   ok = ok and GA.congruence_signature(ambient(eps, -c / 2, F(1), mu, nu)) == (2, 4, 0)
+   *survives  line 238 col 62: 2 -> 3   ok = ok and GA.congruence_signature(ambient(eps, -2 * c, F(0), mu, nu)) == beyond
+   *survives  line 249 col 71: 1 -> 2   ok = ok and GA.congruence_signature(ambient(eps, -c / 2, F(1), mu, nu)) == on_wall
+  check_realisation_in_cl24_and_the_ladder_pair: 0 of 8 sampled perturbations survive (84 literals; 8 killed by an exception, not an assert) ok
+  check_fibre_at_the_wall_splits_for_the_charged_type: 1 of 8 sampled perturbations survive (46 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 325 col 76: 3 -> 4   ok = ok and all(GA.anticommutes(units[i], units[j], S03) for i in range(3) for j in range(i + 1, 3))

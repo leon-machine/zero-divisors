@@ -39,7 +39,7 @@ derivations:
   uses:
   - synthesis.univalence-of-killing-stationary-states-of-the-generator-modes@1
   assumes:
-  - synthesis.premise-boundary-state-regular-at-the-edge@3
+  - synthesis.premise-boundary-state-regular-at-the-edge@4
   - synthesis.premise-window-reading-of-the-atom-ladders@1
   proof: proof-stationary-and-late-time-states.tex
 checked_by:

@@ -1,7 +1,7 @@
 ---
 id: synthesis.massive-dirac-instantaneous-vacuum-and-non-smooth-descents-are-not-hadamard
 kind: claim
-version: 5
+version: 6
 title: 'Massive Dirac: instantaneous vacua and non-smooth descents are not Hadamard'
 status: proved
 region: synthesis
@@ -29,11 +29,19 @@ credit:
   role: 'dated note: the radiation-type descent hypothesis is stated for a Cauchy collar only; the remark on a radiation-type origin is marked as a statement about the wall itself; no clause changed'
   version: 5
   source: 'maintainer pass of 2026-11-24 (run 2026-11-24-three-routes)'
+- name: Claude Fable 5.2
+  role: 'restatement of the unit of the two-level mode equation: right multiplication by I sigma_3 on the even-form field, left I_4 only at M = 0; a check of it added; no clause, number or verdict changed'
+  version: 6
+  source: run 2026-12-09-promising
 amendments:
 - version: 5
   kind: restatement
   defect: 'the remark that at a radiation-type origin M vanishes linearly in conformal time and the jump law does not fire used the wall itself without saying so; the radiation-type descent hypothesis as restated for the collar gives a smooth M on the collar only, and with the whole expected stress as source the exact radiation field is not a solution given hypotheses (A) and (E) of the trace-anomaly result; clauses (i) to (iv), the proof and the checks are unchanged'
   evidence: 'synthesis.trace-anomaly-leaves-no-exact-radiation-field-at-a-tame-wall: check.py::check_no_power_law_origin_is_tame_unless_the_anomaly_vanishes'
+- version: 6
+  kind: restatement
+  defect: 'versions up to 5 called the unit I of the mode equation the restriction of I_4 to the even subalgebra; for M not zero left (equally right, on even values) multiplication by I_4 anticommutes with the mass part of the mode operator and is not its complex unit (conventions, the massive Dirac field in the even form, decision of 4 December 2026); the unit is right multiplication by I sigma_3'
+  evidence: 'check.py::check_sector_unit_is_the_right_unit_of_the_even_form'
 review: draft
 about:
 - obj.synthesis.gtg-flat-spacetime-gauge-fields
@@ -48,6 +56,8 @@ derivations:
 checked_by:
 - kind: check
   ref: check.py::check_pauli_two_level_bloch_form
+- kind: check
+  ref: check.py::check_sector_unit_is_the_right_unit_of_the_even_form
 - kind: check
   ref: check.py::check_adiabatic_series_solves_the_bloch_equation
 - kind: check
@@ -66,6 +76,10 @@ lineage:
   - synthesis.frozen-point-geometry-reads-descent-as-vacuum
   - synthesis.imported-propagation-of-hadamard-form
 extraction:
+  unit_audit_2026_12_09:
+    by: run 2026-12-09-promising
+    date: '2026-12-09'
+    note: 'Version 5 -> 6 (op.massive-dirac-unit-audit, kind (a)). The unit I of the two-level system I u'' = Hu is named as the field''s complex unit, right multiplication by I sigma_3 on the even-form field; the phrase "I_4 read in the even subalgebra" (formal) and "the restriction of I_4 to the even subalgebra" (proof, Setting) are replaced, with the mode operator of the even form and the Pauli triple over the right unit written out in the proof and checked in Cl(1,3). The Bunch-Davies clause (iv) is a scalar mode equation and keeps I_4 on its numbers. Every clause, number and verdict is unchanged: the clauses use only that I is central in the sector algebra with square -1.'
   maintainer_pass_2026_11_24_three_routes:
     by: maintainer-2026-11-24
     date: '2026-11-24'
@@ -124,7 +138,7 @@ extraction:
 ---
 
 ## formal
-Let the descended field be a spatially flat Robertson-Walker gravitational field on flat spacetime (Definition \claimref{obj.synthesis.gtg-flat-spacetime-gauge-fields}) with conformal time $\eta$ and scale factor $a(\eta)$, and let $\psi$ be a free Dirac field of mass $m \ge 0$. With $\chi = a^{3/2}\psi$, each momentum $\vec k$, $k = |\vec k|$, and helicity sector is the two-level system $I u' = Hu$, $H = M\sigma_{3} + k\sigma_{1}$, $M = ma(\eta)$, in the Pauli algebra with unit its pseudoscalar $I = \sigma_{1}\sigma_{2}\sigma_{3}$ ($I_{4}$ read in the even subalgebra); for a pure state $\rho = \tfrac12(1 + s)$, $s$ a unit vector, it reads $s' = -2I(h\wedge s)$ (twice the dual of the outer product, $I^{-1} = -I$) with $h = k\sigma_{1} + M\sigma_{3}$. Write $M_{j} = d^{j}M/d\eta^{j}$, $\hat h = h/|h|$, and $|\beta_{k}|^{2} = \tfrac12(1 - s\cdot s')$ for the Bogoliubov coefficient between the pure states of Bloch vectors $s$ and $s'$.
+Let the descended field be a spatially flat Robertson-Walker gravitational field on flat spacetime (Definition \claimref{obj.synthesis.gtg-flat-spacetime-gauge-fields}) with conformal time $\eta$ and scale factor $a(\eta)$, and let $\psi$ be a free Dirac field of mass $m \ge 0$. With $\chi = a^{3/2}\psi$, each momentum $\vec k$, $k = |\vec k|$, and helicity sector is the two-level system $I u' = Hu$, $H = M\sigma_{3} + k\sigma_{1}$, $M = ma(\eta)$, in the Pauli algebra with unit its pseudoscalar $I = \sigma_{1}\sigma_{2}\sigma_{3}$. That unit is the complex unit of the Dirac field: for the field in the even form, $\nabla\chi\,I\sigma_{3} = M\chi\gamma_{0}$, it is right multiplication by $I\sigma_{3} = \gamma_{2}\gamma_{1}$, which commutes with the mass part and the momentum part of the mode operator; left multiplication by $I_{4}$ anticommutes with the mass part, so it is the sector's unit only at $M = 0$ (conventions, the massive Dirac field in the even form). The sector algebra is the algebra of operators on one momentum and helicity sector, with $\sigma_{3}$ the mass part and $\sigma_{1}$ the momentum part; its vectors are not those of space. For a pure state $\rho = \tfrac12(1 + s)$, $s$ a unit vector, it reads $s' = -2I(h\wedge s)$ (twice the dual of the outer product, $I^{-1} = -I$) with $h = k\sigma_{1} + M\sigma_{3}$. Write $M_{j} = d^{j}M/d\eta^{j}$, $\hat h = h/|h|$, and $|\beta_{k}|^{2} = \tfrac12(1 - s\cdot s')$ for the Bogoliubov coefficient between the pure states of Bloch vectors $s$ and $s'$.
 \begin{enumerate}
 \item[(i)] \emph{(Adiabatic series.)} The equation has a unique formal solution $s_{\mathrm{ad}} = \sum_{j \ge 0}k^{-j}c_{j}$ with $c_{0} = \sigma_{1}$, each $c_{j}$ a vector polynomial in $M_{0}, \dots, M_{j-1}$, homogeneous of weight $j$ when $M_{i}$ has weight $i + 1$, and $|s_{\mathrm{ad}}| = 1$ order by order: $c_{1} = M\sigma_{3}$, $c_{2} = -\tfrac12 M^{2}\sigma_{1} + \tfrac12 M_{1}\sigma_{2}$. The only monomial of $c_{n+1}$ containing $M_{n}$ is $\lambda_{n}M_{n}v_{n}$ with $v_{n} = \sigma_{3}$ for $n$ even, $\sigma_{2}$ for $n$ odd, and $\lambda_{n} = (-1)^{\lfloor n/2\rfloor}2^{-n}$; $M_{n}$ does not occur in $c_{j}$ for $j \le n$. At $m = 0$ every $c_{j}$ with $j \ge 1$ vanishes.
 \item[(ii)] \emph{(The instantaneous vacuum.)} $\hat h$ agrees with $s_{\mathrm{ad}}$ through order $k^{-1}$ and differs from it at order $k^{-2}$ by $\tfrac12M_{1}\sigma_{2}$; $1 - s_{\mathrm{ad}}\cdot\hat h = M_{1}^{2}/(8k^{4}) + \bigl(\tfrac1{32}M_{2}^{2} - \tfrac1{16}M_{1}M_{3} - \tfrac38M^{2}M_{1}^{2}\bigr)k^{-6} + O(k^{-8})$. So, at an instant where $M_{1} = ma' \neq 0$, the instantaneous vacuum has $|\beta_{k}|^{2} = M_{1}^{2}/(16k^{4}) + O(k^{-6})$ against an adiabatic state of infinite order: a finite number density of quanta above that state, but a point-split energy density relative to it that diverges to $-\infty$ logarithmically. Given that adiabatic states of infinite order of the Dirac field are Hadamard (Fact \claimref{synthesis.imported-dirac-hadamard-form-propagates-and-adiabatic-states-are-hadamard}(c)), the instantaneous vacuum is not Hadamard. Every gauge-invariant quasi-free deposit diagonal over it, whatever its occupations, has the same $\sigma_{2}$ gap $\tfrac14M_{1}k^{-2} + O(k^{-4})$ in its one-particle symbol against the adiabatic state, and is not Hadamard either.

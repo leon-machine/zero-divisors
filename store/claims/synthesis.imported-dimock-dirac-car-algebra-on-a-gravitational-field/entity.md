@@ -1,7 +1,7 @@
 ---
 id: synthesis.imported-dimock-dirac-car-algebra-on-a-gravitational-field
 kind: claim
-version: 3
+version: 4
 title: 'Imported: the Dirac CAR algebra on a gravitational field (Dimock 1982)'
 status: imported
 region: synthesis
@@ -21,6 +21,15 @@ credit:
   role: notation pass, imaginary units resolved by the unit principle
   version: 3
   source: maintainer pass 2026-11-07 (resolve units)
+- name: Claude Fable 5.2
+  role: 'restatement of the reading of the source''s unit on the even spinor values: right multiplication by I sigma_3 for every mass (audit of op.massive-dirac-unit-audit)'
+  version: 4
+  source: run 2026-12-09-promising
+amendments:
+- version: 4
+  kind: restatement
+  defect: 'version 3 read the factor of the source''s normalisation as -I_4 with I_4 the field''s unit on the (even) spinor values, for every m_0 >= 0; for m_0 > 0 left I_4 on even values reverses the sign of the mass and is not the unit of the field'
+  evidence: synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share::check.py::check_left_i4_reverses_the_mass_and_right_i_sigma3_keeps_it
 review: draft
 about:
 - obj.synthesis.gtg-flat-spacetime-gauge-fields
@@ -30,6 +39,10 @@ imported_from:
   doi: 10.1090/S0002-9947-1982-0637032-8
   locator: 'Sec. II.A (S = S+ - S-, after Thm. 2.1); Sec. II.B (Prop. 2.2, Thm. 2.3, Prop. 2.4(b)-(d)); Sec. III.A (the inner product on Cauchy data); Sec. III.B and Thm. 3.1 (the anticommutator)'
 extraction:
+  unit_audit_2026_12_09:
+    by: run 2026-12-09-promising
+    date: '2026-12-09'
+    note: 'Audit of op.massive-dirac-unit-audit (Leon''s decision of 4 December 2026). Kind (a): the parenthesis on the source''s normalisation in clause (b) gave the unit I_4 to the spinor values of the Dirac field of mass m_0 >= 0. Restated with right multiplication by I sigma_3 on the even values (the right unit x -> x I_4 on bispinor values), not by a restriction to m_0 = 0. The Fact''s content (the field algebra, the reproducing formula in the store''s normalisation and the anticommutator pairing) does not contain the unit and is unchanged; the source_formal field keeps the earlier form. This imported Fact has no derivation, so no premise is added; the relation of the two readings is synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share (iii).'
   maintainer_pass_resolve_units:
     by: maintainer-2026-11-07
     date: '2026-11-07'
@@ -77,7 +90,7 @@ extraction:
 Let $(\hb, \Omega)$ be a gravitational field on four-dimensional flat spacetime (Definition \claimref{obj.synthesis.gtg-flat-spacetime-gauge-fields}) whose derived metric is globally hyperbolic, read on several charts where its global structure needs them, and consider the free Dirac field of mass $m_{0} \ge 0$ on it.
 \begin{enumerate}
 \item[(a)] \emph{(The field algebra.)} (Dimock) There are field operators $\psi(f)$ satisfying the Dirac equation with a causal anticommutator: $\{\psi(f), \psi(h)^{*}\}$ is the pairing given by the causal propagator of the Dirac operator and vanishes when the supports of $f$ and $h$ are spacelike separated. Formulated through the C$^{*}$-algebras of local observables (the CAR algebras of regions), the construction is free of ambiguity, and the net of these algebras satisfies a generalised form of the Haag-Kastler axioms (isotony, causality, covariance under the isometries of the field). No state is selected.
-\item[(b)] \emph{(Reproducing formula; Dimock, Prop.~2.4, Sec.~III, Thm.~3.1.)} Let $S_{\pm}$ be the retarded and advanced fundamental solutions of the Dirac operator and $S = S_{+} - S_{-}$ the causal propagator. For a Cauchy surface $\Sigma$ with future unit normal $n$, the inner product of solutions $(\Phi, \Phi')$, the polarisation of the flux $\int_{\Sigma}J_{\Phi}\cdot n\,d\Sigma$ of the conserved current $J_{\Phi} = \Phi e_{0}\tilde\Phi$, does not depend on $\Sigma$; every solution is reproduced from its Cauchy data by $S$, $\Phi(x) = \int_{\Sigma}S(x, x')\,n(x')\,\Phi(x')\,d\Sigma'$ (in the source's normalisation the formula carries a factor $-I_{4}$, $I_{4}$ the field's unit on the spinor values, with $p'$ the adjoint of the restriction to $\Sigma$; the store normalises $S$ so that no such factor appears); and the anticommutator pairing of (a) is the inner product of the solutions the test spinors define, $\{\psi(f), \psi(h)^{*}\} = (Sf, Sh)$, with $(Sf, \Phi) = \int f^{\dagger}\Phi$ for smooth solutions $\Phi$.
+\item[(b)] \emph{(Reproducing formula; Dimock, Prop.~2.4, Sec.~III, Thm.~3.1.)} Let $S_{\pm}$ be the retarded and advanced fundamental solutions of the Dirac operator and $S = S_{+} - S_{-}$ the causal propagator. For a Cauchy surface $\Sigma$ with future unit normal $n$, the inner product of solutions $(\Phi, \Phi')$, the polarisation of the flux $\int_{\Sigma}J_{\Phi}\cdot n\,d\Sigma$ of the conserved current $J_{\Phi} = \Phi e_{0}\tilde\Phi$, does not depend on $\Sigma$; every solution is reproduced from its Cauchy data by $S$, $\Phi(x) = \int_{\Sigma}S(x, x')\,n(x')\,\Phi(x')\,d\Sigma'$ (in the source's normalisation the formula carries minus the field's unit as a factor, which on the even spinor values is $\Phi \mapsto -\Phi I\sigma_{3}$, right multiplication, for every $m_{0} \ge 0$, and on bispinor values the right unit $x \mapsto -xI_{4}$; at $m_{0} = 0$ left multiplication by $I_{4}$ also serves, and for $m_{0} > 0$ it reverses the sign of the mass; with $p'$ the adjoint of the restriction to $\Sigma$; the store normalises $S$ so that no such factor appears); and the anticommutator pairing of (a) is the inner product of the solutions the test spinors define, $\{\psi(f), \psi(h)^{*}\} = (Sf, Sh)$, with $(Sf, \Phi) = \int f^{\dagger}\Phi$ for smooth solutions $\Phi$.
 \end{enumerate}
 \emph{Provenance:} \cite{Dimock1982}. \emph{Beyond one flat chart.} Global hyperbolicity and the Cauchy surfaces are global; the algebra of a region is read on one chart.
 

@@ -45,7 +45,7 @@ derivations:
   - hawking.imported-s-wave-bosonic-sector@6
   proof: proof-main.tex
   assumes:
-  - hawking.joint-j3-s-wave-reduction@4
+  - hawking.joint-j3-s-wave-reduction@5
 checked_by:
 - kind: proof
   derivation: main

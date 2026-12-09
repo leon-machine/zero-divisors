@@ -2000,3 +2000,239 @@
     - note.synthesis.two-premise-questions-raised-by-the-colour-angle
     - dark-matter.asymmetry-arrow-counted-fifteenth-refutation
   added: '2026-11-10'
+- id: op.charged-centre
+  title: "The charged centre: which function counts the order, and which wall it is"
+  area: walls
+  kind: research
+  difficulty: substantial
+  status: settled
+  source: "The tameness results and Leon's decision of 4 December 2026 (tameness a definition; the charged centre counted in the background radius is outside it)"
+  statement: >-
+    At the centre of a static spherical gauge field with charge parameter $q \neq 0$ the unweighted
+    Killing-time entry of the cometric is of order two in the background radius $r$, so the centre is not
+    a tame corank-one degeneration counted in $r$ (Definition \claimref{sheaf.tameness}, scope). Counted
+    in the dying entry itself the same module is first order, with quotient signature $(0,3)$ and far
+    side $(0,4)$, a wall of another type than the neutral centre's $(1,2)$ and $(2,2)$
+    (\claimref{synthesis.order-of-the-central-wall-in-the-killing-profile-charge-makes-it-second-order}).
+    Decide whether that wall is admitted as a wall of the series, and by what selection.
+  why: >-
+    The tame-wall theorems are applied at neutral centres only. No stored result applies one at a charged
+    centre, and the rule for the counting function decides whether any can.
+  known: >-
+    (4 December 2026.) Order two counted in $r$, determinant $-r^{2}$; first order counted in the dying entry,
+    type $(0,3)\,|\,(0,4)$; within frames whose angular generators are a pure power of the collar coordinate no
+    coordinate makes the unweighted profile first order when $Mq \neq 0$; no Painlev\'e-Gullstrand gauge exists
+    there; the exceptional weights are $(-\tfrac12, \tfrac12, \tfrac12)$, off the Kasner variety (all in the
+    result cited in the statement).
+
+    (9 December 2026.) The parameter $q$ is $4\pi(e^{2} + g^{2})$ for the radial Maxwell field $F = (e +
+    Ig)\gamma_{1}\gamma_{0}/r^{2}$, whose stress is the only source. In the static gauge the rotation-gauge field
+    on the Killing-adapted frame, weighted by the radial proper distance $s$, tends to $-p_{i}\,n^{-1}\gamma_{i}$
+    with $(p_{t}, p_{\theta}, p_{\varphi}) = (-\tfrac12, \tfrac12, \tfrac12)$ for every $M$, $q$, $\Lambda$, and
+    the residue squares to $-\tfrac14$ (half a unit rotation, where the neutral centre's is a unit boost); among
+    geometries in which every direction scales as a power of $s$, with a spacelike normal and a normal-aligned
+    Maxwell stress of positive energy density, these exponents are the only solution, $\sum p = \tfrac12$, $\sum
+    p^{2} = \tfrac34$, $8\pi\rho s^{2} = \tfrac14$ (a point, not a variety), and a timelike normal or a tangential
+    alignment admits none
+    (\claimref{synthesis.rotation-gauge-residue-at-a-charged-centre-and-its-relations-with-the-maxwell-stress}).
+    Killing-boundedness (coefficients smooth in the inverse length $\ell$ of the Killing field, bounded components
+    in the Killing-adapted coframe; a definition, not derived from the completion) selects the stored rain-bounded
+    module at the Schwarzschild centre and the first-order module at a charged centre, with Gram
+    $\operatorname{diag}(-\varepsilon, \varepsilon\ell^{2}, -1, -1)$; at a charged centre the wall is a
+    Killing-bounded wall of timelike type, of type $(0,3)\,|\,(0,4)$, a class named apart from the tame walls
+    (\claimref{sheaf.tameness} is not changed and its scope note stands: $\ell^{2}$ is a defining function there
+    only once the collar is smoothed in $\ell^{2}$), and it has a completion with that far side, signature $(2,4)$
+    on the whole physical side exactly for $\varepsilon\mu\nu > 0$, the shadow wall on the far side and $(1,5)$
+    beyond (\claimref{synthesis.killing-bounded-module-at-a-static-centre-wall-type-and-completion}). By Leon's
+    decision of 9 December 2026 the charged centre is admitted as a wall of the series in this separate named
+    class. Scope: for $\Lambda = 0$ and $0 < q < M^{2}$ the collar is $0 < r < r_{-}$, wholly beyond the inner
+    horizon, which the stored Cauchy-horizon results treat as generically singular; the wall is reached only for
+    exactly static fields, for $q > M^{2}$ (no horizon) or for negative mass. Boundedness along radial null free
+    fall does not select this module (every $\ell$-smooth form is bounded along radial null tangents; argued), so
+    null transport does not replace the Killing condition; the scale slot of null tractor transport is affine and
+    finite at the centre along radial null free fall ($k\cdot\mathrm{Sch}(k) = 0$; argued, a remark in the residue
+    result's proof).
+    (9 December 2026.) Settled by Leon's decision of 9 December: the success clause is met, since the Killing-bounded result admits the charged centre as a named wall class, a Killing-bounded wall of timelike type (0,3)|(0,4), with its completion (\claimref{synthesis.killing-bounded-module-at-a-static-centre-wall-type-and-completion}). Caveats kept: the class is separate from the tame walls of sheaf.tameness, whose theorems do not apply to it by citation, and for 0 < q < M^2 the wall lies beyond the inner horizon.
+  attack:
+    - >-
+      Follow-ups after the decision of 9 December 2026 (not part of the success clause): a derivation of
+      Killing-boundedness from the completion; the tractor-level limit with the trace-free source; time-dependent
+      charged fields (charged Vaidya), the Kerr ring and dyonic rotating fields; whether a Dirac field at a
+      timelike wall of type $(0,3)\,|\,(0,4)$ needs a boundary condition and whether the completion's sign rule
+      selects one.
+  success: >-
+    A stored result that either admits the charged centre as a wall of a stated type with its completion,
+    or shows that no selection principle of the series reaches it.
+  entities:
+    - synthesis.order-of-the-central-wall-in-the-killing-profile-charge-makes-it-second-order
+    - sheaf.tameness
+    - synthesis.rotation-gauge-residue-at-a-charged-centre-and-its-relations-with-the-maxwell-stress
+    - synthesis.killing-bounded-module-at-a-static-centre-wall-type-and-completion
+  added: '2026-12-04'
+- id: op.massive-dirac-unit-audit
+  title: >-
+    The unit of the massive Dirac field in the even form, audited across the stored results
+  area: quantum-fields
+  kind: consistency
+  difficulty: tractable
+  status: settled
+  source: >-
+    Leon's decision of 4 December 2026 on the unit of the massive Dirac field in the even form, after the review
+    of the gauge-covariance result of that day; recorded in store/conventions.md, "Where the unit stands"
+  statement: >-
+    For the massive Dirac field written as an even multivector field, $D\psi\,I\sigma_{3} = m\psi e_{0}$, the
+    complex unit is right multiplication by $I\sigma_{3}$; $I_{4}$ (left or right multiplication, equal on even
+    values) maps solutions of mass $m$ to solutions of mass $-m$, so $\psi e^{I_{4}\theta}$ is the chiral rotation
+    and not a symmetry for $m > 0$, and $I_{4}$ serves only at $m = 0$. Audit the stored results that read the
+    numbers of that field in $\mathrm{span}\{1, I_{4}\}$ with $m > 0$, and restate each with the right unit, or
+    restrict its $I_{4}$ reading to $m = 0$, saying which.
+  why: >-
+    A result that takes $\psi e^{I_{4}\theta}$ as the phase symmetry of the massive field, or calls its
+    one-particle space a Hilbert space over $\mathrm{span}\{1, I_{4}\}$, defines gauge invariance and quasi-free
+    states with a map that is not an automorphism of the massive field algebra. Its conclusions may survive with
+    the right unit, since every left multiplication commutes with it, but that has to be checked result by result.
+  known: >-
+    The gauge-covariance result is written so that either unit leaves it valid, every map in it being a left
+    multiplication or a displacement
+    (\claimref{synthesis.gauge-covariance-of-the-generator-field-and-of-the-hadamard-scaling-limit}). Candidates,
+    found by a grep for results on the Dirac field that name a mass $m_{0}$ and read numbers with $I_{4}$, not yet
+    read for this question: the Hadamard scaling-limit theorem
+    (\claimref{synthesis.hadamard-scaling-limit-premise}), the restriction theorem
+    (\claimref{synthesis.dirac-states-restrict-to-null-hypersurfaces-through-the-flux-contraction-and-are-thin-layer-limits-under-the-generator-car}),
+    the cancellation theorem
+    (\claimref{synthesis.field-strength-cancels-from-the-leading-null-singularity-of-hadamard-dirac-states-on-null-hypersurfaces}),
+    the Dimock Fact (\claimref{synthesis.imported-dimock-dirac-car-algebra-on-a-gravitational-field}),
+    \claimref{synthesis.bulk-hadamard-states-restrict-to-the-generator-condition-on-flat-null-planes},
+    \claimref{synthesis.dirac-causal-propagator-between-nearby-null-leaves-tends-to-the-generator-car-on-every-geodesic-null-hypersurface},
+    \claimref{synthesis.hadamard-dirac-states-scale-to-the-flat-massless-vacuum-at-every-point-of-a-gravitational-field},
+    \claimref{synthesis.restricted-dirac-hadamard-parametrix-on-a-null-hypersurface-is-the-null-vacuum-plus-a-bounded-kernel},
+    \claimref{synthesis.hadamard-state-gives-the-late-time-hawking-state-of-a-collapse-hole},
+    \claimref{synthesis.h-e-on-the-eternal-hole-from-the-hadamard-condition-in-a-kruskal-gauge} and
+    \claimref{synthesis.collapse-hole-transport-bound-over-all-channels-and-a-smooth-collapse-field}; and
+    \claimref{synthesis.imported-dirac-hadamard-form-propagates-and-adiabatic-states-are-hadamard}, which has one
+    $I_{4}$. Several of them use $I_{4}$ on the null vacuum kernel $W_{0} = \tfrac{I_{4}}{2\pi}(u - u' +
+    I_{4}0)^{-1}$ and on regularising shifts of a time function; whether each also uses $I_{4}$ as the phase or
+    the complex structure of the massive field is what the audit decides. On the range of the projector of a null
+    direction, left $I_{4}$ and right $I\sigma_{3}$ agree on a real two-dimensional half and are opposite on the
+    other (computed in review, not stored).
+
+    (4 December 2026, the candidate list widened.) The list above came from results on the Dirac field that name a
+    mass and the Hadamard condition. A grep of every claim's entity.md and proof-main.tex for $e^{I_{4}\theta}$
+    (and $\alpha$, $\phi$, $\chi$ in place of $\theta$) and $\mathrm{span}\{1, I_{4}\}$ finds 128 claims. Among them
+    are results on masses and mixing
+    (\claimref{synthesis.series-family-structures-give-no-lopsided-second-stage},
+    \claimref{synthesis.theta23-at-s3-s2-direction},
+    \claimref{synthesis.residual-s2-decouples-first-family-from-ckm-and-pmns},
+    \claimref{synthesis.complex-neutrino-stages-keep-the-solar-sum-rule},
+    \claimref{synthesis.circulant-charged-leptons-excluded-with-real-neutrino-sectors},
+    \claimref{synthesis.pair-singlet-mass-form-is-floor-plus-face-density},
+    \claimref{synthesis.phase-of-the-quark-mass-determinant-on-the-covariant-completion}), on the matter flag
+    (\claimref{synthesis.flag-conjugate-antilinear-on-one-chirality-and-conjugation-reverses-jarlskog}) and on the
+    descent spectrum (\claimref{synthesis.kasner-approach-gives-horizon-exit-and-index-three},
+    \claimref{synthesis.kasner-approach-coupled-modes-reach-measured-tilt-only-by-a-fitted-curvature-coupling},
+    \claimref{synthesis.weight-zero-scalars-against-the-anomaly-weights-the-count-and-the-order-of-the-equation}).
+    Most of these are expected to use $I_{4}$ on mass matrices, on phases of couplings or on the slot module, which
+    the decision leaves unaffected; the flag result was read and uses $I_{4}$ on the slot module only. The others
+    are not yet read for this question. A chiral rotation $\psi e^{I_{4}\theta}$ that moves the phase of a mass
+    term is the correct reading of $I_{4}$ for $m > 0$, not an error.
+
+    (9 December 2026, the audit, closed.) The record's grep, widened by ``gauge-invariant quasi-free'' and by
+    $I_{4}$ within a line of mass, massive or Dirac, finds 243 claims; every one was read and sorted. Seventeen
+    read the values of the massive field with $I_{4}$, as its phase, as the complex structure of its one-particle
+    or carrier space, or in the definition of gauge invariance, and are restated with right multiplication by
+    $I\sigma_{3}$, none by restriction to $m = 0$ (version raised by one, with an amendments entry saying which):
+    \claimref{synthesis.bulk-hadamard-states-restrict-to-the-generator-condition-on-flat-null-planes},
+    \claimref{synthesis.dirac-causal-propagator-between-nearby-null-leaves-tends-to-the-generator-car-on-every-geodesic-null-hypersurface},
+    \claimref{synthesis.hadamard-scaling-limit-premise},
+    \claimref{synthesis.imported-dimock-dirac-car-algebra-on-a-gravitational-field},
+    \claimref{synthesis.h-e-on-the-eternal-hole-from-the-hadamard-condition-in-a-kruskal-gauge},
+    \claimref{synthesis.dirac-states-restrict-to-null-hypersurfaces-through-the-flux-contraction-and-are-thin-layer-limits-under-the-generator-car},
+    \claimref{synthesis.field-strength-cancels-from-the-leading-null-singularity-of-hadamard-dirac-states-on-null-hypersurfaces},
+    \claimref{synthesis.hadamard-dirac-states-scale-to-the-flat-massless-vacuum-at-every-point-of-a-gravitational-field},
+    \claimref{synthesis.hadamard-state-gives-the-late-time-hawking-state-of-a-collapse-hole},
+    \claimref{synthesis.collapse-hole-dirac-modes-near-the-horizon-are-carried-between-ingoing-sheets},
+    \claimref{synthesis.hadamard-deposit-premise},
+    \claimref{synthesis.massive-dirac-instantaneous-vacuum-and-non-smooth-descents-are-not-hadamard},
+    \claimref{synthesis.r-on-the-eternal-hole-from-boost-stationarity-and-a-local-condition-at-the-edge},
+    \claimref{synthesis.premise-boundary-state-regular-at-the-edge},
+    \claimref{synthesis.imported-physical-colour-angle-and-its-shift-under-quark-rephasing},
+    \claimref{synthesis.imported-haefner-nicolas-dirac-characteristic-problem-on-light-cones-near-the-vertex},
+    \claimref{synthesis.spin-product-state-of-the-massless-dirac-field-is-odd-under-chirality-and-never-hadamard}.
+    The other 226 use $I_{4}$ only on numbers of kernels, mass and family matrices and their phases, the slot
+    module, abstract algebras, scalar and gauge modes, regularising shifts, as the right unit on bispinor values,
+    or at $m = 0$, and are unchanged; the named results on masses and mixing, the matter flag and the descent
+    spectrum were recomputed for the question and none changes (the phase of a mass term in the even form is an
+    $I_{4}$ phase, as said above). No stored number, check or verdict changes, and no stored conclusion was found
+    that fails with the right unit: the restated conclusions name only the null vacuum, limit states, or numbers
+    that use a central unit of square $-1$. One identification was false as written and is corrected without
+    changing a conclusion: the unit of the two-level mode equation of the instantaneous-vacuum result is right
+    $I\sigma_{3}$, left $I_{4}$ anticommuting with the mass part of the mode operator.
+
+    The relation of attack item 2 is stored:
+    \claimref{synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share}. On the range
+    of every null projector left $I_{4}$ and right $I\sigma_{3}$ agree on one two-dimensional half and are
+    opposite on the other, the two halves being the eigenspaces of $\Gamma = L_{I_{4}}R_{I\sigma_{3}}$; $I_{4}$
+    and $\Gamma$ carry mass $m_{0}$ to $-m_{0}$; through $\psi \mapsto \psi(1 + \gamma_{0})\tfrac12(1 +
+    \sigma_{3})$ the right unit $x \mapsto xI_{4}$ of the stored bispinor kernels is right $I\sigma_{3}$ on the
+    even field, for every mass and with the sign of the stored Dirac line, so the rule of 1 November and the
+    decision of 4 December are one statement (store/conventions.md now says so in place of ``They are not
+    identified''); the null vacuum of a generator is the same state for both units; and the classes of
+    gauge-invariant quasi-free states differ at every mass, a charge-invariant symbol being $I_{4}$-invariant only
+    if it commutes with $\Gamma$. Attack item 3, the grep repeated after the restatements: no claim outside the
+    sorted list is found except three filed on 9 December (the relation above,
+    \claimref{synthesis.double-wedge-state-of-the-dirac-field-on-the-kruskal-field-is-the-null-vacuum-on-both-horizons}
+    and
+    \claimref{synthesis.edge-premise-and-univalence-on-the-de-sitter-static-patch-from-a-stationary-hadamard-state}),
+    which use the right unit for $m_{0} > 0$. The success clause is met in its first form: every stored result on
+    the massive Dirac field in the even form reads that field's numbers with right multiplication by
+    $I\sigma_{3}$, or uses $I_{4}$ only at $m = 0$ or on numbers, with a note saying which. Status: settled
+    (Leon's decision of 9 December 2026, subject to review). Transport-absent.
+  attack:
+  - >-
+    For each candidate, decide whether $I_{4}$ acts on the massive field's values (as a phase, as the complex
+    structure of the one-particle space, or in the definition of gauge invariance) or only on the numbers of
+    kernels and on regularising shifts; restate the first kind with right multiplication by $I\sigma_{3}$, or
+    restrict it to $m = 0$, and record the second kind as unaffected, with a dated note.
+  - >-
+    Where a result relates the null vacuum kernel's unit to the field's unit, state the relation on the range of
+    the null projector (the two units agree on one half and are opposite on the other), and store it as a result
+    if a restatement needs it.
+  - >-
+    After the audit, grep again for $e^{I_{4}\theta}$, $\mathrm{span}\{1, I_{4}\}$ and "gauge-invariant
+    quasi-free" in results on the massive Dirac field, so that no reading is missed.
+  - >-
+    Sort the 128 claims found by the widened grep into the two kinds of the first item, starting with those on
+    masses, mixing, the matter flag and the descent spectrum named under known.
+  success: >-
+    Every stored result on the massive Dirac field in the even form either reads that field's numbers with right
+    multiplication by $I\sigma_{3}$ or restricts its $I_{4}$ reading to $m = 0$, with a note saying which; or a
+    stored counter-example showing that a stored conclusion fails with the right unit.
+  entities:
+  - synthesis.gauge-covariance-of-the-generator-field-and-of-the-hadamard-scaling-limit
+  - synthesis.hadamard-scaling-limit-premise
+  - synthesis.dirac-states-restrict-to-null-hypersurfaces-through-the-flux-contraction-and-are-thin-layer-limits-under-the-generator-car
+  - synthesis.field-strength-cancels-from-the-leading-null-singularity-of-hadamard-dirac-states-on-null-hypersurfaces
+  - synthesis.imported-dimock-dirac-car-algebra-on-a-gravitational-field
+  - synthesis.bulk-hadamard-states-restrict-to-the-generator-condition-on-flat-null-planes
+  - synthesis.dirac-causal-propagator-between-nearby-null-leaves-tends-to-the-generator-car-on-every-geodesic-null-hypersurface
+  - synthesis.hadamard-dirac-states-scale-to-the-flat-massless-vacuum-at-every-point-of-a-gravitational-field
+  - synthesis.restricted-dirac-hadamard-parametrix-on-a-null-hypersurface-is-the-null-vacuum-plus-a-bounded-kernel
+  - synthesis.hadamard-state-gives-the-late-time-hawking-state-of-a-collapse-hole
+  - synthesis.h-e-on-the-eternal-hole-from-the-hadamard-condition-in-a-kruskal-gauge
+  - synthesis.collapse-hole-transport-bound-over-all-channels-and-a-smooth-collapse-field
+  - synthesis.imported-dirac-hadamard-form-propagates-and-adiabatic-states-are-hadamard
+  - synthesis.series-family-structures-give-no-lopsided-second-stage
+  - synthesis.theta23-at-s3-s2-direction
+  - synthesis.residual-s2-decouples-first-family-from-ckm-and-pmns
+  - synthesis.complex-neutrino-stages-keep-the-solar-sum-rule
+  - synthesis.circulant-charged-leptons-excluded-with-real-neutrino-sectors
+  - synthesis.pair-singlet-mass-form-is-floor-plus-face-density
+  - synthesis.phase-of-the-quark-mass-determinant-on-the-covariant-completion
+  - synthesis.flag-conjugate-antilinear-on-one-chirality-and-conjugation-reverses-jarlskog
+  - synthesis.kasner-approach-gives-horizon-exit-and-index-three
+  - synthesis.kasner-approach-coupled-modes-reach-measured-tilt-only-by-a-fitted-curvature-coupling
+  - synthesis.weight-zero-scalars-against-the-anomaly-weights-the-count-and-the-order-of-the-equation
+  - synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share
+  added: '2026-12-04'
+# ---------------------------------------------------------------- walls
+

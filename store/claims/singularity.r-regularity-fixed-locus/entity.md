@@ -48,11 +48,11 @@ about:
 derivations:
 - name: eternal-and-late-time
   uses:
-  - synthesis.r-on-the-eternal-hole-from-boost-stationarity-and-a-local-condition-at-the-edge@1
+  - synthesis.r-on-the-eternal-hole-from-boost-stationarity-and-a-local-condition-at-the-edge@2
   - synthesis.ladder-wording-of-r-on-window-modes-of-the-continuum-i-state@1
   - synthesis.stationary-states-regular-at-the-edge-are-the-null-vacuum-among-all-states@1
   assumes:
-  - synthesis.premise-boundary-state-regular-at-the-edge@3
+  - synthesis.premise-boundary-state-regular-at-the-edge@4
   - synthesis.premise-window-reading-of-the-atom-ladders@1
   proof: proof-eternal-and-late-time.tex
 checked_by:

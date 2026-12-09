@@ -1,7 +1,7 @@
 ---
 id: synthesis.imported-physical-colour-angle-and-its-shift-under-quark-rephasing
 kind: claim
-version: 1
+version: 2
 title: 'Imported: the physical colour angle and its shift under a rephasing of the quarks'
 status: imported
 region: synthesis
@@ -17,6 +17,15 @@ credit:
 - name: Claude Fable 5.2
   role: drafting
   source: maintainer pass 2026-11-16 (anomaly)
+- name: Claude Fable 5.2
+  role: 'restatement of the axial rotation of clause (ii) with the unit of the massive quark field (right I sigma_3; equivalently one I_4 rotation of the even-form field); the imported statements are unchanged'
+  version: 2
+  source: run 2026-12-09-promising
+amendments:
+- version: 2
+  kind: restatement
+  defect: 'clause (ii) wrote the axial rotation as opposite phases e^{+-I_4 alpha/2} on the two chiral halves; on the even-form massive field, with I_4 the pseudoscalar, opposite I_4 phases on the two halves are one phase of the right unit I sigma_3, the charge rotation, which is a symmetry; the axial rotation is opposite phases of the right unit, equal to one I_4 phase on the whole field'
+  evidence: 'synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share: check.py::check_left_i4_reverses_the_mass_and_right_i_sigma3_keeps_it'
 review: draft
 imported_from:
 - citation: 'R. D. Peccei, The strong CP problem and axions, in Axions: Theory, Cosmology, and Experimental Searches, Lect. Notes Phys. 741, Springer (2008), 3--17; arXiv:hep-ph/0607268.'
@@ -35,6 +44,10 @@ imported_from:
   doi: 10.1103/PhysRevD.78.054027
   locator: 'abstract, introduction and section V'
 extraction:
+  unit_audit_2026_12_09:
+    by: run 2026-12-09-promising
+    date: '2026-12-09'
+    note: 'Version 1 -> 2 (op.massive-dirac-unit-audit, kind (a)). Clause (ii): the phases of the axial rotation are those of the quark field''s unit, written out for the even form. The mass matrix entries, Arg Det M and the factor e^{I_4 alpha Q_5} on vacuum states keep span{1, I_4}: they are numbers of mass matrices and of state vectors, and the phase of a mass term in the even form is an I_4 phase. No imported statement changed.'
   note: >-
     Imported by Leon's decision D1 of 16 November 2026, so that the registration of the physical colour angle
     (synthesis.colour-angle-registered-free-input) and the two results it rests on cite a stored Fact for the
@@ -88,7 +101,7 @@ Numbers are read in $\mathrm{span}\{1, I_{4}\}$ (conventions U1; the sources wri
 L_{\theta} = \theta\,\frac{g^{2}}{32\pi^{2}}\,F_{a}^{\mu\nu}\tilde{F}_{a\mu\nu},
 \]
 with an angle $\theta$. The term is odd under space inversion and under time reversal and even under charge conjugation, so it is odd under their product CP \cite{Peccei2008}.
-\item[(ii)] \emph{(Axial rotations move the angle.)} For $N$ quark flavours the axial rotation, which turns the two chiral halves of every quark field by the opposite phases $e^{\pm I_{4}\alpha/2}$, is not a symmetry of the quantum theory: its current $J_{5}^{\mu}$ has the divergence $\partial_{\mu}J_{5}^{\mu} = \frac{g^{2}N}{32\pi^{2}}F_{a}^{\mu\nu}\tilde{F}_{a\mu\nu}$ (the anomaly), and because of it chiral transformations change the vacuum angle: with $Q_{5}$ the axial charge, the source writes that $e^{I_{4}\alpha Q_{5}}$ takes the vacuum of angle $\theta$ to the vacuum of angle $\theta + \alpha$ \cite{Peccei2008}. In the functional integral the same fact is that the measure of the quark fields is not invariant under the axial rotation: under a rotation by a function $\eta(x)$ the measure of one flavour is multiplied by a phase factor whose exponent is $I_{4}\int\eta(x)\,\tfrac{1}{8\pi^{2}}\Tr({}^{*}F^{\mu\nu}F_{\mu\nu})\,d^{4}x$ up to a sign, in that source's normalisation (the coupling absorbed in $F$), and $N$ flavours give $N$ times the exponent; that factor is the anomaly \cite{Fujikawa1979}.
+\item[(ii)] \emph{(Axial rotations move the angle.)} For $N$ quark flavours the axial rotation, which turns the two chiral halves of every quark field by opposite phases of the field's complex unit through $\alpha/2$ (for a massive quark field in the even form the unit is right multiplication by $I\sigma_{3}$, and the rotation is the single map $\psi \mapsto \psi e^{I_{4}\alpha/2}$, up to the convention for the sign of $\alpha$, which moves the phase of the mass term; opposite phases of left $I_{4}$ on the two halves would be the charge rotation, a symmetry), is not a symmetry of the quantum theory: its current $J_{5}^{\mu}$ has the divergence $\partial_{\mu}J_{5}^{\mu} = \frac{g^{2}N}{32\pi^{2}}F_{a}^{\mu\nu}\tilde{F}_{a\mu\nu}$ (the anomaly), and because of it chiral transformations change the vacuum angle: with $Q_{5}$ the axial charge, the source writes that $e^{I_{4}\alpha Q_{5}}$ takes the vacuum of angle $\theta$ to the vacuum of angle $\theta + \alpha$ \cite{Peccei2008}. In the functional integral the same fact is that the measure of the quark fields is not invariant under the axial rotation: under a rotation by a function $\eta(x)$ the measure of one flavour is multiplied by a phase factor whose exponent is $I_{4}\int\eta(x)\,\tfrac{1}{8\pi^{2}}\Tr({}^{*}F^{\mu\nu}F_{\mu\nu})\,d^{4}x$ up to a sign, in that source's normalisation (the coupling absorbed in $F$), and $N$ flavours give $N$ times the exponent; that factor is the anomaly \cite{Fujikawa1979}.
 \item[(iii)] \emph{(The physical angle.)} With the weak interactions included, the quark mass matrix is a general matrix $M$ with entries in $\mathrm{span}\{1, I_{4}\}$, the mass term being $\bar{q}_{iR}M_{ij}q_{jL}$ plus its conjugate. Bringing $M$ to a physical basis, diagonal with real entries, takes a chiral transformation, which changes $\theta$ by $\operatorname{Arg}\operatorname{Det}M$. The coefficient of the term of (i) in the full theory is therefore
 \[
 \bar\theta = \theta + \operatorname{Arg}\operatorname{Det}M ,

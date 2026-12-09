@@ -1,7 +1,7 @@
 ---
 id: synthesis.hadamard-scaling-limit-premise
 kind: claim
-version: 8
+version: 9
 title: '(HS), the Hadamard scaling limit, now a theorem'
 status: proved
 region: synthesis
@@ -33,6 +33,15 @@ credit:
   role: consistency pass, the region renamed O
   version: 8
   source: maintainer pass 2026-11-07 (consistency, small items)
+- name: Claude Fable 5.2
+  role: 'restatement of the unit of the generator field values and of gauge invariance for the field of mass m_0 >= 0: right multiplication by I sigma_3 (audit of op.massive-dirac-unit-audit)'
+  version: 9
+  source: run 2026-12-09-promising
+amendments:
+- version: 9
+  kind: restatement
+  defect: 'version 8 named the unit of W_0 and of the generator field values, for every m_0 >= 0, as the field theory''s unit I_4 of the single-algebra field (even chiral values, a massless field) and did not say for which phase its states are gauge-invariant; for m_0 > 0 left I_4 on the even values reverses the sign of the mass and is not a unit of the field'
+  evidence: synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share::check.py::check_left_i4_reverses_the_mass_and_right_i_sigma3_keeps_it
 review: draft
 about:
 - obj.synthesis.gtg-flat-spacetime-gauge-fields
@@ -40,16 +49,17 @@ about:
 derivations:
 - name: main
   uses:
-  - synthesis.imported-dimock-dirac-car-algebra-on-a-gravitational-field@3
+  - synthesis.imported-dimock-dirac-car-algebra-on-a-gravitational-field@4
   - synthesis.imported-microlocal-hadamard-condition@2
   - synthesis.imported-dirac-hadamard-form-propagates-and-adiabatic-states-are-hadamard@3
   - synthesis.imported-hadamard-parametrix-of-the-squared-dirac-operator-leads-with-van-vleck-root-times-spin-transport@5
-  - synthesis.hadamard-dirac-states-scale-to-the-flat-massless-vacuum-at-every-point-of-a-gravitational-field@6
-  - synthesis.field-strength-cancels-from-the-leading-null-singularity-of-hadamard-dirac-states-on-null-hypersurfaces@6
+  - synthesis.hadamard-dirac-states-scale-to-the-flat-massless-vacuum-at-every-point-of-a-gravitational-field@7
+  - synthesis.field-strength-cancels-from-the-leading-null-singularity-of-hadamard-dirac-states-on-null-hypersurfaces@7
   - synthesis.restricted-dirac-hadamard-parametrix-on-a-null-hypersurface-is-the-null-vacuum-plus-a-bounded-kernel@4
-  - synthesis.dirac-states-restrict-to-null-hypersurfaces-through-the-flux-contraction-and-are-thin-layer-limits-under-the-generator-car@4
-  - synthesis.dirac-causal-propagator-between-nearby-null-leaves-tends-to-the-generator-car-on-every-geodesic-null-hypersurface@5
-  - synthesis.bulk-hadamard-states-restrict-to-the-generator-condition-on-flat-null-planes@5
+  - synthesis.dirac-states-restrict-to-null-hypersurfaces-through-the-flux-contraction-and-are-thin-layer-limits-under-the-generator-car@5
+  - synthesis.dirac-causal-propagator-between-nearby-null-leaves-tends-to-the-generator-car-on-every-geodesic-null-hypersurface@6
+  - synthesis.bulk-hadamard-states-restrict-to-the-generator-condition-on-flat-null-planes@6
+  - synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share@1
   proof: proof-main.tex
 checked_by:
 - kind: check
@@ -68,6 +78,10 @@ lineage:
   - synthesis.imported-haag-local-normality
   - synthesis.attachment-transport-is-flat-only-where-weyl-vanishes
 extraction:
+  unit_audit_2026_12_09:
+    by: run 2026-12-09-promising
+    date: '2026-12-09'
+    note: 'Audit of op.massive-dirac-unit-audit (Leon''s decision of 4 December 2026). Kind (a): the stored text gave the unit I_4 to the values of the Dirac field of mass m_0 >= 0. Restated with right multiplication by I sigma_3 (not a restriction to m_0 = 0): the formal statement and the Conventions of the proof say that the numbers of W_0 act on the generator field values through right multiplication by I sigma_3 and that gauge invariance is invariance under psi -> psi e^{I sigma_3 theta}; the reading with the single-algebra field''s I_4 is kept for m_0 = 0. Clauses (a), (b) and the local form of (N+) are statements about the limit state, which is the same for both units. The stored conclusion survives unchanged, because every map used is a left multiplication or acts on the affine parameter, and the null vacuum of a generator is the same state for both units (synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share, clauses (i), (iii), (iv)). No number or verdict changes; check.py gains one premise() call for the new pin.'
   maintainer_pass_small_items:
     by: maintainer-2026-11-07
     date: '2026-11-07'
@@ -131,7 +145,7 @@ extraction:
 ---
 
 ## formal
-\emph{Theorem (HS), the Hadamard scaling limit (version 4; versions 1 to 3 were a premise, note below).} Units $\hbar = c = 1$. Let $(\hb, \Omega)$ be a gravitational field on four-dimensional flat spacetime (Definition \claimref{obj.synthesis.gtg-flat-spacetime-gauge-fields}) whose derived metric $g$ is smooth and globally hyperbolic on a region $\mathcal{O}$ of its invertible region, $x_{0} \in \mathcal{O}$ any point (the field strength there arbitrary), in a gauge with $\hb(x_{0}) = 1$. Let $\psi$ be the free Dirac field of mass $m_{0} \ge 0$ on it (Fact \claimref{synthesis.imported-dimock-dirac-car-algebra-on-a-gravitational-field}) and $\omega$ a gauge-invariant quasi-free Hadamard state (Fact \claimref{synthesis.imported-microlocal-hadamard-condition}(b); Fact \claimref{synthesis.imported-dirac-hadamard-form-propagates-and-adiabatic-states-are-hadamard}(a)). Let $\mathcal{H}$ be a local Rindler horizon through $x_{0}$ (in the sense of Premise \claimref{synthesis.c-loc-local-horizon-premise}, whose assertions are not used), or any piece through $x_{0}$ of a null hypersurface generated by affinely parametrised null geodesics $u \mapsto X(u, y)$, $x_{0} = X(u_{0}, y_{0})$, taken small enough to lie in a geodesically and causally convex neighbourhood with distinct generators spacelike separated; with the canonical projector $\Lambda$, area density $a$, canonical generator field $\psi_{\mathcal{H}} = \sqrt{2a}\,\Lambda\psi$ and multiplicity space $K = L^{2}(\R^{2}, d^{2}y)\otimes V_{\Lambda}$ of Theorem \claimref{synthesis.field-strength-cancels-from-the-leading-null-singularity-of-hadamard-dirac-states-on-null-hypersurfaces}, and $W_{0}(u, u') = \tfrac{I_{4}}{2\pi}(u - u' + I_{4}0)^{-1}$ the null vacuum (the unit is the field theory's unit $I_{4}$, Definition \claimref{obj.field-theory.single-algebra-field}; numbers are read in $\mathrm{span}\{1, I_{4}\}$). Then, for every $m_{0} \ge 0$:
+\emph{Theorem (HS), the Hadamard scaling limit (version 4; versions 1 to 3 were a premise, note below).} Units $\hbar = c = 1$. Let $(\hb, \Omega)$ be a gravitational field on four-dimensional flat spacetime (Definition \claimref{obj.synthesis.gtg-flat-spacetime-gauge-fields}) whose derived metric $g$ is smooth and globally hyperbolic on a region $\mathcal{O}$ of its invertible region, $x_{0} \in \mathcal{O}$ any point (the field strength there arbitrary), in a gauge with $\hb(x_{0}) = 1$. Let $\psi$ be the free Dirac field of mass $m_{0} \ge 0$ on it (Fact \claimref{synthesis.imported-dimock-dirac-car-algebra-on-a-gravitational-field}) and $\omega$ a gauge-invariant quasi-free Hadamard state (Fact \claimref{synthesis.imported-microlocal-hadamard-condition}(b); Fact \claimref{synthesis.imported-dirac-hadamard-form-propagates-and-adiabatic-states-are-hadamard}(a)). Let $\mathcal{H}$ be a local Rindler horizon through $x_{0}$ (in the sense of Premise \claimref{synthesis.c-loc-local-horizon-premise}, whose assertions are not used), or any piece through $x_{0}$ of a null hypersurface generated by affinely parametrised null geodesics $u \mapsto X(u, y)$, $x_{0} = X(u_{0}, y_{0})$, taken small enough to lie in a geodesically and causally convex neighbourhood with distinct generators spacelike separated; with the canonical projector $\Lambda$, area density $a$, canonical generator field $\psi_{\mathcal{H}} = \sqrt{2a}\,\Lambda\psi$ and multiplicity space $K = L^{2}(\R^{2}, d^{2}y)\otimes V_{\Lambda}$ of Theorem \claimref{synthesis.field-strength-cancels-from-the-leading-null-singularity-of-hadamard-dirac-states-on-null-hypersurfaces}, and $W_{0}(u, u') = \tfrac{I_{4}}{2\pi}(u - u' + I_{4}0)^{-1}$ the null vacuum (numbers are read in $\mathrm{span}\{1, I_{4}\}$; on the even values $V_{\Lambda}$ of the generator field they act through the unit of the Dirac field of mass $m_{0}$ in the even form, right multiplication by $I\sigma_{3}$, and a gauge-invariant state is one invariant under the charge phase $\psi \mapsto \psi e^{I\sigma_{3}\theta}$; at $m_{0} = 0$ the unit may equally be the field theory's $I_{4}$ of Definition \claimref{obj.field-theory.single-algebra-field}, by left multiplication; on $V_{\Lambda}$ the two agree on one half and are opposite on the other, and the null vacuum is the same state for both, Theorem \claimref{synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share}(i), (iv)). Then, for every $m_{0} \ge 0$:
 \begin{enumerate}
 \item[(a)] \emph{(Bulk scaling limit.)} The scaling limit of $\omega$ at $x_{0}$ is the vacuum $\omega_{\mathrm{fl}}$ of the massless Dirac field on the flat field: $l^{3}\omega(\psi(x_{0} + ly)\psi^{\dagger}(x_{0} + ly')) \to I_{4}\nabla D_{+}(y - y')e_{0}$ as $l \to 0^{+}$, the other ordering likewise, whatever the Weyl and Ricci field strength at $x_{0}$ (Theorem \claimref{synthesis.hadamard-dirac-states-scale-to-the-flat-massless-vacuum-at-every-point-of-a-gravitational-field}(iii)).
 \item[(b)] \emph{(Generator scaling limit.)} The generator field obeys the canonical anticommutation relations $\{\psi_{\mathcal{H}}(u, y), \psi_{\mathcal{H}}(u', y')^{*}\} = \delta(u - u')\,\delta^{2}(y - y')\,\Lambda$, and the restriction of $\omega$ to the generators through the flux trace, $\psi_{\mathcal{H}}(F) = \psi(\iota_{\mathcal{H}}F)$, has two-point function $W^{+}_{\mathcal{H},\omega} = W_{0}\otimes\id_{K} + r + D^{\omega}_{0,0}$, where for each pair of transverse profiles $r(u, u')$ is a bounded function, bounded uniformly for profiles bounded in $C^{4}$ with support in a fixed compact set, and $D^{\omega}_{0,0}$ is smooth. Hence $\lambda^{\varpi}(W^{+}_{\mathcal{H},\omega} - W_{0}\otimes\id_{K})(u_{0} + \lambda x, u_{0} + \lambda x') \to 0$ in $\mathcal{D}'$ for every $\varpi > 0$: the generator scaling limit of $\omega$ at $x_{0}$ is the null vacuum $\omega_{0}$, on both orderings.

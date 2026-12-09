@@ -1,0 +1,6 @@
+synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share
+  check_the_two_units_agree_on_one_half_of_a_null_range_and_are_opposite_on_the_other: 0 of 8 sampled perturbations survive (13 literals; 8 killed by an exception, not an assert) ok
+  check_left_i4_reverses_the_mass_and_right_i_sigma3_keeps_it: 0 of 8 sampled perturbations survive (42 literals; 8 killed by an exception, not an assert) ok
+  check_right_i4_on_the_bispinor_ideal_is_right_i_sigma3_on_the_even_field: 0 of 8 sampled perturbations survive (21 literals; 8 killed by an exception, not an assert) ok
+  check_the_null_vacuum_symbols_differ_but_the_covariance_does_not_contain_the_unit: 0 of 8 sampled perturbations survive (47 literals; 8 killed by an exception, not an assert) ok
+  check_a_symbol_not_commuting_with_gamma_is_not_gauge_invariant_for_the_other_unit: 0 of 8 sampled perturbations survive (44 literals; 8 killed by an exception, not an assert) ok

@@ -1,7 +1,7 @@
 ---
 id: synthesis.hadamard-dirac-states-scale-to-the-flat-massless-vacuum-at-every-point-of-a-gravitational-field
 kind: claim
-version: 6
+version: 7
 title: 'Hadamard Dirac states scale to the flat massless vacuum at every point'
 status: proved
 region: synthesis
@@ -29,6 +29,15 @@ credit:
   role: 'GA rewrite (geodesic equation as D-parallelism)'
   version: 6
   source: maintainer pass 2026-11-07 (consistency)
+- name: Claude Fable 5.2
+  role: 'one sentence defining gauge invariance for the Dirac field of mass m_0 > 0 by the charge phase of right multiplication by I sigma_3 (audit of op.massive-dirac-unit-audit)'
+  version: 7
+  source: run 2026-12-09-promising
+amendments:
+- version: 7
+  kind: restatement
+  defect: 'the statement quantifies over gauge-invariant quasi-free states of a Dirac field whose mass may be positive and writes its numbers with the field theory unit I_4, without saying for which phase the states are invariant; for m_0 > 0 the phase psi -> psi e^{I_4 theta} does not preserve the solutions'
+  evidence: synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share::check.py::check_left_i4_reverses_the_mass_and_right_i_sigma3_keeps_it
 review: draft
 about:
 - obj.synthesis.gtg-flat-spacetime-gauge-fields
@@ -44,13 +53,13 @@ derivations:
 - name: main
   uses:
   - synthesis.imported-gtg-dictionary@2
-  - synthesis.imported-dimock-dirac-car-algebra-on-a-gravitational-field@3
+  - synthesis.imported-dimock-dirac-car-algebra-on-a-gravitational-field@4
   - field-theory.second-quantisation@6
   - synthesis.imported-microlocal-hadamard-condition@2
   - synthesis.imported-dirac-hadamard-form-propagates-and-adiabatic-states-are-hadamard@3
   - synthesis.imported-hadamard-parametrix-of-the-squared-dirac-operator-leads-with-van-vleck-root-times-spin-transport@5
   - synthesis.imported-free-field-spin-statistics-and-guido-longo-theorem@2
-  - synthesis.bulk-hadamard-states-restrict-to-the-generator-condition-on-flat-null-planes@5
+  - synthesis.bulk-hadamard-states-restrict-to-the-generator-condition-on-flat-null-planes@6
   proof: proof-main.tex
 checked_by:
 - kind: check
@@ -75,6 +84,10 @@ lineage:
   - synthesis.weyl-flat-fields-need-no-scaling-limit-premise-and-robertson-walker-generators-see-the-schwarzian
   - synthesis.bulk-hadamard-states-restrict-to-the-generator-condition-on-flat-null-planes
 extraction:
+  unit_audit_2026_12_09:
+    by: run 2026-12-09-promising
+    date: '2026-12-09'
+    note: 'Audit of op.massive-dirac-unit-audit (Leon''s decision of 4 December 2026). I_4 stands in this entity only on numbers of kernels, logarithms and regularising shifts, or as the right unit on bispinor values; the defect was that gauge invariance was not defined for m_0 > 0. Restated with right multiplication by I sigma_3 (not a restriction to m_0 = 0) by one sentence at the end of the formal statement. The stored conclusion survives unchanged (synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share, clauses (i), (iii), (iv), cited in text, not pinned). No number, check or verdict changes; check.py is unchanged.'
   maintainer_pass_pin_review:
     by: maintainer-2026-11-07
     date: '2026-11-07'
@@ -168,6 +181,8 @@ and the other ordering tends to $-I_{4}\nabla D_{-}(y - y')e_{0}$ (even values, 
 \item[(iv)] \emph{(Normal-coordinate dilation; computed.)} If $N(x)$ are the normal coordinates at $x_{0}$, $\Phi_{l}(y) = l^{-1}N(x_{0} + ly) = y + \tfrac{l}{2}\Gamma(x_{0})(y, y) + O(l^{2})$, where, when $\Omega(x_{0}) = 0$, $\Gamma(x_{0})(a, b) = (a\cdot\nabla\hb^{-1})(b)|_{x_{0}}$; $\Phi_{l}$ tends to the identity with all derivatives, and $\sigma(x_{0}, x) = \tfrac12 Q(N(x))$. So the limit (iii) is the normal-coordinate scaling limit of Sahlmann and Verch, and the role of their $\Theta$ (the matrix of the Dirac conjugation composed with charge conjugation) is taken by the constant Dirac adjoint, the $e_{0}$ above.
 \item[(v)] \emph{(What it does not give.)} Not clause (b) of (HS): the restriction of the limit to the flat null plane through $x_{0}$ is the null vacuum by Theorem \claimref{synthesis.bulk-hadamard-states-restrict-to-the-generator-condition-on-flat-null-planes}(ii), but that the restriction to the generators of a local Rindler horizon commutes with the scaling is not shown: the restriction is not a pullback (the wave-front set of the kernel meets the conormal of the null surface along the generators), and (b) scales the generator parameter alone with fixed transverse profiles, while (iii) scales all four directions. Clause (b) is treated by Theorem \claimref{synthesis.field-strength-cancels-from-the-leading-null-singularity-of-hadamard-dirac-states-on-null-hypersurfaces}: the field strength cancels from the coefficient of the leading null singularity of the restricted kernel, restricted kernels of Hadamard states differ by smooth kernels, and what remains is a remainder bound on the restricted parametrix, argued; the premise, restated as that bound, gives clause (b) with this result and that one. (Added later: the bound is proved, and (HS) is now Theorem \claimref{synthesis.hadamard-scaling-limit-premise} (version 4), which assembles this result with the generator results; clause (b) holds for every mass at every point.) Not the ground-state clause of (N$_{+}$), not which state, and nothing beyond the free Dirac field.
 \end{enumerate}
+
+\emph{The unit and gauge invariance.} A gauge-invariant state is one invariant under the charge phase $\psi \mapsto \psi e^{I\sigma_{3}\theta}$, right multiplication by the unit that commutes with the massive Dirac operator ($I\sigma_{3} = \gamma_{2}\gamma_{1}$; on bispinor values it is the right unit $x \mapsto xI_{4}$); numbers are written in $\mathrm{span}\{1, I_{4}\}$ and act on the even values of the generator field through that unit. At $m_{0} = 0$ left multiplication by $I_{4}$ may be used instead; the null vacuum is the same state for both (Theorem \claimref{synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share}(i), (iii), (iv)).
 
 ## technical
 The adopted premise (HS) has two clauses: (a) a gauge-invariant quasi-free Hadamard state of the Dirac field looks, under scaling to a point of a gravitational field, like the flat field's massless vacuum; (b) the same holds on the null generators of every local Rindler horizon through the point, so that scaling and restriction to the horizon commute. This result proves (a) on every globally hyperbolic gravitational field, given two standard analytic inputs imported from the literature (the Hadamard parametrix of the squared Dirac operator and the independence of the Hadamard form from the time function). The premise has since been restated, with (a) retired and (b) posed on the Hadamard parametrix restricted to the null generators, and then proved: (HS) is now a theorem, assembling this result with results on the null generators. In the store, before, only the Weyl-flat massless case was a theorem. The statement is standard: it is Prop. 5.6 of Sahlmann and Verch (2001), who treat Majorana spinors of any mass with a normal-coordinate dilation; what is new is its form in the spacetime algebra on the store's fields, with the store's dilation and Dirac spinors.
