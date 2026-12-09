@@ -1,0 +1,12 @@
+synthesis.one-loop-closure-of-the-rung-field-d-term-action-and-the-two-family-couplings
+  check_four_number_coupling_is_gauge_invariant_and_one_coupling_gives_the_mass_ratio_of_the_lift: 3 of 8 sampled perturbations survive (58 literals; 5 killed by an exception, not an assert) ok
+   *survives  line 380 col 15: 1 -> 2   ys = (QI(F(1, 2), F(1, 3)), QI(F(2, 3), F(-1, 5)), QI(F(1, 4), F(1)), QI(F(-1, 3), F(1, 7)))
+   *survives  line 380 col 60: 1 -> 2   ys = (QI(F(1, 2), F(1, 3)), QI(F(2, 3), F(-1, 5)), QI(F(1, 4), F(1)), QI(F(-1, 3), F(1, 7)))
+   *survives  line 382 col 38: 0 -> 1   wrong = variation_vanishes(POINTS[0], ys, gens, up_conj=False)
+  check_scalar_and_gauge_loops_leave_the_d_term_surface: 1 of 8 sampled perturbations survive (70 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 426 col 14: 2 -> 3   g, gp = F(2, 3), F(1, 2)
+  check_both_family_couplings_generate_the_odd_quartics_and_mix_the_two_kinetic_forms: 1 of 8 sampled perturbations survive (75 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 471 col 14: 2 -> 3   g, gp = F(2, 3), F(1, 2)
+  check_at_the_d_term_point_both_couplings_tilt_the_stored_vacuum_and_one_coupling_does_not: 2 of 8 sampled perturbations survive (47 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 511 col 14: 2 -> 3   g, gp = F(2, 3), F(1, 2)
+   *survives  line 546 col 19: 0 -> 1   sl1 = QI(slope(0, one, y2_matrix(one)), slope(1, one, y2_matrix(one)))

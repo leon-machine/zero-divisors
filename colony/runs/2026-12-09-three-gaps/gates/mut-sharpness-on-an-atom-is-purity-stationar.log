@@ -1,0 +1,7 @@
+synthesis.sharpness-on-an-atom-is-purity-stationary-resonances-the-symmetric-rung-and-records
+  check_fock_model_carries_the_mode_algebra_and_the_vacuum_projector_is_an_atom: 0 of 8 sampled perturbations survive (47 literals; 8 killed by an exception, not an assert) ok
+  check_faithful_state_is_sharp_on_no_projector_and_has_two_ensembles: 0 of 8 sampled perturbations survive (54 literals; 8 killed by an exception, not an assert) ok
+  check_symmetric_average_over_the_new_rung_leaves_no_atom: 0 of 8 sampled perturbations survive (67 literals; 8 killed by an exception, not an assert) ok
+  check_stationary_states_are_even_and_the_first_resonance_is_at_four_modes: 0 of 8 sampled perturbations survive (78 literals; 8 killed by an exception, not an assert) ok
+  check_thermal_product_state_is_faithful_and_has_two_orthogonal_ensembles_at_the_resonance: 0 of 8 sampled perturbations survive (44 literals; 8 killed by an exception, not an assert) ok
+  check_record_coupling_with_a_spectator_rung_same_interference_and_conditional_states: 0 of 8 sampled perturbations survive (68 literals; 8 killed by an exception, not an assert) ok

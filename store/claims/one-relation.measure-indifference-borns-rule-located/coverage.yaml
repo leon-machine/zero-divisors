@@ -23,6 +23,10 @@ functions:
     kind: partial
     clauses: ["(c)"]
     omits: "the value of the atom's scalar-part functional on a projector equals the squared-norm ratio for three one-particle elements of two modes with the two number projectors and for one sample spinor of Cl(1,3) with three projectors; that a state of (P) sharp on the atom is this functional is the cited theorem (its Cauchy-Schwarz step) and is not recomputed; (P) and sharpness are assumed and cannot be tested"
+  check_every_state_is_a_mixture_of_atom_functionals_and_conditioning_follows_the_records:
+    kind: sampled
+    clauses: ["(c)"]
+    omits: "one state of one mode written as two mixtures (orthogonal and not) with the weights of five projectors and the first reduction step; on two modes one product state conditioned on a record that is not an atom (sharp on no atom, a mixture of the two atoms below the record) and one sharp state conditioned on the same record (stays sharp); that every state is such a mixture is the cited theorem and is not recomputed; (P) is assumed and cannot be tested"
 untouched_premises:
   synthesis.positivity-of-values-is-additivity-of-non-negative-weights-on-effects: "cited for the equivalence of (P) with additive non-negative weights on effects, the reading of the residual postulate; no check here computes with effects"
   synthesis.premise-positivity-of-values: "the premise under which clause (c) holds; an assumption about values, not computable"

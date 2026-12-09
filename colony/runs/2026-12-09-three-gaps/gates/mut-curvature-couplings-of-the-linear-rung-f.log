@@ -1,0 +1,16 @@
+synthesis.curvature-couplings-of-the-linear-rung-field-and-the-normal-pair-mixed-with-the-first-order-field
+  check_invariant_quadratic_forms_of_the_rung_summand_are_four: 1 of 8 sampled perturbations survive (18 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 216 col 23: 8 -> 9   for i in range(8):
+  check_gradient_of_the_coupling_at_the_family_point_has_three_directions: 4 of 8 sampled perturbations survive (20 literals; 4 killed by an exception, not an assert) ok
+   *survives  line 260 col 30: 2 -> 3   gen_pt = ([q(F(1, 2), -3), q(2, F(1, 3))], [q(-1, F(5, 4)), q(F(3, 7), 2)])
+   *survives  line 260 col 46: 1 -> 2   gen_pt = ([q(F(1, 2), -3), q(2, F(1, 3))], [q(-1, F(5, 4)), q(F(3, 7), 2)])
+   *survives  line 260 col 64: 5 -> 6   gen_pt = ([q(F(1, 2), -3), q(2, F(1, 3))], [q(-1, F(5, 4)), q(F(3, 7), 2)])
+   *survives  line 260 col 76: 3 -> 4   gen_pt = ([q(F(1, 2), -3), q(2, F(1, 3))], [q(-1, F(5, 4)), q(F(3, 7), 2)])
+  check_pure_d_term_leaves_the_normal_pair_without_a_mass_and_the_cone_removes_it: 1 of 8 sampled perturbations survive (41 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 284 col 63: 0 -> 1   ok = ok and GA.mat_rank(orbit + [[F(1 if k == A1R else 0) for k in range(8)],
+  check_system_with_the_rung_scalars_is_symmetric_and_its_null_kernel_counts_the_massless_ones: 1 of 8 sampled perturbations survive (59 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 518 col 55: 3 -> 4   X = system(outer(p, unit(j)), [F(0)] * 3, p, f0, cs, mus)
+  check_exchange_between_conserved_sources_gains_a_trace_term: 2 of 8 sampled perturbations survive (19 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 567 col 53: 6 -> 7   if any(Q(p) == mu for mu in mus) or f0 + 6 * Q(p) * Ssum == 0:
+   *survives  line 575 col 33: 1 -> 2   if cs[0] == 0 and cs[1] == 0:
+  check_null_momentum_residue_holds_the_massless_mixings_of_the_pure_d_term: 0 of 8 sampled perturbations survive (70 literals; 8 killed by an exception, not an assert) ok

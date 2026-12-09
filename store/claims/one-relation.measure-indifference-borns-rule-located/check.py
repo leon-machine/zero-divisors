@@ -26,8 +26,16 @@
     of a sample spinor gives three projectors the weights 23/34, 13/34, 11/17, equal to the squared-norm
     ratios. That a state of (P) sharp on the atom IS this functional is the cited theorem and is not
     recomputed here.
-The identification of this density with occupation weight beyond that, Premise (P) and sharpness are
-premises or statements of level and are not computable.
+(6) From version 5, the weights of every state (clause (c) as restated): on one mode the state of occupation
+    weight 1/3 is the mixture 2/3, 1/3 of the vacuum and occupied atoms and the mixture 5/9, 4/9 of two atoms
+    that are not orthogonal; both give five projectors the same weights, the mixture of squared-norm ratios,
+    and the reduction step with the vacuum as seed returns c = 4/3, lambda = 2/3 and the occupied remainder.
+    On two modes the product state of occupation weights 1/3, 1/4 conditioned on the record n_0 has weight
+    1/3 and a conditional density that is no multiple of an idempotent (sharp on no atom), the mixture 1/4,
+    3/4 of the two atoms below the record; the sharp state of 3 w_1 + 4 w_2 conditioned on n_0 has weight
+    9/25 and stays sharp. The mixture theorem itself is cited, not recomputed.
+The identification of this density with occupation weight beyond that, Premise (P) and which state is
+physical are premises or statements of level and are not computable.
 """
 from fractions import Fraction as F
 
@@ -236,3 +244,75 @@ def check_sharp_state_weights_are_squared_norm_ratios():
         got.append(ratio)
     ok = ok and got == SPINOR_WEIGHTS
     _tp_rv = (ok); assert _tp_rv is not False, "check_sharp_state_weights_are_squared_norm_ratios"; return _tp_rv
+
+
+def check_every_state_is_a_mixture_of_atom_functionals_and_conditioning_follows_the_records():
+    premise("synthesis.mixtures-of-sharp-states-and-what-conditioning-on-a-record-leaves-sharp")
+    premise("synthesis.born-weights-under-positivity-a-state-sharp-on-an-atom-is-its-trace-functional")
+    ok = True
+    # one mode, Cl(1,1): e = gen(0) (square +1), f = gen(1) (square -1); v annihilates the vacuum projector
+    sq1 = GA.sig(1, 1)
+    e, f = GA.gen(0), GA.gen(1)
+    v, w = lin((HALF, e), (HALF, f)), lin((HALF, e), (-HALF, f))
+    n = prod(sq1, w, v)
+    P0 = lin((1, ONE), (-1, n))
+    ok = ok and prod(sq1, v, P0) == {} and GA.eq(P0, lin((HALF, ONE), (HALF, prod(sq1, f, e))))
+    ok = ok and GA.eq(prod(sq1, P0, P0), P0) and GA.eq(dagger(P0, sq1), P0) and tau(P0) == HALF
+
+    def dens(A):
+        return GA.scal(F(1) / tau(A), A)
+
+    def weight(lams, atoms, E, sq):
+        # the mixture of squared-norm ratios of clause (c)
+        return sum((lam * norm2(prod(sq, E, A), sq) / norm2(A, sq) for lam, A in zip(lams, atoms)), F(0))
+
+    A1 = orbit_atom(lin((2, ONE), (1, w)), P0, sq1)
+    A2 = lin((HALF, ONE), (-HALF, e))
+    mix1, mix2 = ([F(2, 3), F(1, 3)], [P0, n]), ([F(5, 9), F(4, 9)], [A1, A2])
+    rho = lin((F(2, 3), dens(P0)), (F(1, 3), dens(n)))
+    ok = ok and tau(prod(sq1, rho, n)) == F(1, 3)
+    for lams, atoms in (mix1, mix2):
+        ok = ok and sum(lams) == 1 and all(lam > 0 for lam in lams)
+        ok = ok and all(GA.eq(prod(sq1, A, A), A) and GA.eq(dagger(A, sq1), A) for A in atoms)
+        ok = ok and GA.eq(lin(*[(lam, dens(A)) for lam, A in zip(lams, atoms)]), rho)
+    ok = ok and prod(sq1, A1, A2) != {}        # the second mixture is of atoms that are not orthogonal
+    for E in (P0, n, A1, A2, lin((HALF, ONE), (HALF, e))):
+        wa, wb = weight(*mix1, E, sq1), weight(*mix2, E, sq1)
+        ok = ok and wa == wb == tau(prod(sq1, rho, E)) and 0 <= wa <= 1
+    # the reduction step with seed P0: c = 4/3, lambda = 2/3, remainder 1/3 times the density of omega_n,
+    # which vanishes on P0
+    c = tau(prod(sq1, P0, rho)) / tau(P0)
+    nn = tau(prod(sq1, P0, rho, rho)) / tau(P0)
+    rem = lin((1, rho), (-F(1) / c, prod(sq1, rho, P0, rho)))
+    ok = ok and c == F(4, 3) and nn * tau(P0) / c == F(2, 3)
+    ok = ok and prod(sq1, rem, P0) == {} and GA.eq(rem, GA.scal(F(1, 3), dens(n)))
+    # two modes: conditioning on the record n_0
+    e2, f2 = [GA.gen(0), GA.gen(1)], [GA.gen(2), GA.gen(3)]
+    v2 = [lin((HALF, e2[j]), (HALF, f2[j])) for j in range(2)]
+    w2 = [lin((HALF, e2[j]), (-HALF, f2[j])) for j in range(2)]
+    num = [prod(SQM, w2[j], v2[j]) for j in range(2)]
+    one_minus = [lin((1, ONE), (-1, num[j])) for j in range(2)]
+    P00 = prod(SQM, one_minus[0], one_minus[1])
+
+    def sharp_density(sig):
+        # sig is a multiple of an idempotent exactly when sig^2 = mu sig with mu = tau(sig^2)/tau(sig)
+        s2 = prod(SQM, sig, sig)
+        return GA.eq(s2, GA.scal(tau(s2) / tau(sig), sig))
+
+    # (a) a product state that is not sharp, record not an atom: conditional state sharp on no atom
+    t0, t1 = F(1, 3), F(1, 4)
+    rho2 = GA.scal(F(4), prod(SQM, lin((t0, num[0]), (1 - t0, one_minus[0])), lin((t1, num[1]), (1 - t1, one_minus[1]))))
+    wr = tau(prod(SQM, rho2, num[0]))
+    sig = GA.scal(F(1) / wr, prod(SQM, num[0], rho2, num[0]))
+    ok = ok and tau(rho2) == 1 and wr == t0 and tau(sig) == 1 and not sharp_density(sig)
+    ok = ok and tau(prod(SQM, sig, num[1])) == t1
+    # its weights are still a mixture of squared-norm ratios: the two atoms below the record
+    B1, B2 = prod(SQM, num[0], num[1]), prod(SQM, num[0], one_minus[1])
+    ok = ok and GA.eq(sig, lin((t1, dens(B1)), (1 - t1, dens(B2))))
+    ok = ok and weight([t1, 1 - t1], [B1, B2], num[1], SQM) == t1
+    # (b) a sharp state stays sharp: the atom of (3 w_0 + 4 w_1) P_00 conditioned on n_0
+    A = orbit_atom(lin((3, w2[0]), (4, w2[1])), P00, SQM)
+    wa = tau(prod(SQM, dens(A), num[0]))
+    sigA = GA.scal(F(1) / wa, prod(SQM, num[0], dens(A), num[0]))
+    ok = ok and wa == F(9, 25) and sharp_density(sigA) and tau(sigA) == 1
+    _tp_rv = (ok); assert _tp_rv is not False, "check_every_state_is_a_mixture_of_atom_functionals_and_conditioning_follows_the_records"; return _tp_rv
