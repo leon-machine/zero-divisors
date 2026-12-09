@@ -1,0 +1,25 @@
+synthesis.restrictions-of-sharp-states-and-the-partner-modes-a-mixture-needs
+  check_atoms_of_a_mode_algebra_are_in_the_orbit_of_the_vacuum: 3 of 8 sampled perturbations survive (13 literals; 5 killed by an exception, not an assert) ok
+   *survives  line 157 col 14: 1 -> 2   for m in (1, 2):
+   *survives  line 161 col 50: 3 -> 4   samples = [orbit_atom(sq, P0, element(sq, 3 + m)), orbit_atom(sq, P0, element(sq, 8))]
+   *survives  line 164 col 101: 0 -> 1   P = prod(sq, P, lin((HALF, ONE), (HALF * (-1) ** j, e[j] if j == 0 else prod(sq, e[0], f[0], e[j])))
+  check_restriction_of_a_sharp_state_is_the_mixture_of_its_partner_components: 4 of 8 sampled perturbations survive (21 literals; 4 killed by an exception, not an assert) ok
+   *survives  line 188 col 31: 1 -> 2   for l, m, shift, even in [(1, 1, 2, False), (1, 2, 5, False), (2, 1, 9, False), (1, 2, 4, True)]:
+   *survives  line 188 col 49: 1 -> 2   for l, m, shift, even in [(1, 1, 2, False), (1, 2, 5, False), (2, 1, 9, False), (1, 2, 4, True)]:
+   *survives  line 188 col 67: 2 -> 3   for l, m, shift, even in [(1, 1, 2, False), (1, 2, 5, False), (2, 1, 9, False), (1, 2, 4, True)]:
+   *survives  line 188 col 85: 1 -> 2   for l, m, shift, even in [(1, 1, 2, False), (1, 2, 5, False), (2, 1, 9, False), (1, 2, 4, True)]:
+  check_one_mode_with_one_partner_the_weight_ratio_is_a_square: 3 of 8 sampled perturbations survive (78 literals; 5 killed by an exception, not an assert) ok
+   *survives  line 216 col 37: 2 -> 3   sq, e, f, v, w, p, n, P0 = modes(2)
+   *survives  line 238 col 26: 3 -> 4   for a, b in [(1, 2), (3, -1), (2, 5)]:
+   *survives  line 242 col 44: 2 -> 3   ok = ok and not is_rational_square(F(1, 2)) and not is_rational_square(F(7)) and is_rational_square(
+  check_weight_one_third_needs_two_partners_and_seven_eighths_three: 4 of 8 sampled perturbations survive (112 literals; 4 killed by an exception, not an assert) ok
+   *survives  line 263 col 37: 3 -> 4   sq, e, f, v, w, p, n, P0 = modes(3)
+   *survives  line 269 col 45: 4 -> 5   sq4, e4, f4, v4, w4, p4, n4, P04 = modes(4)
+   *survives  line 287 col 21: 0 -> 1   for c in [(1, 2, 0, -1), (3, 1, 1, 2), (0, 2, -1, 1)]:
+   *survives  line 305 col 57: 2 -> 3   hit2 = any(sum(a * b for a, b in zip(x, z)) == 0 and 2 * sum(b * b for b in z) == sum(a * a for a in
+  check_weight_in_a_field_with_two_orderings_has_negative_norm: 3 of 8 sampled perturbations survive (26 literals; 5 killed by an exception, not an assert) ok
+   *survives  line 346 col 18: 1 -> 2   for a, b in [(1, 1), (3, -2), (F(1, 2), 5), (-7, 5)]:
+   *survives  line 346 col 37: 1 -> 2   for a, b in [(1, 1), (3, -2), (F(1, 2), 5), (-7, 5)]:
+   *survives  line 346 col 50: 7 -> 8   for a, b in [(1, 1), (3, -2), (F(1, 2), 5), (-7, 5)]:
+  check_a_state_of_one_mode_has_a_sharp_extension_and_one_sharp_on_no_atom: 1 of 8 sampled perturbations survive (37 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 384 col 60: 0 -> 1   ok = ok and tau(prod(sq, ext, z, dagger(z, sq))) >= 0
