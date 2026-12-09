@@ -1,7 +1,7 @@
 ---
 id: synthesis.dirac-states-restrict-to-null-hypersurfaces-through-the-flux-contraction-and-are-thin-layer-limits-under-the-generator-car
 kind: claim
-version: 4
+version: 5
 title: 'Dirac states restrict to null hypersurfaces through the flux contraction'
 status: proved
 region: synthesis
@@ -25,6 +25,15 @@ credit:
   role: unit pass, every imaginary unit resolved to the geometric-algebra unit it stands for
   version: 4
   source: maintainer pass 2026-11-07 (resolve units)
+- name: Claude Fable 5.2
+  role: 'one sentence defining gauge invariance for the Dirac field of mass m_0 > 0 by the charge phase of right multiplication by I sigma_3 (audit of op.massive-dirac-unit-audit)'
+  version: 5
+  source: run 2026-12-09-promising
+amendments:
+- version: 5
+  kind: restatement
+  defect: 'the statement quantifies over gauge-invariant quasi-free states of a Dirac field whose mass may be positive and writes its numbers with the field theory unit I_4, without saying for which phase the states are invariant; for m_0 > 0 the phase psi -> psi e^{I_4 theta} does not preserve the solutions'
+  evidence: synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share::check.py::check_left_i4_reverses_the_mass_and_right_i_sigma3_keeps_it
 review: draft
 about:
 - obj.synthesis.gtg-flat-spacetime-gauge-fields
@@ -48,13 +57,13 @@ derivations:
 - name: main
   uses:
   - synthesis.imported-gtg-dictionary@2
-  - synthesis.imported-dimock-dirac-car-algebra-on-a-gravitational-field@3
+  - synthesis.imported-dimock-dirac-car-algebra-on-a-gravitational-field@4
   - synthesis.imported-microlocal-hadamard-condition@2
   - synthesis.imported-dirac-hadamard-form-propagates-and-adiabatic-states-are-hadamard@3
   - synthesis.imported-hadamard-parametrix-of-the-squared-dirac-operator-leads-with-van-vleck-root-times-spin-transport@5
-  - synthesis.imported-haefner-nicolas-dirac-characteristic-problem-on-light-cones-near-the-vertex@2
-  - synthesis.field-strength-cancels-from-the-leading-null-singularity-of-hadamard-dirac-states-on-null-hypersurfaces@6
-  - synthesis.bulk-hadamard-states-restrict-to-the-generator-condition-on-flat-null-planes@5
+  - synthesis.imported-haefner-nicolas-dirac-characteristic-problem-on-light-cones-near-the-vertex@3
+  - synthesis.field-strength-cancels-from-the-leading-null-singularity-of-hadamard-dirac-states-on-null-hypersurfaces@7
+  - synthesis.bulk-hadamard-states-restrict-to-the-generator-condition-on-flat-null-planes@6
   - synthesis.microlocal-condition-on-a-generator-gives-the-local-null-ground-state@6
   proof: proof-main.tex
 checked_by:
@@ -75,6 +84,10 @@ lineage:
   - synthesis.bulk-hadamard-states-restrict-to-the-generator-condition-on-flat-null-planes
   - synthesis.c-loc-local-horizon-premise
 extraction:
+  unit_audit_2026_12_09:
+    by: run 2026-12-09-promising
+    date: '2026-12-09'
+    note: 'Audit of op.massive-dirac-unit-audit (Leon''s decision of 4 December 2026). I_4 stands in this entity only on numbers of kernels, logarithms and regularising shifts, or as the right unit on bispinor values; the defect was that gauge invariance was not defined for m_0 > 0. Restated with right multiplication by I sigma_3 (not a restriction to m_0 = 0) by one sentence at the end of the formal statement. The stored conclusion survives unchanged (synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share, clauses (i), (iii), (iv), cited in text, not pinned). No number, check or verdict changes; check.py is unchanged.'
   maintainer_pass_pin_review:
     by: maintainer-2026-11-07
     date: '2026-11-07'
@@ -138,6 +151,8 @@ Units $\hbar = c = 1$. Let $(\hb, \Omega)$ be a gravitational field on four-dime
 If (HS) were posed on the $W^{\mathrm{par}}_{\mathcal{H}}$ of (iii-a), its ingredient (B), the agreement of the restriction it uses with the restriction defined by the embedding, would be void. As (HS) is posed, on the regularised restriction, (B) is the scheme comparison of (v), argued; (Iso) is needed for the thin-layer reading of (iii-b) and for the generator CAR used downstream. Kay and Wald's restriction of Killing-invariant Hadamard states to bifurcate Killing horizons \cite{KayWald1991}, the closest prior art, is for the scalar field, uses the Killing invariance and the global horizon, and rests on the characteristic problem (as read through \cite{DappiaggiMorettiPinamonti2009}, \cite{Sanders2013}); Gérard and Wrochna \cite{GerardWrochna2016} construct bulk Hadamard states from boundary states on a light cone, the converse direction, for the scalar field.
 
 \emph{Note (the hypothesis (Iso) discharged; added 2 November).} On every small piece of a geodesic null hypersurface, with a local null foliation of such pieces (local Rindler horizons through a point included), (Iso) is now a theorem: the generator anticommutation relations hold on every leaf, by (ii) of Theorem \claimref{synthesis.dirac-causal-propagator-between-nearby-null-leaves-tends-to-the-generator-car-on-every-geodesic-null-hypersurface}, which derives them from the causal propagator and the flux contraction (i) above. So there (iii-b) holds without hypothesis: the restriction of every state is the thin-layer limit of its bulk two-point functions. (Iso) stays the stated hypothesis of (iii-b) here, and that theorem is cited in this note only, not as a premise, since it uses (i) of this result. The comparison of (v) is also settled at the level of scaling degree: by (iii)(b) of that theorem with Theorem \claimref{synthesis.restricted-dirac-hadamard-parametrix-on-a-null-hypersurface-is-the-null-vacuum-plus-a-bounded-kernel}, the $\epsilon$-regularised restriction and the restriction through the flux trace differ by a bounded kernel, which contains a smooth term depending on the time function, so they do not agree identically; (v) as stated stays argued.
+
+\emph{The unit and gauge invariance.} A gauge-invariant state is one invariant under the charge phase $\psi \mapsto \psi e^{I\sigma_{3}\theta}$, right multiplication by the unit that commutes with the massive Dirac operator ($I\sigma_{3} = \gamma_{2}\gamma_{1}$; on bispinor values it is the right unit $x \mapsto xI_{4}$); numbers are written in $\mathrm{span}\{1, I_{4}\}$ and act on the even values of the generator field through that unit. At $m_{0} = 0$ left multiplication by $I_{4}$ may be used instead; the null vacuum is the same state for both (Theorem \claimref{synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share}(i), (iii), (iv)).
 
 ## technical
 The premise (HS) asks about the Hadamard parametrix of the Dirac field restricted to the light rays of a local horizon, and the restriction is computed there by smearing over the transverse directions with an infinitesimal $I_{4}0$ regulator. The states of the field, on the other hand, are restricted through an embedding of the light-ray field into the field algebra, which the stored result on the leading null singularity cited from memory. This result supplies that embedding and relates the two restrictions.

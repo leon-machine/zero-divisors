@@ -1,0 +1,4 @@
+  I400  check_static_flow_is_a_background_boost_with_a_constant_rotor_gauge_change: pass in 0.24 s
+tp lint: 1 entities, 5 check functions run; 0 error(s), 0 warning(s), 5 info; 0.8 s
+
+synthesis.edge-premise-and-univalence-on-the-de-sitter-static-patch-from-a-stationary-hadamard-state: 0 error(s), 1 other finding(s); check result: pass

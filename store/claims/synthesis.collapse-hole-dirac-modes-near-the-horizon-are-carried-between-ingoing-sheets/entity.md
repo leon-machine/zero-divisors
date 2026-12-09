@@ -1,7 +1,7 @@
 ---
 id: synthesis.collapse-hole-dirac-modes-near-the-horizon-are-carried-between-ingoing-sheets
 kind: claim
-version: 2
+version: 3
 title: 'Collapse hole: Dirac modes near the horizon are carried between ingoing sheets'
 status: proved
 region: synthesis
@@ -21,10 +21,18 @@ credit:
   role: 'maintainer pass, version 2: hypothesis (G) deleted at every level, the stored gauge-covariance theorem pinned and cited in its place, the collapse theorem repinned at its version 2'
   version: 2
   source: maintainer pass 2026-12-04
+- name: Claude Fable 5.2
+  role: 'one sentence defining gauge invariance for the Dirac field of mass m_0 > 0 by the charge phase of right multiplication by I sigma_3 (audit of op.massive-dirac-unit-audit)'
+  version: 3
+  source: run 2026-12-09-promising
 amendments:
 - version: 2
   kind: restatement
   defect: 'the statement carried as a hypothesis (G) the gauge covariance of the generator field and of the stored scaling-limit theorem under displacement and rotation gauge changes, saying the store held no result for it; that covariance is a stored theorem (synthesis.gauge-covariance-of-the-generator-field-and-of-the-hadamard-scaling-limit, clauses (ii), (iv), (vi), with (v) in the case of (vi)), so clauses (v), (vi) and what they give for (H_E) hold without (G)'
+- version: 3
+  kind: restatement
+  defect: 'the statement quantifies over gauge-invariant quasi-free states of a Dirac field whose mass may be positive and writes its numbers with the field theory unit I_4, without saying for which phase the states are invariant; for m_0 > 0 the phase psi -> psi e^{I_4 theta} does not preserve the solutions'
+  evidence: synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share::check.py::check_left_i4_reverses_the_mass_and_right_i_sigma3_keeps_it
 review: draft
 about:
 - obj.synthesis.gtg-flat-spacetime-gauge-fields
@@ -34,9 +42,9 @@ derivations:
   uses:
   - synthesis.scope-of-the-collapse-route-to-r-orientation-rigid-transport-and-coupled-channels@1
   - synthesis.horizon-channels-of-scalar-dirac-and-maxwell-fields-are-two-dimensional@2
-  - synthesis.hadamard-state-gives-the-late-time-hawking-state-of-a-collapse-hole@2
+  - synthesis.hadamard-state-gives-the-late-time-hawking-state-of-a-collapse-hole@3
   - synthesis.gauge-covariance-of-the-generator-field-and-of-the-hadamard-scaling-limit@1
-  - synthesis.dirac-states-restrict-to-null-hypersurfaces-through-the-flux-contraction-and-are-thin-layer-limits-under-the-generator-car@4
+  - synthesis.dirac-states-restrict-to-null-hypersurfaces-through-the-flux-contraction-and-are-thin-layer-limits-under-the-generator-car@5
   - hawking.imported-quasi-free-states-car-algebra@2
   proof: proof-main.tex
 checked_by:
@@ -58,6 +66,10 @@ lineage:
   - synthesis.hadamard-state-gives-the-late-time-hawking-state-of-a-collapse-hole
   - synthesis.scope-of-the-collapse-route-to-r-orientation-rigid-transport-and-coupled-channels
 extraction:
+  unit_audit_2026_12_09:
+    by: run 2026-12-09-promising
+    date: '2026-12-09'
+    note: 'Audit of op.massive-dirac-unit-audit (Leon''s decision of 4 December 2026). I_4 stands in this entity only on numbers of kernels, logarithms and regularising shifts, or as the right unit on bispinor values; the defect was that gauge invariance was not defined for m_0 > 0. Restated with right multiplication by I sigma_3 (not a restriction to m_0 = 0) by one sentence at the end of the formal statement. The stored conclusion survives unchanged (synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share, clauses (i), (iii), (iv), cited in text, not pinned). No number, check or verdict changes; check.py is unchanged.'
   maintainer_pass_2026_12_04_ks:
     by: maintainer-2026-12-04
     date: '2026-12-04'
@@ -155,6 +167,8 @@ by (v) applied on each sheet ($D_{\varepsilon}F_{j}$ is supported within $\varep
 \emph{Beyond one flat chart.} Clauses (i) to (iv) are statements on the static chart of the exterior; (v) and (vi) use the region $\mathcal{O}$ of the collapse theorem through (A) and the flux inequality, and the crossing itself only through the cited clause (ii).
 
 Transport-absent (the pinned results bring the four foundation postulates into the past cone; none is used in the argument).
+
+\emph{The unit and gauge invariance.} A gauge-invariant state is one invariant under the charge phase $\psi \mapsto \psi e^{I\sigma_{3}\theta}$, right multiplication by the unit that commutes with the massive Dirac operator ($I\sigma_{3} = \gamma_{2}\gamma_{1}$; on bispinor values it is the right unit $x \mapsto xI_{4}$); numbers are written in $\mathrm{span}\{1, I_{4}\}$ and act on the even values of the generator field through that unit. At $m_{0} = 0$ left multiplication by $I_{4}$ may be used instead; the null vacuum is the same state for both (Theorem \claimref{synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share}(i), (iii), (iv)).
 
 ## technical
 \emph{(i)} Multiplying the stored pair by $\gamma_{0}$ on the left and $-I\sigma_{3}$ on the right gives the two equations in null labels; $\Theta$ is an isometry exchanging the eigenspaces of $s$, and right multiplication by $x + yI\sigma_{3}$ multiplies norms by $(x^{2} + y^{2})^{1/2}$. The conservation law is the cancellation $\langle\tilde\Phi'_{+}\Phi_{-}z\rangle_{0} - \langle z\tilde\Phi'_{+}\Phi_{-}\rangle_{0} = 0$. Off a channel, the sphere term is the divergence on the sphere of the vector field with components $\langle\Phi'^{\dagger}\gamma_{0}\gamma^{a}\Phi\rangle_{0}$, $a = 2, 3$ (symmetric forms), and the mass term is an antisymmetric form.

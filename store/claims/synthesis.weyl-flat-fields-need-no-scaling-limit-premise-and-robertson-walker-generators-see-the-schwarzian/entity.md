@@ -33,7 +33,7 @@ derivations:
 - name: main
   uses:
   - synthesis.imported-microlocal-hadamard-condition@2
-  - synthesis.bulk-hadamard-states-restrict-to-the-generator-condition-on-flat-null-planes@5
+  - synthesis.bulk-hadamard-states-restrict-to-the-generator-condition-on-flat-null-planes@6
   - synthesis.microlocal-condition-on-a-generator-gives-the-local-null-ground-state@6
   - synthesis.local-normality-at-the-edge-gives-the-null-ground-state@4
   - synthesis.null-vacuum-on-a-horizon-generator@1

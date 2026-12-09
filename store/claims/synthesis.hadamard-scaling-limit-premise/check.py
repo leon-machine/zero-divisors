@@ -74,6 +74,7 @@ PINNED_TKERNEL = [F(6, 43), F(5, 46), F(2, 15), F(3, 227), F(3, 2297), F(3, 2299
 
 
 def check_projector_identity_and_null_flux_of_the_dirac_current():
+    premise("synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share")  # the unit of the generator field values and the one null vacuum
     premise(GCAR)
     premise(FLUX)
     premise(NULLSING)

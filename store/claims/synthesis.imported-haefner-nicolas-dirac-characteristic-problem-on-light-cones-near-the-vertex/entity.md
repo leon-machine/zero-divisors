@@ -1,7 +1,7 @@
 ---
 id: synthesis.imported-haefner-nicolas-dirac-characteristic-problem-on-light-cones-near-the-vertex
 kind: claim
-version: 2
+version: 3
 title: 'Imported: Dirac characteristic problem on a light cone (Haefner and Nicolas)'
 status: imported
 region: synthesis
@@ -21,6 +21,15 @@ credit:
   role: consistency pass, outside_ga declared for the source's function space
   version: 2
   source: maintainer pass 2026-11-07 (consistency)
+- name: Claude Fable 5.2
+  role: 'restatement of the unit of the cone-data space for the massive field (right I sigma_3; I_4 at m = 0); the imported statements are unchanged'
+  version: 3
+  source: run 2026-12-09-promising
+amendments:
+- version: 3
+  kind: restatement
+  defect: 'the outside_ga declaration read the scalars of the cone-data space L^2 tensor C^2 of a Dirac field of mass m >= 0 in span{1, I_4}; for m > 0 the field''s unit is right multiplication by I sigma_3 (conventions, decision of 4 December 2026)'
+  evidence: 'synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share: check.py::check_left_i4_reverses_the_mass_and_right_i_sigma3_keeps_it'
 review: draft
 about:
 - obj.synthesis.gtg-flat-spacetime-gauge-fields
@@ -30,8 +39,12 @@ imported_from:
   locator: 'Abstract; Sec. 3 (Def. 3.6, the domain D_T); Sec. 4.1 (Def. 4.2, Eq. (14), Thm. 1); Sec. 4.4 (Def. 4.11, Thm. 2)'
 outside_ga:
   kind: imported
-  why: 'Clause (b) quotes the source''s target space L^2(C_0^+, d sigma) tensor C^2 of the trace operator as the theorem states it (the two components Psi_1, Psi_4 of the spinor on the cone); the store reads its scalars in span{1, I_4}, and nothing in the clause depends on the matrix form.'
+  why: 'Clause (b) quotes the source''s target space L^2(C_0^+, d sigma) tensor C^2 of the trace operator as the theorem states it (the two components Psi_1, Psi_4 of the spinor on the cone); the store reads its scalars in the unit of the Dirac field, which for the field of mass m > 0 in the even form is right multiplication by I sigma_3 and at m = 0 may be taken as I_4 (conventions, the massive Dirac field in the even form), and nothing in the clause depends on the matrix form or on which of the two is used: the clauses are statements about real norms and real-linear maps.'
 extraction:
+  unit_audit_2026_12_09:
+    by: run 2026-12-09-promising
+    date: '2026-12-09'
+    note: 'Version 2 -> 3 (op.massive-dirac-unit-audit, kind (a), wording only). The declaration''s sentence on the scalars of the cone-data space names the field''s unit. Clauses (a) to (c) are about real norms (the flux identity) and real-linear isometries and do not depend on the unit; no imported statement changed.'
   maintainer_pass_consistency:
     by: maintainer-2026-11-07
     date: '2026-11-07'

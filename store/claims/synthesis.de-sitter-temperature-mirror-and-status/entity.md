@@ -33,7 +33,7 @@ derivations:
   - singularity.rate-rigidity-temperature-not-algebra-intrinsic@6
   - dark-energy.under-action-written-norm-parameter-laws@4
   assumes:
-  - synthesis.premise-univalence-outside-the-edge-premise@1
+  - synthesis.premise-univalence-outside-the-edge-premise@2
   - synthesis.r-lambda-regularity-cosmological-horizon@5
   proof: proof-main.tex
 checked_by:

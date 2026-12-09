@@ -26,7 +26,7 @@ derivations:
   - field-theory.imported-tower-limit@3
   - hawking.current-commutator-exactly-edge-split@4
   - synthesis.light-ray-good-part-of-a-spinor-is-two-chirality-arrays@5
-  - synthesis.bulk-hadamard-states-restrict-to-the-generator-condition-on-flat-null-planes@5
+  - synthesis.bulk-hadamard-states-restrict-to-the-generator-condition-on-flat-null-planes@6
   - synthesis.null-vacuum-on-a-horizon-generator@1
   - synthesis.fluctuation-forms-of-the-tower-and-density-wave-bosons-of-the-null-vacuum@1
   - field-theory.fock-space-maxwell-modes@5

@@ -27,7 +27,7 @@ about:
 derivations:
 - name: main
   uses:
-  - synthesis.hadamard-dirac-states-scale-to-the-flat-massless-vacuum-at-every-point-of-a-gravitational-field@6
+  - synthesis.hadamard-dirac-states-scale-to-the-flat-massless-vacuum-at-every-point-of-a-gravitational-field@7
   - synthesis.imported-hadamard-parametrix-of-the-squared-dirac-operator-leads-with-van-vleck-root-times-spin-transport@5
   - synthesis.imported-epstein-glaser-extension-theorem-and-ward-preserving-time-ordered-products@2
   - synthesis.imported-local-covariance-with-scaling-of-time-ordered-products@2

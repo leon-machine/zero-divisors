@@ -59,7 +59,7 @@ derivations:
   - synthesis.imported-one-loop-integrals-and-pauli-villars-regulators@3
   - synthesis.imported-lsz-reduction-ward-identity-and-the-second-qed-beta-coefficient@1
   assumes:
-  - synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@5
+  - synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@6
   proof: proof-main.tex
 checked_by:
 - kind: check

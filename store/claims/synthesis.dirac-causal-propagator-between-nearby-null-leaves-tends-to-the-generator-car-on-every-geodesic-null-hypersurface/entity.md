@@ -1,7 +1,7 @@
 ---
 id: synthesis.dirac-causal-propagator-between-nearby-null-leaves-tends-to-the-generator-car-on-every-geodesic-null-hypersurface
 kind: claim
-version: 5
+version: 6
 title: 'The Dirac propagator tends to the generator CAR on null hypersurfaces'
 status: proved
 region: synthesis
@@ -29,6 +29,15 @@ credit:
   role: 'notation: the region of the formal renamed O (calligraphic)'
   version: 5
   source: maintainer pass 2026-11-07 (decisions, second round)
+- name: Claude Fable 5.2
+  role: 'restatement of the unit on the even spinor values: right multiplication by I sigma_3 for every mass (audit of op.massive-dirac-unit-audit)'
+  version: 6
+  source: run 2026-12-09-promising
+amendments:
+- version: 6
+  kind: restatement
+  defect: 'version 5 took the spinors to be even multivectors of a field of mass m_0 >= 0 and let the unit I_4 act on them from the right; on even values right and left I_4 agree and reverse the sign of the mass, so for m_0 > 0 that is not a unit of the field'
+  evidence: synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share::check.py::check_left_i4_reverses_the_mass_and_right_i_sigma3_keeps_it
 review: draft
 about:
 - obj.synthesis.gtg-flat-spacetime-gauge-fields
@@ -55,14 +64,15 @@ derivations:
 - name: main
   uses:
   - synthesis.imported-gtg-dictionary@2
-  - synthesis.imported-dimock-dirac-car-algebra-on-a-gravitational-field@3
+  - synthesis.imported-dimock-dirac-car-algebra-on-a-gravitational-field@4
   - synthesis.imported-hadamard-parametrix-of-the-squared-dirac-operator-leads-with-van-vleck-root-times-spin-transport@5
   - synthesis.imported-dirac-hadamard-form-propagates-and-adiabatic-states-are-hadamard@3
   - synthesis.imported-microlocal-hadamard-condition@2
-  - synthesis.field-strength-cancels-from-the-leading-null-singularity-of-hadamard-dirac-states-on-null-hypersurfaces@6
-  - synthesis.bulk-hadamard-states-restrict-to-the-generator-condition-on-flat-null-planes@5
-  - synthesis.dirac-states-restrict-to-null-hypersurfaces-through-the-flux-contraction-and-are-thin-layer-limits-under-the-generator-car@4
+  - synthesis.field-strength-cancels-from-the-leading-null-singularity-of-hadamard-dirac-states-on-null-hypersurfaces@7
+  - synthesis.bulk-hadamard-states-restrict-to-the-generator-condition-on-flat-null-planes@6
+  - synthesis.dirac-states-restrict-to-null-hypersurfaces-through-the-flux-contraction-and-are-thin-layer-limits-under-the-generator-car@5
   - synthesis.restricted-dirac-hadamard-parametrix-on-a-null-hypersurface-is-the-null-vacuum-plus-a-bounded-kernel@4
+  - synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share@1
   proof: proof-main.tex
 checked_by:
 - kind: check
@@ -86,6 +96,10 @@ lineage:
   - synthesis.bulk-hadamard-states-restrict-to-the-generator-condition-on-flat-null-planes
   - synthesis.c-loc-local-horizon-premise
 extraction:
+  unit_audit_2026_12_09:
+    by: run 2026-12-09-promising
+    date: '2026-12-09'
+    note: 'Audit of op.massive-dirac-unit-audit (Leon''s decision of 4 December 2026). Kind (a): the stored text gave the unit I_4 to the values of the Dirac field of mass m_0 >= 0. Restated with right multiplication by I sigma_3 (not a restriction to m_0 = 0): in the Conventions of the proof the unit acting on the right of the even spinors is I sigma_3, which commutes with the mass term and every left factor and is the right unit x -> x I_4 of the bispinor kernels; the formal statement says through which unit the numbers of W_0 act on V_Lambda and for which phase the states are gauge-invariant. The stored conclusion survives unchanged, because every map used is a left multiplication or acts on the affine parameter, and the null vacuum of a generator is the same state for both units (synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share, clauses (i), (iii), (iv)). No number or verdict changes; check.py gains one premise() call for the new pin.'
   maintainer_pass_decisions_2:
     by: maintainer-2026-11-07
     date: '2026-11-07'
@@ -152,7 +166,7 @@ c_{0}(u, u') = -\mathrm{sgn}(v)\,a(u')\Bigl(\partial_{u} + \tfrac12\theta(u)\Big
 \]
 the derivative along the generator, the projected transverse connection (expansion only) and the first-order transport (which drops out) as in the log coefficient of the restricted parametrix; it vanishes because $\Delta^{1/2}/\sqrt{\det M} = (a(u)a(u'))^{-1/2}$ and $\theta = a'/a$ (the half-density law). The tail $V\theta(\sigma)$, the curvature terms and the mass term vanish in the limit ($\Lambda k = 0$).
 \item[(ii)] \emph{(The generator anticommutation relations; proved, with the flux contraction.)} The flux traces $T_{v}^{*}\Phi = \sqrt{2a_{v}}\,\Lambda\Phi|_{\mathcal{H}_{v}}$ (canonical normalisation) extend to contractions, the flux of the future-causal Dirac current through a null piece being at most the norm (the flux contraction, Theorem \claimref{synthesis.dirac-states-restrict-to-null-hypersurfaces-through-the-flux-contraction-and-are-thin-layer-limits-under-the-generator-car}(i)), and $T^{*}T = 1$ on $L^{2}(\mathcal{H}_{c})$ for every compact $\mathcal{H}_{c}$ in the piece: $\{\psi_{\mathcal{H}}(u, y), \psi_{\mathcal{H}}(u', y')^{*}\} = \delta(u - u')\,\delta^{2}(y - y')\,\Lambda$, on every geodesic null hypersurface (small pieces), local Rindler horizons through $x_{0}$ of Premise \claimref{synthesis.c-loc-local-horizon-premise} included, whatever the field strength, expansion or shear. Independently of the vanishing of the step coefficient, causality (finite propagation speed, the foliation function monotone along causal curves) together with the flux contraction makes $T^{*}T$ a multiplication operator $0 \le m \le 1$; with the coincidence coefficient $m = 1$, and the step coefficient is forced to vanish, which, given the jet formula of (i) for that coefficient, returns the identity $\Delta^{1/2}/\sqrt{\det M} = (a a')^{-1/2}$ from its coincidence value.
-\item[(iii)] \emph{(The thin-layer restricted parametrix.)} (a) (Proved.) For the Dirac Hadamard parametrix $G^{+}_{\mathrm{par}}$ (Facts \claimref{synthesis.imported-hadamard-parametrix-of-the-squared-dirac-operator-leads-with-van-vleck-root-times-spin-transport}, \claimref{synthesis.imported-dirac-hadamard-form-propagates-and-adiabatic-states-are-hadamard}(a)), normalised so that $G^{+}_{\mathrm{par}} + G^{-}_{\mathrm{par}} = S$ modulo smooth kernels, the same pullback between $\mathcal{H}$ and $\mathcal{H}_{v}$ in the canonical normalisation has, as $v \to 0$ from either side, the limit $W_{0}\otimes\id_{K} + r$, $W_{0} = \tfrac{I_{4}}{2\pi}(u - u' + I_{4}0)^{-1}$ (the field theory's unit $I_{4}$; numbers are read in $\mathrm{span}\{1, I_{4}\}$), where for each pair of transverse profiles $r(u, u')$ is a bounded function of $(u, u')$, bounded uniformly for profiles bounded in $C^{4}$ with support in a fixed compact set: the $I_{4}0$ is the same from both sides (with the regulator $\sigma + I_{4}\epsilon(t(x) - t(x'))$ of the ordering $\omega(\psi^{*}(x')\psi(x))$, its sign at the light cone is $-\mathrm{sgn}(v)$, and $\sigma_{*}$ carries the factor $v$), the coefficient of $\log|v|$ is the same combination of jets as the step coefficient of (i), hence zero, and the limit does not depend on the time function. (b) (Proved, with the flux contraction and the thin-layer limits of Theorem \claimref{synthesis.dirac-states-restrict-to-null-hypersurfaces-through-the-flux-contraction-and-are-thin-layer-limits-under-the-generator-car}(i), (iii-a).) For every gauge-invariant quasi-free Hadamard state $\omega$, the restricted two-point function through the flux trace is $W_{0}\otimes\id_{K} + r + D_{0,0}$, $D_{0,0}$ smooth; so the restriction through the flux trace has generator scaling degree below one after subtracting $W_{0}\otimes\id_{K}$, with any $\varpi \in (0, 1)$, at every point of every local Rindler horizon, which is clause (b) of Theorem \claimref{synthesis.hadamard-scaling-limit-premise} for the flux-trace restriction. Its statement on the $\epsilon$-regularised restriction is Theorem \claimref{synthesis.restricted-dirac-hadamard-parametrix-on-a-null-hypersurface-is-the-null-vacuum-plus-a-bounded-kernel}(iii); with that bound, the $\epsilon$-regularised restriction differs from the flux-trace restriction by a bounded kernel, which contains a smooth term depending on the time function, nonzero for time functions whose derivative along $k$ varies along the generators; the two do not agree identically.
+\item[(iii)] \emph{(The thin-layer restricted parametrix.)} (a) (Proved.) For the Dirac Hadamard parametrix $G^{+}_{\mathrm{par}}$ (Facts \claimref{synthesis.imported-hadamard-parametrix-of-the-squared-dirac-operator-leads-with-van-vleck-root-times-spin-transport}, \claimref{synthesis.imported-dirac-hadamard-form-propagates-and-adiabatic-states-are-hadamard}(a)), normalised so that $G^{+}_{\mathrm{par}} + G^{-}_{\mathrm{par}} = S$ modulo smooth kernels, the same pullback between $\mathcal{H}$ and $\mathcal{H}_{v}$ in the canonical normalisation has, as $v \to 0$ from either side, the limit $W_{0}\otimes\id_{K} + r$, $W_{0} = \tfrac{I_{4}}{2\pi}(u - u' + I_{4}0)^{-1}$ (numbers are read in $\mathrm{span}\{1, I_{4}\}$ and act on the even values of $V_{\Lambda}$ through the field's unit, right multiplication by $I\sigma_{3}$, for every $m_{0} \ge 0$; a gauge-invariant state is one invariant under $\psi \mapsto \psi e^{I\sigma_{3}\theta}$; at $m_{0} = 0$ left multiplication by $I_{4}$ may be used instead, and the null vacuum is the same state for both, Theorem \claimref{synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share}(i), (iv)), where for each pair of transverse profiles $r(u, u')$ is a bounded function of $(u, u')$, bounded uniformly for profiles bounded in $C^{4}$ with support in a fixed compact set: the $I_{4}0$ is the same from both sides (with the regulator $\sigma + I_{4}\epsilon(t(x) - t(x'))$ of the ordering $\omega(\psi^{*}(x')\psi(x))$, its sign at the light cone is $-\mathrm{sgn}(v)$, and $\sigma_{*}$ carries the factor $v$), the coefficient of $\log|v|$ is the same combination of jets as the step coefficient of (i), hence zero, and the limit does not depend on the time function. (b) (Proved, with the flux contraction and the thin-layer limits of Theorem \claimref{synthesis.dirac-states-restrict-to-null-hypersurfaces-through-the-flux-contraction-and-are-thin-layer-limits-under-the-generator-car}(i), (iii-a).) For every gauge-invariant quasi-free Hadamard state $\omega$, the restricted two-point function through the flux trace is $W_{0}\otimes\id_{K} + r + D_{0,0}$, $D_{0,0}$ smooth; so the restriction through the flux trace has generator scaling degree below one after subtracting $W_{0}\otimes\id_{K}$, with any $\varpi \in (0, 1)$, at every point of every local Rindler horizon, which is clause (b) of Theorem \claimref{synthesis.hadamard-scaling-limit-premise} for the flux-trace restriction. Its statement on the $\epsilon$-regularised restriction is Theorem \claimref{synthesis.restricted-dirac-hadamard-parametrix-on-a-null-hypersurface-is-the-null-vacuum-plus-a-bounded-kernel}(iii); with that bound, the $\epsilon$-regularised restriction differs from the flux-trace restriction by a bounded kernel, which contains a smooth term depending on the time function, nonzero for time functions whose derivative along $k$ varies along the generators; the two do not agree identically.
 \end{enumerate}
 Nothing here uses the field equations or the value of the field strength.
 

@@ -61,6 +61,7 @@ def shell(pp, p1, p2, m0):
 
 
 def check_good_part_projector_drops_the_mass():
+    premise("synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share")  # the unit of the generator field values and the one null vacuum
     _premises()
     GA.check("Lambda(m) = m k / 4", GA.eq(LAM, GA.scal(F(1, 4), mul(M_NULL, K_NULL))))
     GA.check("Lambda(m) is idempotent", GA.eq(mul(LAM, LAM), LAM))

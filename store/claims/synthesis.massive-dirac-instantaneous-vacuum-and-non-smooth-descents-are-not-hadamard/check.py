@@ -190,6 +190,71 @@ def check_pauli_two_level_bloch_form():
     return True
 
 
+def check_sector_unit_is_the_right_unit_of_the_even_form():
+    """The unit of the two-level system is right multiplication by I sigma_3 = g2 g1 on the even-form field;
+    left multiplication by I_4 anticommutes with the mass part of the mode operator."""
+    sq = GA.sig(1, 3)
+    g = [GA.gen(i) for i in range(4)]
+
+    def prod(*xs):
+        r = xs[0]
+        for x in xs[1:]:
+            r = GA.mul(r, x, sq)
+        return r
+
+    one = GA.sc(1)
+    I4 = prod(g[0], g[1], g[2], g[3])
+    unit = prod(g[2], g[1])                      # I sigma_3
+    ok = GA.eq(unit, prod(I4, g[3], g[0])) and GA.eq(prod(unit, unit), GA.sc(-1))
+    unit_inv = GA.neg(unit)
+    even = [one, I4] + [prod(g[a], g[b]) for a in range(4) for b in range(a + 1, 4)]
+    ok = ok and len(even) == 8
+    for kv, Mv in (((Fr(1), Fr(2), Fr(-3)), Fr(5)), ((Fr(2, 3), Fr(0), Fr(1)), Fr(-7, 2))):
+        kap = GA.add(*[GA.scal(kv[a], g[a + 1]) for a in range(3)])
+        k2 = sum(c * c for c in kv)
+
+        def A0(x):
+            return prod(g[0], x, g[0], unit_inv)
+
+        def Bk(x):
+            return prod(g[0], kap, x, unit_inv)
+
+        def G(x):
+            return GA.add(GA.scal(Mv, A0(x)), Bk(x))
+
+        def H3(x):
+            return prod(A0(x), unit)
+
+        def H1(x):
+            return prod(Bk(x), unit)
+
+        def H2(x):
+            return prod(H3(H1(x)), unit_inv)
+
+        def H2_left(x):
+            return GA.neg(prod(I4, H3(H1(x))))
+
+        for x in even:
+            ok = ok and GA.eq(G(G(x)), GA.scal(-(k2 + Mv * Mv), x))
+            # the right unit commutes with both parts of the mode operator
+            ok = ok and GA.eq(A0(prod(x, unit)), prod(A0(x), unit)) and GA.eq(Bk(prod(x, unit)), prod(Bk(x), unit))
+            # left I_4 anticommutes with the mass part and commutes with the momentum part
+            ok = ok and GA.eq(A0(prod(I4, x)), GA.neg(prod(I4, A0(x)))) and GA.eq(Bk(prod(I4, x)), prod(I4, Bk(x)))
+            # Pauli triple over the right unit: s3 the mass part, k s1 the momentum part
+            ok = ok and GA.eq(H3(H3(x)), x) and GA.eq(H1(H1(x)), GA.scal(k2, x))
+            ok = ok and GA.eq(H3(H1(x)), GA.neg(H1(H3(x))))
+            ok = ok and GA.eq(H2(H2(x)), GA.scal(k2, x))
+            ok = ok and GA.eq(H2(H3(x)), GA.neg(H3(H2(x)))) and GA.eq(H2(H1(x)), GA.neg(H1(H2(x))))
+            # with left I_4 in place of the unit the third member commutes with the mass part: no triple
+            ok = ok and GA.eq(H2_left(H3(x)), H3(H2_left(x)))
+        # so left I_4 does not commute with the mode operator when M is not zero
+        ok = ok and any(not GA.eq(G(prod(I4, x)), prod(I4, G(x))) for x in even)
+        # and it does at M = 0
+        ok = ok and all(GA.eq(Bk(prod(I4, x)), prod(I4, Bk(x))) for x in even)
+    GA.check("sector unit is right multiplication by I sigma_3; left I_4 anticommutes with the mass part", ok)
+    return ok
+
+
 def check_adiabatic_series_solves_the_bloch_equation():
     assert C[1] == [{}, {}, M]
     assert C[2] == [pscale(pmul(M, M), Fr(-1, 2)), pscale(mono(1), Fr(1, 2)), {}]

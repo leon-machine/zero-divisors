@@ -27,10 +27,10 @@ about:
 derivations:
 - name: main
   uses:
-  - synthesis.collapse-hole-dirac-modes-near-the-horizon-are-carried-between-ingoing-sheets@2
+  - synthesis.collapse-hole-dirac-modes-near-the-horizon-are-carried-between-ingoing-sheets@3
   - synthesis.horizon-channels-of-scalar-dirac-and-maxwell-fields-are-two-dimensional@2
-  - synthesis.hadamard-state-gives-the-late-time-hawking-state-of-a-collapse-hole@2
-  - synthesis.dirac-states-restrict-to-null-hypersurfaces-through-the-flux-contraction-and-are-thin-layer-limits-under-the-generator-car@4
+  - synthesis.hadamard-state-gives-the-late-time-hawking-state-of-a-collapse-hole@3
+  - synthesis.dirac-states-restrict-to-null-hypersurfaces-through-the-flux-contraction-and-are-thin-layer-limits-under-the-generator-car@5
   - hawking.imported-quasi-free-states-car-algebra@2
   - synthesis.imported-dirac-hadamard-form-propagates-and-adiabatic-states-are-hadamard@3
   - synthesis.imported-gtg-dictionary@2

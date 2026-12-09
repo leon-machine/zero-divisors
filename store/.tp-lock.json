@@ -5065,7 +5065,7 @@
  "descent-lift.imported-descent-modes-univalence-supplied-class": {
   "assumes": [
    "singularity.l-boundary-mode-locality@2",
-   "synthesis.premise-univalence-outside-the-edge-premise@1"
+   "synthesis.premise-univalence-outside-the-edge-premise@2"
   ],
   "credit": [
    [
@@ -7041,7 +7041,7 @@
  },
  "hawking.helicity-lift-joints-itemised": {
   "assumes": [
-   "hawking.joint-j3-s-wave-reduction@4"
+   "hawking.joint-j3-s-wave-reduction@5"
   ],
   "credit": [
    [
@@ -29676,6 +29676,36 @@
   "status": "remark",
   "version": 2
  },
+ "note.synthesis.constructive-status-of-the-continuum-dependent-results": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "question and direction",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "proposal, mathematics and drafting",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "independent review",
+    null
+   ]
+  ],
+  "hash": "13850b3f3b188bfe",
+  "ledger": null,
+  "parts": {
+   "checks": "c3f5c97be96adb97",
+   "proofs": "2ced0a75ebab5a10",
+   "rest": "8ebb91dd5720c8af",
+   "statement": "39f5870500f64c0d"
+  },
+  "status": "remark",
+  "version": 1
+ },
  "note.synthesis.geometric-algebra-as-the-algebra-of-physics": {
   "assumes": [],
   "credit": [
@@ -29822,6 +29852,36 @@
    "proofs": "2ced0a75ebab5a10",
    "rest": "850064cb81f3bd9b",
    "statement": "9a5bbaf7dbe2cd33"
+  },
+  "status": "remark",
+  "version": 1
+ },
+ "note.synthesis.the-tagged-continuum-results-state-only-computable-numbers": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "question and direction",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "proposal, screen and drafting",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "independent review",
+    null
+   ]
+  ],
+  "hash": "25cd465db9e2740b",
+  "ledger": null,
+  "parts": {
+   "checks": "c3f5c97be96adb97",
+   "proofs": "2ced0a75ebab5a10",
+   "rest": "b3f958b6f9860ca3",
+   "statement": "a378ac6a56d6615e"
   },
   "status": "remark",
   "version": 1
@@ -43970,7 +44030,7 @@
  "singularity.number-diagonal-dynamics-models-scrambling-derived": {
   "assumes": [
    "singularity.l-boundary-mode-locality@2",
-   "synthesis.premise-univalence-outside-the-edge-premise@1"
+   "synthesis.premise-univalence-outside-the-edge-premise@2"
   ],
   "credit": [
    [
@@ -44032,7 +44092,7 @@
  },
  "singularity.p-univalence": {
   "assumes": [
-   "synthesis.premise-boundary-state-regular-at-the-edge@3",
+   "synthesis.premise-boundary-state-regular-at-the-edge@4",
    "synthesis.premise-window-reading-of-the-atom-ladders@1"
   ],
   "credit": [
@@ -44265,7 +44325,7 @@
  },
  "singularity.r-regularity-fixed-locus": {
   "assumes": [
-   "synthesis.premise-boundary-state-regular-at-the-edge@3",
+   "synthesis.premise-boundary-state-regular-at-the-edge@4",
    "synthesis.premise-window-reading-of-the-atom-ladders@1"
   ],
   "credit": [
@@ -49941,18 +50001,23 @@
     "Claude Opus 5.5",
     "unit conventions per Leon's rulings of 7 November 2026 (R2, R4)",
     5
+   ],
+   [
+    "Claude Fable 5.2",
+    "restatement of the unit on the generator field values of the massive field: right multiplication by I sigma_3, with the definition of gauge invariance (audit of op.massive-dirac-unit-audit)",
+    6
    ]
   ],
-  "hash": "8ec7bf543ed4f677",
+  "hash": "aa8029369adc4a10",
   "ledger": null,
   "parts": {
-   "checks": "4882a1c40e0c62e2",
-   "proofs": "76fd2db7c206d4d6",
+   "checks": "a4227d5968ff5c8b",
+   "proofs": "c3ea3f3cb88fba33",
    "rest": "5ef59c08a022541a",
-   "statement": "42f7eb55d7b7e369"
+   "statement": "57ffd1f28ac6a58c"
   },
   "status": "proved",
-  "version": 5
+  "version": 6
  },
  "synthesis.c-loc-entropy-clause-curvature-independent-density": {
   "assumes": [],
@@ -50383,6 +50448,31 @@
   },
   "status": "proved",
   "version": 3
+ },
+ "synthesis.chiral-couplings-at-first-order-goldstone-couplings-from-the-masses-and-vector-like-massless-fields": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "5ea248d9a121dc8c",
+  "ledger": null,
+  "parts": {
+   "checks": "bdfe46f53f492ef1",
+   "proofs": "058548326c5febbc",
+   "rest": "3ae2f3aba227a8a2",
+   "statement": "8bd2343c19799451"
+  },
+  "status": "proved",
+  "version": 1
  },
  "synthesis.chsh-bound-for-two-subsystems-of-a-clifford-algebra-by-a-rational-certificate": {
   "assumes": [
@@ -50821,18 +50911,23 @@
     "Claude Opus 5.5",
     "maintainer pass, version 2: hypothesis (G) deleted at every level, the stored gauge-covariance theorem pinned and cited in its place, the collapse theorem repinned at its version 2",
     2
+   ],
+   [
+    "Claude Fable 5.2",
+    "one sentence defining gauge invariance for the Dirac field of mass m_0 > 0 by the charge phase of right multiplication by I sigma_3 (audit of op.massive-dirac-unit-audit)",
+    3
    ]
   ],
-  "hash": "6c76696b69b39cbc",
+  "hash": "6ec4b67938e20ca8",
   "ledger": null,
   "parts": {
    "checks": "88ce32b874e0058e",
    "proofs": "a81f9b07aec68b7e",
    "rest": "f3e4dea33f4dfed7",
-   "statement": "4fe5e77abff7b12c"
+   "statement": "fdcb60a7a0a09eab"
   },
   "status": "proved",
-  "version": 2
+  "version": 3
  },
  "synthesis.collapse-hole-transport-bound-over-all-channels-and-a-smooth-collapse-field": {
   "assumes": [],
@@ -50866,7 +50961,7 @@
  },
  "synthesis.collapse-in-vacuum-regular-at-future-horizon-selects-hawking-temperature": {
   "assumes": [
-   "hawking.joint-j3-s-wave-reduction@4"
+   "hawking.joint-j3-s-wave-reduction@5"
   ],
   "credit": [
    [
@@ -50913,7 +51008,7 @@
  },
  "synthesis.collapsing-hole-flux-from-ground-state-on-the-ingoing-sheet": {
   "assumes": [
-   "hawking.joint-j3-s-wave-reduction@4"
+   "hawking.joint-j3-s-wave-reduction@5"
   ],
   "credit": [
    [
@@ -51271,6 +51366,36 @@
    "statement": "7cc269b911dced5d"
   },
   "status": "postulate",
+  "version": 1
+ },
+ "synthesis.completing-the-switch-tower-adds-every-number-field-and-no-central-scalar": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "idea and direction (the bit as a fermionic switch, a new switch at each level of transport, and whether this leads to the continuum)",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "proposal, mathematics and drafting",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "independent review (the construction of clause (ii), which corrected the first draft's \"no transcendental element\")",
+    null
+   ]
+  ],
+  "hash": "a0435591bb5bff1e",
+  "ledger": null,
+  "parts": {
+   "checks": "2520fb667e41db09",
+   "proofs": "87c825ea3423211d",
+   "rest": "d3b65c89b700e77b",
+   "statement": "0c0e01ecbb1d5942"
+  },
+  "status": "proved",
   "version": 1
  },
  "synthesis.completion-recovers-the-real-clifford-algebras": {
@@ -51992,18 +52117,23 @@
     "Claude Fable 5.2",
     "correction of the quoted reach of the adopted clause in the technical level, the lay level, the one-liner and the proof's reading (the clause as restated: rotations, the boost being the horizon's flow; silent on black-hole fields); clauses (i) to (viii) and the formal level unchanged",
     5
+   ],
+   [
+    "Claude Opus 5.5",
+    "correction: clause (i) checked for every real Lambda (two 11 x 11 minors with roots only at -12 and 12, and the Gram determinant of the four kernel generators), in place of seven sampled values",
+    6
    ]
   ],
-  "hash": "bb9b646f399bce6f",
+  "hash": "d11d21870ef0a934",
   "ledger": null,
   "parts": {
-   "checks": "eab519d26744a9f9",
-   "proofs": "81c76a764060ad00",
+   "checks": "e6036db90e76fa1c",
+   "proofs": "ec36650171515087",
    "rest": "d3b65c89b700e77b",
    "statement": "3eadd8b059aa7b45"
   },
   "status": "proved",
-  "version": 5
+  "version": 6
  },
  "synthesis.de-sitter-horizon-translation-is-conformal-null-rotation": {
   "assumes": [],
@@ -52112,7 +52242,7 @@
  },
  "synthesis.de-sitter-temperature-frozen-point-norm": {
   "assumes": [
-   "synthesis.premise-univalence-outside-the-edge-premise@1",
+   "synthesis.premise-univalence-outside-the-edge-premise@2",
    "synthesis.r-lambda-regularity-cosmological-horizon@5"
   ],
   "credit": [
@@ -52155,7 +52285,7 @@
  },
  "synthesis.de-sitter-temperature-mirror-and-status": {
   "assumes": [
-   "synthesis.premise-univalence-outside-the-edge-premise@1",
+   "synthesis.premise-univalence-outside-the-edge-premise@2",
    "synthesis.r-lambda-regularity-cosmological-horizon@5"
   ],
   "credit": [
@@ -52423,18 +52553,23 @@
     "Claude Opus 5.5",
     "notation: the region of the formal renamed O (calligraphic)",
     5
+   ],
+   [
+    "Claude Fable 5.2",
+    "restatement of the unit on the even spinor values: right multiplication by I sigma_3 for every mass (audit of op.massive-dirac-unit-audit)",
+    6
    ]
   ],
-  "hash": "55d464b86f07addb",
+  "hash": "f021538486809645",
   "ledger": null,
   "parts": {
-   "checks": "78062cf513ac9b25",
-   "proofs": "d0e4de6328962b63",
+   "checks": "750bbfdf26ad5c51",
+   "proofs": "781566160531961f",
    "rest": "62f1e4e5250e685f",
-   "statement": "7e59bef53729ae36"
+   "statement": "0e324471c550df25"
   },
   "status": "proved",
-  "version": 5
+  "version": 6
  },
  "synthesis.dirac-states-restrict-to-null-hypersurfaces-through-the-flux-contraction-and-are-thin-layer-limits-under-the-generator-car": {
   "assumes": [],
@@ -52458,18 +52593,23 @@
     "Claude Opus 5.5",
     "unit pass, every imaginary unit resolved to the geometric-algebra unit it stands for",
     4
+   ],
+   [
+    "Claude Fable 5.2",
+    "one sentence defining gauge invariance for the Dirac field of mass m_0 > 0 by the charge phase of right multiplication by I sigma_3 (audit of op.massive-dirac-unit-audit)",
+    5
    ]
   ],
-  "hash": "16d273973ea0a3b1",
+  "hash": "6f508ddea343b7e2",
   "ledger": null,
   "parts": {
    "checks": "b5fe4272f1ef3b78",
    "proofs": "26b285a591dd017b",
    "rest": "99bf2a2f4232f536",
-   "statement": "481378f3e5bfd32b"
+   "statement": "d2ca3f427b61a0ad"
   },
   "status": "proved",
-  "version": 4
+  "version": 5
  },
  "synthesis.division-gives-the-rationals": {
   "assumes": [],
@@ -52500,6 +52640,31 @@
   },
   "status": "proved",
   "version": 2
+ },
+ "synthesis.double-wedge-state-of-the-dirac-field-on-the-kruskal-field-is-the-null-vacuum-on-both-horizons": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "31b8ebc80e9379a0",
+  "ledger": null,
+  "parts": {
+   "checks": "30d0cd106a4aca34",
+   "proofs": "0f023de1b8c9a11a",
+   "rest": "f3e4dea33f4dfed7",
+   "statement": "7c953162556f9a8f"
+  },
+  "status": "proved",
+  "version": 1
  },
  "synthesis.down-type-126-weight-registered-free-input": {
   "assumes": [],
@@ -52582,6 +52747,31 @@
    "proofs": "d07fcdbc0d3724fd",
    "rest": "d3b65c89b700e77b",
    "statement": "96b883a1fda335f6"
+  },
+  "status": "proved",
+  "version": 1
+ },
+ "synthesis.edge-premise-and-univalence-on-the-de-sitter-static-patch-from-a-stationary-hadamard-state": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "45eff36663500fd1",
+  "ledger": null,
+  "parts": {
+   "checks": "5f1068e6de0dcd3a",
+   "proofs": "e40415829aa1fff7",
+   "rest": "9372d763f5d92802",
+   "statement": "8e90adfcd19e790a"
   },
   "status": "proved",
   "version": 1
@@ -52710,7 +52900,7 @@
  },
  "synthesis.electron-positron-to-muon-pairs-in-the-spacetime-algebra-lsz-tree-cross-section-and-one-loop-unitarity": {
   "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@5"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@6"
   ],
   "credit": [
    [
@@ -53457,18 +53647,23 @@
     "Claude Opus 5.5",
     "notation: the smooth kernels of (iii) and (iv) renamed S and S_omega",
     6
+   ],
+   [
+    "Claude Fable 5.2",
+    "one sentence defining gauge invariance for the Dirac field of mass m_0 > 0 by the charge phase of right multiplication by I sigma_3 (audit of op.massive-dirac-unit-audit)",
+    7
    ]
   ],
-  "hash": "c6b10adc1995cfbf",
+  "hash": "b9d1a5107f3c15dc",
   "ledger": null,
   "parts": {
    "checks": "1e09ac346d5cb7c9",
    "proofs": "cd46d2eeb79272c1",
    "rest": "f3e4dea33f4dfed7",
-   "statement": "7db3550fe6417c23"
+   "statement": "b656f14e5463bf6e"
   },
   "status": "proved",
-  "version": 6
+  "version": 7
  },
  "synthesis.field-strength-heat-kernel-coefficients-of-the-dark-towers-fix-no-scale-ratio": {
   "assumes": [],
@@ -54601,18 +54796,28 @@
     "Claude Opus 5.5",
     "proposal, proof and drafting",
     null
+   ],
+   [
+    "Claude Fable 5.2",
+    "restatement of the carrier unit in clause (iv) for a field of mass m_0 > 0: the restriction of right multiplication by I sigma_3, with gauge invariance meant for it (audit of op.massive-dirac-unit-audit); the wording of clause (v) on its realisation by the double-wedge state and the residue (HHI-D)",
+    2
+   ],
+   [
+    "Claude Opus 5.5",
+    "maintainer pass: the unit restatement of clause (iv) and the realisation sentences of clause (v) merged into one version 2",
+    2
    ]
   ],
-  "hash": "24638edfec063151",
+  "hash": "34f6de2789e510c8",
   "ledger": null,
   "parts": {
-   "checks": "a2a74b4d6c4d25fc",
-   "proofs": "f982026214f1351a",
+   "checks": "5e91eb5e19e51045",
+   "proofs": "a9b899f92b320698",
    "rest": "f3e4dea33f4dfed7",
-   "statement": "34f44ed6a1a744ab"
+   "statement": "37b8fb83ffc65f34"
   },
   "status": "proved",
-  "version": 1
+  "version": 2
  },
  "synthesis.hadamard-condition-leaves-the-deposit-spectrum-free-on-bounded-bands": {
   "assumes": [],
@@ -54661,18 +54866,23 @@
     "Claude Fable 5.2",
     "restatement of the paragraph on the descent's normal form: the radiation-type descent hypothesis is stated for a Cauchy collar only; the premise (HD) itself unchanged",
     4
+   ],
+   [
+    "Claude Fable 5.2",
+    "one sentence defining gauge invariance for the Dirac field of mass m_0 > 0 by the charge phase of right multiplication by I sigma_3 (audit of op.massive-dirac-unit-audit)",
+    5
    ]
   ],
-  "hash": "ad253da1b5458732",
+  "hash": "8388f85314c30ea6",
   "ledger": null,
   "parts": {
    "checks": "c3f5c97be96adb97",
    "proofs": "2ced0a75ebab5a10",
    "rest": "bac6642d19709165",
-   "statement": "72189550708ac181"
+   "statement": "6f613d64135831d8"
   },
   "status": "postulate",
-  "version": 4
+  "version": 5
  },
  "synthesis.hadamard-dirac-states-scale-to-the-flat-massless-vacuum-at-every-point-of-a-gravitational-field": {
   "assumes": [],
@@ -54701,18 +54911,23 @@
     "Claude Opus 5.5",
     "GA rewrite (geodesic equation as D-parallelism)",
     6
+   ],
+   [
+    "Claude Fable 5.2",
+    "one sentence defining gauge invariance for the Dirac field of mass m_0 > 0 by the charge phase of right multiplication by I sigma_3 (audit of op.massive-dirac-unit-audit)",
+    7
    ]
   ],
-  "hash": "b41813956b3f17eb",
+  "hash": "95fd8c799be9bb05",
   "ledger": null,
   "parts": {
    "checks": "89bac64d1c53dba3",
    "proofs": "4070b052a8ba9360",
    "rest": "c84760418af24e54",
-   "statement": "227049dcd96ae5c5"
+   "statement": "14767d727fb61440"
   },
   "status": "proved",
-  "version": 6
+  "version": 7
  },
  "synthesis.hadamard-scaling-limit-premise": {
   "assumes": [],
@@ -54746,18 +54961,23 @@
     "Claude Opus 5.5",
     "consistency pass, the region renamed O",
     8
+   ],
+   [
+    "Claude Fable 5.2",
+    "restatement of the unit of the generator field values and of gauge invariance for the field of mass m_0 >= 0: right multiplication by I sigma_3 (audit of op.massive-dirac-unit-audit)",
+    9
    ]
   ],
-  "hash": "2891016fb01aa038",
+  "hash": "548734de20db07fc",
   "ledger": null,
   "parts": {
-   "checks": "f9fa63c4d39b0f1b",
-   "proofs": "49ad7c7b17575dff",
+   "checks": "7f893a88f089c83a",
+   "proofs": "5b778825ff21d846",
    "rest": "f3e4dea33f4dfed7",
-   "statement": "9a86b94915b6c383"
+   "statement": "09ec4b05621a7845"
   },
   "status": "proved",
-  "version": 8
+  "version": 9
  },
  "synthesis.hadamard-state-gives-the-late-time-hawking-state-of-a-collapse-hole": {
   "assumes": [],
@@ -54776,18 +54996,23 @@
     "Claude Opus 5.5",
     "maintainer pass, version 2: hypothesis (G) deleted at every level and the stored gauge-covariance theorem pinned and cited in its place",
     2
+   ],
+   [
+    "Claude Fable 5.2",
+    "one sentence defining gauge invariance for the Dirac field of mass m_0 > 0 by the charge phase of right multiplication by I sigma_3 (audit of op.massive-dirac-unit-audit)",
+    3
    ]
   ],
-  "hash": "b3ffb695666d7b3f",
+  "hash": "a9b69042f3375a90",
   "ledger": null,
   "parts": {
    "checks": "cf2485acd89adc95",
    "proofs": "afdd2c3b16f73747",
    "rest": "f3e4dea33f4dfed7",
-   "statement": "b5c2fcc30a0fff16"
+   "statement": "72e96584eb06f71f"
   },
   "status": "proved",
-  "version": 2
+  "version": 3
  },
  "synthesis.half-integer-weight-array-carries-half-ln2": {
   "assumes": [],
@@ -55798,18 +56023,23 @@
     "Claude Opus 5.5",
     "notation pass, imaginary units resolved by the unit principle",
     3
+   ],
+   [
+    "Claude Fable 5.2",
+    "restatement of the reading of the source's unit on the even spinor values: right multiplication by I sigma_3 for every mass (audit of op.massive-dirac-unit-audit)",
+    4
    ]
   ],
-  "hash": "0ed37e1255b0e3ee",
+  "hash": "fe26c75b8530c3bc",
   "ledger": null,
   "parts": {
    "checks": "c3f5c97be96adb97",
    "proofs": "2ced0a75ebab5a10",
    "rest": "7bca0ce43c1dbb1d",
-   "statement": "7c120e5a2685c1a1"
+   "statement": "7b622928fdb5a1e8"
   },
   "status": "imported",
-  "version": 3
+  "version": 4
  },
  "synthesis.imported-dirac-hadamard-form-propagates-and-adiabatic-states-are-hadamard": {
   "assumes": [],
@@ -56408,6 +56638,11 @@
     "Claude Opus 5.5",
     "consistency pass, outside_ga declared for the source's function space",
     2
+   ],
+   [
+    "Claude Fable 5.2",
+    "restatement of the unit of the cone-data space for the massive field (right I sigma_3; I_4 at m = 0); the imported statements are unchanged",
+    3
    ]
   ],
   "hash": "b0e940a284fbc080",
@@ -56419,7 +56654,7 @@
    "statement": "27cde9c32490a796"
   },
   "status": "imported",
-  "version": 2
+  "version": 3
  },
  "synthesis.imported-harrison-scott-mu-tau-reflection": {
   "assumes": [],
@@ -56442,6 +56677,31 @@
    "proofs": "2ced0a75ebab5a10",
    "rest": "8a304017f520fb90",
    "statement": "5fb54e95913e8de3"
+  },
+  "status": "imported",
+  "version": 1
+ },
+ "synthesis.imported-hartle-hawking-israel-state-of-the-klein-gordon-field-is-hadamard": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal and drafting",
+    null
+   ]
+  ],
+  "hash": "376dc73445077e18",
+  "ledger": null,
+  "parts": {
+   "checks": "c3f5c97be96adb97",
+   "proofs": "2ced0a75ebab5a10",
+   "rest": "f1ae752da9e4caa1",
+   "statement": "d17ee67eac0df068"
   },
   "status": "imported",
   "version": 1
@@ -57723,18 +57983,23 @@
     "Claude Fable 5.2",
     "drafting",
     null
+   ],
+   [
+    "Claude Fable 5.2",
+    "restatement of the axial rotation of clause (ii) with the unit of the massive quark field (right I sigma_3; equivalently one I_4 rotation of the even-form field); the imported statements are unchanged",
+    2
    ]
   ],
-  "hash": "db0373db9ab10e1e",
+  "hash": "88d1eb294343232f",
   "ledger": null,
   "parts": {
    "checks": "c3f5c97be96adb97",
    "proofs": "2ced0a75ebab5a10",
    "rest": "6eb1437c1f6755a1",
-   "statement": "787e4fb79114d244"
+   "statement": "31b8f4b9447a3a23"
   },
   "status": "imported",
-  "version": 1
+  "version": 2
  },
  "synthesis.imported-pinsker-inequality": {
   "assumes": [],
@@ -59503,6 +59768,31 @@
   "status": "proved",
   "version": 1
  },
+ "synthesis.killing-bounded-module-at-a-static-centre-wall-type-and-completion": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "77db1bfed7c42720",
+  "ledger": null,
+  "parts": {
+   "checks": "5c54980206729b29",
+   "proofs": "266cdfaa0ef7aac7",
+   "rest": "5c0e3fa11c0d9870",
+   "statement": "99ebc5405858f600"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.killing-clock-weights-binary-residue": {
   "assumes": [],
   "credit": [
@@ -59690,22 +59980,37 @@
     "Claude Opus 5.5",
     "maintainer pass, restatement retiring (K3) and citing the results of 4 December 2026 for what of the interacting clause they cover",
     5
+   ],
+   [
+    "Leon Butler",
+    "decision of 9 December 2026 (D4): chiral couplings and the two doublets merged into one item, colour marked as covered by the Hurth import, the adiabatic-limit clause dropped",
+    6
+   ],
+   [
+    "Claude Fable 5.2",
+    "drafting of version 6: the list of what remains premised restated, the interacting clause stated as formal series with the switching function kept",
+    6
+   ],
+   [
+    "Claude Opus 5.5",
+    "maintainer pass: version 6 applied, with the one-loop ghost-loop pointer in item (1) of what is covered",
+    6
    ]
   ],
-  "hash": "557a02f0a2004b5a",
+  "hash": "258d65b56f9926c7",
   "ledger": null,
   "parts": {
    "checks": "c3f5c97be96adb97",
    "proofs": "2ced0a75ebab5a10",
    "rest": "fc42fa34a35160e7",
-   "statement": "bee3fded42b32eed"
+   "statement": "b0f1ad6e405a95a9"
   },
   "status": "postulate",
-  "version": 5
+  "version": 6
  },
  "synthesis.krein-quartet-drops-from-the-induced-einstein-hilbert-coefficient-only-under-a-regulator-that-treats-it-alike": {
   "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@5"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@6"
   ],
   "credit": [
    [
@@ -60813,18 +61118,23 @@
     "Claude Fable 5.2",
     "dated note: the radiation-type descent hypothesis is stated for a Cauchy collar only; the remark on a radiation-type origin is marked as a statement about the wall itself; no clause changed",
     5
+   ],
+   [
+    "Claude Fable 5.2",
+    "restatement of the unit of the two-level mode equation: right multiplication by I sigma_3 on the even-form field, left I_4 only at M = 0; a check of it added; no clause, number or verdict changed",
+    6
    ]
   ],
-  "hash": "a08dea89a8b62c96",
+  "hash": "5c4712bc7bb40bff",
   "ledger": null,
   "parts": {
-   "checks": "eb76a069024b1d7a",
-   "proofs": "c57b757e21c359d8",
+   "checks": "4a004ba256680072",
+   "proofs": "26413e87421a2d6e",
    "rest": "36880587349d3e5c",
-   "statement": "9ae3536862f80acc"
+   "statement": "8510fd019ef7fab1"
   },
   "status": "proved",
-  "version": 5
+  "version": 6
  },
  "synthesis.massless-composites-de-sitter-conformal-boundary": {
   "assumes": [],
@@ -61390,7 +61700,7 @@
  },
  "synthesis.no-single-curvature-coupling-serves-the-sakharov-zero-and-the-kasner-tilt": {
   "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@5"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@6"
   ],
   "credit": [
    [
@@ -61902,9 +62212,34 @@
   "status": "proved",
   "version": 4
  },
+ "synthesis.one-loop-gauge-field-self-energy-at-gauge-parameter-one-ghost-loop-and-slavnov-taylor-logarithms": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "3e29fcb2aafb85ef",
+  "ledger": null,
+  "parts": {
+   "checks": "b814fb80ac75d4e6",
+   "proofs": "66edee519977fca7",
+   "rest": "3ae2f3aba227a8a2",
+   "statement": "4172664ee6554f44"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.one-loop-qed-in-the-spacetime-algebra": {
   "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@5"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@6"
   ],
   "credit": [
    [
@@ -61951,7 +62286,7 @@
  },
  "synthesis.one-loop-running-coefficients-from-spacetime-algebra-spin-traces": {
   "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@5"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@6"
   ],
   "credit": [
    [
@@ -62023,7 +62358,7 @@
  },
  "synthesis.one-loop-self-energy-and-vertex-extend-with-the-ward-identity-holding-at-a-common-cut-off-length": {
   "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@5"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@6"
   ],
   "credit": [
    [
@@ -62050,7 +62385,7 @@
  },
  "synthesis.one-loop-vacuum-polarisation-extends-without-a-regulator-and-ward-preserving-extensions-differ-only-by-the-renormalisation-constants": {
   "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@5"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@6"
   ],
   "credit": [
    [
@@ -62345,18 +62680,23 @@
     "Claude Fable 5.2",
     "hypothesis (H1) of the Reading replaced by a uses edge to the stored spectral-asymmetry result; no clause changed",
     2
+   ],
+   [
+    "Claude Opus 5.5",
+    "maintainer pass, cross-reference in the proof of clause (v) to the stable rung-count result",
+    3
    ]
   ],
-  "hash": "faa03207256d9dd7",
+  "hash": "728c6eedc9ec17fc",
   "ledger": null,
   "parts": {
    "checks": "a2825ef2de8712d7",
-   "proofs": "2f6bdc86ca8e8cdb",
+   "proofs": "0916976589f44728",
    "rest": "d3b65c89b700e77b",
    "statement": "bc8f10275854360b"
   },
   "status": "proved",
-  "version": 2
+  "version": 3
  },
  "synthesis.order-of-the-central-wall-in-the-killing-profile-charge-makes-it-second-order": {
   "assumes": [],
@@ -63206,18 +63546,33 @@
     "Claude Opus 5.5",
     "maintainer pass, version 3: the premise restated as the Hadamard conditions on the field's state, the clauses on the carrier recorded as their consequences (eternal hole in a Kruskal gauge; collapse holes in the scaling limit for all channels), (G) dropped, the sentence on one flat chart withdrawn for the Schwarzschild field",
     3
+   ],
+   [
+    "Claude Fable 5.2",
+    "drafted restatement of the carrier unit where the carrier is the restriction of a massive Dirac field (right multiplication by I sigma_3); what the premise asserts is unchanged by it",
+    4
+   ],
+   [
+    "Leon Butler",
+    "decision of 9 December 2026 (D1): for the eternal hole the premise is stationarity and a bounded remainder at the edge, the Hadamard condition (Had-K) a sufficient condition and not the premise; the unit parenthesis folded into the same version",
+    4
+   ],
+   [
+    "Claude Fable 5.2",
+    "drafted the eternal branch of version 4: (Stat) and a bounded remainder at the edge, realised by the double-wedge state, with (HHI-D) named as the open residue; merged with the unit parenthesis; the collapse branch unchanged",
+    4
    ]
   ],
-  "hash": "80c90829d4a90107",
+  "hash": "af8c30a48610084f",
   "ledger": null,
   "parts": {
    "checks": "c3f5c97be96adb97",
    "proofs": "2ced0a75ebab5a10",
    "rest": "c0df8cdcc9eedc62",
-   "statement": "b01e19a06a73e58d"
+   "statement": "7accde8ec1a4d4f3"
   },
   "status": "postulate",
-  "version": 3
+  "version": 4
  },
  "synthesis.premise-canonical-pair-on-the-two-null-directions": {
   "assumes": [],
@@ -63381,18 +63736,28 @@
     "Claude Fable 5.2",
     "maintainer drafting",
     null
+   ],
+   [
+    "Leon Butler",
+    "decision of 9 December 2026 (D4): clause (a) reworded to the de Sitter residue (W$_{\\Lambda}$), no new postulate",
+    2
+   ],
+   [
+    "Claude Fable 5.2",
+    "drafting of version 2: clause (a) restated as the window reading (W$_{\\Lambda}$) with flow invariance or a static-time mean; clause (b) unchanged",
+    2
    ]
   ],
-  "hash": "47b93c36c01f5f03",
+  "hash": "65daea71d36f4f6b",
   "ledger": null,
   "parts": {
    "checks": "c3f5c97be96adb97",
    "proofs": "2ced0a75ebab5a10",
    "rest": "f8ce3136a40df8d6",
-   "statement": "ee7536e63715e289"
+   "statement": "30a188bb077fb55f"
   },
   "status": "postulate",
-  "version": 1
+  "version": 2
  },
  "synthesis.premise-window-reading-of-the-atom-ladders": {
   "assumes": [],
@@ -63986,18 +64351,23 @@
     "Claude Fable 5.2",
     "proposal, proof and drafting",
     null
+   ],
+   [
+    "Claude Fable 5.2",
+    "restatement of the carrier unit under hypothesis (d) with a massive field: the restriction of right multiplication by I sigma_3, not left I_4; a check added; no clause changed",
+    2
    ]
   ],
-  "hash": "bf6ca27b72a23233",
+  "hash": "13557274697127ab",
   "ledger": null,
   "parts": {
-   "checks": "01824d5387f983e7",
-   "proofs": "b8eb06cc98cac739",
+   "checks": "6c08af76f8ce9f60",
+   "proofs": "b2bca9e3c9ced140",
    "rest": "5ef59c08a022541a",
-   "statement": "5adab9c5ed1961f7"
+   "statement": "898c2544ce3ff2b3"
   },
   "status": "proved",
-  "version": 1
+  "version": 2
  },
  "synthesis.radical-normal-tame-wall-is-a-regular-initial-surface-whose-smoothness-selects-no-state": {
   "assumes": [],
@@ -64280,7 +64650,7 @@
  },
  "synthesis.residue-from-mode-entropy": {
   "assumes": [
-   "synthesis.premise-univalence-outside-the-edge-premise@1",
+   "synthesis.premise-univalence-outside-the-edge-premise@2",
    "synthesis.r-lambda-regularity-cosmological-horizon@5"
   ],
   "credit": [
@@ -64426,6 +64796,31 @@
   "status": "proved",
   "version": 1
  },
+ "synthesis.rotation-gauge-residue-at-a-charged-centre-and-its-relations-with-the-maxwell-stress": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "e8c316aae294db99",
+  "ledger": null,
+  "parts": {
+   "checks": "e8feb343c93a1281",
+   "proofs": "7162f98cc5bde6da",
+   "rest": "36880587349d3e5c",
+   "statement": "52e4ba41d6f47467"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.rotation-weight-of-the-slot-operators-and-the-spin-route-to-slot-statistics": {
   "assumes": [],
   "credit": [
@@ -64500,6 +64895,31 @@
   },
   "status": "proved",
   "version": 2
+ },
+ "synthesis.rung-count-on-sides-with-few-positive-directions-is-a-stable-invariant-of-the-dying-line": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "5ee07e4e2869b940",
+  "ledger": null,
+  "parts": {
+   "checks": "f4e5603242f9f6cf",
+   "proofs": "cf0cf48fa27058f8",
+   "rest": "041e5e93613c38a1",
+   "statement": "9f918130bdae60fb"
+  },
+  "status": "proved",
+  "version": 1
  },
  "synthesis.rung-field-charged-pair-decouples-from-fermions-under-conjugate-reading": {
   "assumes": [],
@@ -64765,7 +65185,7 @@
  },
  "synthesis.rung-field-quartics-run-to-strong-coupling-within-a-few-tev-on-the-transmutation-branch": {
   "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@5"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@6"
   ],
   "credit": [
    [
@@ -64782,18 +65202,23 @@
     "Claude Opus 5.5",
     "notation pass, imaginary unit written as the geometric-algebra pseudoscalar",
     3
+   ],
+   [
+    "Claude Opus 5.5",
+    "restatement of clause (v): the floating-point range replaced by validated (interval) brackets at four spectra and a certified floor, the range of the scan corrected; two validated checks added",
+    4
    ]
   ],
-  "hash": "336a0f5d9933550f",
+  "hash": "660295f82a99a132",
   "ledger": null,
   "parts": {
-   "checks": "3014e044e348c0b7",
-   "proofs": "25aa01fd66656b34",
+   "checks": "972f026390be02bc",
+   "proofs": "5de6f3a7f5a82637",
    "rest": "63f3946a4c9b61ea",
-   "statement": "02ea336f2a2a12c0"
+   "statement": "b6fe955ece9e8807"
   },
   "status": "proved",
-  "version": 3
+  "version": 4
  },
  "synthesis.rung-unit-is-frame-boost": {
   "assumes": [],
@@ -64966,6 +65391,36 @@
    "proofs": "e7436351afe917b1",
    "rest": "36880587349d3e5c",
    "statement": "970f0470a8809cf4"
+  },
+  "status": "proved",
+  "version": 1
+ },
+ "synthesis.scalar-turns-of-the-switch-tower-are-constructible-and-pi-is-the-rotor-parameter": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "idea and direction (whether pi, expressible as an infinite series, is reached by the switch tower)",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "proposal, mathematics and drafting",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "independent review (the rotor of order fourteen without scalar components, clause (ii), which corrected the first draft)",
+    null
+   ]
+  ],
+  "hash": "0ddf0186a4c74981",
+  "ledger": null,
+  "parts": {
+   "checks": "edb61b0a57db3cf8",
+   "proofs": "e98e20beef3af1fa",
+   "rest": "d3b65c89b700e77b",
+   "statement": "5b9e91792625fb05"
   },
   "status": "proved",
   "version": 1
@@ -65614,7 +66069,7 @@
  "synthesis.slot-module-makes-the-faces-separate-composites-and-leaves-the-generation-number-free": {
   "assumes": [
    "standard-model.slot-module-hypothesis@5",
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@5"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@6"
   ],
   "credit": [
    [
@@ -65841,18 +66296,23 @@
     "Claude Opus 5.5",
     "notation pass, imaginary unit written as the geometric-algebra pseudoscalar",
     3
+   ],
+   [
+    "Claude Fable 5.2",
+    "one sentence fixing the ideal on which the right unit acts, so that it is the unit of the massive field (right I sigma_3 on the even form); no clause changed",
+    4
    ]
   ],
-  "hash": "28b628f1a2262900",
+  "hash": "cd429376ea391b58",
   "ledger": null,
   "parts": {
    "checks": "6d3fdd70a605e29d",
    "proofs": "632a48366cc4a6e3",
    "rest": "9b9aa379938f3e2f",
-   "statement": "ac1349be237edd01"
+   "statement": "0e7d64e3cbb7093a"
   },
   "status": "proved",
-  "version": 3
+  "version": 4
  },
  "synthesis.spin10-clause-content-is-the-neutral-singlet-choice": {
   "assumes": [],
@@ -67271,7 +67731,7 @@
  },
  "synthesis.two-loop-qed-in-the-spacetime-algebra-continued-in-dimension-gives-the-second-beta-coefficient": {
   "assumes": [
-   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@5"
+   "synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@6"
   ],
   "credit": [
    [
@@ -67392,6 +67852,31 @@
    "proofs": "a8c0f49095d49ace",
    "rest": "33009deb10105397",
    "statement": "e60541e3333e8c3c"
+  },
+  "status": "proved",
+  "version": 1
+ },
+ "synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction (the decision of 4 December 2026 on the unit of the massive Dirac field in the even form, the audit and its attack items)",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "02d1fda28096de72",
+  "ledger": null,
+  "parts": {
+   "checks": "7871ae772b74584c",
+   "proofs": "6c0288468d76f012",
+   "rest": "22cd46a92ec6fa2c",
+   "statement": "4356e78fa0639a83"
   },
   "status": "proved",
   "version": 1
@@ -67537,6 +68022,36 @@
   },
   "status": "proved",
   "version": 3
+ },
+ "synthesis.unital-fields-of-the-switch-tower-have-two-power-degree": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "idea and direction (the bit as a fermionic switch, a new switch at each level of transport, and whether this leads to the continuum)",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "proposal, mathematics and drafting",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "independent review (corrected the first draft's claim that the unital subfields are exactly the fields of two-power degree)",
+    null
+   ]
+  ],
+  "hash": "17ff38f6f98a51c8",
+  "ledger": null,
+  "parts": {
+   "checks": "d532cf2d28b38412",
+   "proofs": "955da18588e2333e",
+   "rest": "d3b65c89b700e77b",
+   "statement": "9363668f0de31c37"
+  },
+  "status": "proved",
+  "version": 1
  },
  "synthesis.univalence-even-extension-split": {
   "assumes": [],

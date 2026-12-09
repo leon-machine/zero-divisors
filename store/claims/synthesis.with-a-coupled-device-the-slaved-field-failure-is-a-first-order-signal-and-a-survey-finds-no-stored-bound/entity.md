@@ -28,7 +28,7 @@ derivations:
   - synthesis.set-and-clear-of-a-bit-generate-the-hyperbolic-plane@1
   - field-theory.operator-newtonian-coupling@4
   - synthesis.locality-of-the-attached-free-fields-fixes-their-statistics@5
-  - synthesis.imported-dimock-dirac-car-algebra-on-a-gravitational-field@3
+  - synthesis.imported-dimock-dirac-car-algebra-on-a-gravitational-field@4
   - synthesis.interacting-fields-of-causal-perturbation-theory-keep-the-spin-statistics-connection-at-even-ghost-number@5
   proof: proof-main.tex
 checked_by:

@@ -558,6 +558,7 @@ def flat_step(u, up, yp, cubic, mutate=None):
 
 # ================================================================== checks
 def check_projector_algebra_of_the_null_trace():
+    premise("synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share")  # the unit of the generator field values and the one null vacuum
     premise("synthesis.imported-gtg-dictionary")
     premise("synthesis.bulk-hadamard-states-restrict-to-the-generator-condition-on-flat-null-planes")
     k = KA

@@ -4099,3 +4099,12 @@ GerardStoskopf2022:
   doi: 10.1142/S0129055X22500088
   first_in: synthesis
   latex: 'C. G\''erard and T. Stoskopf, Hadamard states for quantized Dirac fields on Lorentzian manifolds of bounded geometry, Rev. Math. Phys. (2022); arXiv:2108.11630.'
+Gerard2016HHI:
+  citation: 'C. Gérard, On the Hartle-Hawking-Israel states for spacetimes with static bifurcate Killing horizons, arXiv:1608.06739 (2016; version 4, 2018).'
+  first_in: synthesis
+  latex: 'C. G\''erard, On the Hartle-Hawking-Israel states for spacetimes with static bifurcate Killing horizons, arXiv:1608.06739 (2016).'
+Sanders2015:
+  citation: 'K. Sanders, On the construction of Hartle-Hawking-Israel states across a static bifurcate Killing horizon, Lett. Math. Phys. 105 (2015), 575--640; arXiv:1310.5537.'
+  doi: 10.1007/s11005-015-0745-2
+  first_in: synthesis
+  latex: 'K. Sanders, On the construction of Hartle-Hawking-Israel states across a static bifurcate Killing horizon, Lett. Math. Phys. 105 (2015), 575--640; arXiv:1310.5537.'

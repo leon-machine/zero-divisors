@@ -317,9 +317,19 @@ on the radial atom, $I_5$ and $I_7$ for complexifications):
   (`synthesis.unit-i4-keeps-its-three-properties-only-in-dimension-zero-mod-four`),
   so a continuation in dimension keeps the right unit, not the left one.
   On a massive Dirac line the field theory's unit is the right unit $xI_4$; Hestenes' unit is the
-  right factor $I\sigma_3 = \gamma_2\gamma_1$. They are not identified; the store relates them only
-  on massless modes, $L_{I_4} = -\Gamma R_{I\sigma_3}$
-  (`synthesis.massless-frequency-sign-relative-to-i4-is-not-the-chirality` (ii)).
+  right factor $I\sigma_3 = \gamma_2\gamma_1$. On a left ideal they are one map (9 December 2026):
+  with $q = \tfrac12(1 + \sigma_3)$ and $w = (1 + \gamma_0)q$, the bispinor form $\psi \mapsto \psi w$
+  is a real-linear bijection of the even field onto the left ideal $\Cl(1,3)q$, commuting with every
+  left multiplication, and $(\psi I\sigma_3)w = (\psi w)I_4$: on that ideal the right unit $xI_4$ of the
+  stored bispinor kernels is right multiplication by $I\sigma_3$ on the even field, for every mass and
+  with the sign of the stored Dirac line $S(k) = (k - m)^{-1}$; on the other ideal
+  $\Cl(1,3)\tfrac12(1 - \sigma_3)$ it is minus it
+  (`synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share` (iii)).
+  Left $I_4$ is not that unit but a chirality-type element: $L_{I_4} = -\Gamma R_{I\sigma_3}$, and
+  $\Gamma$ (like $I_4$) reverses the mass, so the classes of gauge-invariant states for the two units
+  differ at every mass, a state invariant under the charge phase being $I_4$-invariant only if its
+  symbol commutes with $\Gamma$ (the same result, (ii), (v); on massless modes
+  `synthesis.massless-frequency-sign-relative-to-i4-is-not-the-chirality` (ii)).
   *The massive Dirac field in the even form (Leon's decision, 4 December 2026).* For the
   massive Dirac field written as an even multivector field, $D\psi\,I\sigma_3 = m\psi e_0$
   (Hestenes' form), the complex unit is right multiplication by $I\sigma_3$, not $I_4$. Right
@@ -332,9 +342,9 @@ on the radial atom, $I_5$ and $I_7$ for complexifications):
   extraction note, decision (3), recomputed in review; every map in that result is a left multiplication or a
   displacement, so it holds with either unit). The rule above for a massive Dirac line in a loop,
   the unit as a coefficient in front of the product with numerator $k + m$, concerns the numbers
-  of amplitudes and is not changed by this decision. Stored results that read the numbers of the massive even field
-  in $\mathrm{span}\{1, I_4\}$ are not restated here; they are listed for audit in
-  `op.massive-dirac-unit-audit`.
+  of amplitudes and is not changed by this decision. The stored results that read the numbers of the massive even
+  field in $\mathrm{span}\{1, I_4\}$ were audited on 9 December 2026 and restated with right $I\sigma_3$ where the
+  values of the field are concerned; no stored conclusion changed (`op.massive-dirac-unit-audit`).
 - **Chiral loops (2 November 2026).** The chirality element of a chiral loop is
   $\gamma_5 = iI_4$: the $I_4$ is the four-dimensional pseudoscalar
   $\gamma_0\gamma_1\gamma_2\gamma_3$ acting by left multiplication inside the

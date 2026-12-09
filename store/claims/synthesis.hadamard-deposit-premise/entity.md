@@ -1,7 +1,7 @@
 ---
 id: synthesis.hadamard-deposit-premise
 kind: claim
-version: 4
+version: 5
 title: '(HD), the Hadamard deposit premise'
 status: postulate
 region: synthesis
@@ -21,11 +21,19 @@ credit:
   role: 'restatement of the paragraph on the descent''s normal form: the radiation-type descent hypothesis is stated for a Cauchy collar only; the premise (HD) itself unchanged'
   version: 4
   source: 'maintainer pass of 2026-11-24 (run 2026-11-24-three-routes)'
+- name: Claude Fable 5.2
+  role: 'one sentence defining gauge invariance for the Dirac field of mass m_0 > 0 by the charge phase of right multiplication by I sigma_3 (audit of op.massive-dirac-unit-audit)'
+  version: 5
+  source: run 2026-12-09-promising
 amendments:
 - version: 4
   kind: restatement
   defect: 'the paragraph on the descent''s normal form attached to the radiation-type descent hypothesis three statements about the wall itself (the descent conformally a radical-normal tame wall, Cauchy slices from any collar, M = ma smooth at the origin); these hold for the exact radiation field as a prescribed field, and with the whole expected stress as source that field is not a solution given hypotheses (A) and (E) of the trace-anomaly result; the premise (HD), its equivalent form, what it gives and its refutation condition are unchanged'
   evidence: 'synthesis.trace-anomaly-leaves-no-exact-radiation-field-at-a-tame-wall: check.py::check_no_power_law_origin_is_tame_unless_the_anomaly_vanishes'
+- version: 5
+  kind: restatement
+  defect: 'the statement quantifies over gauge-invariant quasi-free states of a Dirac field whose mass may be positive and writes its numbers with the field theory unit I_4, without saying for which phase the states are invariant; for m_0 > 0 the phase psi -> psi e^{I_4 theta} does not preserve the solutions'
+  evidence: synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share::check.py::check_left_i4_reverses_the_mass_and_right_i_sigma3_keeps_it
 review: draft
 about:
 - obj.synthesis.gtg-flat-spacetime-gauge-fields
@@ -40,6 +48,10 @@ lineage:
   - synthesis.hadamard-condition-leaves-the-deposit-spectrum-free-on-bounded-bands
   - synthesis.hadamard-scaling-limit-premise
 extraction:
+  unit_audit_2026_12_09:
+    by: run 2026-12-09-promising
+    date: '2026-12-09'
+    note: 'Audit of op.massive-dirac-unit-audit (Leon''s decision of 4 December 2026). I_4 stands in this entity only on numbers of kernels, logarithms and regularising shifts, or as the right unit on bispinor values; the defect was that gauge invariance was not defined for m_0 > 0. Restated with right multiplication by I sigma_3 (not a restriction to m_0 = 0) by one sentence at the end of the formal statement. The stored conclusion survives unchanged (synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share, clauses (ii), (iii), cited in text, not pinned; the sentence mentions no generator field or null vacuum, since this premise has neither). No number, check or verdict changes; check.py is unchanged.'
   maintainer_pass_2026_11_24_three_routes:
     by: maintainer-2026-11-24
     date: '2026-11-24'
@@ -87,6 +99,8 @@ extraction:
 \emph{Refutation condition.} The premise is false if either of the following is established: (a) a derivation from the series' premises that the deposited state fails the Hadamard condition on every Cauchy collar of the descent, for example that the descent deposits, for a massive Dirac field, the instantaneous vacuum where $ma' \neq 0$ or a state diagonal over it, or the tracial state (occupation one half at every momentum), or an occupation profile with an infinite moment over the conformal vacuum, or that $M = ma$ is not smooth across the descent (a kink or jump in the scale factor or its derivatives); (b) an observation of a relic free field of the descended phase whose occupation numbers over the vacuum fall off at large momentum no faster than a power, at arbitrarily large momentum, which no Hadamard state has.
 
 \emph{Note (the spin-product selection, 2 November 2026).} One candidate for deriving (HD), selecting the deposit by the Dirac field's own spin product (the Fewster-Lang weighted spin-product state on a collar, the finite-time form of the fermionic projector state; Fact \claimref{synthesis.imported-fewster-lang-spin-product-states-of-the-dirac-field}), is ruled out for massless fields: the spin product is odd under chirality, so the selected state is Hadamard on no open set of any collar on which its operator is injective, torsion included, with occupation one half over the conformal vacuum on Robertson-Walker collars for every weight; for massive fields it is Hadamard only with a smooth time weight (\claimref{synthesis.spin-product-state-of-the-massless-dirac-field-is-odd-under-chirality-and-never-hadamard}). The premise is unchanged.
+\emph{The unit and gauge invariance.} A gauge-invariant state is one invariant under the charge phase $\psi \mapsto \psi e^{I\sigma_{3}\theta}$, right multiplication by the unit that commutes with the massive Dirac operator ($I\sigma_{3} = \gamma_{2}\gamma_{1}$; on bispinor values it is the right unit $x \mapsto xI_{4}$); numbers are written in $\mathrm{span}\{1, I_{4}\}$ and act on the field's values through that unit (Theorem \claimref{synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share}(ii), (iii)). For a massless field left multiplication by $I_{4}$ may be used instead.
+
 ## technical
 The series' field theory on a gravitational field needs a state, and the store's chain from the descent to the later fields lacked one datum: that the state the descent deposits is of the regular, Hadamard kind. This premise supplies it, as an assumption: there is a thin collar after the descent, a neighbourhood of a Cauchy surface, on which the deposited state of the Dirac field and of the scalar fields is Hadamard. Equivalently, its two-point functions differ by smooth kernels from those of an admissible reference vacuum: the conformal vacuum for massless conformally covariant fields where the field is Weyl-flat, and an adiabatic state of infinite order, with the mass term $ma$ smooth, for massive Dirac fields. The occupation profile above that reference is left free; the premise fixes only its high-momentum tail.
 

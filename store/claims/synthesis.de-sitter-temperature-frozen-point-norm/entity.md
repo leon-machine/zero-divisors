@@ -41,7 +41,7 @@ derivations:
   - singularity.descended-form-state-independent@4
   - singularity.kms-uniqueness-factor@6
   assumes:
-  - synthesis.premise-univalence-outside-the-edge-premise@1
+  - synthesis.premise-univalence-outside-the-edge-premise@2
   - synthesis.r-lambda-regularity-cosmological-horizon@5
   proof: proof-main.tex
 checked_by:

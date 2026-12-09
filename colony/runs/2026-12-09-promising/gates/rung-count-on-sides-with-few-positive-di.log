@@ -1,0 +1,4 @@
+  I400  check_wall_form_of_the_stable_criterion_and_the_ranges: pass in 0.05 s
+tp lint: 1 entities, 5 check functions run; 0 error(s), 0 warning(s), 5 info; 1.3 s
+
+synthesis.rung-count-on-sides-with-few-positive-directions-is-a-stable-invariant-of-the-dying-line: 0 error(s), 0 other finding(s); check result: pass

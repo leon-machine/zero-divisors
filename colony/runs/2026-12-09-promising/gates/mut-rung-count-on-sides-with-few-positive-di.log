@@ -1,0 +1,11 @@
+synthesis.rung-count-on-sides-with-few-positive-directions-is-a-stable-invariant-of-the-dying-line
+  check_rotor_is_the_quarter_turn_and_the_twisted_action_has_order_four: 0 of 8 sampled perturbations survive (41 literals; 8 killed by an exception, not an assert) ok
+  check_clifford_multiplication_intertwines_the_twisted_actions: 0 of 8 sampled perturbations survive (39 literals; 8 killed by an exception, not an assert) ok
+  check_real_characters_of_the_twisted_spinor_halves: 1 of 8 sampled perturbations survive (50 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 156 col 9: 2 -> 3   (2, 0): [(4, 0, 0), (0, 0, 2)],
+  check_four_copies_of_the_dying_line_cancel_and_the_line_sits_in_a_trivial_bundle: 4 of 8 sampled perturbations survive (49 literals; 4 killed by an exception, not an assert) ok
+   *survives  line 180 col 27: 0 -> 1   sq = GA.sig(2 * N, 0)
+   *survives  line 181 col 41: 1 -> 2   for coeffs in ([1, 2, -3, 5, 7, -1, 4, 2][: 2 * N], [0, 0, 3, -2, 0, 0, Fr(1, 3), 6][: 2 * N]):
+   *survives  line 181 col 71: 2 -> 3   for coeffs in ([1, 2, -3, 5, 7, -1, 4, 2][: 2 * N], [0, 0, 3, -2, 0, 0, Fr(1, 3), 6][: 2 * N]):
+   *survives  line 192 col 80: 0 -> 1   ok = ok and GA.eq(GA.mul(Fv, Fv, sq), GA.sc(quartic)) and quartic > 0
+  check_wall_form_of_the_stable_criterion_and_the_ranges: 0 of 8 sampled perturbations survive (149 literals; 8 killed by an exception, not an assert) ok

@@ -1,7 +1,7 @@
 ---
 id: synthesis.field-strength-cancels-from-the-leading-null-singularity-of-hadamard-dirac-states-on-null-hypersurfaces
 kind: claim
-version: 6
+version: 7
 title: 'Field strength cancels from the leading null singularity of Hadamard kernels'
 status: proved
 region: synthesis
@@ -29,6 +29,15 @@ credit:
   role: 'notation: the smooth kernels of (iii) and (iv) renamed S and S_omega'
   version: 6
   source: maintainer pass 2026-11-07 (decisions, second round)
+- name: Claude Fable 5.2
+  role: 'one sentence defining gauge invariance for the Dirac field of mass m_0 > 0 by the charge phase of right multiplication by I sigma_3 (audit of op.massive-dirac-unit-audit)'
+  version: 7
+  source: run 2026-12-09-promising
+amendments:
+- version: 7
+  kind: restatement
+  defect: 'the statement quantifies over gauge-invariant quasi-free states of a Dirac field whose mass may be positive and writes its numbers with the field theory unit I_4, without saying for which phase the states are invariant; for m_0 > 0 the phase psi -> psi e^{I_4 theta} does not preserve the solutions'
+  evidence: synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share::check.py::check_left_i4_reverses_the_mass_and_right_i_sigma3_keeps_it
 review: draft
 about:
 - obj.synthesis.gtg-flat-spacetime-gauge-fields
@@ -40,8 +49,8 @@ derivations:
   - synthesis.imported-microlocal-hadamard-condition@2
   - synthesis.imported-dirac-hadamard-form-propagates-and-adiabatic-states-are-hadamard@3
   - synthesis.imported-hadamard-parametrix-of-the-squared-dirac-operator-leads-with-van-vleck-root-times-spin-transport@5
-  - synthesis.imported-dimock-dirac-car-algebra-on-a-gravitational-field@3
-  - synthesis.bulk-hadamard-states-restrict-to-the-generator-condition-on-flat-null-planes@5
+  - synthesis.imported-dimock-dirac-car-algebra-on-a-gravitational-field@4
+  - synthesis.bulk-hadamard-states-restrict-to-the-generator-condition-on-flat-null-planes@6
   - synthesis.microlocal-condition-on-a-generator-gives-the-local-null-ground-state@6
   proof: proof-main.tex
 checked_by:
@@ -74,6 +83,10 @@ lineage:
   - synthesis.weyl-flat-fields-need-no-scaling-limit-premise-and-robertson-walker-generators-see-the-schwarzian
   - synthesis.c-loc-local-horizon-premise
 extraction:
+  unit_audit_2026_12_09:
+    by: run 2026-12-09-promising
+    date: '2026-12-09'
+    note: 'Audit of op.massive-dirac-unit-audit (Leon''s decision of 4 December 2026). I_4 stands in this entity only on numbers of kernels, logarithms and regularising shifts, or as the right unit on bispinor values; the defect was that gauge invariance was not defined for m_0 > 0. Restated with right multiplication by I sigma_3 (not a restriction to m_0 = 0) by one sentence at the end of the formal statement. The stored conclusion survives unchanged (synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share, clauses (i), (iii), (iv), cited in text, not pinned). No number, check or verdict changes; check.py is unchanged.'
   maintainer_pass_decisions_2:
     by: maintainer-2026-11-07
     date: '2026-11-07'
@@ -187,6 +200,8 @@ the flat field's null vacuum (that theorem's (ii) at $m_{0} = 0$), with no corre
 Nothing in (i) to (iii) uses vanishing expansion or shear at $x_{0}$: the conclusions are the same for every geodesic null hypersurface through $x_{0}$ tangent to a given null plane, so the choice of local Rindler horizon does not matter. The computation uses a rotation gauge in which the frame parallel along a generator is the constant background frame ($\Omega(k) = 0$ along it); this is compatible with the gauge $\hb(x_{0}) = 1$, $\Omega(x_{0}) = 0$ of (HS) at $x_{0}$ when $B(x_{0}) = 0$, and the results are gauge-covariant in any case. Clause (b) scales the generator parameter at fixed transverse profiles, so it tests every generator of the cut $u = u_{0}$ in the profiles' support, not $x_{0}$ alone; it needs the Hadamard property near that cut, which the states of (HS), Hadamard on $U$, have.
 
 \emph{Note (later results; added 2 November).} What this result leaves argued is now proved elsewhere in the store, by results that use this one (cited here in text only). The remainder bound of (iv), with the two parts of it named in (ii), that no other term contributes at the order of $(u - u' + I_{4}0)^{-1}\delta^{2}(y - y')$ and that the $\log\epsilon$ terms cancel, is Theorem \claimref{synthesis.restricted-dirac-hadamard-parametrix-on-a-null-hypersurface-is-the-null-vacuum-plus-a-bounded-kernel} ((i) to (iii)), on every piece of a geodesic null hypersurface whose distinct generators are spacelike separated, for every mass. (iii) holds without the cited embedding: the characteristic-data embedding of the generator field is (i) of Theorem \claimref{synthesis.dirac-states-restrict-to-null-hypersurfaces-through-the-flux-contraction-and-are-thin-layer-limits-under-the-generator-car} (the flux contraction), and the smooth-difference statement is its (iii-a). The $\epsilon$-regularised restriction of (ii) depends on the time function by a smooth kernel (Theorem \claimref{synthesis.restricted-dirac-hadamard-parametrix-on-a-null-hypersurface-is-the-null-vacuum-plus-a-bounded-kernel}(ii)): it, and the remainder, are defined for a chosen time function and modulo smooth kernels; the time-function independence of Fact \claimref{synthesis.imported-hadamard-parametrix-of-the-squared-dirac-operator-leads-with-van-vleck-root-times-spin-transport}(c) is a statement about the bulk distributions. Clause (b) of version 2 of (HS) is now part of Theorem \claimref{synthesis.hadamard-scaling-limit-premise}, with Theorem \claimref{synthesis.dirac-causal-propagator-between-nearby-null-leaves-tends-to-the-generator-car-on-every-geodesic-null-hypersurface}. What this result asserts is unchanged.
+
+\emph{The unit and gauge invariance.} A gauge-invariant state is one invariant under the charge phase $\psi \mapsto \psi e^{I\sigma_{3}\theta}$, right multiplication by the unit that commutes with the massive Dirac operator ($I\sigma_{3} = \gamma_{2}\gamma_{1}$; on bispinor values it is the right unit $x \mapsto xI_{4}$); numbers are written in $\mathrm{span}\{1, I_{4}\}$ and act on the even values of the generator field through that unit. At $m_{0} = 0$ left multiplication by $I_{4}$ may be used instead; the null vacuum is the same state for both (Theorem \claimref{synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share}(i), (iii), (iv)).
 
 ## technical
 Clause (b) of the scaling-limit premise (HS) says that near a point of a gravitational field, the state of the Dirac field on the light rays of a local horizon looks like the null vacuum, the state the series' horizon temperature needs. Its stated way to fail is a curvature term at the order of the null singularity. This result shows that the coefficient of that singularity carries no such term, on every null hypersurface built from null geodesics, whatever the field strength along the light rays and however the rays converge or shear.

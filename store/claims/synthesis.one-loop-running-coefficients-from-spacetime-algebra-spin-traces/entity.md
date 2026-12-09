@@ -38,7 +38,7 @@ derivations:
   - standard-model.imported-one-loop-running-trace-ratio@1
   - synthesis.imported-heat-kernel-coefficients-and-background-field-gauge@2
   assumes:
-  - synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@5
+  - synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields@6
   proof: proof-main.tex
 checked_by:
 - kind: check

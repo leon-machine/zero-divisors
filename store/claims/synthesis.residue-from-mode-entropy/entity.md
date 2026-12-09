@@ -39,7 +39,7 @@ derivations:
   - singularity.p-univalence@3
   assumes:
   - synthesis.r-lambda-regularity-cosmological-horizon@5
-  - synthesis.premise-univalence-outside-the-edge-premise@1
+  - synthesis.premise-univalence-outside-the-edge-premise@2
   proof: proof-main.tex
 checked_by:
 - kind: check

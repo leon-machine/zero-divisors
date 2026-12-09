@@ -3,6 +3,10 @@ functions:
     kind: complete
     clauses: ["setting: I = s1 s2 s3 central with I^2 = -1, H^2 = k^2 + M^2, (ab - ba)/2 = I (a x b), so i u' = H u is s' = 2 h x s"]
     omits: "the commutator identity is checked on all basis pairs (complete by bilinearity); H^2 at three rational points; the reduction of the Dirac field on a Robertson-Walker field to the two-level system is cited, not checked"
+  check_sector_unit_is_the_right_unit_of_the_even_form:
+    kind: complete
+    clauses: ["setting: the unit of the two-level system is right multiplication by I sigma_3 on the even-form field; left I_4 anticommutes with the mass part and commutes with the mode operator only at M = 0"]
+    omits: "checked on the eight even blades (complete by linearity) at two rational samples of (k, M); the split of each momentum into two helicity copies is not computed"
   check_adiabatic_series_solves_the_bloch_equation:
     kind: partial
     clauses: ["(i) c_1 = M s3, c_2 = -M^2/2 s1 + M_1/2 s2", "(i) solvability, unit norm, equation residual and weight homogeneity of the series"]
