@@ -1,0 +1,1 @@
+{"t": 1797189493.9075177, "problem": "op.gravitational-field-at-null-momentum", "tokens": 1300000, "outcome": "proved-partial", "proposal": "synthesis.premise-tt-reduced-to-free-field-states-of-positive-norm-on-the-free-first-order-curvature", "verdict": "SOUND WITH FIXES (three entities); (TT) reduced, not derived"}

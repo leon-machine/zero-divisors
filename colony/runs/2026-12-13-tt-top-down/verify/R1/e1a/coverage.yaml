@@ -1,0 +1,34 @@
+functions:
+  check_free_curvatures_are_the_symmetric_trace_free_maps_that_commute_with_the_pseudoscalar:
+    kind: complete
+    clauses:
+    - '(ii) the two descriptions of the space of free curvatures, solved on the basis of the six blades: dimension 10 each and 10 together; the counts 21, 20, 12'
+    - '(i) the curvature of each of the ten symmetric maps at four null momenta is symmetric with no cyclic part; the curvatures have rank 6 and meet the 10-dimensional space in rank 2'
+    omits: 'clause (ii) is complete (a finite computation on a basis); the statements of (i) for every momentum are the proof''s'
+  check_plane_waves_form_one_line_at_null_momentum_and_none_off_the_cone:
+    kind: sampled
+    clauses:
+    - '(iv) real dimension 2 of the solutions of k W(B) = 0 at four null momenta (one of negative frequency), spanned by (f|.) f and I4 (f|.) f with k f = 0 and (f|f) = 0; dimension 0 at four non-null momenta'
+    omits: 'sampled momenta; the statement for every nonzero momentum is the proof''s'
+  check_curvature_of_the_two_free_directions_is_the_line_and_commutes_with_the_stabiliser:
+    kind: sampled
+    clauses:
+    - '(v) the closed form of the curvature of n+, the factor sigma I4 for nx, the rank 2, at four null momenta'
+    - '(v) commutation with the rotation of m1, m2 (cosine 7/25; twice the angle, cosine -527/625) and with three rotors 1 + k v / 2 at each momentum, which move the directions by displacements and fix the curvature'
+    omits: 'one rotation angle and three null rotors at each of four momenta; that these generate the rotors fixing k, and the general statements, are the proof''s'
+  check_free_first_order_field_modulo_displacements_lives_on_the_cone:
+    kind: sampled
+    clauses:
+    - '(vi) kernel of the Ricci map of dimension 4, the displacements, at four non-null momenta, and of dimension 6 at four null momenta'
+    omits: 'sampled momenta; the helicity statement is the proof''s, from clause (v) and the stored photon convention'
+  check_polynomial_solutions_number_n_plus_one_times_n_plus_five:
+    kind: complete
+    clauses:
+    - '(vii) the dimensions 10, 24, 42, 64, 90, 120 for n = 0 to 5 by the direct count and by rank(curvature) - rank(Ricci) on potentials of degree n + 2; the control 6, 16, 30, 48, 70, 96; equality with twice the stored multiplicities'
+    omits: 'n <= 5 only; the count for all n is argued in the proof; no module isomorphism is checked'
+  check_inverted_constant_solution_has_exponent_five:
+    kind: complete
+    clauses:
+    - '(viii) zero gradient for all ten basis maps and all six blades at exponent 5, as polynomial identities; failure at 3, 4, 6 on two basis maps; the Maxwell control at exponent 3'
+    omits: 'that the values lie in the 10-dimensional space is the proof''s (a two-line argument)'
+untouched_premises:
