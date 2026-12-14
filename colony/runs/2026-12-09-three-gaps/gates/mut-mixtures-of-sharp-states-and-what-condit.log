@@ -1,0 +1,16 @@
+synthesis.mixtures-of-sharp-states-and-what-conditioning-on-a-record-leaves-sharp
+  check_compression_by_an_atom_and_conditioning_on_an_atom: 1 of 8 sampled perturbations survive (44 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 231 col 31: 0 -> 1   ok = ok and den != 0
+  check_reduction_step_remainder_is_non_negative_and_annihilates_the_seed: 0 of 8 sampled perturbations survive (52 literals; 8 killed by an exception, not an assert) ok
+  check_sampled_states_are_mixtures_of_at_most_two_to_the_m_atoms: 4 of 8 sampled perturbations survive (20 literals; 4 killed by an exception, not an assert) ok
+   *survives  line 291 col 18: 2 -> 3   for p, q in [(2, 0), (3, 0), (1, 3), (2, 2)]:
+   *survives  line 291 col 29: 0 -> 1   for p, q in [(2, 0), (3, 0), (1, 3), (2, 2)]:
+   *survives  line 291 col 42: 2 -> 3   for p, q in [(2, 0), (3, 0), (1, 3), (2, 2)]:
+   *survives  line 293 col 53: 1 -> 2   b1 = next(b for b in GA.all_blades(p + q)[::-1] if b and dsign(b, sq) == 1)
+  check_one_mode_mixtures_are_not_unique_and_the_commutative_case_is: 2 of 8 sampled perturbations survive (57 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 330 col 50: 3 -> 4   for E in (plus, n[0], orbit_atom(sq, P0, lin((3, ONE), (4, w[0])))):
+   *survives  line 341 col 27: 4 -> 5   for b in range(-3, 4):
+  check_conditioning_a_sharp_state_on_records_keeps_it_sharp_and_weights_multiply: 0 of 8 sampled perturbations survive (45 literals; 8 killed by an exception, not an assert) ok
+  check_mixed_state_conditioned_on_a_record_that_is_not_an_atom_is_sharp_on_no_atom: 1 of 8 sampled perturbations survive (54 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 399 col 54: 2 -> 3   for t0, t1 in [(F(1, 3), F(1, 4)), (F(1, 2), F(1, 2)), (F(1, 3), F(0))]:
+  check_mixture_of_atoms_below_the_records_exists_exactly_without_interference: 0 of 8 sampled perturbations survive (54 literals; 8 killed by an exception, not an assert) ok

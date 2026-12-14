@@ -1544,6 +1544,29 @@
     (the bosonic sectors with massive vectors, the couplings of the physical scalars, higher orders and loops are
     not stored) and for the whole gauge algebra acting together, colour included; for gauge fields with matter on
     gravitational backgrounds; and the Coulomb-gauge loop rules of the abelian comparison.
+
+    (9 December 2026, the broken phase at one loop.) Under the covariant one-loop rules at gauge parameter one
+    (Hypothesis (R)) and an integration invariant under shifts and reflection of the loop momentum (Hypothesis
+    (Sh)), the massive vectors with the two doublets satisfy the one-loop Slavnov-Taylor identity $\Pi(g_{a}(k),
+    g_{b}(-k)) + T(\theta_{a}\theta_{b}v) \simeq 0$ on gauge-direction legs (the vector with polarisation $k$ and
+    the scalar $-\theta_{a}v$), for every invariant potential and every stationary point $v$, with the tadpole kept
+    explicit (proved); it is computed exactly from the diagrams for the two doublets with the stored D-term, where
+    the vector, mixing, scalar and ghost pieces are separately nonzero. Dirac loops with chiral generators satisfy
+    it alone given an equivariant Yukawa map (Hypothesis (Y)), the axial defect $-8a^{2}m^{2}$ of the stored chiral
+    result cancelling against the mixing and Goldstone functions as $8 - 8 - 8 + 8$
+    (\claimref{synthesis.broken-phase-one-loop-slavnov-taylor-identity-of-the-two-doublets-in-the-thooft-feynman-gauge}).
+    The identity holds for every Yukawa pattern and needs no scalar-sector coupling that the store leaves unfixed.
+    For the pure D-term the tree point is not the one-loop stationary point: the tadpole along the flat valley, the
+    stored normal pair, is nonzero, so the identity is stated at the tree point and one-loop statements on the rung
+    field name their expansion point; a renormalised form at the pure D-term point needs a counterterm outside the
+    D-term form
+    (\claimref{synthesis.one-loop-closure-of-the-rung-field-d-term-action-and-the-two-family-couplings}, clause
+    (ii); see op.qft-bosons-and-the-rung-field). (Sh) for the chiral loops is not met by the stored dimensional
+    continuation with $I_{4}$ as the axial element without its finite symmetry-restoring counterterms
+    (\claimref{synthesis.chiral-abelian-loops-with-i4-as-the-bmhv-gamma5-need-finite-symmetry-restoring-counterterms}).
+    Open: the rules (R) themselves, identities with one contracted leg and for vertices, other gauge parameters,
+    finite parts. Standard physics in the series' variables, prior art cited from memory and nothing imported;
+    transport-absent. The success clause is not met and the status is unchanged.
   attack:
     - >-
       The interacting charge: the operator BRST charge of the interacting theory on the Krein space
@@ -1561,7 +1584,9 @@
       left: chiral couplings, the two doublets in the 't Hooft gauge, gauge fields with matter on gravitational
       backgrounds, and the adiabatic limit. (9 December 2026.) Left at one loop: the Dirac line's self-energy and
       vertex with a gauge quantum ($Z_{1F}/Z_{2}$), a general gauge parameter, and the massive vectors with their
-      Goldstone functions in the 't Hooft-Feynman gauge. Left beyond: the weak and hypercharge directions with the
+      Goldstone functions in the 't Hooft-Feynman gauge (the last done later that day for the two-point identity,
+      \claimref{synthesis.broken-phase-one-loop-slavnov-taylor-identity-of-the-two-doublets-in-the-thooft-feynman-gauge}; left of it: one contracted leg, vertices, other gauge parameters, finite parts).
+      Left beyond: the weak and hypercharge directions with the
       two doublets beyond the Dirac sector at first order, the whole algebra together, and gauge fields with
       matter on gravitational backgrounds. Not imported, looked up by abstract only: Kraus, hep-th/9709154
       (electroweak theory to all orders by algebraic renormalisation; its hypotheses not read).
@@ -1607,7 +1632,7 @@
     gauge-invariant non-perturbative definition) and a positive physical space,
     with the scalar sector's BRST included, or a proof that the series cannot
     carry them.
-  entities: [synthesis.field-level-brst-differential-of-the-derived-gauge-fields-is-nilpotent, synthesis.quartet-homotopy-makes-gluon-and-massive-vector-physical-states-positive-at-every-number-of-quanta, synthesis.non-abelian-gauge-fixing-has-gribov-copies-and-the-weak-rotor-lattice-with-doublets-has-a-perimeter-law, synthesis.clifford-conjugation-is-the-twistor-adjoint-and-its-trace-form-is-the-one-particle-gupta-bleuler-form, synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields, synthesis.self-adjoint-brst-charge-needs-a-krein-form-and-the-tower-supplies-the-ghosts, synthesis.weak-factor-rotor-lattice-strong-coupling-area-law, standard-model.gauge-algebra-minimal-massive-composite, synthesis.colour-centre-flux-bounds-polyakov-lines-and-the-leading-glueball-tube, synthesis.a-finite-subgroup-of-colour-shares-its-strong-coupling-expansion-through-link-degree-three, synthesis.colour-triplets-give-the-fundamental-colour-loop-a-perimeter-law-at-strong-coupling, synthesis.gauge-factor-sugawara-parts-satisfy-virasoro-relations-on-the-band, synthesis.field-level-brst-of-the-two-doublets-and-the-thooft-feynman-gauge, synthesis.higgs-sector-brst-does-not-fix-the-breaking-pattern-of-two-doublets, synthesis.exact-window-sugawara-splits-as-lie-brackets-and-the-algebra-of-the-sixteen-channels, synthesis.free-krein-form-and-ghost-pair-forced-by-covariance-gauge-exactness-and-photon-energy, synthesis.ghost-quanta-are-unnecessary-for-free-gauge-fields-and-forced-with-odd-parity-at-second-order, synthesis.positive-physical-space-is-a-rank-condition-kept-by-formal-deformations-and-lost-at-rank-drops, synthesis.tree-tensor-of-a-scalar-line-with-two-gauge-quanta-from-the-stored-density, synthesis.yang-mills-with-dirac-fermions-gauge-invariance-at-first-order-and-at-second-order-tree-level, synthesis.imported-perturbative-gauge-invariance-and-physical-unitarity-of-causal-yang-mills, synthesis.gauge-change-of-the-photon-line-dresses-the-dirac-line-and-shifts-closed-loops, synthesis.one-loop-gauge-field-self-energy-at-gauge-parameter-one-ghost-loop-and-slavnov-taylor-logarithms, synthesis.chiral-couplings-at-first-order-goldstone-couplings-from-the-masses-and-vector-like-massless-fields]
+  entities: [synthesis.field-level-brst-differential-of-the-derived-gauge-fields-is-nilpotent, synthesis.quartet-homotopy-makes-gluon-and-massive-vector-physical-states-positive-at-every-number-of-quanta, synthesis.non-abelian-gauge-fixing-has-gribov-copies-and-the-weak-rotor-lattice-with-doublets-has-a-perimeter-law, synthesis.clifford-conjugation-is-the-twistor-adjoint-and-its-trace-form-is-the-one-particle-gupta-bleuler-form, synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields, synthesis.self-adjoint-brst-charge-needs-a-krein-form-and-the-tower-supplies-the-ghosts, synthesis.weak-factor-rotor-lattice-strong-coupling-area-law, standard-model.gauge-algebra-minimal-massive-composite, synthesis.colour-centre-flux-bounds-polyakov-lines-and-the-leading-glueball-tube, synthesis.a-finite-subgroup-of-colour-shares-its-strong-coupling-expansion-through-link-degree-three, synthesis.colour-triplets-give-the-fundamental-colour-loop-a-perimeter-law-at-strong-coupling, synthesis.gauge-factor-sugawara-parts-satisfy-virasoro-relations-on-the-band, synthesis.field-level-brst-of-the-two-doublets-and-the-thooft-feynman-gauge, synthesis.higgs-sector-brst-does-not-fix-the-breaking-pattern-of-two-doublets, synthesis.exact-window-sugawara-splits-as-lie-brackets-and-the-algebra-of-the-sixteen-channels, synthesis.free-krein-form-and-ghost-pair-forced-by-covariance-gauge-exactness-and-photon-energy, synthesis.ghost-quanta-are-unnecessary-for-free-gauge-fields-and-forced-with-odd-parity-at-second-order, synthesis.positive-physical-space-is-a-rank-condition-kept-by-formal-deformations-and-lost-at-rank-drops, synthesis.tree-tensor-of-a-scalar-line-with-two-gauge-quanta-from-the-stored-density, synthesis.yang-mills-with-dirac-fermions-gauge-invariance-at-first-order-and-at-second-order-tree-level, synthesis.imported-perturbative-gauge-invariance-and-physical-unitarity-of-causal-yang-mills, synthesis.gauge-change-of-the-photon-line-dresses-the-dirac-line-and-shifts-closed-loops, synthesis.one-loop-gauge-field-self-energy-at-gauge-parameter-one-ghost-loop-and-slavnov-taylor-logarithms, synthesis.chiral-couplings-at-first-order-goldstone-couplings-from-the-masses-and-vector-like-massless-fields, synthesis.broken-phase-one-loop-slavnov-taylor-identity-of-the-two-doublets-in-the-thooft-feynman-gauge]
   added: 2026-11-01
 
 - id: op.qft-bosons-and-the-rung-field
@@ -1715,10 +1740,51 @@
     (\claimref{synthesis.two-species-floor-pairing-has-a-gapped-doublet-pair-mode-that-closes-where-it-condenses}).
     So no model here gives a doublet vacuum value together with a gapped doublet, and the elementary reading of
     the Higgs stands (argued); coupled condensates and the off-band ground states are not covered.
+
+    (9 December 2026, one loop.) The D-term action is not closed under one-loop renormalisation
+    (\claimref{synthesis.one-loop-closure-of-the-rung-field-d-term-action-and-the-two-family-couplings}; proved
+    given the stored one-loop formula, its hypothesis (L), with the gauge terms under the Krein premise). With $R =
+    k_{1} + k_{2} + k_{3} + k_{10}$, zero on every D-term potential, the scalar and gauge loops give at the D-term
+    point $16\pi^{2}\dot{R} = \tfrac32 g^{4} + g^{2}g'^{2} + \tfrac12 g'^{4} > 0$, so the relation behind $m_{h} =
+    M_{Z}$ is not preserved by the running; with the family coupling $\dot{R}$ gains $-12S^{2} - 24|z|^{2}$ and
+    vanishes only on one hypersurface of the couplings. By Leon's decision of 9 December 2026, $W''$ (equivalently
+    $k_{10}$) is recorded as a forced counterterm of the one-loop scalar sector, not an optional addition. With
+    both family couplings, $y$ on $c$ and $\tilde{y}$ on $c^{*}$, the odd quartics $k_{4}, \dots, k_{7}$ run with
+    $-24(|y|^{2} + |\tilde{y}|^{2})\bar{y}\tilde{y}$ on the D-term surface and the Hermitian kinetic form is
+    renormalised together with the bilinear one $\operatorname{Re}(\bar{z}Q(\partial c))$, $z = \bar{y}\tilde{y}$,
+    so the stored form (D-term, $W$, $k_{10}$, $k_{8}$, $k_{9}$, Hermitian kinetic term) is not closed either, in
+    the series' variables, and the stored vacuum $\alpha = 0$ has a one-loop slope along the normal pair; the
+    stored statement that the running preserves $k_{4} = \dots = k_{7} = 0$ holds for the coupling on $c^{*}$ alone
+    (\claimref{synthesis.rung-field-quartics-run-to-strong-coupling-within-a-few-tev-on-the-transmutation-branch},
+    version 5). The Yukawa pattern of the two doublets is not fixed by the store: the family coupling is gauge
+    invariant for four numbers; the covariant completion leaves two, $y$ and $\tilde{y}$; two massive sectors at
+    the stored vacuum need both unless their mass ratio is $H^{2}/\lambda^{2}$ or its inverse; and the phase of $z$
+    is physical only relative to the terms that fix the phase of $Q$ ($k_{8}$, $k_{9}$, the coefficient of
+    $\operatorname{Re}Q$, or the constraint $Q = -H^{2}$). The one-loop Slavnov-Taylor identity of the two doublets
+    holds for every pattern
+    (\claimref{synthesis.broken-phase-one-loop-slavnov-taylor-identity-of-the-two-doublets-in-the-thooft-feynman-gauge};
+    see op.qft-non-abelian-gauge-fields), and for the pure D-term the tree point is not the one-loop stationary
+    point. With $k_{1} = k_{2}$, $k_{4} = \dots = k_{7} = 0$ and a pure level term the normal pair's squared masses
+    at the stored vacuum are $2\lambda^{2}(R \pm r)$, $r = |k_{8} + I_{4}k_{9}|$, so it has a running mass at one
+    loop (argued, leading logarithm; bearing on op.einstein-from-the-field-theory). The reading in which the D-term
+    relation is imposed at a matching scale, so that $m_{h}$ becomes a prediction (near the measured value for a
+    matching scale near $1.25$ TeV, at leading logarithm, with measured values from memory), is argued and adopts
+    nothing: no premise and no scale is registered. On the pure D-term that reading puts the normal pair near $60$
+    GeV, below the stored $542$ GeV exclusion, so it is consistent only with a level term and a heavy second
+    doublet (argued). Standard two-doublet renormalisation in the series' variables, prior art cited from memory,
+    nothing imported; transport-absent. The success clause is not met (the running is computed, the finite one-loop
+    potential on the level branch is not); the status is unchanged.
   attack:
-    - "The branch with a level: the one-loop effective potential and the running of the linear field with a level, a second doublet near 2.5 to 3.5 TeV and perturbative quartics; the charged pair's mass and the alignment of the light doublet."
+    - >-
+      The branch with a level: the finite one-loop potential with the full ten quartics and both family couplings
+      (with $W''$ or $k_{10}$ a forced counterterm, and $k_{4}, \dots, k_{7}$ and the bilinear kinetic term
+      generated when both couplings are nonzero), a second doublet near 2.5 to 3.5 TeV and perturbative quartics;
+      the charged pair's mass and the alignment of the light doublet; whether the D-term relation is imposed at a
+      matching scale (a premise decision; then $m_{h}$ is a prediction, to be computed with the full running);
+      the radiative stability of $Q(c) = -H^{2}$ at the vacuum, or a family texture that forbids the odd
+      quartics. (Reworded 9 December 2026.)
     - "The coupling reading: whether the series fixes the family matrices of the covariant completion as complex symmetric (the rung 10), under which the transmutation branch is excluded, or admits general matrices, where a tuned right-handed mixing could evade the B-mixing bound at the price of |m_H^2 - m_A^2|/m^2 of order 1e-5."
-    - "The curvature coupling xi_R of the doublets, an open datum: whether anything in the series fixes it, and its running."
+    - "The curvature coupling xi_R of the doublets, an open datum: whether anything in the series fixes it, and its running. (9 December 2026: for the linear field it is four invariant couplings; see op.curvature-coupling-across-subjects.)"
     - "Collider and flavour limits on the second doublet of the level branch (B and K mixing with QCD running, direct searches)."
     - "The light multi-species composite: two-condensate pairing on the tower (a doublet-singlet fermion condensate), the one composite route left open."
     - >-
@@ -1732,7 +1798,7 @@
     A quantised rung field on the branch with a level, with its one-loop effective potential
     computed in the formalism and a second doublet consistent with flavour and collider limits, or a
     proof it must be composite.
-  entities: [synthesis.linear-rung-field-has-a-neutral-normal-pair-in-the-scalon-sum, synthesis.covariant-rung-coupling-gives-the-normal-pair-tree-level-b-meson-mixing-that-excludes-the-transmutation-branch, synthesis.rung-field-quartics-run-to-strong-coupling-within-a-few-tev-on-the-transmutation-branch, synthesis.one-doublet-field-is-pure-gauge-on-the-null-lift-locus-so-two-doublets-need-the-exact-constraint, synthesis.transmutation-of-the-rung-field-needs-a-charged-pair-near-450-gev, synthesis.rung-field-d-term-action-and-tree-masses-on-the-lift-locus, synthesis.tower-pairing-gap-at-fixed-charges-is-twice-the-quasiparticle-energy, synthesis.rung-field-is-odd-in-the-tower-and-its-modes-carry-no-even-doublet, standard-model.configuration-sector-carries-higgs-doublets-quantum]
+  entities: [synthesis.linear-rung-field-has-a-neutral-normal-pair-in-the-scalon-sum, synthesis.covariant-rung-coupling-gives-the-normal-pair-tree-level-b-meson-mixing-that-excludes-the-transmutation-branch, synthesis.rung-field-quartics-run-to-strong-coupling-within-a-few-tev-on-the-transmutation-branch, synthesis.one-doublet-field-is-pure-gauge-on-the-null-lift-locus-so-two-doublets-need-the-exact-constraint, synthesis.transmutation-of-the-rung-field-needs-a-charged-pair-near-450-gev, synthesis.rung-field-d-term-action-and-tree-masses-on-the-lift-locus, synthesis.tower-pairing-gap-at-fixed-charges-is-twice-the-quasiparticle-energy, synthesis.rung-field-is-odd-in-the-tower-and-its-modes-carry-no-even-doublet, standard-model.configuration-sector-carries-higgs-doublets-quantum, synthesis.one-loop-closure-of-the-rung-field-d-term-action-and-the-two-family-couplings, synthesis.broken-phase-one-loop-slavnov-taylor-identity-of-the-two-doublets-in-the-thooft-feynman-gauge]
   added: 2026-11-01
 
 - id: op.qft-on-gtg-fields
@@ -1919,7 +1985,8 @@
     covariant heat-kernel cut-off a vector's weight is $\alpha - 5$, so the content induces
     $12(\alpha - 1) + 8(1 - 6\xi_{R})$
     (\claimref{synthesis.krein-quartet-drops-from-the-induced-einstein-hilbert-coefficient-only-under-a-regulator-that-treats-it-alike}).
-    The doublets' curvature coupling $\xi_{R}$ is an open datum.
+    The doublets' curvature coupling $\xi_{R}$ is an open datum (for the linear rung field it is four
+    invariant couplings, not one: paragraph of 9 December below).
 
     (24 November.) By Leon's decision of that day the two free directions of the first-order field at null
     momentum carry a canonical pair (Premise (TT),
@@ -2029,6 +2096,61 @@
     it. Counted plainly, no combination of the three principles gives Einstein's equations with fewer
     premises than the present routes; what changes is the kind of premise. The success clause is not met and
     the status is unchanged.
+
+    (9 December 2026.) The clause that the pair $(\hb, \Omega)$ is the only gravitational variable was tested
+    against the series' principles and on the stored content; it is not derived. Two results. First
+    (\claimref{synthesis.fields-that-can-mix-with-the-first-order-gravitational-field-and-the-null-pole}): a second
+    rotation or position gauge field is the pair together with a covariant field, so the gauge principle sorts a
+    further variable as matter and excludes none (proved); with the field-space premise the gauge fields preserving
+    the frozen point are the pair (stored), which covers gauge fields only. Under one quadratic form for field and
+    matter (S), displacement invariance (D) and at most two derivatives (L), among the maps listed only scalars and
+    a second symmetric map mix with the first-order field (proved on the listed maps; that the lists are complete
+    is argued). For $n$ scalars with mixing vector $c$ and mass matrix $\mu$ the exchange between conserved sources
+    has at null momentum the residue $(B + \rho\tr\tr)/f_{0}$, of rank two exactly when $\rho = 0$, which under
+    positive energy is $c$ in the range of $\mu$; directions generated by a symmetry of the potential and of the
+    coupling never contribute (proved). Second
+    (\claimref{synthesis.curvature-couplings-of-the-linear-rung-field-and-the-normal-pair-mixed-with-the-first-order-field}):
+    the linear rung field has four invariant curvature couplings, to $\mathsf{N}$, $m$, $\operatorname{Re}Q$ and
+    $\operatorname{Im}Q$, where the store had carried one; the couplings $\xi_{8}$, $\xi_{9}$ to
+    $\operatorname{Re}Q$, $\operatorname{Im}Q$ mix the normal pair with the first-order field, and for the pure
+    D-term, where the normal pair has no mass at tree level, conserved sources exchange at null momentum $(B +
+    \beta_{0}\tr\tr)/f_{0}$ with $\beta_{0} = \sigma_{0}^{2}/(f_{0} + 6\sigma_{0}^{2})$, $\sigma_{0}^{2} =
+    \lambda^{2}(\xi_{8}^{2} + \xi_{9}^{2})$: the stored model A made from a stored field (proved under that
+    result's first-order model (M), at tree level); the constrained rung field has no normal pair and no such
+    state. Under (M) and its vacuum conditions, at tree level and first order, that model meets Premise (TT) and
+    the first-order results it pins, so the clause is independent of the premises checked there; that no other
+    stored premise excludes it is argued, not checked, and the pure D-term it uses is excluded at tree level by the
+    stored masses (\claimref{synthesis.rung-field-d-term-action-and-tree-masses-on-the-lift-locus}, clause (3)).
+
+    The clause restated, by Leon's decision of 9 December 2026, with no premise adopted. At first order, on the
+    stored content and in its pole form, the clause is: the rung field's curvature-coupling vector lies in the
+    range of its mass matrix (the first result, clause (vii); argued in the identification of the stored fields and
+    tree masses with its system, under its hypothesis (Inv) that the coupling is invariant). This is weaker than
+    fixing the value of any coupling: it holds whenever every direction of the rung field outside the gauge orbit
+    along which the coupling vector has a component is massive, and at tree level it fails only for the normal pair
+    of the pure D-term with $\xi_{8}^{2} + \xi_{9}^{2} \ne 0$. At one loop the normal pair has a mass. For the
+    potential with $k_{1} = k_{2}$, $k_{4} = \dots = k_{7} = 0$ and a pure level term its squared masses at the
+    stored vacuum are $2\lambda^{2}(R \pm r)$, $R = k_{1} + k_{2} + k_{3} + k_{10}$, $r = |k_{8} + I_{4}k_{9}|$
+    (the stored normal masses of
+    \claimref{synthesis.linear-rung-field-has-a-neutral-normal-pair-in-the-scalon-sum}, clause (2), rewritten), and
+    $R$, zero on every D-term potential, runs with $16\pi^{2}\dot{R} = \tfrac32 g^{4} + g^{2}g'^{2} + \tfrac12
+    g'^{4}$ from the scalar and gauge loops
+    (\claimref{synthesis.one-loop-closure-of-the-rung-field-d-term-action-and-the-two-family-couplings}, clause
+    (ii)). So at leading logarithm the normal pair is massless at one scale at most, and the clause holds at one
+    loop on the stored content except at one tuned scale (argued from the two results; finite parts and pole masses
+    are not computed). On the working branch, the branch with a level, the second doublet is heavy by a stored
+    bound
+    (\claimref{synthesis.covariant-rung-coupling-gives-the-normal-pair-tree-level-b-meson-mixing-that-excludes-the-transmutation-branch},
+    clause (iv)), and there the clause holds at first order (argued). The two wordings of the attack item of 30
+    November are different clauses: "no further gravitational field" is a statement about gauge fields, which the
+    gauge principle sorts and does not exclude; "no further state at null momentum" is a statement about the
+    exchange between conserved sources; the item is reworded below. Of the four stored models
+    (\claimref{synthesis.source-of-the-gravitational-field-what-the-helicity-two-mode-fixes-and-four-models}) the
+    pole form of the clause excludes model A; model C has no state at null momentum and is excluded only by (L) in
+    its fourth-order form, or in its auxiliary form by the stored content having no scalar without a kinetic term;
+    models B (unequal couplings, which fail one quadratic form) and D (second order) are not excluded by the clause
+    on either reading, so the clause does not suffice for Einstein's equations. The success clause is not met and
+    the status is unchanged.
   attack:
     - "The state on Weyl-curved fields: a Hadamard state where the Weyl curvature is nonzero, derived or imported, from which the renormalised stress, the source, can be built (shared with op.qft-on-gtg-fields)."
     - >-
@@ -2045,7 +2167,7 @@
       production rate does test it: with a trace-only source a copy of the Standard Model's content would be
       produced at $15360/1519247$, about one percent, of the stored rate, and massless vectors not at all
       (computed, given (OS)). Neither a derivation of the clause nor its independence is obtained.
-    - "Induced gravity without a fit: a series datum fixing the cut-off in Planck units, together with the doublets' curvature coupling xi_R (an open datum) and the gauge on which the quadratic coefficient depends."
+    - "Induced gravity without a fit: a series datum fixing the cut-off in Planck units, together with the doublets' curvature coupling xi_R (an open datum; four invariant couplings for the linear rung field, 9 December) and the gauge on which the quadratic coefficient depends."
     - "The modular flow of the matter field theory as the source of (N+) and (Loc)."
     - >-
       New (24 November). Under Premise (TT): a mode of helicity two with states couples in a Lorentz-covariant
@@ -2112,20 +2234,30 @@
       hypothesis (U).
     - >-
       New (30 November, second run). The one clause every tested route needs: derive that the pair
-      $(\hb, \Omega)$ is the only gravitational variable, equivalently that conserved sources exchange no
+      $(\hb, \Omega)$ is the only gravitational variable, and, separately, that conserved sources exchange no
       state at null momentum besides the two free directions of Premise (TT), or fix the frame by a premise
-      on the curvature coupling of the matter's scalars (the rung field's $\xi_{R}$). At first order the two
+      on the curvature coupling of the matter's scalars (the rung field's curvature couplings, four for the
+      linear field). (9 December 2026: the word "equivalently" of the first wording is withdrawn; the two are
+      different clauses, the first about gauge fields, the second about the exchange; see under known.) At first order the two
       conditions can be stated without a frame: the exchange between conserved sources has at null momentum
       the pole of the two free directions and no other (computed identity; its use is argued).
     - >-
       New (30 November, second run). Derive one generator (ONE) and path independence (PI) from the series'
       structure, or show them independent of it; and carry the classification of covariant conserved
       operators to second order, where the stored model D lives.
+    - >-
+      New (9 December 2026). Decide the restated clause for the rung field beyond the leading logarithm: the
+      one-loop mass of the normal pair with finite parts (shared with op.qft-bosons-and-the-rung-field), and
+      whether the couplings $\xi_{8}$, $\xi_{9}$ vanish or run from zero (with both family couplings the phase
+      of $\alpha$ alone is not a symmetry of the action, so their vanishing would be a tuning, not a symmetry
+      statement; argued). Classify the mixings of degree three of the rotation gauge field (terms quadratic in
+      its field strength), which (L) excludes by assumption and under which that field could carry states of
+      its own (argued).
   success: >-
     Einstein's equations from the field theory's consistency with fewer
     premises than the present routes, or a proof that no algebra of the
     series' objects does it.
-  entities: [synthesis.einstein-equations-from-c-loc-and-clausius, synthesis.weyl-flat-variations-carry-only-the-stress-trace-and-the-whole-stress-clause-is-the-trace-free-channel, synthesis.series-content-induces-a-newton-coupling-only-through-an-unfixed-cut-off, synthesis.krein-quartet-drops-from-the-induced-einstein-hilbert-coefficient-only-under-a-regulator-that-treats-it-alike, synthesis.twistor-flat-fields-give-nordstrom-not-einstein, synthesis.attachment-modules-give-sakharov-weights-cancelling-at-three-separate-generations, synthesis.imported-lovelock-and-anderson-duchamp-natural-lagrangians, synthesis.field-space-premise-parallel-frozen-point, synthesis.first-order-gravitational-field-has-two-free-directions-at-null-momentum-and-four-constraints, synthesis.premise-canonical-pair-on-the-two-null-directions, synthesis.helicity-two-composites-of-light-ray-fermions-on-a-generator-and-off-the-null-plane, synthesis.source-of-the-gravitational-field-what-the-helicity-two-mode-fixes-and-four-models, synthesis.closure-of-the-first-order-gravitational-constraints-with-matter-at-second-order, synthesis.path-independence-with-one-generator-the-constraints-with-matter-and-what-it-leaves-free, synthesis.first-order-field-with-one-scalar-mixing-in-two-frames, synthesis.quadratic-invariants-of-the-frozen-point-field-strength-with-the-frame-metric, synthesis.bound-on-derivatives-as-a-low-energy-statement-first-order-family-and-its-logarithms]
+  entities: [synthesis.einstein-equations-from-c-loc-and-clausius, synthesis.weyl-flat-variations-carry-only-the-stress-trace-and-the-whole-stress-clause-is-the-trace-free-channel, synthesis.series-content-induces-a-newton-coupling-only-through-an-unfixed-cut-off, synthesis.krein-quartet-drops-from-the-induced-einstein-hilbert-coefficient-only-under-a-regulator-that-treats-it-alike, synthesis.twistor-flat-fields-give-nordstrom-not-einstein, synthesis.attachment-modules-give-sakharov-weights-cancelling-at-three-separate-generations, synthesis.imported-lovelock-and-anderson-duchamp-natural-lagrangians, synthesis.field-space-premise-parallel-frozen-point, synthesis.first-order-gravitational-field-has-two-free-directions-at-null-momentum-and-four-constraints, synthesis.premise-canonical-pair-on-the-two-null-directions, synthesis.helicity-two-composites-of-light-ray-fermions-on-a-generator-and-off-the-null-plane, synthesis.source-of-the-gravitational-field-what-the-helicity-two-mode-fixes-and-four-models, synthesis.closure-of-the-first-order-gravitational-constraints-with-matter-at-second-order, synthesis.path-independence-with-one-generator-the-constraints-with-matter-and-what-it-leaves-free, synthesis.first-order-field-with-one-scalar-mixing-in-two-frames, synthesis.quadratic-invariants-of-the-frozen-point-field-strength-with-the-frame-metric, synthesis.bound-on-derivatives-as-a-low-energy-statement-first-order-family-and-its-logarithms, synthesis.fields-that-can-mix-with-the-first-order-gravitational-field-and-the-null-pole, synthesis.curvature-couplings-of-the-linear-rung-field-and-the-normal-pair-mixed-with-the-first-order-field]
   added: 2026-11-01
 
 - id: op.qft-structural-inputs
@@ -2391,6 +2523,20 @@
     is the value at that convention. The zeros of $B$ in the gauge parameter stay inadmissible, for the reason
     that they depend on a convention, not because clause (K1) forces the parameter. No number in this record
     changes.
+
+    (9 December 2026.) The rung field's coupling is not one number. For the linear rung field the quadratic forms
+    invariant under the stored weak and hypercharge rotations of the two doublets are four, $\mathsf{N}$, $m$,
+    $\operatorname{Re}Q$ and $\operatorname{Im}Q$, so the field has four invariant curvature couplings, $F =
+    2(\xi_{N}\mathsf{N} + \xi_{m}m + \xi_{8}\operatorname{Re}Q + \xi_{9}\operatorname{Im}Q)$ (proved,
+    \claimref{synthesis.curvature-couplings-of-the-linear-rung-field-and-the-normal-pair-mixed-with-the-first-order-field},
+    clause (i)); the stored $\xi_{R}$, a multiple of $\mathsf{N}$, is the restriction $\xi_{m} = \xi_{8} = \xi_{9}
+    = 0$, which no stored premise imposes, and the tree-level reading $\xi_{R} = 0$ of 9 November is to be read as
+    all four zero. The couplings to $\operatorname{Re}Q$ and $\operatorname{Im}Q$ mix the normal pair with the
+    first-order gravitational field (bearing on op.einstein-from-the-field-theory, where the clause on the stored
+    content is now that the curvature-coupling vector lies in the range of the mass matrix). The forms $m$,
+    $\operatorname{Re}Q$ and $\operatorname{Im}Q$ have trace zero on the eight components, so the stored trace
+    weights of the induced coefficient and of the heating, which are sums over components, see the coupling to
+    $\mathsf{N}$ alone (argued, not computed in a stored result); no number in this record changes.
   attack:
     - >-
       Answered in part (10 November;
@@ -2409,7 +2555,9 @@
       Answered in part (10 November): the conformal coupling is forced on the attachment's module only; the
       tree-level value $0$ is the stored reading for the rung field's doublets; the gauge is fixed at parameter
       one by clause (K1). What remains: the doublets' coupling beyond tree level and its running (the one-loop
-      form, a multiple of the departure from the conformal value, is cited from memory and not derived).
+      form, a multiple of the departure from the conformal value, is cited from memory and not derived). (9
+      December 2026.) For the linear rung field the coupling is four numbers; the running of $\xi_{8} +
+      I_{4}\xi_{9}$ through the same family form that makes the odd quartics run is argued, not computed.
   success: >-
     An identification, from stored premises, of the scalar of the tilt fit, or a proof that no stored field can
     be it; or a derivation of the curvature coupling of the rung field's doublets beyond tree level.
@@ -2424,6 +2572,7 @@
     - synthesis.no-single-curvature-coupling-serves-the-sakharov-zero-and-the-kasner-tilt
     - synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields
     - synthesis.heating-coefficients-across-curvature-couplings-and-on-the-chains-bath
+    - synthesis.curvature-couplings-of-the-linear-rung-field-and-the-normal-pair-mixed-with-the-first-order-field
   added: "2026-11-09"
 
 - id: op.deposit-state-is-hadamard
@@ -3421,6 +3570,49 @@
     clauses (v), (viii); the mirror part argued). Clause (b), a state at one time or a finite mode algebra taken
     alone, is unchanged and is not reached by this route. Nothing here bears on positivity of values beyond the
     univalence part already recorded; the problem is unchanged.
+
+    (9 December 2026, the Born part.) Three results, each about states in the sense of (P) and none using the
+    premise. (1) Every state is a mixture of sharp states
+    (\claimref{synthesis.mixtures-of-sharp-states-and-what-conditioning-on-a-record-leaves-sharp}; proved): in
+    every $\Cl_{k}(p,q)$ over an ordered field every state is a mixture, with weights in $k$ and no square root, of
+    at most $2^{m}$ atom functionals, not uniquely (on one mode the state of occupation weight $\tfrac13$ is a
+    mixture of two orthogonal atoms and also of two atoms that are not orthogonal), so the weight of a projector
+    under every state is a mixture of squared-norm ratios, the same from every mixture. The state conditional on a
+    record is sharp on an atom if the record is an atom or the state was sharp (then the weights of sequences of
+    records are squared norms, and sharpness is kept by unitaries), and in general not otherwise (an exact model on
+    two modes); a record held on part of the modes is never an atom; a mixture of atoms below the records exists
+    exactly when the state has no interference between them. Sharpness of the state of the whole, system and
+    records (Hypothesis (GS) of that result's Reading, a hypothesis local to it), makes every conditional state
+    sharp; for the records of one family it is sufficient and not necessary. (2) Sharpness on an atom is purity
+    (\claimref{synthesis.sharpness-on-an-atom-is-purity-stationary-resonances-the-symmetric-rung-and-records};
+    proved given (P)): a state is sharp on an atom exactly when it is extreme on the algebra in which the atom is
+    taken, so it is not a consequence of (P); faithful (thermal) states, the extension invariant under both sign
+    changes of a rung, and the algebraic limit of the tower admit no sharpness on an atom. The stored physical
+    states are not pure there: the Gibbs states of the stationary route are faithful on the algebra of one side,
+    and under the window reading and the edge premise the state the store selects on the atom's ladders is a Gibbs
+    product state with occupations strictly between $0$ and $1$, sharp on no projector but $1$ (argued from stored
+    statements). The store postulates purity only as clause (U) of the rate model
+    (\claimref{singularity.rate-models-kinematic-inputs-l-u}); whether (U) is to be read with a wider scope is not
+    decided, and it is not identified with (GS). For the window of weights $\tfrac12, \dots, \tfrac{2\ell - 1}{2}$,
+    stationary states that need not be quasi-free are mixtures of occupation atoms only up to three modes (first
+    resonance $1 + 7 = 3 + 5$). (3) (GS) is independent of the part's values
+    (\claimref{synthesis.restrictions-of-sharp-states-and-the-partner-modes-a-mixture-needs}; proved): every state
+    of $\ell$ modes is the restriction of a state sharp on an atom with $\ell + 2$ partner modes over $\Q$ ($\ell$
+    over fields whose positive elements are squares), and also of a state sharp on no atom; on one mode the
+    partners needed over $\Q$ are one, two or three by the arithmetic of the weight; in $\Q(\sqrt{2})$, ordered
+    with $\sqrt{2} > 0$, the occupation state of weight $\sqrt{2} - 1$ has no sharp extension. This is an
+    independence on the scope of one subalgebra, not a model of the premise set.
+
+    By Leon's decision of 9 December 2026 the stored Born account is restated for all states as mixtures
+    (\claimref{one-relation.measure-indifference-borns-rule-located}, version 5;
+    \claimref{one-relation.record-chain-votes-measurement-without-collapse}, version 10): under (P) the weights of
+    every state are mixtures, with weights in the field, of squared-norm ratios; sharpness is the case of one atom;
+    the mixture is not determined by the state; conditioning on records follows the clause on conditioning above;
+    (GS) stays local to the result that names it, and no postulate is added. So, given (P), sharpness on an atom is
+    no longer a condition of the Born weights; what it would add is a preferred decomposition into sharp
+    alternatives. The success clause is not met: (P) is neither derived nor shown independent, and the clause's
+    Born part (a derivation of sharpness for physical states) is not obtained; for the stored thermal states
+    sharpness fails (argued), and the weights no longer need it. The status is unchanged.
   attack:
     - >-
       Derive (P) from the series' structure, for instance from the record-chain account of measurement
@@ -3480,7 +3672,14 @@
       Done (10 November; \claimref{synthesis.born-weights-under-positivity-a-state-sharp-on-an-atom-is-its-trace-functional}): for every atom of every $\Cl_{k}(p,q)$ and every state sharp on it;
       the stored Born account cites it in place of the imported envariance argument (Leon's decision 4), which
       relocates the non-contextuality assumption into (P) and is not a derivation of the Born rule. Not done:
-      that physical states are sharp. The item as posed: obtain the Born weights from (P) and sharpness on a
+      that physical states are sharp. Narrowed (9 December 2026): the weights of every state are mixtures of
+      squared norms (\claimref{synthesis.mixtures-of-sharp-states-and-what-conditioning-on-a-record-leaves-sharp}), and the stored Born account is restated so (Leon's decision of
+      that day), so sharpness is not needed for the weights; sharpness on an atom is purity on the algebra in
+      which the atom is taken, false for the stored thermal states
+      (\claimref{synthesis.sharpness-on-an-atom-is-purity-stationary-resonances-the-symmetric-rung-and-records}); sharpness of every conditional state follows from (GS), sharpness of the
+      state of the whole, which no condition on the part's values fixes (\claimref{synthesis.restrictions-of-sharp-states-and-the-partner-modes-a-mixture-needs}). Not done:
+      (GS), or purity of a finite closed whole holding system and records, for any physical state; the infinite
+      tower, which has no atoms. The item as posed: obtain the Born weights from (P) and sharpness on a
       primitive idempotent, in place of the imported
       envariance argument. In the base this is done for one state: normalisation, positivity and the sharp
       value $2\sqrt{2}$ of $C$ fix the functional on self-adjoint elements as $4\langle Px\rangle_{0}$, $P$ the saturating idempotent, and
@@ -3581,6 +3780,9 @@
     - synthesis.local-records-give-the-chsh-bound-without-positivity-and-reversal-on-one-party-keeps-them
     - synthesis.dyadic-atoms-of-two-modes-and-the-three-notions-of-state-that-separate-there
     - synthesis.edge-premise-and-univalence-on-the-de-sitter-static-patch-from-a-stationary-hadamard-state
+    - synthesis.mixtures-of-sharp-states-and-what-conditioning-on-a-record-leaves-sharp
+    - synthesis.restrictions-of-sharp-states-and-the-partner-modes-a-mixture-needs
+    - synthesis.sharpness-on-an-atom-is-purity-stationary-resonances-the-symmetric-rung-and-records
   added: "2026-11-10"
 
 # ---------------------------------------------------------------- completion
@@ -3787,6 +3989,20 @@
     nothing stored beyond the indifference premise, whose clause on uncaused selections does not obviously apply
     to a selection fixed by an actual string and the state; the question moves to (A). (B) is a law of the
     pilot-wave kind.
+
+    (9 December 2026.) Bearing on premise (A)
+    (\claimref{synthesis.sharpness-on-an-atom-is-purity-stationary-resonances-the-symmetric-rung-and-records}): a
+    state sharp on an occupation atom gives one string of test values the value $1$, formally the condition that
+    premise (A) states for an actual string; but (A) asserts the string as a datum beside a state typical for the
+    uniform weight, not a state sharp on it, so the result does not decide (A). By the same result no state
+    invariant under both sign changes of a rung is sharp on an atom of a finite level containing it, while a rung
+    of weight $\tfrac12$ correlated with the rest can belong to a sharp state. Every state of (P) is a mixture of
+    atom functionals, not uniquely
+    (\claimref{synthesis.mixtures-of-sharp-states-and-what-conditioning-on-a-record-leaves-sharp}), and by Leon's
+    decision of 9 December the stored Born account gives the weights of every state as mixtures of squared norms,
+    so the weights of (P) that the selector reproduces do not presuppose a sharp state; conditioning on a record
+    leaves a state sharp if it was sharp or if the record is an atom, and a record held on part of the modes is
+    never an atom. Nothing here derives, refutes or shows independent (A), (B) or (C); the status is unchanged.
   attack:
     - >-
       Premise (A), the group. Decide which automorphisms of the infinite tower are symmetries of the construction:
@@ -3834,6 +4050,8 @@
     - synthesis.infinite-strings-tail-classes-and-reading-rules-linear-and-not
     - tower.answers-iteration-question
     - singularity.p-reduced-metric-level-reading-many
+    - synthesis.mixtures-of-sharp-states-and-what-conditioning-on-a-record-leaves-sharp
+    - synthesis.sharpness-on-an-atom-is-purity-stationary-resonances-the-symmetric-rung-and-records
   added: '2026-11-13'
 
 # ---------------------------------------------------------------- tower

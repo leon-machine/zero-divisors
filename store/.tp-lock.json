@@ -35847,18 +35847,23 @@
     "Claude Fable 5.2",
     "restatement: the stored result on the weights of a state sharp on an atom under Premise (P) in place of the imported envariance argument; statement narrowed to what that route covers",
     4
+   ],
+   [
+    "Claude Opus 5.5",
+    "maintainer pass, restatement: the weights stated for every state of (P) as mixtures of atom functionals, sharpness the special case, at Leon's decision D2 of 9 December 2026",
+    5
    ]
   ],
-  "hash": "7b468aa769f9ec55",
+  "hash": "c5be423d0ee81d03",
   "ledger": null,
   "parts": {
-   "checks": "0a190099048315d7",
-   "proofs": "e4f3098da1532e75",
+   "checks": "d97a76590aba5bd8",
+   "proofs": "a544cff5bc5f8acd",
    "rest": "d3b65c89b700e77b",
-   "statement": "0ea599185747b6db"
+   "statement": "4518754efa202b7e"
   },
   "status": "proved",
-  "version": 4
+  "version": 5
  },
  "one-relation.odd-square-roots-chiral-phase": {
   "assumes": [],
@@ -35977,18 +35982,23 @@
     "Claude Fable 5.2",
     "scope of the counting argument and the position on a selector of outcomes, at Leon's direction of 13 November 2026",
     9
+   ],
+   [
+    "Claude Opus 5.5",
+    "maintainer pass, restatement: the branch weights as the Born account states them from its version 5, for every state as mixtures of squared norms, with conditioning on records, at Leon's decision D2 of 9 December 2026",
+    10
    ]
   ],
-  "hash": "b7b4ccf12b29a60f",
+  "hash": "4753b8300f0786a0",
   "ledger": null,
   "parts": {
    "checks": "0a0fc2855036da45",
-   "proofs": "c398665d943fabdd",
+   "proofs": "ff1c68ff998ba346",
    "rest": "d3b65c89b700e77b",
-   "statement": "6ff505c27542191c"
+   "statement": "76ef12df6129ed49"
   },
   "status": "proved",
-  "version": 9
+  "version": 10
  },
  "one-relation.recorded-sectors-superselected-premise": {
   "assumes": [],
@@ -49974,6 +49984,31 @@
   "status": "proved",
   "version": 1
  },
+ "synthesis.broken-phase-one-loop-slavnov-taylor-identity-of-the-two-doublets-in-the-thooft-feynman-gauge": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "87820027a4f5bedb",
+  "ledger": null,
+  "parts": {
+   "checks": "4f9a511a6fb19bc6",
+   "proofs": "1a3dac51cf94ad4b",
+   "rest": "3ae2f3aba227a8a2",
+   "statement": "0f574b4611e8d7b4"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.bulk-hadamard-states-restrict-to-the-generator-condition-on-flat-null-planes": {
   "assumes": [],
   "credit": [
@@ -51919,6 +51954,31 @@
   "status": "proved",
   "version": 1
  },
+ "synthesis.curvature-couplings-of-the-linear-rung-field-and-the-normal-pair-mixed-with-the-first-order-field": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction (the request to derive that the pair is the only gravitational variable or to show the clause independent by a model built from the series' own objects)",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "8067477ec10fe36d",
+  "ledger": null,
+  "parts": {
+   "checks": "6af0a31ca0534de3",
+   "proofs": "034f96b59721b7af",
+   "rest": "36880587349d3e5c",
+   "statement": "ed5f8b6d0cc586a4"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.curvature-only-tractor-actions-are-macdowell-mansouri": {
   "assumes": [],
   "credit": [
@@ -53686,6 +53746,31 @@
    "proofs": "5e677e8158bb106d",
    "rest": "d3b65c89b700e77b",
    "statement": "cc96187812210c64"
+  },
+  "status": "proved",
+  "version": 1
+ },
+ "synthesis.fields-that-can-mix-with-the-first-order-gravitational-field-and-the-null-pole": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction (the request to derive that the pair of gauge fields is the only gravitational variable, or to find the weakest principle that gives it)",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "e08ca96cda3a0041",
+  "ledger": null,
+  "parts": {
+   "checks": "5afb9f9fa987f780",
+   "proofs": "70b8630595eea313",
+   "rest": "36880587349d3e5c",
+   "statement": "3df63a50aaa8b132"
   },
   "status": "proved",
   "version": 1
@@ -61378,6 +61463,31 @@
   "status": "proved",
   "version": 3
  },
+ "synthesis.mixtures-of-sharp-states-and-what-conditioning-on-a-record-leaves-sharp": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "68b5c47eb1803675",
+  "ledger": null,
+  "parts": {
+   "checks": "cf0e478e170116c4",
+   "proofs": "871cd91d79caaebe",
+   "rest": "f3aec8140ee84842",
+   "statement": "964b5941bb4a6e7a"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.mode-split-of-the-clifford-algebra-and-its-klein-twist-to-the-tensor-product": {
   "assumes": [],
   "credit": [
@@ -62211,6 +62321,31 @@
   },
   "status": "proved",
   "version": 4
+ },
+ "synthesis.one-loop-closure-of-the-rung-field-d-term-action-and-the-two-family-couplings": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "2e5f2171a1c30780",
+  "ledger": null,
+  "parts": {
+   "checks": "e8e2bbcaf4c550a9",
+   "proofs": "441e9d09c4fd9e98",
+   "rest": "3ae2f3aba227a8a2",
+   "statement": "6327e8c61b9b1767"
+  },
+  "status": "proved",
+  "version": 1
  },
  "synthesis.one-loop-gauge-field-self-energy-at-gauge-parameter-one-ghost-loop-and-slavnov-taylor-logarithms": {
   "assumes": [],
@@ -64771,6 +64906,31 @@
   "status": "proved",
   "version": 4
  },
+ "synthesis.restrictions-of-sharp-states-and-the-partner-modes-a-mixture-needs": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "2e41be39548859af",
+  "ledger": null,
+  "parts": {
+   "checks": "3b8d10169a92721f",
+   "proofs": "34530d5a9d962608",
+   "rest": "f3aec8140ee84842",
+   "statement": "616fe94efebc6062"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.reversion-pairing-vanishes-residues-zero-four": {
   "assumes": [],
   "credit": [
@@ -65207,18 +65367,23 @@
     "Claude Opus 5.5",
     "restatement of clause (v): the floating-point range replaced by validated (interval) brackets at four spectra and a certified floor, the range of the scan corrected; two validated checks added",
     4
+   ],
+   [
+    "Claude Opus 5.5",
+    "maintainer pass, scope of the preserved branch in clause (ii): one family coupling only",
+    5
    ]
   ],
-  "hash": "660295f82a99a132",
+  "hash": "29c4fc26a1228f2b",
   "ledger": null,
   "parts": {
    "checks": "972f026390be02bc",
-   "proofs": "5de6f3a7f5a82637",
+   "proofs": "ae89252886f32920",
    "rest": "63f3946a4c9b61ea",
-   "statement": "b6fe955ece9e8807"
+   "statement": "6c218740696aa151"
   },
   "status": "proved",
-  "version": 4
+  "version": 5
  },
  "synthesis.rung-unit-is-frame-boost": {
   "assumes": [],
@@ -65850,6 +66015,31 @@
    "proofs": "1ef484dc105aaa5a",
    "rest": "325a7bef2d7dfcfa",
    "statement": "b74b2e762e65b02c"
+  },
+  "status": "proved",
+  "version": 1
+ },
+ "synthesis.sharpness-on-an-atom-is-purity-stationary-resonances-the-symmetric-rung-and-records": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "80af1f6214c60d31",
+  "ledger": null,
+  "parts": {
+   "checks": "21774f04a02d204f",
+   "proofs": "3a1275b538aed7d0",
+   "rest": "f3aec8140ee84842",
+   "statement": "2ec0bb07c0099e15"
   },
   "status": "proved",
   "version": 1
