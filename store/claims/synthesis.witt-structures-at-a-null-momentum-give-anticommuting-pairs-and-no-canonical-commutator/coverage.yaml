@@ -1,0 +1,23 @@
+functions:
+  check_even_algebra_is_one_pair_with_the_photon_line_as_its_annihilators:
+    kind: sampled
+    clauses:
+    - '(ii) A B + B A = 2 (A|B) on all 36 pairs of blades (complete on the basis); the pair f, g, its products with the partner and the stored projector, the sign sigma, the decomposition of the bivectors with weights 2, -2, 0, and the span of 1, f, g, B, at four null momenta'
+    omits: 'sampled momenta; the statements for every null momentum are the proof''s'
+  check_helicity_two_maps_have_no_scalar_bracket:
+    kind: sampled
+    clauses:
+    - '(iii) w w = 0, the values 1/4, -1/4, 0 of the two brackets on f, g, B, I4 B, the traces 1 and 0 and the ranks 4, at four null momenta'
+    omits: 'sampled momenta; the statement is about these two maps only'
+  check_scope_of_the_statement_that_no_commutator_is_a_number:
+    kind: complete
+    clauses:
+    - '(iv) the scope: no scalar and no pseudoscalar part of the commutator on all 64 pairs of even blades of Cl(1,3), and the odd exception [e0, e1 e2 e3] = 2 I4'
+    omits: 'the real case in every Cl(p,q) is the cited stored argument and is not rechecked'
+  check_normalisation_of_the_reciprocal_of_a_null_momentum:
+    kind: sampled
+    clauses:
+    - '(v) the normalisation n_0 . n_inf = 1 behind Y(k) = n_inf/2 - k, its anticommutator 1 with the point, and the same ray written k + n_inf/2 in the normalisation n_0 . n_inf = -1, at four null momenta'
+    omits: 'the reciprocal itself and its totality are the cited stored theorem'
+untouched_premises:
+  synthesis.helicity-one-pair-modes-on-a-null-generator-are-quasi-spins: "cited for clause (vi) and the Reading (the stored canonical helicity-zero case and the quasi-spins); no step here computes with it"

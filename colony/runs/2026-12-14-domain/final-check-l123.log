@@ -1,5 +1,5 @@
 I126  store
-      coverage records: 3840 check function(s) in 1067 entities (exact 858, complete 362, sampled 2376, partial 244); 0 check function(s) in those entities have no record
+      coverage records: 3876 check function(s) in 1074 entities (exact 858, complete 369, sampled 2405, partial 244); 0 check function(s) in those entities have no record
 I213  angle.imported-conformal-model-null-rotations
       only 0% of its 3 logical neighbours share its subject; most are in 'completion'
       fix:   check the subject; a bridging result may rightly stay where it is and carry a tag for the other side
@@ -115,7 +115,7 @@ I213  one-relation.record-chain-votes-measurement-without-collapse
       only 24% of its 17 logical neighbours share its subject; most are in 'dark-matter'
       fix:   check the subject; a bridging result may rightly stay where it is and carry a tag for the other side
 I213  one-relation.spacetime-manifold-vacuum-lines
-      only 20% of its 15 logical neighbours share its subject; most are in 'one-relation'
+      only 19% of its 16 logical neighbours share its subject; most are in 'one-relation'
       fix:   check the subject; a bridging result may rightly stay where it is and carry a tag for the other side
 I213  pairing.imported-schwarzschild-connection-curvature
       only 10% of its 10 logical neighbours share its subject; most are in 'thermality'
@@ -187,7 +187,7 @@ I213  singularity.modular-structure-completed-pair
       only 23% of its 13 logical neighbours share its subject; most are in 'thermality'
       fix:   check the subject; a bridging result may rightly stay where it is and carry a tag for the other side
 I213  singularity.pseudo-inverse-identities-hyperbolic-atom
-      only 0% of its 7 logical neighbours share its subject; most are in 'descent'
+      only 0% of its 9 logical neighbours share its subject; most are in 'descent'
       fix:   check the subject; a bridging result may rightly stay where it is and carry a tag for the other side
 I213  standard-model.equal-weight-module
       only 20% of its 5 logical neighbours share its subject; most are in 'standard-model'
@@ -220,7 +220,7 @@ I213  standard-model.what-angle-asks-neutrino-sector
       only 10% of its 10 logical neighbours share its subject; most are in 'standard-model'
       fix:   check the subject; a bridging result may rightly stay where it is and carry a tag for the other side
 I213  std-algebra.complexification-is-the-odd-extension
-      only 18% of its 11 logical neighbours share its subject; most are in 'thermality'
+      only 17% of its 12 logical neighbours share its subject; most are in 'thermality'
       fix:   check the subject; a bridging result may rightly stay where it is and carry a tag for the other side
 I213  std-algebra.pure-spinors
       only 0% of its 3 logical neighbours share its subject; most are in 'clifford-structure'
@@ -348,9 +348,6 @@ I213  synthesis.tube-points-as-splits-central-rotation-adjoint-boundary-and-de-s
 I213  synthesis.two-loop-running-cannot-fix-majorana-coupling
       only 11% of its 9 logical neighbours share its subject; most are in 'standard-model'
       fix:   check the subject; a bridging result may rightly stay where it is and carry a tag for the other side
-I213  synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share
-      only 22% of its 9 logical neighbours share its subject; most are in 'thermality'
-      fix:   check the subject; a bridging result may rightly stay where it is and carry a tag for the other side
 I213  synthesis.untuned-fit-caps-lightest-heavy-neutrino
       only 14% of its 7 logical neighbours share its subject; most are in 'dark-energy'
       fix:   check the subject; a bridging result may rightly stay where it is and carry a tag for the other side
@@ -379,20 +376,16 @@ I213  transport.sign
       only 17% of its 6 logical neighbours share its subject; most are in 'dark-matter'
       fix:   check the subject; a bridging result may rightly stay where it is and carry a tag for the other side
 I213  transport.type-p-self-repairing
-      only 20% of its 5 logical neighbours share its subject; most are in 'completion'
+      only 17% of its 6 logical neighbours share its subject; most are in 'completion'
       fix:   check the subject; a bridging result may rightly stay where it is and carry a tag for the other side
 I213  transport.where-obstruction-lies-commuting-square
       only 17% of its 12 logical neighbours share its subject; most are in 'clifford-structure'
       fix:   check the subject; a bridging result may rightly stay where it is and carry a tag for the other side
-I305  store
-      this change touches 2 entities; 0 claims and 0 documents depend on them and need re-confirmation (the build marks a claim stale only when every derivation of it is broken)
 
-summary: 0 error(s), 0 warning(s), 130 information finding(s)
+summary: 0 error(s), 0 warning(s), 128 information finding(s)
   I126      1  coverage records, store-wide
                store
-  I213    128  
-               angle.imported-conformal-model-null-rotations, conformal.nilpotent-ideal-becomes-unit-ideal, dark-energy.forcing-half-schwarzschild-wall-residue-sense, +125 more
-  I305      1  
-               store
+  I213    127  
+               angle.imported-conformal-model-null-rotations, conformal.nilpotent-ideal-becomes-unit-ideal, dark-energy.forcing-half-schwarzschild-wall-residue-sense, +124 more
 
 layers run: [1, 2, 3]; 0 error(s), 0 warning(s)

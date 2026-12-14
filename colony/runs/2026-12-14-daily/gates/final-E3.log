@@ -1,0 +1,30 @@
+== lint
+synthesis.flag-sector-frequencies-at-three-modes-are-linear-on-the-even-subalgebra  (store/claims/synthesis.flag-sector-frequencies-at-three-modes-are-linear-on-the-even-subalgebra)
+  I400  check_block_projectors_are_flag_sectors_and_mixed_ones_need_special_pairs: pass in 0.78 s
+  I400  check_every_rational_orthogonal_frame_of_a_block_is_the_frame_of_one_flag: pass in 1.05 s
+  I400  check_every_rational_ray_of_a_block_is_the_vacuum_of_a_flag_adapted_to_the_split: pass in 2.43 s
+tp lint: 1 entities, 3 check functions run; 0 error(s), 0 warning(s), 3 info; 4.5 s
+lint exit 0
+== checkone
+synthesis.flag-sector-frequencies-at-three-modes-are-linear-on-the-even-subalgebra (version 1): Flag-sector frequencies at three modes: linear given additivity, a relocation of (P)
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_every_rational_ray_of_a_block_is_the_vacuum_of_a_flag_adapted_to_the_split
+  pass  check.py::check_every_rational_orthogonal_frame_of_a_block_is_the_frame_of_one_flag
+  pass  check.py::check_block_projectors_are_flag_sectors_and_mixed_ones_need_special_pairs
+all 3 checks passed
+checkone exit 0
+== mutants
+synthesis.flag-sector-frequencies-at-three-modes-are-linear-on-the-even-subalgebra
+  check_every_rational_ray_of_a_block_is_the_vacuum_of_a_flag_adapted_to_the_split: 1 of 8 sampled perturbations survive (16 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 197 col 84: 0 -> 1   ok &= GA.eq(m(GAMMA, E), scal(-1 if odd else 1, E)) and 8 * E.get((), F(0)) == 1
+  check_every_rational_orthogonal_frame_of_a_block_is_the_frame_of_one_flag: 3 of 8 sampled perturbations survive (59 literals; 5 killed by an exception, not an assert) ok
+   *survives  line 244 col 83: 1 -> 2   other = [atom(ns, o) for o in ((1, 0, 0), (0, 1, 0), (0, 0, 1), (1, 1, 1))]
+   *survives  line 248 col 59: 0 -> 1   E0, Ea, Eb = projector((1, 0, 0, 0)), projector((0, 1, 0, 0)), projector((0, 1, 1, 0))
+   *survives  line 251 col 57: 0 -> 1   ok &= not GA.is_zero(m(Ea, Eb)) and pform(la, lb) != 0
+  check_block_projectors_are_flag_sectors_and_mixed_ones_need_special_pairs: 1 of 8 sampled perturbations survive (24 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 274 col 39: 3 -> 4   Es = [projector(r) for r in FRAMES[3]]
+mutants exit 0
+== check4
+
+synthesis.flag-sector-frequencies-at-three-modes-are-linear-on-the-even-subalgebra: 0 error(s), 0 other finding(s); check result: pass
+check4 exit 0

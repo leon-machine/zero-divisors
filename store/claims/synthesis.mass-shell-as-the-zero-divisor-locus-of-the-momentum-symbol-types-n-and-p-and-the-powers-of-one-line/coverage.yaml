@@ -1,0 +1,38 @@
+functions:
+  check_symbols_of_the_four_stored_free_equations:
+    kind: sampled
+    clauses:
+    - '(i)(a), (ii) the kernel of k on the even algebra: dimension 4 at four null momenta, equal to the range of the stored projector, and 0 at four non-null momenta'
+    - '(i)(b) the bijection psi -> psi w onto the ideal of dimension 8 with its two identities (complete on the basis), and the even-form amplitudes mapped onto the kernel of k - m on the ideal: (4, 4) at four massive momenta on the shell, (0, 0) at four off it'
+    - '(i)(c), (ii) F = k J / Q(k) with its six components for one conserved source, and the scalar part -5/4 for a source that is not conserved; the photon line of dimension 2 on the cone and 0 off it'
+    - '(i)(d), (ii) k R_k[h](B) = -Ric(B . k) for the ten symmetric maps and the six blades at eight momenta, the reciprocal form off the cone, the ranks 6 of the curvature and 3 or 6 of the source, and the identity map on the cone'
+    omits: 'sampled momenta; the statements for every momentum are the proof''s'
+  check_shell_is_the_zero_divisor_locus_of_type_n_and_type_p:
+    kind: sampled
+    clauses:
+    - '(ii) the inverse (k + m)/(Q(k) - m^2) at four momenta off the shell; kernels of dimension 8 on both shells, equal to the image of the complementary factor'
+    - '(iii) the partner, the idempotent k* k and the stored projector k k* at four null momenta, pure-grade parts 0, 1, 2, 1, 0; the idempotent (1 + k/m)/2, not central, and no even or odd element in the kernel at four massive momenta'
+    - '(iii) the centres of Cl(1,3), Cl(2,4), Cl(2,3), Cl(1,4) (complete, on the blades), the squares -1 and +1 of the central units, and the central idempotents of the complexified even algebra exchanged by a vector'
+    - '(iv) the pseudo-inverse (k - m)/4m^2 and its transport by a rotor; three null rotations at each null momentum: the formula for the moved partner, both lines fixed, polarisations moved by multiples of k'
+    omits: 'sampled momenta and rotors; the no-go theorem itself, and its stored form for null momenta, are the stored premises, of which the moved partner is an instance'
+  check_two_sided_annihilator_and_the_powers_of_the_spinor_line:
+    kind: sampled
+    clauses:
+    - '(v)(a), (b) the two-sided annihilator, k Cl k, and the spans of psi X rev(phi) for even and odd X, at four null momenta'
+    - '(v)(c) the two chiral lines, the sign of left I_4 against right I sigma_3 on each, symmetry, bilinearity and surjectivity of psi sigma_1 rev(phi), the norm identity and the null vector psi e0 rev(psi), on 16 basis spinors'
+    - '(v)(d) the phases at one rotation angle (cosine 7/25) on the spinor space, the photon line and the curvature line'
+    - '(v)(e) the photon sum against the stored quadratic and against -1/2 <A k B k>_0 on all 36 pairs, and the factorisation of the quartic on 324 quadruples of blades per momentum, with four pinned values'
+    - '(v)(f) kernel and image of eps -> k eps on the vectors orthogonal to k'
+    omits: 'sampled momenta and one angle; the statements for every null momentum are the proof''s'
+  check_vacuum_on_the_incidence_line_is_the_spinor_line_of_a_null_momentum:
+    kind: sampled
+    clauses:
+    - '(vi) the model of the conformal spinors (dimensions 8, 4, 4), the unit I_6 against I_4 on the two lines, every momentum point null with a line of dimension 4, the intersection with the line of the origin (2 at four null momenta, 0 at three others), the null ray of six vacua with the rays pinned, and the grade-three squares'
+    omits: 'the module isomorphism and the bijection with the null rays are the proof''s; the check samples six vacua and seven momenta'
+  check_massive_shell_as_a_witt_pair_the_bracket_and_the_null_vector_one_generator_up:
+    kind: sampled
+    clauses:
+    - '(vii) three splittings of a massive momentum into a Witt pair; the bracket and Q(k_1 + k_2) = 2 k_1 . k_2 = |z|^2 for five pairs of spinors (1, 40, 17, 0, 36), with the identity psi^dagger psi = 2 <psi^dagger psi>_0 q of the lemma'
+    - '(vii) K = k + m e_- in Cl(1,4): square 0 on the shell and 7, -15 off it, the hyperbolic pair, the central unit of square +1, the reduction to k + m I_4 and the identity (1 - I_4)(k - m) = (k + m I_4)(1 + I_4)'
+    omits: 'sampled momenta and spinors; the comparison with the stored two-spinor formula is of the quantity, in a stated normalisation'
+untouched_premises:

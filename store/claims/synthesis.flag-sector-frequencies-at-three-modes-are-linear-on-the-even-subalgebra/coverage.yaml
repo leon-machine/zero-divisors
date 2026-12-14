@@ -1,0 +1,17 @@
+functions:
+  check_every_rational_ray_of_a_block_is_the_vacuum_of_a_flag_adapted_to_the_split:
+    kind: sampled
+    clauses:
+    - '(i), (ii) for the 40 rays with coordinates in {-1,0,1} and 4 larger ones in each block: the projector, the annihilator of dimension 3 and null, the complement under theta, the modes from Gram-Schmidt with their halves in V+ and V-, the vacuum of the flag equal to the ray'
+    omits: '88 rays; every rational ray is the proof''s; uniqueness of the annihilated ray is the proof''s'
+  check_every_rational_orthogonal_frame_of_a_block_is_the_frame_of_one_flag:
+    kind: sampled
+    clauses:
+    - '(iii) for five rational orthogonal frames in each block: the three lines, orthogonality of their generators, the flag, its four atoms in the block equal to the frame, the other four in the other block; one pair of rays that are not orthogonal gives lines that are not'
+    omits: 'ten frames; every frame is the proof''s'
+  check_block_projectors_are_flag_sectors_and_mixed_ones_need_special_pairs:
+    kind: sampled
+    clauses:
+    - '(iii) one projector of rank two; (iv) relative to the vacuum ray: the common annihilator with the 40 odd rays has dimension 2 on the 13 one-particle rays and 0 on the 27 others; one mixed projector with a ray that has a top part and a one-particle part, overlaps 1/2, 1/2, 0, 0 pinned'
+    omits: 'clause (v) is a proof from the stored corollary and is not computed; no weight function is constructed'
+untouched_premises:

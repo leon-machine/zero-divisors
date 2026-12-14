@@ -54003,6 +54003,56 @@
   "status": "proved",
   "version": 1
  },
+ "synthesis.flag-sector-frequencies-at-three-modes-are-linear-on-the-even-subalgebra": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "idea, direction and review",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "b3b6c6ae9e773f34",
+  "ledger": null,
+  "parts": {
+   "checks": "04a6add3b637b439",
+   "proofs": "0cc6b4f9ee2bbc3e",
+   "rest": "d3b65c89b700e77b",
+   "statement": "f8b06b7fa16ed6f2"
+  },
+  "status": "proved",
+  "version": 1
+ },
+ "synthesis.flag-sector-weights-at-four-modes-linear-and-blind-to-one-form-per-block": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "idea, direction and review",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "ab508a1f404d6007",
+  "ledger": null,
+  "parts": {
+   "checks": "a68033d3472aae35",
+   "proofs": "243ad3e4b4efa6d1",
+   "rest": "d3b65c89b700e77b",
+   "statement": "24b8f98dc5a043ab"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.floor-regulator-keeps-the-charge-and-the-central-term-below-the-cut-off": {
   "assumes": [],
   "credit": [
@@ -61176,6 +61226,31 @@
   "status": "proved",
   "version": 2
  },
+ "synthesis.mass-shell-as-the-zero-divisor-locus-of-the-momentum-symbol-types-n-and-p-and-the-powers-of-one-line": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "42bf8bb3770c60d7",
+  "ledger": null,
+  "parts": {
+   "checks": "150705555c64a8d4",
+   "proofs": "ecd729ed7b067bd5",
+   "rest": "09c0f573088b13e6",
+   "statement": "fa218a07a16ef306"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.mass-squared-reading-needs-millions-of-face-pairs": {
   "assumes": [],
   "credit": [
@@ -62243,6 +62318,31 @@
    "proofs": "a30a4800ee89dca9",
    "rest": "22cd46a92ec6fa2c",
    "statement": "b6dcdb8e54bd6749"
+  },
+  "status": "proved",
+  "version": 1
+ },
+ "synthesis.number-bracket-on-the-conformal-spinors-reduced-to-a-positive-star-form": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "idea, direction and review",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "543ed243796bbe01",
+  "ledger": null,
+  "parts": {
+   "checks": "793ae4753f49aa14",
+   "proofs": "eab93a7cd567ceee",
+   "rest": "d3b65c89b700e77b",
+   "statement": "67eaabc02fb20a53"
   },
   "status": "proved",
   "version": 1
@@ -64659,6 +64759,31 @@
   "status": "proved",
   "version": 4
  },
+ "synthesis.reciprocal-on-points-acts-on-free-first-order-fields-exactly-at-zero-mass-whatever-the-type-of-the-symbol": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "18eeeb63776629f0",
+  "ledger": null,
+  "parts": {
+   "checks": "4650ea3551559815",
+   "proofs": "cb3659ca8dceca0a",
+   "rest": "aa112b7c075a171e",
+   "statement": "181eebd142e29c5a"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.records-keep-even-states-even-only-for-parity-homogeneous-observables": {
   "assumes": [
    "synthesis.premise-positivity-of-values@3"
@@ -65968,6 +66093,31 @@
   },
   "status": "proved",
   "version": 5
+ },
+ "synthesis.self-coupling-in-the-frame-map-is-a-taylor-identity-of-the-polynomial-density": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "idea, direction and review",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "f5d53d5eb04b18bc",
+  "ledger": null,
+  "parts": {
+   "checks": "9be14a8b8c069d6d",
+   "proofs": "5410658fb5451c25",
+   "rest": "36880587349d3e5c",
+   "statement": "44b7bcd59b494f50"
+  },
+  "status": "proved",
+  "version": 1
  },
  "synthesis.series-content-induces-a-newton-coupling-only-through-an-unfixed-cut-off": {
   "assumes": [],
@@ -68976,6 +69126,31 @@
    "proofs": "0333eaf7b373e1d9",
    "rest": "d3b65c89b700e77b",
    "statement": "0ba89f9c01873f6a"
+  },
+  "status": "proved",
+  "version": 1
+ },
+ "synthesis.witt-structures-at-a-null-momentum-give-anticommuting-pairs-and-no-canonical-commutator": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "454a2bfc58e0981c",
+  "ledger": null,
+  "parts": {
+   "checks": "f6ded99feb38a63c",
+   "proofs": "4ed6cd5f2f694219",
+   "rest": "257bad25e151b5fa",
+   "statement": "399685aaa2d93614"
   },
   "status": "proved",
   "version": 1

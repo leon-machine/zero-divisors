@@ -1,0 +1,46 @@
+== lint
+synthesis.number-bracket-on-the-conformal-spinors-reduced-to-a-positive-star-form  (store/claims/synthesis.number-bracket-on-the-conformal-spinors-reduced-to-a-positive-star-form)
+  L409  check_commutator_lift_is_covariant_and_is_the_palatial_relation_in_real_form takes 4.5 s; the mutation test reruns it once per integer literal
+        fix: keep each check function under about 3 s
+  I400  check_anticommutator_lift_has_a_boost_with_real_eigenvalue_and_energy_of_both_signs: pass in 0.66 s
+  I400  check_commutator_lift_energy_is_a_sum_of_squares_over_four_times_the_constant: pass in 1.78 s
+  I400  check_commutator_lift_is_covariant_and_is_the_palatial_relation_in_real_form: pass in 4.47 s
+  I400  check_criterion_on_the_vectors_of_the_completion_excludes_no_stored_form: pass in 0.91 s
+  I400  check_form_is_positive_for_one_polarisation_and_its_energy_has_the_sign_of_the_constant: pass in 0.97 s
+  I400  check_reversion_form_parts_span_the_invariant_real_bilinear_forms: pass in 2.72 s
+  I400  check_symmetric_and_antisymmetric_powers_of_a_positive_form_are_positive: pass in 0.76 s
+tp lint: 1 entities, 7 check functions run; 0 error(s), 1 warning(s), 7 info; 12.7 s
+lint exit 0
+== checkone
+synthesis.number-bracket-on-the-conformal-spinors-reduced-to-a-positive-star-form (version 1): Number bracket on the conformal spinors: reduced to a positive star form, not derived
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_reversion_form_parts_span_the_invariant_real_bilinear_forms
+  pass  check.py::check_anticommutator_lift_has_a_boost_with_real_eigenvalue_and_energy_of_both_signs
+  pass  check.py::check_commutator_lift_energy_is_a_sum_of_squares_over_four_times_the_constant
+  pass  check.py::check_commutator_lift_is_covariant_and_is_the_palatial_relation_in_real_form
+  pass  check.py::check_form_is_positive_for_one_polarisation_and_its_energy_has_the_sign_of_the_constant
+  pass  check.py::check_symmetric_and_antisymmetric_powers_of_a_positive_form_are_positive
+  pass  check.py::check_criterion_on_the_vectors_of_the_completion_excludes_no_stored_form
+all 7 checks passed
+checkone exit 0
+== mutants
+synthesis.number-bracket-on-the-conformal-spinors-reduced-to-a-positive-star-form
+  check_reversion_form_parts_span_the_invariant_real_bilinear_forms: 1 of 8 sampled perturbations survive (25 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 147 col 22: 1 -> 2   even = [m6({bl: F(1)}, P) for bl in blades if len(bl) % 2 == 0]
+  check_anticommutator_lift_has_a_boost_with_real_eigenvalue_and_energy_of_both_signs: 1 of 8 sampled perturbations survive (70 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 242 col 92: 0 -> 1   ok &= all(pair[i][j] == 0 for i in range(4) for j in range(4) if i != j) and lam != 0
+  check_commutator_lift_energy_is_a_sum_of_squares_over_four_times_the_constant: 1 of 8 sampled perturbations survive (54 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 407 col 20: 1 -> 2   for c, pol in ((1, ALL_PLUS), (F(-3, 2), ALL_PLUS), (-1, ALL_MINUS), (1, (1, -1, 1, -1))):
+  check_commutator_lift_is_covariant_and_is_the_palatial_relation_in_real_form: 1 of 8 sampled perturbations survive (37 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 492 col 22: 2 -> 3   c22 = st_add(zeta(2, zeta(2, VAC, True)), zeta(2, zeta(2, VAC), True), -1)
+  check_form_is_positive_for_one_polarisation_and_its_energy_has_the_sign_of_the_constant: 2 of 8 sampled perturbations survive (39 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 504 col 38: 4 -> 5   mono3 = [n for n in product(range(4), repeat=NMODE) if sum(n) <= 3]
+   *survives  line 525 col 34: 1 -> 2   if pol == (1, 1, -1, -1):
+  check_symmetric_and_antisymmetric_powers_of_a_positive_form_are_positive: 1 of 8 sampled perturbations survive (54 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 566 col 54: 0 -> 1   ind = [[F(1), F(0), F(0)], [F(0), F(1), F(0)], [F(0), F(0), F(-1)]]
+  check_criterion_on_the_vectors_of_the_completion_excludes_no_stored_form: 0 of 8 sampled perturbations survive (17 literals; 8 killed by an exception, not an assert) ok
+mutants exit 0
+== check4
+
+synthesis.number-bracket-on-the-conformal-spinors-reduced-to-a-positive-star-form: 0 error(s), 0 other finding(s); check result: pass
+check4 exit 0
