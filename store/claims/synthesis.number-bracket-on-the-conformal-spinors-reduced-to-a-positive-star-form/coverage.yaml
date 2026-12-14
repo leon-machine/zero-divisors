@@ -1,0 +1,37 @@
+functions:
+  check_reversion_form_parts_span_the_invariant_real_bilinear_forms:
+    kind: complete
+    clauses:
+    - '(i) the idempotent, the ideal of real dimension 8, P x P in span{1, I6} P for the 32 even blades, the Gram matrices of S (signature (4,4)) and A, invariance under the 15 bivectors and I6, the two dimensions 2 by exact elimination, the 7 compact bivectors with dimensions 4 and 4, the involution -Z I6'
+    omits: 'the statement that the ideal is minimal is the proof''s; the check has the dimension of the commutant'
+  check_anticommutator_lift_has_a_boost_with_real_eigenvalue_and_energy_of_both_signs:
+    kind: complete
+    clauses:
+    - '(iii)(b), (iii)(c) in Cl(4,4) for a = 1 and -1: the quadratic elements implement the 16 generators; eigen-elements of the lifted boost e0 e1 with eigenvalues 2 and -2; the sixteen idempotents; the two minimal polynomials; ranks 6, 8, 2'
+    omits: 'one boost; the step from the eigen-elements to the absence of a positive form is the proof''s; (iii)(d) is not computed'
+  check_commutator_lift_energy_is_a_sum_of_squares_over_four_times_the_constant:
+    kind: sampled
+    clauses:
+    - '(iv) the bracket, the three forms of the energy and the central charge on 10 polynomial states for c = 1, -3/2, -1 and three polarisations; (vi) the table of energies and multiplicities up to total degree 6'
+    omits: 'polynomial states of low degree; the operator identities are the proof''s'
+  check_commutator_lift_is_covariant_and_is_the_palatial_relation_in_real_form:
+    kind: sampled
+    clauses:
+    - '(iv) covariance of the quadratic generators for the 15 bivectors and I6, for c = 1 and for c = -1, on one state each; (ii) the relations of zeta for c = -3/2 on one state, three values pinned on the vacuum'
+    omits: 'few states; the identities are the proof''s'
+  check_form_is_positive_for_one_polarisation_and_its_energy_has_the_sign_of_the_constant:
+    kind: sampled
+    clauses:
+    - '(iv) over the 16 polarisations and c = 1, -1: Hermitian generators on sampled pairs, positivity of the weights up to degree 3 exactly when every sign is that of c, the energies there, the alternating norms for c < 0 with energy bounded below'
+    omits: 'weights up to degree 3; the general formula is the proof''s'
+  check_symmetric_and_antisymmetric_powers_of_a_positive_form_are_positive:
+    kind: sampled
+    clauses:
+    - '(v) signatures of the symmetric and antisymmetric powers of degree 2 and 3 for one positive Gram matrix of size 3 and one of signature (2,1)'
+    omits: 'one instance; the general statement is the proof''s; the Fock spaces themselves are not built'
+  check_criterion_on_the_vectors_of_the_completion_excludes_no_stored_form:
+    kind: complete
+    clauses:
+    - '(v) on the six vectors: commutant of the 15 bivectors of dimension 1; the reflection of the four negative directions commutes with exactly the 7 compact bivectors'
+    omits: 'the tower planes are not computed'
+untouched_premises:

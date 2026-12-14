@@ -1,0 +1,6 @@
+synthesis.flag-sector-frequencies-at-three-modes-are-linear-on-the-even-subalgebra (version 1): Flag-sector frequencies at three modes: linear given additivity, a relocation of (P)
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_every_rational_ray_of_a_block_is_the_vacuum_of_a_flag_adapted_to_the_split
+  pass  check.py::check_every_rational_orthogonal_frame_of_a_block_is_the_frame_of_one_flag
+  pass  check.py::check_block_projectors_are_flag_sectors_and_mixed_ones_need_special_pairs
+all 3 checks passed

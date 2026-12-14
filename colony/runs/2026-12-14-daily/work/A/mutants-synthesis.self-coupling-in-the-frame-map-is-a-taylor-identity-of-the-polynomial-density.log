@@ -1,0 +1,18 @@
+synthesis.self-coupling-in-the-frame-map-is-a-taylor-identity-of-the-polynomial-density
+  check_adjugate_identity_and_polynomial_form_of_the_density: 3 of 6 sampled perturbations survive (6 literals; 3 killed by an exception, not an assert) ok
+   *survives  line 191 col 24: 0 -> 1   ok &= det(e) != 0 and mat_mul(e, hb) == IDM
+   *survives  line 193 col 22: 1 -> 2   B = {b: F(1)}
+   *survives  line 199 col 30: 0 -> 1   ok &= bil(e, e, R) != 0
+  check_parts_by_degree_and_the_frame_derivative_rule: 4 of 8 sampled perturbations survive (27 literals; 4 killed by an exception, not an assert) ok
+   *survives  line 251 col 23: 2 -> 3   for seed in SEEDS[:2]:
+   *survives  line 255 col 37: 0 -> 1   ok &= det(mat_add(e0, f)) != 0
+   *survives  line 267 col 52: 1 -> 2   ok &= d_e0[3] == 0 and d_f[0] == 0 and d_e0[1] != 0 and d_e0[2] != 0
+   *survives  line 271 col 72: 0 -> 1   ok &= tr_delta * bil(IDM, IDM, strength(Om, dOm, lin=False)) != 0
+  check_frame_derivative_of_the_density_is_the_einstein_map: 3 of 6 sampled perturbations survive (6 literals; 3 killed by an exception, not an assert) ok
+   *survives  line 296 col 36: 0 -> 1   co = Kb.get((c,), F(0))
+   *survives  line 297 col 25: 0 -> 1   if co != 0:
+   *survives  line 300 col 46: 0 -> 1   ok &= lhs == -det(e) * rhs and lhs != 0
+  check_frame_derivative_of_the_divergence_part_is_identically_conserved: 1 of 8 sampled perturbations survive (24 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 330 col 45: 0 -> 1   nonzero = nonzero or term != 0
+  check_einstein_map_agrees_with_the_library_on_a_polynomial_field: 1 of 8 sampled perturbations survive (18 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 374 col 53: 0 -> 1   ok &= sc == F(gtg.ricci_scalar(Rc, S)) and sc != 0

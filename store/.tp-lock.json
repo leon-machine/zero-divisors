@@ -54003,6 +54003,56 @@
   "status": "proved",
   "version": 1
  },
+ "synthesis.flag-sector-frequencies-at-three-modes-are-linear-on-the-even-subalgebra": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "idea, direction and review",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "b3b6c6ae9e773f34",
+  "ledger": null,
+  "parts": {
+   "checks": "04a6add3b637b439",
+   "proofs": "0cc6b4f9ee2bbc3e",
+   "rest": "d3b65c89b700e77b",
+   "statement": "f8b06b7fa16ed6f2"
+  },
+  "status": "proved",
+  "version": 1
+ },
+ "synthesis.flag-sector-weights-at-four-modes-linear-and-blind-to-one-form-per-block": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "idea, direction and review",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "ab508a1f404d6007",
+  "ledger": null,
+  "parts": {
+   "checks": "a68033d3472aae35",
+   "proofs": "243ad3e4b4efa6d1",
+   "rest": "d3b65c89b700e77b",
+   "statement": "24b8f98dc5a043ab"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.floor-regulator-keeps-the-charge-and-the-central-term-below-the-cut-off": {
   "assumes": [],
   "credit": [
@@ -62247,6 +62297,31 @@
   "status": "proved",
   "version": 1
  },
+ "synthesis.number-bracket-on-the-conformal-spinors-reduced-to-a-positive-star-form": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "idea, direction and review",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "543ed243796bbe01",
+  "ledger": null,
+  "parts": {
+   "checks": "793ae4753f49aa14",
+   "proofs": "eab93a7cd567ceee",
+   "rest": "d3b65c89b700e77b",
+   "statement": "67eaabc02fb20a53"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.number-diagonal-dynamics-spreads-nothing": {
   "assumes": [],
   "credit": [
@@ -65968,6 +66043,31 @@
   },
   "status": "proved",
   "version": 5
+ },
+ "synthesis.self-coupling-in-the-frame-map-is-a-taylor-identity-of-the-polynomial-density": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "idea, direction and review",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "f5d53d5eb04b18bc",
+  "ledger": null,
+  "parts": {
+   "checks": "9be14a8b8c069d6d",
+   "proofs": "5410658fb5451c25",
+   "rest": "36880587349d3e5c",
+   "statement": "44b7bcd59b494f50"
+  },
+  "status": "proved",
+  "version": 1
  },
  "synthesis.series-content-induces-a-newton-coupling-only-through-an-unfixed-cut-off": {
   "assumes": [],

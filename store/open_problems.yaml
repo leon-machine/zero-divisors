@@ -2151,6 +2151,29 @@
     models B (unequal couplings, which fail one quadratic form) and D (second order) are not excluded by the clause
     on either reading, so the clause does not suffice for Einstein's equations. The success clause is not met and
     the status is unchanged.
+
+    (14 December 2026.) The self-coupling iteration of the attack item of 24 November was carried out in Gauge
+    Theory Gravity; it saves no premise
+    (\claimref{synthesis.self-coupling-in-the-frame-map-is-a-taylor-identity-of-the-polynomial-density}). In the
+    frame map $e = \hb^{-1}$ the density $\det(\hb)^{-1}\mathcal{R}/2$ is a polynomial, quadratic in $e$ and of
+    degree at most two in $\Omega$, with no inverse and no determinant (proved). With $e = e_{0} + f$ its parts of
+    degree one to four in $(f, \Omega)$ satisfy $\partial_{e_{0}}L_{n} = \partial_{f}L_{n+1}$: the source of each
+    order is the frame derivative of the order before, the first-order equation is the frame derivative of a
+    divergence, and the iteration stops after two steps (proved). The frame derivative of the density is $-\det(e)$
+    times the contracted Einstein map, so the quadratic part of the Einstein map in the frame map is minus the frame
+    derivative of the free density up to an identically conserved term, and the stored second-order stress, the
+    quadratic part in the parametrisation by $\hb$, differs from it by the first-order Einstein map of a local
+    quadratic field; that agreement is automatic and tests nothing. The rule is Taylor's theorem for any function of
+    $e_{0} + f$, and the free part does not fix its cubic extension (an exact instance). So the iteration gives
+    Einstein's equations only under hypotheses that are not stored: that the background frame and the field enter
+    through their sum (BG), that the divergence part and this choice of stress are kept, the bound on derivatives,
+    and matter entering through the frame map. (BG) and the field-space premise are not shown to imply one another;
+    (Q$'$) and (C$'$) are unchanged. Found in the same work and not stored (a two-line argument with 256 exact
+    samples): the self-source of the stored model D is $-2$ times the first-order field derivative of
+    $\tfrac13\operatorname{Tr}(\mathcal{R}[h]^{3})$, so the existence of a density does not exclude that model, and
+    the iteration does not distinguish models A, C and D. The attack item ends as it said it would: the iteration
+    closes, and only with a premise of the kind of the field-space postulate. The success clause is not met and the
+    status is unchanged.
   attack:
     - "The state on Weyl-curved fields: a Hadamard state where the Weyl curvature is nonzero, derived or imported, from which the renormalised stress, the source, can be built (shared with op.qft-on-gtg-fields)."
     - >-
@@ -3613,6 +3636,28 @@
     alternatives. The success clause is not met: (P) is neither derived nor shown independent, and the clause's
     Born part (a derivation of sharpness for physical states) is not obtained; for the stored thermal states
     sharpness fails (argued), and the weights no longer need it. The status is unchanged.
+
+    (14 December 2026.) The flag-sector form of (RP) is decided at three modes and at four; it relocates (P) and
+    does not derive it. Three modes
+    (\claimref{synthesis.flag-sector-frequencies-at-three-modes-are-linear-on-the-even-subalgebra}): in
+    $\Cl_{\Q}(3,3)$ every rational ray of either block of the even subalgebra is the vacuum of a rational flag
+    adapted to the split, and every rational orthogonal frame of a block is the set of sectors of one flag (proved).
+    So a function on the sector projectors of flags that depends on the projector alone and adds within each flag,
+    coarse sectors included, is linear on the even subalgebra, and with non-negativity it is the restriction of a
+    state of (P) (proved, given that hypothesis and the stored corollary on additive weights). Four modes
+    (\claimref{synthesis.flag-sector-weights-at-four-modes-linear-and-blind-to-one-form-per-block}): in
+    $\Cl_{\Q}(4,4)$ the sector projectors of all rational flags adapted to the split span $70$ of the $72$
+    dimensions of the self-adjoint even elements; the two elements they do not see are $e_{1}e_{2}e_{3}e_{4}$ and
+    $f_{1}f_{2}f_{3}f_{4}$, the products of the four generators of square $+1$ and of the four of square $-1$. So a
+    state is not fixed by its flag-sector weights: the functionals $x \mapsto \br{(1 + c
+    f_{1}f_{2}f_{3}f_{4})x}_{0}$ have the weights of the trace for every $c$, are states for $|c| \le 1$ and are not
+    positive for $|c| > 1$ (proved). Every additive flag-sector weight of four modes is the restriction of a linear
+    functional, unique up to those two elements (proved from the three-mode result); that a non-negative one is the
+    restriction of a state is argued (a lemma on two quadratic forms, cited from memory, not imported). Dependence
+    of a frequency on the projector alone, across flags, is of the strength of the conclusion, and the recording
+    premise grants neither weights nor every rational flag. Open: five or more modes; whether any stored premise
+    makes the unseen element a record label or forbids it; a reason for context-independence across flags. The
+    success clause is not met.
   attack:
     - >-
       Derive (P) from the series' structure, for instance from the record-chain account of measurement
@@ -8300,6 +8345,28 @@
     it ends by its own condition. The prior art the two results name (Weinberg 1964, 1965; Deser 1970;
     Weinberg and Witten 1980) is cited from memory and nothing of it is imported. Both results are
     transport-absent.
+
+    (14 December 2026.) The bracket on the conformal spinors was tested; the palatial relation is reduced to two
+    hypotheses on the storey and is not derived
+    (\claimref{synthesis.number-bracket-on-the-conformal-spinors-reduced-to-a-positive-star-form}). On $\CS =
+    \Cl^{+}(2,4)P$ the real bilinear forms invariant under the conformal algebra are spanned by the symmetric part
+    $S$, of signature $(4,4)$, and the antisymmetric part $A$ of the reversion form (proved). A star algebra
+    generated by $\CS$ with a covariant number-valued bracket of one sign (hypothesis (NB), a quadratic relation;
+    not stored) is the Clifford algebra of $aS$ or the commutator algebra of $I_{7}cA$, which is the palatial
+    relation in real form (proved under (NB)). States positive for a star that commutes with the whole conformal
+    algebra (hypothesis (ST), not stored) exclude the first; for the second the conformal energy is a sum of squares
+    over $4c$, of modulus at least $1$ and of the sign of $c$, equal to $|s| + 1 + n$ in the positive polarisation
+    for $c > 0$, as in the stored attachment (proved; the comparison with the attachment computed). What the
+    hypotheses leave out: with a star of the kind of the adjoint of a split, which commutes with the compact part
+    only, the anticommutator has positive modules (exact); trilinear relations of order two and more have positive
+    covariant modules with a bracket that is not a number (proved in working notes for one degree of freedom, not
+    stored); modules with a second factor are not treated. (ST) is a positivity assumption of the same kind as the
+    positive norm of hypothesis (AF) of
+    \claimref{synthesis.premise-tt-reduced-to-free-field-states-of-positive-norm-on-the-free-first-order-curvature}:
+    it is moved to the storey, where one assumption would serve every attached field, and it is not removed. It
+    reaches (AF) only with a further hypothesis (SQ), that the free part of the first-order gravitational gauge
+    field is a Fock space over the storey's modules of helicity two, which is not constructed. Premise (TT) stays a
+    postulate and the status is unchanged.
   attack:
     - >-
       Answered (18 November;

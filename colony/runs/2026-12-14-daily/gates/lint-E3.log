@@ -1,0 +1,5 @@
+synthesis.flag-sector-frequencies-at-three-modes-are-linear-on-the-even-subalgebra  (store/claims/synthesis.flag-sector-frequencies-at-three-modes-are-linear-on-the-even-subalgebra)
+  I400  check_block_projectors_are_flag_sectors_and_mixed_ones_need_special_pairs: pass in 0.39 s
+  I400  check_every_rational_orthogonal_frame_of_a_block_is_the_frame_of_one_flag: pass in 0.55 s
+  I400  check_every_rational_ray_of_a_block_is_the_vacuum_of_a_flag_adapted_to_the_split: pass in 1.13 s
+tp lint: 1 entities, 3 check functions run; 0 error(s), 0 warning(s), 3 info; 2.2 s

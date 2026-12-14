@@ -1,0 +1,19 @@
+synthesis.number-bracket-on-the-conformal-spinors-reduced-to-a-positive-star-form
+  check_reversion_form_parts_span_the_invariant_real_bilinear_forms: 1 of 8 sampled perturbations survive (25 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 148 col 22: 1 -> 2   even = [m6({bl: F(1)}, P) for bl in blades if len(bl) % 2 == 0]
+  check_anticommutator_lift_has_a_boost_with_real_eigenvalue_and_energy_of_both_signs: 1 of 8 sampled perturbations survive (70 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 243 col 92: 0 -> 1   ok &= all(pair[i][j] == 0 for i in range(4) for j in range(4) if i != j) and lam != 0
+  check_commutator_lift_energy_is_a_sum_of_squares_over_four_times_the_constant: 1 of 8 sampled perturbations survive (54 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 410 col 20: 1 -> 2   for c, pol in ((1, ALL_PLUS), (F(-3, 2), ALL_PLUS), (-1, ALL_MINUS), (1, (1, -1, 1, -1))):
+  check_commutator_lift_is_covariant_and_is_the_palatial_relation_in_real_form: 5 of 8 sampled perturbations survive (15 literals; 3 killed by an exception, not an assert) W413
+   *survives  line 463 col 22: 1 -> 2   for c, small in ((1, TEST_STATES[-2:-1]), (-1, TEST_STATES[1:2])):
+   *survives  line 463 col 41: 1 -> 2   for c, small in ((1, TEST_STATES[-2:-1]), (-1, TEST_STATES[1:2])):
+   *survives  line 463 col 63: 1 -> 2   for c, small in ((1, TEST_STATES[-2:-1]), (-1, TEST_STATES[1:2])):
+   *survives  line 472 col 20: 2 -> 3   for c in (F(-3, 2),):
+   *survives  line 479 col 31: 2 -> 3   for x in TEST_STATES[1:2] + TEST_STATES[-1:]:
+  check_form_is_positive_for_one_polarisation_and_its_energy_has_the_sign_of_the_constant: 2 of 8 sampled perturbations survive (39 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 495 col 38: 4 -> 5   mono3 = [n for n in product(range(4), repeat=NMODE) if sum(n) <= 3]
+   *survives  line 516 col 34: 1 -> 2   if pol == (1, 1, -1, -1):
+  check_symmetric_and_antisymmetric_powers_of_a_positive_form_are_positive: 1 of 8 sampled perturbations survive (54 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 570 col 54: 0 -> 1   ind = [[F(1), F(0), F(0)], [F(0), F(1), F(0)], [F(0), F(0), F(-1)]]
+  check_criterion_on_the_vectors_of_the_completion_excludes_no_stored_form: 0 of 8 sampled perturbations survive (17 literals; 8 killed by an exception, not an assert) ok

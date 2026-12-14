@@ -1,0 +1,9 @@
+synthesis.number-bracket-on-the-conformal-spinors-reduced-to-a-positive-star-form  (store/claims/synthesis.number-bracket-on-the-conformal-spinors-reduced-to-a-positive-star-form)
+  I400  check_anticommutator_lift_has_a_boost_with_real_eigenvalue_and_energy_of_both_signs: pass in 0.39 s
+  I400  check_commutator_lift_energy_is_a_sum_of_squares_over_four_times_the_constant: pass in 0.74 s
+  I400  check_commutator_lift_is_covariant_and_is_the_palatial_relation_in_real_form: pass in 1.65 s
+  I400  check_criterion_on_the_vectors_of_the_completion_excludes_no_stored_form: pass in 0.42 s
+  I400  check_form_is_positive_for_one_polarisation_and_its_energy_has_the_sign_of_the_constant: pass in 0.39 s
+  I400  check_reversion_form_parts_span_the_invariant_real_bilinear_forms: pass in 1.25 s
+  I400  check_symmetric_and_antisymmetric_powers_of_a_positive_form_are_positive: pass in 0.43 s
+tp lint: 1 entities, 7 check functions run; 0 error(s), 0 warning(s), 7 info; 5.5 s
