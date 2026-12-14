@@ -1,7 +1,7 @@
 ---
 id: synthesis.rung-field-quartics-run-to-strong-coupling-within-a-few-tev-on-the-transmutation-branch
 kind: claim
-version: 4
+version: 5
 title: 'On the transmutation branch the rung quartics turn strong within a few TeV'
 status: proved
 region: synthesis
@@ -25,11 +25,18 @@ credit:
   role: 'restatement of clause (v): the floating-point range replaced by validated (interval) brackets at four spectra and a certified floor, the range of the scan corrected; two validated checks added'
   version: 4
   source: run 2026-12-05-rung-quartics-validated (follow-up of run 2026-12-04-constructive-reexpression)
+- name: Claude Opus 5.5
+  role: 'maintainer pass, scope of the preserved branch in clause (ii): one family coupling only'
+  version: 5
+  source: maintainer pass 2026-12-09
 amendments:
 - version: 4
   kind: restatement
   defect: 'clause (v) gave the strong-coupling range as between about 0.8 and 4 TeV from a floating-point scan with no error control; the two endpoint spectra of that scan are not the extremes of the surface (validated enclosures put the first passage at (730, 738] GeV and (4118, 4161] GeV at spectra the scan had not sampled), so the stated range was too narrow, and the clause had no proof'
   evidence: check.py::check_validated_first_passage_at_the_scan_extremes
+- version: 5
+  kind: restatement
+  defect: 'clause (ii) said without scope that the running preserves the branch k4 = k5 = k6 = k7 = 0; that holds for the family coupling on the conjugate field alone (Y_33 neglected, as here); with both family couplings nonzero the one-loop running of k4 to k7 has terms free of them, so the branch is not preserved'
 review: draft
 about:
 - obj.field-theory.single-algebra-field
@@ -89,6 +96,10 @@ lineage:
   - synthesis.linear-rung-field-has-a-neutral-normal-pair-in-the-scalon-sum
   - synthesis.transmutation-of-the-rung-field-needs-a-charged-pair-near-450-gev
 extraction:
+  maintainer_pass_2026_12_09b:
+    by: maintainer-2026-12-09
+    date: '2026-12-09'
+    note: 'Version 4 -> 5: the clause in (ii) and in the proof that the running preserves the branch k4 = .. = k7 = 0 is scoped to one family coupling (the coupling on c* alone, Y_33 neglected, as this result assumes), citing synthesis.one-loop-closure-of-the-rung-field-d-term-action-and-the-two-family-couplings (clause (iii)), which shows that with both couplings the odd quartics run; that result pins this one, so it is cited in the text and not pinned; nothing else changed.'
   maintainer_pass_ga_units:
     by: maintainer-2026-11-07
     date: '2026-11-07'
@@ -136,7 +147,7 @@ extraction:
 Let the rung field $c = \sum_{a}(\alpha_{a}v_{a} + \beta_{a}w_{a})$ of \claimref{synthesis.rung-field-on-the-lift-locus} take values in the complexified rung summand inside $\Cl(3,5)$ (spacetime and the two rung planes), with coefficients in $\mathrm{span}\{1, I_{4}\}$ (the field theory's unit $I_{4}$, numbers read in $\mathrm{span}\{1, I_{4}\}$, \claimref{obj.field-theory.single-algebra-field}), eight real components each with kinetic coefficient one, and the scale-free quartic of \claimref{synthesis.linear-rung-field-has-a-neutral-normal-pair-in-the-scalon-sum}(3), $V = k_{1}A^{2} + k_{2}B^{2} + k_{3}AB + A(k_{4}\operatorname{Re}Q + k_{5}\operatorname{Im}Q) + B(k_{6}\operatorname{Re}Q + k_{7}\operatorname{Im}Q) + k_{8}\operatorname{Re}Q^{2} + k_{9}\operatorname{Im}Q^{2} + k_{10}|Q|^{2}$, $A = |\alpha|^{2}$, $B = |\beta|^{2}$, $Q = c^{2} = \alpha^{\mathsf T}\beta$. Gauge couplings $g$, $g'$; third family coupled as in \claimref{synthesis.rung-field-coupling-to-its-conjugate-is-the-second-family-matrix} with $\tilde{Y}_{33} = y$ and $Y_{33}$ neglected. Write $w = 9g^{2} + 3g'^{2}$, $G = \tfrac{9}{32}g^{4} + \tfrac{3}{16}g^{2}g'^{2} + \tfrac{3}{32}g'^{4}$, $s = k_{8}^{2} + k_{9}^{2}$, $t = \ln\mu$.
 \begin{enumerate}
 \item[(i)] \emph{(The field's symmetries and coupling from the algebra; proved.)} With $b_{a} = v_{a}\wedge w_{a}$, the maps $\tfrac12[I_{4}(v_{4}w_{5} + v_{5}w_{4}), \cdot]$, $\tfrac12[v_{4}w_{5} - v_{5}w_{4}, \cdot]$, $\tfrac12[I_{4}(b_{4} - b_{5}), \cdot]$ and $\tfrac12[I_{4}(b_{4} + b_{5}), \cdot]$ on rung values are the stored $T_{1}$, $T_{2}$, $T_{3}$ and $Y$ (on the coefficients, $\alpha \mapsto \tfrac{I_{4}}{2}\sigma_{j}\alpha$, $\beta \mapsto \overline{\tfrac{I_{4}}{2}\sigma_{j}}\beta$, and $\pm\tfrac{I_{4}}{2}$), and $V$ is invariant. At the third family the covariant coupling is $y\,\epsilon(q, \bar{\beta})u^{c} - y\,(q\cdot\bar{\alpha})d^{c}$ in Weyl fields, invariant under $SU(2) \times U(1)$ with hypercharges $\tfrac16$, $-\tfrac23$, $\tfrac13$: the doublet $\beta$ carries the top mass and the doublet $\alpha$ couples to $(q, d^{c})$ with the same strength. Below, $y_{2}$ is its coefficient on $\bar\beta$ and $y_{1}$ on $\bar\alpha$; the covariant coupling has $y_{1} = y_{2} = m_{t}/v$ at the vacuum.
-\item[(ii)] \emph{(One loop; proved, computed exactly; the terms in $g$, $g'$ come from internal gauge lines in Landau gauge and hold under the Krein premise \claimref{synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields}, as for the stored one-loop running.)} On the branch $k_{4} = k_{5} = k_{6} = k_{7} = 0$, which the running preserves at one and at two loops,
+\item[(ii)] \emph{(One loop; proved, computed exactly; the terms in $g$, $g'$ come from internal gauge lines in Landau gauge and hold under the Krein premise \claimref{synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields}, as for the stored one-loop running.)} On the branch $k_{4} = k_{5} = k_{6} = k_{7} = 0$, which the running preserves at one and at two loops for the one family coupling used here (on $c^{*}$, with $Y_{33}$ neglected; with both family couplings nonzero it is not preserved: the odd quartics run with a term in the two couplings alone, \claimref{synthesis.one-loop-closure-of-the-rung-field-d-term-action-and-the-two-family-couplings}, clause (iii)),
 \begin{align*}
 16\pi^{2}\dot k_{1} &= 96k_{1}^{2} + 8k_{3}^{2} + 8k_{3}k_{10} + 4k_{10}^{2} + 4s + G - wk_{1} + 24k_{1}y_{1}^{2} - 6y_{1}^{4},\\
 16\pi^{2}\dot k_{2} &= 96k_{2}^{2} + 8k_{3}^{2} + 8k_{3}k_{10} + 4k_{10}^{2} + 4s + G - wk_{2} + 24k_{2}y_{2}^{2} - 6y_{2}^{4},\\

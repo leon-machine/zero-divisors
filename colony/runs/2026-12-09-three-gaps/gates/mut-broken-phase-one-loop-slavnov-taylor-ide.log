@@ -1,0 +1,12 @@
+synthesis.broken-phase-one-loop-slavnov-taylor-identity-of-the-two-doublets-in-the-thooft-feynman-gauge
+  check_two_doublets_d_term_valley_and_spectrum: 0 of 8 sampled perturbations survive (58 literals; 8 killed by an exception, not an assert) ok
+  check_bosonic_identity_at_a_point_of_the_valley: 0 of 8 sampled perturbations survive (34 literals; 8 killed by an exception, not an assert) ok
+  check_vector_mixing_and_scalar_pieces_and_the_ghost_loops: 0 of 8 sampled perturbations survive (79 literals; 8 killed by an exception, not an assert) ok
+  check_tadpole_formula_flat_direction_and_family_point: 2 of 8 sampled perturbations survive (68 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 1149 col 29: 0 -> 1   flat = [V2, 0, 0, 0, V1, 0, 0, 0]
+   *survives  line 1161 col 54: 0 -> 1   ok = ok and [multiplicity(mdf.Ms2, x) for x in (F(0), mwf, mzf)] == [2, 4, 2]
+  check_extended_potential_at_the_family_point: 0 of 8 sampled perturbations survive (29 literals; 4 killed by an exception, not an assert) ok
+  check_dirac_loops_of_a_doublet_and_the_free_yukawa_couplings: 1 of 8 sampled perturbations survive (65 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 1228 col 23: 0 -> 1   flatd = [V2, 0, 0, 0, V1, 0, 0, 0]
+  check_axial_defect_cancels_against_the_mixing_and_goldstone_functions: 1 of 8 sampled perturbations survive (11 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 1283 col 43: 0 -> 1   tr = lambda x: 4 * x.get((), F(0))
