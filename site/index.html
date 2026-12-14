@@ -465,7 +465,10 @@ footer .bmc svg { width: 16px; height: 16px; flex: none; }
   body.storymode nav, body.storymode #themebtn, body.storymode footer { display: none; }
   body.storymode.navopen nav { display: flex; }
   body.storymode #menubtn { display: inline-flex; }
+  /* the site menu is behind a button here, so the way to the graph stays on the header */
+  body.storymode #graphbtn { display: inline-flex; } body.storymode #graphbtn + #sharebtn { margin-left: 0; }
 }
+#graphbtn { display: none; padding: 5px 11px; font: 500 13px var(--sans); white-space: nowrap; flex: none; align-items: center; gap: 5px; text-decoration: none; margin-left: auto; }
 #menubtn { display: none; padding: 5px 11px; font: 500 13px var(--sans); white-space: nowrap; flex: none; align-items: center; gap: 6px; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
@@ -474,20 +477,21 @@ footer .bmc svg { width: 16px; height: 16px; flex: none; }
   <h1>Zero <span>Divisors</span></h1>
   <nav aria-label="Views">
     <a href="#about" data-view="about">About</a>
-    <span class="navgroup" id="introgroup"><a href="#principle" data-group="intro">Introductions</a><button class="navcaret" id="introcaret" aria-haspopup="true" aria-expanded="false" aria-controls="intromenu" aria-label="The introductions: The Transport Principle, Why Geometric Algebra, The Singularity"><svg viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></span>
+    <span class="navgroup" id="introgroup"><a href="#singularity" data-group="intro">Introductions</a><button class="navcaret" id="introcaret" aria-haspopup="true" aria-expanded="false" aria-controls="intromenu" aria-label="The introductions: The Singularity, The Transport Principle, Why Geometric Algebra"><svg viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></span>
     <span class="navgroup" id="graphgroup"><a href="#physics-graph" data-view="universe">Physics Graph</a><button class="navcaret" id="graphcaret" aria-haspopup="true" aria-expanded="false" aria-controls="graphmenu" aria-label="More of the Physics Graph: documents, the record, open problems"><svg viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></span>
     <a href="#contribute" data-view="contribute">Explore with AI</a>
   </nav>
   <div class="stats" id="stats"></div>
+  <a class="btn" id="graphbtn" href="#physics-graph" aria-label="Open the Physics Graph" title="Open the Physics Graph"><span>Graph</span><svg viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M4.5 2.5 8 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
   <button class="btn" id="sharebtn" aria-label="Share this page" title="Share this page"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Share</span></button>
   <button class="btn" id="themebtn" aria-label="Switch between dark and light" title="Switch between dark and light"></button>
   <button class="btn" id="menubtn" aria-expanded="false" aria-label="Show the site menu" title="Show the site menu"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>Menu</span></button>
 </header>
 <div class="sharemenu" id="sharemenu" role="dialog" aria-label="Share" hidden></div>
 <div class="navmenu" id="intromenu" aria-label="Introductions" hidden>
+  <a href="#singularity" data-view="singularity">The Singularity<small>a fall into a black hole, and the Transport Papers in seven parts</small></a>
   <a href="#principle" data-view="principle">The Transport Principle<small>dividing by zero, from a line to spacetime</small></a>
   <a href="#ga" data-view="ga">Why Geometric Algebra<small>one product, and a ladder from a distinction to the numbers</small></a>
-  <a href="#singularity" data-view="singularity">The Singularity<small>a fall into a black hole, and the Transport Papers in seven parts</small></a>
   <div class="navver">Short illustrated introductions for a general audience. The full results, with their proofs, are in the <a class="navrel" href="#physics-graph">Physics Graph</a>.</div>
 </div>
 <div class="navmenu" id="graphmenu" aria-label="The Physics Graph" hidden>
@@ -2995,6 +2999,9 @@ function versionText(short) {
 }
 // the three presentations sit under Introductions in the header
 const INTRO_VIEWS = ["principle", "ga", "singularity"];
+// set once the visitor has opened the graph: the bare address then opens the graph, not the introduction
+const SEEN_KEY = "zd-graph-seen";
+function seenGraph() { try { return localStorage.getItem(SEEN_KEY) === "1"; } catch (e) { return false; } }
 // the header's two menus: [menu, caret, group] element ids
 const NAVMENUS = { intro: ["intromenu", "introcaret", "introgroup"], graph: ["graphmenu", "graphcaret", "graphgroup"] };
 const $id = s => document.getElementById(s);
@@ -3067,7 +3074,7 @@ function showView(v) {
   document.querySelector('nav a[data-group="intro"]').setAttribute("aria-current", inIntro ? "page" : "false");
   closeNavMenus();
   const cur = inGraph ? $id("graphgroup") : inIntro ? $id("introgroup") : document.querySelector(`nav a[data-view="${v}"]`); if (cur) { const n = cur.parentElement; n.scrollLeft = cur.offsetLeft - n.offsetLeft - Math.max(0, (n.clientWidth - cur.offsetWidth) / 2); }; navEdges();
-  if (v === "universe") { resize(); }
+  if (v === "universe") { resize(); try { localStorage.setItem(SEEN_KEY, "1"); } catch (e) {} }
   document.body.classList.toggle("storymode", INTRO_VIEWS.includes(v)); document.body.classList.remove("navopen"); $id("menubtn").setAttribute("aria-expanded", "false");
   document.documentElement.style.setProperty("--hdrh", document.querySelector("header").offsetHeight + "px");
   for (const [view, [id, src]] of Object.entries(STORY)) {
@@ -3093,7 +3100,8 @@ function route() {
   // the graph's address is #physics-graph; #universe, its address until v1.0.0, still opens it
   if (h === "universe") { history.replaceState(null, "", "#physics-graph"); showView("universe"); return; }
   if (h === "physics-graph") { showView("universe"); return; }
-  showView(["ga", "principle", "singularity", "documents", "record", "problems", "releases", "contribute", "about"].includes(h) ? h : (h ? "universe" : "principle"));
+  // no address: The Singularity for a first visit, the graph for a visitor who has opened it before
+  showView(["ga", "principle", "singularity", "documents", "record", "problems", "releases", "contribute", "about"].includes(h) ? h : (h || seenGraph() ? "universe" : "singularity"));
 }
 window.addEventListener("hashchange", route);
 $id("menubtn").addEventListener("click", () => { const open = document.body.classList.toggle("navopen"); $id("menubtn").setAttribute("aria-expanded", String(open));
