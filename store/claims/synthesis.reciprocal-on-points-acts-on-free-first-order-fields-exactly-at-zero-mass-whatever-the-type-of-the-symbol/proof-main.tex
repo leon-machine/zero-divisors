@@ -1,0 +1,45 @@
+\emph{Preliminaries.} Write $Q = Q(x)$ and $y = x^{-1} = x/Q$, so $Q(y) = 1/Q$ and $y^{-1} = x$. For a frame $e_{a}$ with reciprocal frame $e^{a}$, $x e_{a} x = 2(x \cdot e_{a})x - Q e_{a}$, hence
+\[
+\partial_{a}y = \frac{e_{a}}{Q} - \frac{2(x \cdot e_{a})\,x}{Q^{2}} = -\frac{x e_{a} x}{Q^{2}} = -x^{-1}e_{a}x^{-1} .
+\]
+The map $v \mapsto xvx$ of vectors is symmetric, $e^{b} \cdot (x e_{a} x) = e_{a} \cdot (x e^{b} x)$. For a real function $g$ and a field $M$, $\nabla(gM) = (\nabla g)M + g\nabla M$, and $\nabla Q^{-p} = -2p\,x\,Q^{-p-1}$ on $Q > 0$ for real $p$ (on $Q \neq 0$ for integer $p$); $\nabla x = n$ in dimension $n$. For a multivector $M_{s}$ of grade $s$ in dimension $n$,
+\[
+\sum_{a} e^{a} M_{s}\, e_{a} = (-1)^{s}(n - 2s)\,M_{s} :
+\]
+on a blade of an orthonormal frame, $e^{a}M_{s}e_{a} = (-1)^{s}M_{s}$ for the $n - s$ vectors $e_{a}$ not in the blade and $(-1)^{s-1}M_{s}$ for the $s$ vectors in it. Right multiplication by a constant commutes with $\nabla$ and with left multiplication.
+
+\emph{(i).} In $\Cl(1,3)$, $\nabla(x\,Q^{-2}) = -4x\,x\,Q^{-3} + 4Q^{-2} = 0$. With $y^{b} = e^{b} \cdot y$,
+\[
+\nabla(K\psi)(x) = \bigl[\nabla(xQ^{-2})\bigr]\psi(y) + Q^{-2}\sum_{a,b} e^{a}\,x\,(\partial_{a}y^{b})\,(\partial_{b}\psi)(y) .
+\]
+By the Preliminaries $\sum_{a} e^{a}\,\partial_{a}y^{b} = -Q^{-2}\sum_{a} e^{a}\,\bigl(e_{a} \cdot (x e^{b} x)\bigr) = -Q^{-2}\,x e^{b} x$, and the numbers $\partial_{a}y^{b}$ commute with $x$, so $\sum_{a} e^{a}\,x\,\partial_{a}y^{b} = -Q^{-2}\,(x e^{b} x)\,x = -Q^{-1}\,x e^{b}$. Hence $\nabla(K\psi)(x) = -Q^{-3}\,x\sum_{b} e^{b}(\partial_{b}\psi)(y) = -x\,(\nabla\psi)(y)/Q^{3}$, which is $-Q^{-1}(K\nabla\psi)(x)$. Involution: $(K\psi)(y) = y\,\psi(x)/Q(y)^{2} = x\,\psi(x)\,Q$, so $K(K\psi)(x) = x\,x\,\psi(x)\,Q/Q^{2} = \psi(x)$; $K^{+}$ is an involution because $\gamma_{0}^{2} = 1$; $K_{1}(K_{1}F)(x) = x\,y\,F(x)\,y\,x/(Q(y)^{3}Q^{3}) = F(x)$ and likewise $K_{2}$, since $y\,(xBx)\,y = B$. The reciprocal here is the map $\rho$ of Theorem \claimref{transport.totality}(2). $K$ is a left multiplication composed with a change of point, so it preserves every left ideal; $K^{+}$ preserves evenness since $x\psi\gamma_{0}$ is even for even $\psi$. With the exponent $w$ in place of $2$ the field is $Q^{2-w}K\psi$ and its gradient is $-Q^{1-w}K\nabla\psi + 2(2 - w)\,x\,Q^{1-w}K\psi$, whose second term vanishes for every $\psi$ only if $w = 2$. In dimension $n$ the same computation with $\nabla(x\,Q^{-n/2}) = n\,Q^{-n/2} - n\,x\,x\,Q^{-n/2-1} = 0$ gives the exponent $n/2$, on $Q > 0$ for every $n$ (real powers) and on $Q \neq 0$ for $n$ even.
+
+\emph{(ii).} Let $\nabla\psi\,\IS = m\psi\gamma_{0}$, the even form of Theorem \claimref{synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share} on the flat field. Then, by (i) and since right multiplications commute with $K$ and $\nabla$,
+\[
+\nabla(K^{+}\psi)\,\IS = -Q^{-1}K(\nabla\psi\,\IS)\,\gamma_{0} = -Q^{-1}\,m\,K(\psi\gamma_{0})\,\gamma_{0} = -\frac{m}{Q}\,(K^{+}\psi)\,\gamma_{0} ,
+\]
+using that $\IS = \gamma_{2}\gamma_{1}$ commutes with $\gamma_{0}$. The statement is about $K^{+}$ and $K$, the maps of weight $2$; no other map is considered. If $\phi = K^{+}\psi$ also solved the equation of mass $m$, then $m(1 + 1/Q)\,\phi\gamma_{0} = 0$, so for $m \neq 0$ the field $\phi$ vanishes where $Q \neq -1$, hence on $U$ by continuity, and $\psi = K^{+}\phi = 0$. On the ideal, clause (iii) of the same theorem gives the equation as $(R_{I_{4}}\nabla - m)\Psi = 0$ for $\Psi = \psi w$, and $R_{I_{4}}\nabla(K\Psi) = -Q^{-1}K(R_{I_{4}}\nabla\Psi) = -(m/Q)K\Psi$.
+
+\emph{(iii).} $K_{1}F = (KF)\,x^{-1}$. By (i), $\nabla(KF) = 0$, so
+\[
+\nabla(K_{1}F) = \sum_{a} e^{a}\,(KF)(x)\,\partial_{a}(x^{-1}) = -\frac{1}{Q^{2}}\Bigl(\sum_{a} e^{a} M e_{a}\Bigr)x, \qquad M = (KF)(x)\,x = \frac{x\,F(y)\,x}{Q^{2}} .
+\]
+$M$ is a bivector ($xBx = Q\,xBx^{-1}$ and conjugation by a vector preserves grades), and $\sum_{a} e^{a} M e_{a} = (4 - 4)M = 0$ for a bivector in dimension four. For constant $F$ the field is the kernel listed in Fact \claimref{field-theory.imported-standard-field-theory}. A plane wave $f\cos(k \cdot x)$ or $f\sin(k \cdot x)$ solves the equation exactly when $kf = 0$, the photon's plane of Proposition \claimref{field-theory.fock-space-maxwell-modes}(2) at a nonzero null $k$; the polynomial solutions $(p \cdot x)^{d}f$ with $pf = 0$ on which the check tests (iii) are built on that plane.
+
+\emph{(iv).} Values: for $W_{0} \in \shW$ the map $B \mapsto x\,W_{0}(xBx)\,x$ lies in $\shW$, by the proof of clause (viii) of Theorem \claimref{synthesis.free-first-order-gravitational-curvature-is-the-helicity-two-field-with-one-line-per-null-momentum}; applied at each point with $W_{0} = W(y)$ this gives the values of $K_{2}W$. The equation: fix a constant bivector $B$ and put $B'(x) = x^{-1}Bx^{-1} = xBx/Q^{2}$, a bivector field with components $r^{J}(x)$ on the six blades $B_{J}$. The fields $F_{J} = W(\cdot)(B_{J})$ are bivector fields with $\nabla F_{J} = 0$, and
+\[
+(K_{2}W)(x)(B) = \frac{x\,W(y)(B')\,x}{Q^{3}} = \sum_{J} r^{J}(x)\,(K_{1}F_{J})(x) .
+\]
+By (iii), $\nabla(K_{1}F_{J}) = 0$, so $\nabla\,(K_{2}W)(B) = \sum_{J}(\nabla r^{J})\,K_{1}F_{J} = Q^{-3}\sum_{a} e^{a}\,x\,W(y)(\partial_{a}B')\,x$. With $u = x^{-1}$, $\partial_{a}B' = -(u e_{a} B' + B' e_{a} u)$; the element $Z = u e_{a} B'$ is even and $\rev{Z} = \rev{B'}e_{a}u = -B' e_{a} u$, so $\partial_{a}B' = -(Z - \rev{Z}) = -2\br{u e_{a} B'}_{2}$. Put $e'_{a} = x^{-1}e_{a}x$ and $e'^{a} = x^{-1}e^{a}x$, again a frame and its reciprocal; then $e^{a}x = x\,e'^{a}$ and $u e_{a} = e'_{a}u$, so
+\[
+\nabla\,(K_{2}W)(B) = -\frac{2}{Q^{3}}\;x\Bigl[\sum_{a} e'^{a}\,W(y)\bigl(\br{e'_{a}\,c}_{2}\bigr)\Bigr]x, \qquad c = uB' .
+\]
+$c$ is odd, $c = v + I_{4}t$ with vectors $v, t$. $\br{e'_{a}v}_{2} = e'_{a} \wedge v$ and $\br{e'_{a}I_{4}t}_{2} = -I_{4}\,(e'_{a} \wedge t)$. For a map in $\shW$, $\sum_{a} e^{a}\,W(e_{a} \wedge b) = 0$ for every vector $b$ and every frame (the defining condition of clause (ii) of the stored curvature theorem; the sum does not depend on the frame) and $W$ commutes with $I_{4}$; so the bracket is $\sum_{a} e'^{a}W(e'_{a} \wedge v) + I_{4}\sum_{a} e'^{a}W(e'_{a} \wedge t) = 0$, using $e'^{a}I_{4} = -I_{4}e'^{a}$. The exponents: $2 = 2s + 1$ at $s = \tfrac12$, $3$ at $s = 1$, $5$ at $s = 2$.
+
+\emph{(v).} For a multivector $A$ of grade $r$ and a vector $x$, $xA = x \cdot A + x \wedge A$ and $Ax = (-1)^{r-1}(x \cdot A - x \wedge A)$. Then, by the Preliminaries applied to the parts of $xA$ of grades $r - 1$ and $r + 1$,
+\[
+\nabla(xAx) = nAx + \sum_{a} e^{a}(xA)e_{a} = (-1)^{r-1}\bigl[(2n - 2r + 2)\,x \cdot A - (2r + 2)\,x \wedge A\bigr] ,
+\]
+and $x\,(xAx) = Q\,Ax$. So $\nabla(xAx\,Q^{-p}) = Q^{-p}\nabla(xAx) - 2p\,Q^{-p-1}x\,(xAx)$ is the stated expression. For $A \neq 0$ and $0 < r < n$ both $x \cdot A$ and $x \wedge A$ are nonzero for some $x$ with $Q(x) > 0$ (they are linear in $x$, nonzero as functions of $x$, and the vectors with $Q > 0$ span) and they have different grades, so the expression vanishes identically exactly when $2n - 2r + 2 = 2p = 2r + 2$. For $r = 2$ this is $n = 4$, $p = 3$; in $\Cl(1,3)$ grades $1$ and $3$ have no exponent. The symbol: a plane wave $A\cos(k \cdot x)$ or $A\sin(k \cdot x)$ solves $\nabla A = 0$ exactly when $kA = 0$. In $\Cl(1,n-1)$, $n \ge 2$, a nonzero null $k$ has a null partner $w$ with $kw + wk = 1$; $wk$ is an idempotent and $k(1 - wk) = k - (1 - wk)k = 0$: type N of Definition \claimref{obj.transport.obstruction-types}, whose rule in Corollary \claimref{transport.no-fourth-rule} is the ascent by one hyperbolic plane whatever $n$ and whatever the grade of the amplitude. The one-sided field: for a constant multivector $A$ of any grade, $\nabla(xA\,Q^{-n/2}) = \bigl[\nabla(x\,Q^{-n/2})\bigr]A = 0$ by (i), in every dimension; $xA$ has parts of grades $r - 1$ and $r + 1$, so the map does not preserve the grade.
+
+\emph{The Reading.} The statements about what holds are (i) to (iv) with Theorem \claimref{transport.totality}. The statement about the type is read off the proofs: (i) uses $\nabla(x\,Q^{-2}) = 0$ and the chain rule for $x^{-1}$, which are statements of homogeneity; (ii) to (iv) use (i), the commutation of right multiplications and the identity $\sum_{a} e^{a}M_{s}e_{a} = (-1)^{s}(n - 2s)M_{s}$ of the Preliminaries; none uses that the symbol is a zero divisor or of which type. By (v) the type is the same in every grade and dimension while the grade-preserving form exists in the middle grade only, so the type does not fix that form; and by (i) and the one-sided field of (v) the map $K$ carries the massless solutions of every grade. Hence: not supported as an explanation, not refuted as a correlation. That the factor of $K$ is the Fourier transform of the reciprocal of the momentum is standard and is not used. The classical sources (the Kelvin transform of Clifford analysis; Bateman and Cunningham for Maxwell's equations) are cited from memory in the extraction note as prior art.

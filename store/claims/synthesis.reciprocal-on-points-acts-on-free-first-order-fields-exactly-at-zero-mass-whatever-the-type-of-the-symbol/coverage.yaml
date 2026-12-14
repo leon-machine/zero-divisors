@@ -1,0 +1,31 @@
+functions:
+  check_reciprocal_on_points_intertwines_the_vector_derivative:
+    kind: sampled
+    clauses:
+    - '(i) the identity grad(K psi) = -K(grad psi)/Q as an identity of polynomial fields on fixed fields of degree 0 to 3 with values on all grades; the weight 2 alone among 1, 3/2, 2, 5/2, 3'
+    - '(i) the same at three rational points (Q = 2, -13, 3) with the field of mixed degree evaluated at the reciprocal point; K K = identity there'
+    omits: 'fixed polynomial fields; the statement for every smooth field, and the exponent n/2 in other even dimensions, are the proof''s'
+  check_mass_is_carried_to_minus_m_over_q:
+    kind: sampled
+    clauses:
+    - '(ii) for an even polynomial field, the residual of the even form with mass -m/Q(x) on K psi equals -K(residual of mass m)/Q at three points (m = 3; masses -3/2, 3/13, -1), and the residual with mass m does not; the same for K+ psi, which has even values, and on the left ideal with the right unit I4'
+    - '(ii) gamma_0 w = w and I sigma_3 w = w I4 for the stored w'
+    omits: 'no massive solution is used (none is polynomial); that a solution of mass m goes to no solution of mass m is the proof''s'
+  check_reciprocal_preserves_every_polynomial_maxwell_solution_tested:
+    kind: sampled
+    clauses:
+    - '(iii) zero gradient of x F(x^{-1}) x / Q^3 for F = sum (p.x)^d f on two null momenta, d = 0 to 3, with the neighbouring exponents failing; for a basis of all 16 real dimensions of solutions of degree one'
+    omits: 'polynomial solutions of degree at most 3; the statement for every solution is the proof''s'
+  check_reciprocal_preserves_the_free_first_order_curvature_equation:
+    kind: sampled
+    clauses:
+    - '(iv) zero gradient of x W(x^{-1})(x B x) x / Q^5 for W = sum (p.x)^d c (f|.) f on two null momenta, d = 0, 1, 2, all six blades B, with the neighbouring exponents failing; these W solve the equation'
+    - '(iv) the lemma sum_a e^a W(<e_a u B>_2) = 0 at three vectors u and six blades B'
+    omits: 'solutions on two curvature lines only; the statement for every solution with values in the space of free curvatures is the proof''s; membership of the values in that space is the stored theorem''s'
+  check_grade_preserving_inversion_holds_only_in_the_middle_grade_with_one_type_of_symbol:
+    kind: sampled
+    clauses:
+    - '(v) for n = 3, 4, 5, 6, every grade 0 < r < n, every basis blade and p = 0, 1/2, ..., 8: zero gradient of x A x / Q^p exactly at (n, r, p) = (4, 2, 3) and (6, 3, 4); the closed form at p = 1 at two points'
+    - '(v) the one-sided x A / Q^p on every basis blade of every grade: zero gradient exactly at p = 3/2, 2, 5/2, 3 for n = 3, 4, 5, 6, with values of two grades'
+    - '(v) the null vector e_0 + e_1 has a null partner and an annihilating idempotent in each of the four algebras'
+    omits: 'dimensions 3 to 6 and a grid of exponents; the statement for all n, r and real p is the proof''s'
