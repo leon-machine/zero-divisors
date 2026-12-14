@@ -1,0 +1,40 @@
+functions:
+  check_atoms_of_flags_of_three_modes_span_all_twenty_self_adjoint_even_elements:
+    kind: complete
+    clauses:
+    - '(i), (ii) three modes: the 32 atoms of four rational flags are balanced, their bivectors are self-adjoint, commute and square to 1, the atoms of each flag sum to 1, and their rank is 20, the number of self-adjoint even blades and of balanced blades'
+    omits: 'the upper bound (every sector projector of every flag is balanced) is the proof''s; the lower bound for the span needs only a finite family, so the equality is established'
+  check_atoms_of_flags_of_four_modes_are_balanced_and_span_seventy_of_seventy_two:
+    kind: complete
+    clauses:
+    - '(i), (ii) four modes: the 160 atoms of ten rational flags, one of them with Q(u) = 2 on every mode, are balanced, have zero scalar part against e1e2e3e4 and f1f2f3f4, and have rank 70; the self-adjoint even blades number 72 and the balanced blades 70'
+    omits: 'the upper bound is the proof''s; five or more modes are not computed'
+  check_two_functionals_with_the_weights_of_the_trace_and_one_of_them_not_positive:
+    kind: sampled
+    clauses:
+    - '(ii) B_+ and B_- are self-adjoint, square to 1 and have the pseudoscalar as product'
+    - '(iii) the functional <(1 + 2 B_-) x>_0 is 1/16 on the sixteen atoms of one flag, 3/16 and -1/16 on the even self-adjoint idempotents of rank one of s_{} + s_{1234} and s_{} - s_{1234}; with 1/2 in place of 2 the values are 3/32 and 1/32'
+    omits: 'positivity of the functional for every |c| <= 1 and on every element is the proof''s (two idempotents); the atoms of one flag only, the statement for all flags being clause (i)'
+  check_a_mode_cuts_a_block_into_two_null_four_spaces_and_two_orthogonal_modes_cut_out_a_plane:
+    kind: sampled
+    clauses:
+    - '(iii) the form of B_- on the ideal is symmetric, does not pair the blocks and has signature (4,4) on each'
+    - '(iv), step 1: for six modes the kernels of the annihilator and of the creator in the even block have dimension 4, are null for the form and orthogonal to each other; for three pairs of orthogonal modes the common kernel of the two annihilators has dimension 2'
+    omits: 'six modes and three pairs; the statements for every mode are the proof''s; that the weight is a quadratic form on each of the two kernels is the pinned statement for three modes, not recomputed'
+  check_every_plane_of_the_reference_four_space_is_cut_out_by_a_null_vector:
+    kind: complete
+    clauses:
+    - '(iv), step 3: the identity y(s_I, s_J) s_K + y(s_I, s_K) s_J = 0 on all 64 triples of basis vectors of L, and the independence of the six values of y; these two finite statements are what the proof uses'
+    - '(iv), step 3, instances: for five planes the vector y is null, kills the plane, and its kernel in L'' is the annihilator of the plane for the form of B_-'
+    omits: 'the passage from the identity on basis vectors to all planes is trilinearity, in the proof'
+  check_the_complement_of_a_mode_is_similar_to_three_modes:
+    kind: sampled
+    clauses:
+    - '(iv), step 2: right multiplication by u in the even subalgebra of Cl(3,0) multiplies squares by N(u) and maps the bivectors into the complement of u, for five u and four bivectors; for six modes the images of the three standard modes complete the mode to a flag whose sixteen atoms sum to 1 and have scalar part 1/16'
+    omits: 'the homomorphism of even subalgebras and its compatibility with the adjoint are the proof''s; the stored statement for three modes is a pinned premise and is not recomputed; hypothesis (FF_4) is a hypothesis and is not checked'
+  check_incidence_lemma_on_the_points_with_coordinates_zero_and_plus_or_minus_one:
+    kind: sampled
+    clauses:
+    - '(v) on the 40 points of Q^4 with coordinates 0, 1, -1 up to sign and their 440 incident pairs, the 1280 additivity relations have rank 425; the solution space has dimension 15, the rank of the restrictions of the sixteen bilinear monomials, which obey the relations'
+    omits: 'a finite family with no scalings other than signs; the lemma for all rational points, where the argument on homomorphisms of the nonzero rationals is needed, is the proof''s'
+untouched_premises: {}

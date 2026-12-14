@@ -1,0 +1,44 @@
+== lint
+synthesis.self-coupling-in-the-frame-map-is-a-taylor-identity-of-the-polynomial-density  (store/claims/synthesis.self-coupling-in-the-frame-map-is-a-taylor-identity-of-the-polynomial-density)
+  I400  check_adjugate_identity_and_polynomial_form_of_the_density: pass in 0.49 s
+  I400  check_einstein_map_agrees_with_the_library_on_a_polynomial_field: pass in 0.16 s
+  I400  check_frame_derivative_of_the_density_is_the_einstein_map: pass in 0.29 s
+  I400  check_frame_derivative_of_the_divergence_part_is_identically_conserved: pass in 0.22 s
+  I400  check_parts_by_degree_and_the_frame_derivative_rule: pass in 1.39 s
+tp lint: 1 entities, 5 check functions run; 0 error(s), 0 warning(s), 5 info; 2.7 s
+lint exit 0
+== checkone
+synthesis.self-coupling-in-the-frame-map-is-a-taylor-identity-of-the-polynomial-density (version 1): Self-coupling in the frame map: Taylor identity of a polynomial density, not a derivation
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_adjugate_identity_and_polynomial_form_of_the_density
+  pass  check.py::check_parts_by_degree_and_the_frame_derivative_rule
+  pass  check.py::check_frame_derivative_of_the_density_is_the_einstein_map
+  pass  check.py::check_frame_derivative_of_the_divergence_part_is_identically_conserved
+  pass  check.py::check_einstein_map_agrees_with_the_library_on_a_polynomial_field
+all 5 checks passed
+checkone exit 0
+== mutants
+synthesis.self-coupling-in-the-frame-map-is-a-taylor-identity-of-the-polynomial-density
+  check_adjugate_identity_and_polynomial_form_of_the_density: 4 of 8 sampled perturbations survive (15 literals; 4 killed by an exception, not an assert) ok
+   *survives  line 190 col 24: 0 -> 1   ok &= det(e) != 0 and mat_mul(e, hb) == IDM
+   *survives  line 206 col 18: 0 -> 1   ok &= base != 0
+   *survives  line 207 col 25: 2 -> 3   for sval in (F(1), F(2), F(-1, 2)):
+   *survives  line 207 col 35: 2 -> 3   for sval in (F(1), F(2), F(-1, 2)):
+  check_parts_by_degree_and_the_frame_derivative_rule: 4 of 8 sampled perturbations survive (27 literals; 4 killed by an exception, not an assert) ok
+   *survives  line 258 col 23: 2 -> 3   for seed in SEEDS[:2]:
+   *survives  line 262 col 37: 0 -> 1   ok &= det(mat_add(e0, f)) != 0
+   *survives  line 274 col 52: 1 -> 2   ok &= d_e0[3] == 0 and d_f[0] == 0 and d_e0[1] != 0 and d_e0[2] != 0
+   *survives  line 278 col 72: 0 -> 1   ok &= tr_delta * bil(IDM, IDM, strength(Om, dOm, lin=False)) != 0
+  check_frame_derivative_of_the_density_is_the_einstein_map: 3 of 6 sampled perturbations survive (6 literals; 3 killed by an exception, not an assert) ok
+   *survives  line 302 col 36: 0 -> 1   co = Kb.get((c,), F(0))
+   *survives  line 303 col 25: 0 -> 1   if co != 0:
+   *survives  line 306 col 46: 0 -> 1   ok &= lhs == -det(e) * rhs and lhs != 0
+  check_frame_derivative_of_the_divergence_part_is_identically_conserved: 1 of 8 sampled perturbations survive (24 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 335 col 45: 0 -> 1   nonzero = nonzero or term != 0
+  check_einstein_map_agrees_with_the_library_on_a_polynomial_field: 1 of 8 sampled perturbations survive (18 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 378 col 53: 0 -> 1   ok &= sc == F(gtg.ricci_scalar(Rc, S)) and sc != 0
+mutants exit 0
+== check4
+
+synthesis.self-coupling-in-the-frame-map-is-a-taylor-identity-of-the-polynomial-density: 0 error(s), 0 other finding(s); check result: pass
+check4 exit 0

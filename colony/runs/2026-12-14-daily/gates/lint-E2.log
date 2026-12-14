@@ -1,0 +1,7 @@
+synthesis.self-coupling-in-the-frame-map-is-a-taylor-identity-of-the-polynomial-density  (store/claims/synthesis.self-coupling-in-the-frame-map-is-a-taylor-identity-of-the-polynomial-density)
+  I400  check_adjugate_identity_and_polynomial_form_of_the_density: pass in 0.29 s
+  I400  check_einstein_map_agrees_with_the_library_on_a_polynomial_field: pass in 0.27 s
+  I400  check_frame_derivative_of_the_density_is_the_einstein_map: pass in 0.25 s
+  I400  check_frame_derivative_of_the_divergence_part_is_identically_conserved: pass in 0.22 s
+  I400  check_parts_by_degree_and_the_frame_derivative_rule: pass in 1.12 s
+tp lint: 1 entities, 5 check functions run; 0 error(s), 0 warning(s), 5 info; 2.2 s

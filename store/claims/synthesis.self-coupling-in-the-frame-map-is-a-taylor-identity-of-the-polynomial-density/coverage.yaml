@@ -1,0 +1,27 @@
+functions:
+  check_adjugate_identity_and_polynomial_form_of_the_density:
+    kind: sampled
+    clauses:
+    - '(i) the adjugate identity on the six bivector blades at three rational maps; (ii) the stored form of the density, with inverse and determinant, equals the polynomial at three samples with independent Omega and d Omega; degree two in e; one value pinned; (vi) on hb = (1 + s) id the density is (1 + s)^-2 times its value at s = 0, at three values of s'
+    omits: 'three samples; the identities for all maps are the proof''s; (i) on grades other than two is not checked'
+  check_parts_by_degree_and_the_frame_derivative_rule:
+    kind: sampled
+    clauses:
+    - '(iii) parts of degree 1 to 4 extracted from the stored form by interpolation at a general background frame, no other part, the three derivative relations by exact differences; (vi) the added term has a nonzero frame derivative at the identity'
+    omits: 'two samples; that L1 is a divergence and the converse statement are the proof''s'
+  check_frame_derivative_of_the_density_is_the_einstein_map:
+    kind: sampled
+    clauses:
+    - '(iv) both equalities at three samples with arbitrary Omega, where the Einstein map is not symmetric'
+    omits: 'the second-order expansion of clause (v) is not recomputed with jets; it is the proof''s expansion of this identity'
+  check_frame_derivative_of_the_divergence_part_is_identically_conserved:
+    kind: sampled
+    clauses:
+    - '(v) the divergence of 2 B(id, delta; R_d) vanishes for three arbitrary symmetric second derivatives of Omega, in four components, and not for an array that is not symmetric'
+    omits: 'the second-order expansion on a first-order solution is not computed; the comparison with the stored stress is a remark on its statement'
+  check_einstein_map_agrees_with_the_library_on_a_polynomial_field:
+    kind: sampled
+    clauses:
+    - '(iv), conventions: on one polynomial field with Omega from the torsion equation the Einstein map and scalar of this check equal those of lib/gtg.py, the map is symmetric and the density equals the polynomial'
+    omits: 'one field at one point'
+untouched_premises:
