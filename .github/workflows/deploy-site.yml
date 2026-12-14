@@ -100,7 +100,13 @@ jobs:
           python -m tp.layout > /dev/null
       - name: pdflatex, for the papers' PDFs
         run: |
-          sudo apt-get update -qq
+          # texlive comes from Ubuntu's own archive. The runner image also lists third-party apt
+          # sources (packages.microsoft.com among them) that this job does not use; when one of
+          # them is down, apt-get update fails and the deploy with it (v1.3.0, 14 December 2026:
+          # 403 from packages.microsoft.com). So only Ubuntu's own sources are kept, and the
+          # update is tried three times.
+          sudo find /etc/apt/sources.list.d -type f ! -name 'ubuntu.sources' -delete
+          n=0; until sudo apt-get update -qq; do n=$((n+1)); [ "$n" -ge 3 ] && exit 1; sleep 15; done
           sudo apt-get install -y -qq --no-install-recommends texlive-latex-base texlive-latex-recommended
       - name: PDFs, the page and the folder to serve
         run: |
