@@ -1126,7 +1126,7 @@ def _singularity(site, nodes, store, site_url=""):
     data = {"preds": preds, "refs": refs}
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     out = None
-    # the two story pages: the Transport Principle (the landing page) and The Singularity
+    # the two story pages: the Transport Principle and The Singularity (the landing page)
     for name in ("singularity", "principle"):
         tp_ = os.path.join(site, name + ".template.html")
         if not os.path.exists(tp_):
