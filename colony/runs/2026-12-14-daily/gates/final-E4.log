@@ -1,0 +1,41 @@
+== lint
+synthesis.flag-sector-weights-at-four-modes-linear-and-blind-to-one-form-per-block  (store/claims/synthesis.flag-sector-weights-at-four-modes-linear-and-blind-to-one-form-per-block)
+  I400  check_a_mode_cuts_a_block_into_two_null_four_spaces_and_two_orthogonal_modes_cut_out_a_plane: pass in 0.35 s
+  I400  check_atoms_of_flags_of_four_modes_are_balanced_and_span_seventy_of_seventy_two: pass in 0.62 s
+  I400  check_atoms_of_flags_of_three_modes_span_all_twenty_self_adjoint_even_elements: pass in 0.12 s
+  I400  check_every_plane_of_the_reference_four_space_is_cut_out_by_a_null_vector: pass in 0.40 s
+  I400  check_incidence_lemma_on_the_points_with_coordinates_zero_and_plus_or_minus_one: pass in 1.03 s
+  I400  check_the_complement_of_a_mode_is_similar_to_three_modes: pass in 0.35 s
+  I400  check_two_functionals_with_the_weights_of_the_trace_and_one_of_them_not_positive: pass in 0.40 s
+tp lint: 1 entities, 7 check functions run; 0 error(s), 0 warning(s), 7 info; 3.6 s
+lint exit 0
+== checkone
+synthesis.flag-sector-weights-at-four-modes-linear-and-blind-to-one-form-per-block (version 1): Flag-sector weights at four modes: linear, and blind to one quadratic form per block
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_atoms_of_flags_of_three_modes_span_all_twenty_self_adjoint_even_elements
+  pass  check.py::check_atoms_of_flags_of_four_modes_are_balanced_and_span_seventy_of_seventy_two
+  pass  check.py::check_two_functionals_with_the_weights_of_the_trace_and_one_of_them_not_positive
+  pass  check.py::check_a_mode_cuts_a_block_into_two_null_four_spaces_and_two_orthogonal_modes_cut_out_a_plane
+  pass  check.py::check_every_plane_of_the_reference_four_space_is_cut_out_by_a_null_vector
+  pass  check.py::check_the_complement_of_a_mode_is_similar_to_three_modes
+  pass  check.py::check_incidence_lemma_on_the_points_with_coordinates_zero_and_plus_or_minus_one
+all 7 checks passed
+checkone exit 0
+== mutants
+synthesis.flag-sector-weights-at-four-modes-linear-and-blind-to-one-form-per-block
+  check_atoms_of_flags_of_three_modes_span_all_twenty_self_adjoint_even_elements: 0 of 8 sampled perturbations survive (8 literals; 8 killed by an exception, not an assert) ok
+  check_atoms_of_flags_of_four_modes_are_balanced_and_span_seventy_of_seventy_two: 0 of 8 sampled perturbations survive (9 literals; 8 killed by an exception, not an assert) ok
+  check_two_functionals_with_the_weights_of_the_trace_and_one_of_them_not_positive: 2 of 8 sampled perturbations survive (20 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 490 col 33: 1 -> 2   us, ups = flags(four.count)[-1]
+   *survives  line 491 col 76: 0 -> 1   ok = ok and all(GA.mul(GA.add(ONE, GA.scal(F(2), bm)), a, sq).get((), F(0)) == F(1, 16)
+  check_a_mode_cuts_a_block_into_two_null_four_spaces_and_two_orthogonal_modes_cut_out_a_plane: 1 of 8 sampled perturbations survive (17 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 508 col 16: 1 -> 2   mixes = sum(1 for i in four.even for j in four.odd if four.beta[i][j] != 0)
+  check_every_plane_of_the_reference_four_space_is_cut_out_by_a_null_vector: 0 of 8 sampled perturbations survive (9 literals; 8 killed by an exception, not an assert) ok
+  check_the_complement_of_a_mode_is_similar_to_three_modes: 1 of 7 sampled perturbations survive (7 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 544 col 31: 0 -> 1   good += 1 if fine else 0
+  check_incidence_lemma_on_the_points_with_coordinates_zero_and_plus_or_minus_one: 0 of 7 sampled perturbations survive (7 literals; 7 killed by an exception, not an assert) ok
+mutants exit 0
+== check4
+
+synthesis.flag-sector-weights-at-four-modes-linear-and-blind-to-one-form-per-block: 0 error(s), 0 other finding(s); check result: pass
+check4 exit 0

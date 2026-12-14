@@ -1,5 +1,5 @@
 I126  store
-      coverage records: 3850 check function(s) in 1069 entities (exact 858, complete 362, sampled 2386, partial 244); 0 check function(s) in those entities have no record
+      coverage records: 3872 check function(s) in 1073 entities (exact 858, complete 368, sampled 2402, partial 244); 0 check function(s) in those entities have no record
 I213  angle.imported-conformal-model-null-rotations
       only 0% of its 3 logical neighbours share its subject; most are in 'completion'
       fix:   check the subject; a bridging result may rightly stay where it is and carry a tag for the other side
@@ -220,7 +220,7 @@ I213  standard-model.what-angle-asks-neutrino-sector
       only 10% of its 10 logical neighbours share its subject; most are in 'standard-model'
       fix:   check the subject; a bridging result may rightly stay where it is and carry a tag for the other side
 I213  std-algebra.complexification-is-the-odd-extension
-      only 20% of its 10 logical neighbours share its subject; most are in 'thermality'
+      only 18% of its 11 logical neighbours share its subject; most are in 'thermality'
       fix:   check the subject; a bridging result may rightly stay where it is and carry a tag for the other side
 I213  std-algebra.pure-spinors
       only 0% of its 3 logical neighbours share its subject; most are in 'clifford-structure'
@@ -378,15 +378,11 @@ I213  transport.type-p-self-repairing
 I213  transport.where-obstruction-lies-commuting-square
       only 17% of its 12 logical neighbours share its subject; most are in 'clifford-structure'
       fix:   check the subject; a bridging result may rightly stay where it is and carry a tag for the other side
-I305  store
-      this change touches 3 entities; 0 claims and 0 documents depend on them and need re-confirmation (the build marks a claim stale only when every derivation of it is broken)
 
-summary: 0 error(s), 0 warning(s), 128 information finding(s)
+summary: 0 error(s), 0 warning(s), 127 information finding(s)
   I126      1  coverage records, store-wide
                store
   I213    126  
                angle.imported-conformal-model-null-rotations, conformal.nilpotent-ideal-becomes-unit-ideal, dark-energy.forcing-half-schwarzschild-wall-residue-sense, +123 more
-  I305      1  
-               store
 
 layers run: [1, 2, 3]; 0 error(s), 0 warning(s)
