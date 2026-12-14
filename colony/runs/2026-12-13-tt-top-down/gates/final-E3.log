@@ -1,0 +1,24 @@
+synthesis.free-fields-at-every-helicity-locality-the-sign-of-the-form-and-the-soft-source  (store/claims/synthesis.free-fields-at-every-helicity-locality-the-sign-of-the-form-and-the-soft-source)
+  I400  check_bracket_vanishes_for_exactly_one_sign_at_every_degree: pass in 0.07 s
+  I400  check_degree_four_sample_is_the_sum_over_the_two_free_directions: pass in 0.05 s
+  I400  check_derivative_of_the_inverse_square_is_the_harmonic_part: pass in 0.18 s
+  I400  check_sign_of_the_form_is_the_sign_of_the_exchange: pass in 0.03 s
+  I400  check_soft_source_of_rank_three_has_no_coupling: pass in 0.05 s
+tp lint: 1 entities, 5 check functions run; 0 error(s), 0 warning(s), 5 info; 0.5 s
+synthesis.free-fields-at-every-helicity-locality-the-sign-of-the-form-and-the-soft-source (version 1): Free fields at every helicity: locality, the sign of the form and the soft source
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_derivative_of_the_inverse_square_is_the_harmonic_part
+  pass  check.py::check_bracket_vanishes_for_exactly_one_sign_at_every_degree
+  pass  check.py::check_degree_four_sample_is_the_sum_over_the_two_free_directions
+  pass  check.py::check_soft_source_of_rank_three_has_no_coupling
+  pass  check.py::check_sign_of_the_form_is_the_sign_of_the_exchange
+all 5 checks passed
+synthesis.free-fields-at-every-helicity-locality-the-sign-of-the-form-and-the-soft-source
+  check_derivative_of_the_inverse_square_is_the_harmonic_part: 0 of 8 sampled perturbations survive (72 literals; 8 killed by an exception, not an assert) ok
+  check_bracket_vanishes_for_exactly_one_sign_at_every_degree: 1 of 8 sampled perturbations survive (67 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 301 col 33: 0 -> 1   ok = ok and first != 0 and second == (-1) ** d * first
+  check_degree_four_sample_is_the_sum_over_the_two_free_directions: 0 of 8 sampled perturbations survive (15 literals; 8 killed by an exception, not an assert) ok
+  check_soft_source_of_rank_three_has_no_coupling: 0 of 8 sampled perturbations survive (134 literals; 8 killed by an exception, not an assert) ok
+  check_sign_of_the_form_is_the_sign_of_the_exchange: 0 of 8 sampled perturbations survive (43 literals; 8 killed by an exception, not an assert) ok
+
+synthesis.free-fields-at-every-helicity-locality-the-sign-of-the-form-and-the-soft-source: 0 error(s), 0 other finding(s); check result: pass

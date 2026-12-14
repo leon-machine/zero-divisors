@@ -1,0 +1,26 @@
+synthesis.free-first-order-gravitational-curvature-is-the-helicity-two-field-with-one-line-per-null-momentum  (store/claims/synthesis.free-first-order-gravitational-curvature-is-the-helicity-two-field-with-one-line-per-null-momentum)
+  I400  check_curvature_of_the_two_free_directions_is_the_line_and_commutes_with_the_stabiliser: pass in 0.21 s
+  I400  check_free_curvatures_are_the_symmetric_trace_free_maps_that_commute_with_the_pseudoscalar: pass in 0.10 s
+  I400  check_free_first_order_field_modulo_displacements_lives_on_the_cone: pass in 0.16 s
+  I400  check_inverted_constant_solution_has_exponent_five: pass in 0.15 s
+  I400  check_plane_waves_form_one_line_at_null_momentum_and_none_off_the_cone: pass in 0.08 s
+  I400  check_polynomial_solutions_number_n_plus_one_times_n_plus_five: pass in 0.59 s
+tp lint: 1 entities, 6 check functions run; 0 error(s), 0 warning(s), 6 info; 1.4 s
+synthesis.free-first-order-gravitational-curvature-is-the-helicity-two-field-with-one-line-per-null-momentum (version 1): Free first-order gravitational curvature as a helicity-two field
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_free_curvatures_are_the_symmetric_trace_free_maps_that_commute_with_the_pseudoscalar
+  pass  check.py::check_plane_waves_form_one_line_at_null_momentum_and_none_off_the_cone
+  pass  check.py::check_curvature_of_the_two_free_directions_is_the_line_and_commutes_with_the_stabiliser
+  pass  check.py::check_free_first_order_field_modulo_displacements_lives_on_the_cone
+  pass  check.py::check_polynomial_solutions_number_n_plus_one_times_n_plus_five
+  pass  check.py::check_inverted_constant_solution_has_exponent_five
+all 6 checks passed
+synthesis.free-first-order-gravitational-curvature-is-the-helicity-two-field-with-one-line-per-null-momentum
+  check_free_curvatures_are_the_symmetric_trace_free_maps_that_commute_with_the_pseudoscalar: 0 of 8 sampled perturbations survive (12 literals; 8 killed by an exception, not an assert) ok
+  check_plane_waves_form_one_line_at_null_momentum_and_none_off_the_cone: 0 of 8 sampled perturbations survive (27 literals; 8 killed by an exception, not an assert) ok
+  check_curvature_of_the_two_free_directions_is_the_line_and_commutes_with_the_stabiliser: 0 of 8 sampled perturbations survive (21 literals; 8 killed by an exception, not an assert) ok
+  check_free_first_order_field_modulo_displacements_lives_on_the_cone: 0 of 8 sampled perturbations survive (9 literals; 8 killed by an exception, not an assert) ok
+  check_polynomial_solutions_number_n_plus_one_times_n_plus_five: 0 of 8 sampled perturbations survive (28 literals; 8 killed by an exception, not an assert) ok
+  check_inverted_constant_solution_has_exponent_five: 0 of 5 sampled perturbations survive (5 literals; 5 killed by an exception, not an assert) ok
+
+synthesis.free-first-order-gravitational-curvature-is-the-helicity-two-field-with-one-line-per-null-momentum: 0 error(s), 0 other finding(s); check result: pass

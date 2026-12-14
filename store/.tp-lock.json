@@ -54078,6 +54078,56 @@
   "status": "proved",
   "version": 1
  },
+ "synthesis.free-fields-at-every-helicity-locality-the-sign-of-the-form-and-the-soft-source": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "5b4e5e5bc15df0f3",
+  "ledger": null,
+  "parts": {
+   "checks": "674aa0635ab3cee2",
+   "proofs": "5483f29bd5df821d",
+   "rest": "d3b65c89b700e77b",
+   "statement": "703faeca511f656f"
+  },
+  "status": "proved",
+  "version": 1
+ },
+ "synthesis.free-first-order-gravitational-curvature-is-the-helicity-two-field-with-one-line-per-null-momentum": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "7df46d38e0f90ca8",
+  "ledger": null,
+  "parts": {
+   "checks": "1cc8f1598ad2969b",
+   "proofs": "79263c5f6e7726c7",
+   "rest": "36880587349d3e5c",
+   "statement": "a7b0b542de5908a3"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.free-krein-form-and-ghost-pair-forced-by-covariance-gauge-exactness-and-photon-energy": {
   "assumes": [],
   "credit": [
@@ -63858,6 +63908,31 @@
   },
   "status": "postulate",
   "version": 2
+ },
+ "synthesis.premise-tt-reduced-to-free-field-states-of-positive-norm-on-the-free-first-order-curvature": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "57e33fa7c03a0081",
+  "ledger": null,
+  "parts": {
+   "checks": "f68fed1978587949",
+   "proofs": "75d2fe4851c99122",
+   "rest": "36880587349d3e5c",
+   "statement": "3c5ac1ed45c999a4"
+  },
+  "status": "proved",
+  "version": 1
  },
  "synthesis.premise-univalence-outside-the-edge-premise": {
   "assumes": [],

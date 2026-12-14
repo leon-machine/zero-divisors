@@ -1,0 +1,29 @@
+functions:
+  check_derivative_of_the_inverse_square_is_the_harmonic_part:
+    kind: sampled
+    clauses:
+    - '(i) the identity P(grad)(1/Q) = (-2)^d d! H_P / Q^(d+1) as an equality of polynomials, for five sums of degree 1, 2, 3, 4 and 6; H_P harmonic and equal to P at five null vectors; the values -2, 20, 464, 2352, 813504 at one spacelike point; Q times each sum has no harmonic part and gives zero'
+    omits: 'five sample sums; the statement for every homogeneous polynomial, the uniqueness of the decomposition and the divisibility of a polynomial that vanishes on the cone are the proof''s'
+  check_bracket_vanishes_for_exactly_one_sign_at_every_degree:
+    kind: sampled
+    clauses:
+    - '(ii) at degrees 3, 4 and 6, three spacelike points, seven pairs of weights and both brackets, the two terms computed separately: the bracket vanishes exactly when w1 + eta (-1)^d w2 = 0'
+    - 'Reading: the multiplicities (n+1)(n+2|s|+1) of the oscillator model at helicities 1, 3/2, 2 and 3, n = 0 to 3, by counting states'
+    omits: 'the imported two-point function enters only through f = 1/Q and its evenness; the overall factor is not computed; the multiplicity count is of the oscillator states, not of field solutions'
+  check_degree_four_sample_is_the_sum_over_the_two_free_directions:
+    kind: sampled
+    clauses:
+    - '(ii) the degree-four sample equals four times the sum over n_+ and n_x of the stored first-order curvature''s components, at three null momenta'
+    omits: 'one choice of four test bivectors, kept as an illustration; the identity for all bivectors is proved in the result that reduces Premise (TT), which is not a premise here'
+  check_soft_source_of_rank_three_has_no_coupling:
+    kind: sampled
+    clauses:
+    - '(iii) the rotor 1 + kv/2 carries m_i to m_i + (v.m_i) k; the change of the rank-three soft factor is 3 gamma S2 + 3 gamma^2 S1 + gamma^3 S0 for three choices of couplings; ranks 1 (vectors), 3 (maps with the identity) and 2 at backward scattering for one reaction; rank 9 of the null-flux map on symmetric forms'
+    omits: 'one null momentum, one rotor and one reaction; the general statements are the proof''s; that the soft factor must be unchanged by the rotors is the clause''s hypothesis and is not checked'
+  check_sign_of_the_form_is_the_sign_of_the_exchange:
+    kind: sampled
+    clauses:
+    - '(iv) for both signs: the bracket sigma, the adjoint for the form sigma^n n!, the completed square and the raising of the level by omega, on monomials of degree below seven; the mutual values 80/63 and -80/63'
+    - '(iv) the stored bilinear on two sample conserved sources at a null momentum is the sum of the two squares (4, 20, 8)'
+    omits: 'one mode, constant real sources, one set of rational parameters; the identities for all parameters are the proof''s'
+untouched_premises: {}

@@ -1,0 +1,27 @@
+functions:
+  check_degree_four_sum_of_the_two_free_directions_is_built_from_the_photon_sum:
+    kind: sampled
+    clauses:
+    - '(i) the sum over the two directions equals both polynomial forms on all 1296 quadruples of blades at four null momenta (nonzero on 1144, 128, 648, 648 of them); parity and the factor 16; the stored photon sum equals the transverse sum there'
+    omits: 'four null momenta; the identity on the whole cone is the proof''s expansion in eight monomials'
+  check_locality_at_degree_four_selects_the_commutator_when_the_norm_is_positive:
+    kind: sampled
+    clauses:
+    - '(ii) exact fourth derivatives of 1/Q at four rational spacelike points for four quadruples of blades: nonzero, equal for the two polynomial forms, the values for the first quadruple pinned; over the signs of the two norms, the two brackets and the weight ratios 0, 1/2, 1, 2 the bracket vanishes exactly for ratio 1 with eta = -(product of the signs)'
+    omits: 'sampled points and quadruples, kept as instances; the statement on the whole spacelike set is clause (i) of the pinned every-degree theorem (the harmonic part), not recomputed here; the two-point function is cited, only 1/Q and its evenness are computed'
+  check_number_bracket_with_a_vacuum_gives_the_polynomial_form_only_for_the_commutator:
+    kind: complete
+    clauses:
+    - '(iii) the norms n! for n < 6 from the commutator by moving a to the right, equal to the form on polynomials; orthogonality of two pairs of different powers; the norms 1, 1, 0, 0, 0, 0 from the anticommutator and 1, -1, 2, -6, 24, -120 from the commutator of the other sign'
+    omits: 'n < 6; the induction for every n is the proof''s'
+  check_invariant_forms_on_the_two_free_directions_are_one_symmetric_and_one_antisymmetric:
+    kind: sampled
+    clauses:
+    - '(iv) the invariant forms under the rotation by twice the angle (cosine -527/625): dimension 2, one symmetric, one antisymmetric; commutant of dimension 2; the stored pairing has Gram 2, 0, 0, 2 and is invariant; the action of I4 on the line is a quarter turn on the two directions, at four null momenta'
+    omits: 'one rotation angle; the statement across momenta (Lorentz invariance makes the constant the same) is the proof''s'
+  check_helicity_two_wave_keeps_one_exponential_in_the_riemann_silberstein_form:
+    kind: sampled
+    clauses:
+    - '(v) the curvature of n+ cos + zeta nx sin has a single exponential, exp(-I4 k.x) exactly for zeta = -sigma, at four null momenta'
+    omits: 'the field operator itself is not represented; the check is of the classical wave'
+untouched_premises:

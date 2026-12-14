@@ -1,0 +1,23 @@
+synthesis.premise-tt-reduced-to-free-field-states-of-positive-norm-on-the-free-first-order-curvature  (store/claims/synthesis.premise-tt-reduced-to-free-field-states-of-positive-norm-on-the-free-first-order-curvature)
+  I400  check_degree_four_sum_of_the_two_free_directions_is_built_from_the_photon_sum: pass in 0.32 s
+  I400  check_helicity_two_wave_keeps_one_exponential_in_the_riemann_silberstein_form: pass in 0.05 s
+  I400  check_invariant_forms_on_the_two_free_directions_are_one_symmetric_and_one_antisymmetric: pass in 0.05 s
+  I400  check_locality_at_degree_four_selects_the_commutator_when_the_norm_is_positive: pass in 0.22 s
+  I400  check_number_bracket_with_a_vacuum_gives_the_polynomial_form_only_for_the_commutator: pass in 0.03 s
+tp lint: 1 entities, 5 check functions run; 0 error(s), 0 warning(s), 5 info; 0.8 s
+synthesis.premise-tt-reduced-to-free-field-states-of-positive-norm-on-the-free-first-order-curvature (version 1): Premise (TT) from locality given positive-norm free-field states: reduced, not derived
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_degree_four_sum_of_the_two_free_directions_is_built_from_the_photon_sum
+  pass  check.py::check_locality_at_degree_four_selects_the_commutator_when_the_norm_is_positive
+  pass  check.py::check_number_bracket_with_a_vacuum_gives_the_polynomial_form_only_for_the_commutator
+  pass  check.py::check_invariant_forms_on_the_two_free_directions_are_one_symmetric_and_one_antisymmetric
+  pass  check.py::check_helicity_two_wave_keeps_one_exponential_in_the_riemann_silberstein_form
+all 5 checks passed
+synthesis.premise-tt-reduced-to-free-field-states-of-positive-norm-on-the-free-first-order-curvature
+  check_degree_four_sum_of_the_two_free_directions_is_built_from_the_photon_sum: 0 of 6 sampled perturbations survive (6 literals; 6 killed by an exception, not an assert) ok
+  check_locality_at_degree_four_selects_the_commutator_when_the_norm_is_positive: 0 of 8 sampled perturbations survive (29 literals; 8 killed by an exception, not an assert) ok
+  check_number_bracket_with_a_vacuum_gives_the_polynomial_form_only_for_the_commutator: 0 of 8 sampled perturbations survive (26 literals; 8 killed by an exception, not an assert) ok
+  check_invariant_forms_on_the_two_free_directions_are_one_symmetric_and_one_antisymmetric: 0 of 8 sampled perturbations survive (17 literals; 8 killed by an exception, not an assert) ok
+  check_helicity_two_wave_keeps_one_exponential_in_the_riemann_silberstein_form: 0 of 8 sampled perturbations survive (10 literals; 8 killed by an exception, not an assert) ok
+
+synthesis.premise-tt-reduced-to-free-field-states-of-positive-norm-on-the-free-first-order-curvature: 0 error(s), 0 other finding(s); check result: pass
