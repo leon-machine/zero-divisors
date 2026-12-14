@@ -67824,6 +67824,31 @@
   "status": "proved",
   "version": 1
  },
+ "synthesis.tube-points-as-splits-central-rotation-adjoint-boundary-and-de-sitter-horizon-algebra": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "764d566bbdd373fa",
+  "ledger": null,
+  "parts": {
+   "checks": "877424c6d9b8bbd2",
+   "proofs": "4a7764ec5071da67",
+   "rest": "d3b65c89b700e77b",
+   "statement": "3c59d96b3d96c377"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.twisted-wall-induction-conserves-dying-line-class": {
   "assumes": [],
   "credit": [
@@ -69001,6 +69026,31 @@
    "proofs": "b88b6da1ea34fdd1",
    "rest": "3d40c3098c8f640e",
    "statement": "b5a4a16495e8e0b2"
+  },
+  "status": "proved",
+  "version": 1
+ },
+ "synthesis.zero-conformal-energy-vector-is-invariant-and-names-no-tube-point": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "a9446af486e75e72",
+  "ledger": null,
+  "parts": {
+   "checks": "7c8cd5e7be8e73b6",
+   "proofs": "239c9bf7dba3bc75",
+   "rest": "d3b65c89b700e77b",
+   "statement": "b52029c26d39229f"
   },
   "status": "proved",
   "version": 1

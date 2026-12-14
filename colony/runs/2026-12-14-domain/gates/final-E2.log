@@ -1,0 +1,23 @@
+synthesis.zero-conformal-energy-vector-is-invariant-and-names-no-tube-point  (store/claims/synthesis.zero-conformal-energy-vector-is-invariant-and-names-no-tube-point)
+  I400  check_central_rotation_is_a_sum_of_two_conjugates_of_the_time_translation: pass in 0.05 s
+  I400  check_central_rotations_of_the_tube_points_over_the_origin: pass in 0.04 s
+  I400  check_nilpotent_differences_span_the_boosts_and_generate_every_bivector: pass in 0.04 s
+  I400  check_no_vector_of_zero_energy_on_a_module_and_controls: pass in 0.03 s
+tp lint: 1 entities, 4 check functions run; 0 error(s), 0 warning(s), 4 info; 0.2 s
+synthesis.zero-conformal-energy-vector-is-invariant-and-names-no-tube-point (version 1): Zero conformal energy gives full invariance: the vacuum names no tube point
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_central_rotation_is_a_sum_of_two_conjugates_of_the_time_translation
+  pass  check.py::check_nilpotent_differences_span_the_boosts_and_generate_every_bivector
+  pass  check.py::check_central_rotations_of_the_tube_points_over_the_origin
+  pass  check.py::check_no_vector_of_zero_energy_on_a_module_and_controls
+all 4 checks passed
+synthesis.zero-conformal-energy-vector-is-invariant-and-names-no-tube-point
+  check_central_rotation_is_a_sum_of_two_conjugates_of_the_time_translation: 0 of 8 sampled perturbations survive (47 literals; 8 killed by an exception, not an assert) ok
+  check_nilpotent_differences_span_the_boosts_and_generate_every_bivector: 0 of 8 sampled perturbations survive (17 literals; 8 killed by an exception, not an assert) ok
+  check_central_rotations_of_the_tube_points_over_the_origin: 1 of 8 sampled perturbations survive (42 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 158 col 16: 1 -> 2   for r in (F(1), F(2), F(3, 2), F(1, 3)):
+  check_no_vector_of_zero_energy_on_a_module_and_controls: 2 of 8 sampled perturbations survive (18 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 205 col 18: 1 -> 2   for rho in (F(1), F(4), F(9, 4)):
+   *survives  line 205 col 30: 9 -> 10   for rho in (F(1), F(4), F(9, 4)):
+
+synthesis.zero-conformal-energy-vector-is-invariant-and-names-no-tube-point: 0 error(s), 0 other finding(s); check result: pass

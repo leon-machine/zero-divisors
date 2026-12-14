@@ -1,0 +1,22 @@
+functions:
+  check_central_rotation_is_a_sum_of_two_conjugates_of_the_time_translation:
+    kind: sampled
+    clauses:
+    - '(i) N(u, w) nilpotent, N(u, w) + N(u, -w) = Z, 2 N(u, w) - Z = u w and N(u, w) = g P_e0 g^{-1} with g commuting with Z, at six rational versors; N(e0, e-) = P_e0, N(e0, -e-) = e0 n0; one instance pinned by its three coefficients'
+    omits: 'six samples; the statement for every unit u and w is the proof''s two-line computation'
+  check_nilpotent_differences_span_the_boosts_and_generate_every_bivector:
+    kind: complete
+    clauses:
+    - '(i) the eight u w are independent (rank 8), their commutators commute with Z and have rank 7, and together they have rank 15; the two commutators named in the proof'
+    omits: 'nothing of clause (i); the passage from the Lie algebra to the group is the proof''s'
+  check_central_rotations_of_the_tube_points_over_the_origin:
+    kind: sampled
+    clauses:
+    - '(iii) Z_rho is the pinned central rotation S_m R_m / Q(y) = P_y + y^{-1} n0 at x = 0, y = rho e0, squares to -1, is the unit bivector of the stored positive plane, is the dilation conjugate of Z and satisfies H Z_rho = e0 I_Lambda with H = 2/rho at Lambda rho^2 = 12, at four values of rho; [Z_4, Z] = (15/4) nu e-; the dilation generator does not commute with Z'
+    omits: 'four values of rho; the commutator for general rho and rho'' is the proof''s; that a vector of zero energy is the same for all rho is clause (ii), an analytic statement outside the check'
+  check_no_vector_of_zero_energy_on_a_module_and_controls:
+    kind: sampled
+    clauses:
+    - '(iv) Z_rho^2 = -1 at three values of rho, so no module has a zero vector of Z_rho'
+    - 'controls: a vector of positive square in place of w gives no nilpotent, a boost has no such splitting, the two nilpotent halves of Z do not commute, and Z spans the centre of its stabiliser'
+    omits: 'the oscillator energy E >= 1 of the Reading is a stored result cited and not used, and is not recomputed; clause (ii) is analytic and is not checked'

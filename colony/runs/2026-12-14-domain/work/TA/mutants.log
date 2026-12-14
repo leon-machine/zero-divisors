@@ -1,0 +1,13 @@
+synthesis.tube-points-as-splits-central-rotation-adjoint-boundary-and-de-sitter-horizon-algebra
+  check_plane_of_a_tube_point_and_the_bijection_with_splits: 0 of 8 sampled perturbations survive (40 literals; 8 killed by an exception, not an assert) ok
+  check_central_rotation_formula_centraliser_and_equivariance: 0 of 8 sampled perturbations survive (24 literals; 8 killed by an exception, not an assert) ok
+  check_adjoint_of_the_positive_structure_is_the_blade_inverse_of_the_split: 0 of 8 sampled perturbations survive (24 literals; 8 killed by an exception, not an assert) ok
+  check_splits_adapted_to_null_pairs_inside_the_tube: 0 of 8 sampled perturbations survive (110 literals; 8 killed by an exception, not an assert) ok
+  check_component_and_orientation_signs_of_adapted_complex_structures: 0 of 8 sampled perturbations survive (12 literals; 8 killed by an exception, not an assert) ok
+  check_boundary_limit_is_a_nilpotent_bivector_at_the_stored_point: 1 of 8 sampled perturbations survive (34 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 310 col 19: 7 -> 8   for t in (F(1, 7), F(3)):
+  check_de_sitter_central_rotation_is_the_compact_generator_of_the_horizon_algebra: 2 of 8 sampled perturbations survive (47 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 350 col 86: 5 -> 6   inside = [rank([Ep, Em, KB, Zm(ORIGIN, g.scal(rr, YU))]) for rr in (F(1), F(3), F(5))]
+   *survives  line 359 col 55: 2 -> 3   R2, S2 = ReX(x, g.scal(F(2), YU)), ImX(x, g.scal(F(2), YU))
+  check_ladder_relations_through_a_central_rotation_and_transitivity_on_the_tube: 0 of 8 sampled perturbations survive (57 literals; 8 killed by an exception, not an assert) ok
+exit 0

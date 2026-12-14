@@ -1,0 +1,1 @@
+{"t": 1797282294.7564516, "problem": "op.which-capacity", "tokens": 1200000, "outcome": "negative", "proposal": "synthesis.tube-points-as-splits-central-rotation-adjoint-boundary-and-de-sitter-horizon-algebra", "verdict": "SOUND WITH FIXES (two entities); the tube-point premise does not consolidate the state postulates"}
