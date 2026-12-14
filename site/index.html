@@ -2999,9 +2999,6 @@ function versionText(short) {
 }
 // the three presentations sit under Introductions in the header
 const INTRO_VIEWS = ["principle", "ga", "singularity"];
-// set once the visitor has opened the graph: the bare address then opens the graph, not the introduction
-const SEEN_KEY = "zd-graph-seen";
-function seenGraph() { try { return localStorage.getItem(SEEN_KEY) === "1"; } catch (e) { return false; } }
 // the header's two menus: [menu, caret, group] element ids
 const NAVMENUS = { intro: ["intromenu", "introcaret", "introgroup"], graph: ["graphmenu", "graphcaret", "graphgroup"] };
 const $id = s => document.getElementById(s);
@@ -3074,7 +3071,7 @@ function showView(v) {
   document.querySelector('nav a[data-group="intro"]').setAttribute("aria-current", inIntro ? "page" : "false");
   closeNavMenus();
   const cur = inGraph ? $id("graphgroup") : inIntro ? $id("introgroup") : document.querySelector(`nav a[data-view="${v}"]`); if (cur) { const n = cur.parentElement; n.scrollLeft = cur.offsetLeft - n.offsetLeft - Math.max(0, (n.clientWidth - cur.offsetWidth) / 2); }; navEdges();
-  if (v === "universe") { resize(); try { localStorage.setItem(SEEN_KEY, "1"); } catch (e) {} }
+  if (v === "universe") { resize(); }
   document.body.classList.toggle("storymode", INTRO_VIEWS.includes(v)); document.body.classList.remove("navopen"); $id("menubtn").setAttribute("aria-expanded", "false");
   document.documentElement.style.setProperty("--hdrh", document.querySelector("header").offsetHeight + "px");
   for (const [view, [id, src]] of Object.entries(STORY)) {
@@ -3100,8 +3097,8 @@ function route() {
   // the graph's address is #physics-graph; #universe, its address until v1.0.0, still opens it
   if (h === "universe") { history.replaceState(null, "", "#physics-graph"); showView("universe"); return; }
   if (h === "physics-graph") { showView("universe"); return; }
-  // no address: The Singularity for a first visit, the graph for a visitor who has opened it before
-  showView(["ga", "principle", "singularity", "documents", "record", "problems", "releases", "contribute", "about"].includes(h) ? h : (h || seenGraph() ? "universe" : "singularity"));
+  // no address: the site lands on The Singularity, on every visit
+  showView(["ga", "principle", "singularity", "documents", "record", "problems", "releases", "contribute", "about"].includes(h) ? h : (h ? "universe" : "singularity"));
 }
 window.addEventListener("hashchange", route);
 $id("menubtn").addEventListener("click", () => { const open = document.body.classList.toggle("navopen"); $id("menubtn").setAttribute("aria-expanded", String(open));
