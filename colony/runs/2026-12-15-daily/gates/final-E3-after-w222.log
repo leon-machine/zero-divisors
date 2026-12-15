@@ -1,0 +1,29 @@
+== after the maintainer's notation fix (the range of mode numbers of a copy reworded; W222, a false reading of the copy index as a unit): lint
+synthesis.unseen-form-at-four-modes-kept-by-copies-and-split-preserving-maps-shown-by-one-reflection  (store/claims/synthesis.unseen-form-at-four-modes-kept-by-copies-and-split-preserving-maps-shown-by-one-reflection)
+  I400  check_b_minus_turns_the_reversion_into_the_adjoint_and_exchanges_opposite_atoms: pass in 0.38 s
+  I400  check_conjugation_by_vectors_of_the_split_sends_flags_to_flags: pass in 0.33 s
+  I400  check_linear_conditions_remove_the_form_for_every_c_or_for_none: pass in 0.41 s
+  I400  check_local_self_adjoint_elements_of_small_groups_do_not_see_the_form: pass in 0.05 s
+  I400  check_one_reflection_of_the_even_block_shows_the_form_on_a_flag_atom: pass in 0.19 s
+  I400  check_the_quartic_rotation_at_rational_angles_bounds_c_by_the_double_angle: pass in 0.09 s
+  I400  check_two_copies_have_the_trace_weights_on_flags_that_mix_the_copies: pass in 2.17 s
+  I400  check_with_the_unit_of_spacetime_the_form_is_a_product_of_two_mode_parities: pass in 0.06 s
+tp lint: 1 entities, 8 check functions run; 0 error(s), 0 warning(s), 8 info; 3.8 s
+exit 0
+== checkone
+synthesis.unseen-form-at-four-modes-kept-by-copies-and-split-preserving-maps-shown-by-one-reflection (version 1): Unseen form at four modes: kept by copies and split-preserving maps, shown by a reflection
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_two_copies_have_the_trace_weights_on_flags_that_mix_the_copies
+  pass  check.py::check_b_minus_turns_the_reversion_into_the_adjoint_and_exchanges_opposite_atoms
+  pass  check.py::check_linear_conditions_remove_the_form_for_every_c_or_for_none
+  pass  check.py::check_conjugation_by_vectors_of_the_split_sends_flags_to_flags
+  pass  check.py::check_one_reflection_of_the_even_block_shows_the_form_on_a_flag_atom
+  pass  check.py::check_the_quartic_rotation_at_rational_angles_bounds_c_by_the_double_angle
+  pass  check.py::check_local_self_adjoint_elements_of_small_groups_do_not_see_the_form
+  pass  check.py::check_with_the_unit_of_spacetime_the_form_is_a_product_of_two_mode_parities
+all 8 checks passed
+exit 0
+== check4
+
+synthesis.unseen-form-at-four-modes-kept-by-copies-and-split-preserving-maps-shown-by-one-reflection: 0 error(s), 0 other finding(s); check result: pass
+exit 0
