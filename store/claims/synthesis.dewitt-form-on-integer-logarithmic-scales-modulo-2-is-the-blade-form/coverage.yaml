@@ -1,0 +1,29 @@
+functions:
+  check_dewitt_form_is_minus_twice_e2_and_reduces_to_the_blade_form:
+    kind: sampled
+    clauses:
+    - '(i) Q = -e_2 on the box of integer vectors with coordinates -2..2 for d = 2, 3, 4, 5; Q mod 2 equals the sign exponent of the GA square of the blade of the odd coordinates at every point of the box; G mod 2 equals the GA anticommutation of the two blades on a sample of pairs; 1, 4, 10, 20, 36 blades of square -1 for d = 2..6; pinned values Q = 0 on the axes, 1 on an exchange and on a, G(a, a) = 2, Q = -5 and e_2 = 5 on (2,-1,3,1), Q = -1 on (1,1,0)'
+    omits: 'the statement for every x and every d is the proof''s two identities; the box is a finite sample of a polynomial identity'
+  check_reflections_in_roots_act_on_blades_as_conjugations:
+    kind: sampled
+    clauses:
+    - '(ii) for all 30 roots of the box in d = 3 and all 120 in d = 4, and all classes: the reflection is integral, e_R squares to -1 and the blade of s_r(x) is plus or minus (1 + e_R) e_S (1 - e_R)/2; the quarter turn e_1 -> -e_2, e_2 -> e_1, e_3 fixed; the exchange of two axes on (5,7,11)'
+    omits: 'roots outside the box and d above 4; the general statement is the proof''s'
+  check_stored_law_is_the_identity_modulo_two_and_the_axes_fix_the_map:
+    kind: complete
+    clauses:
+    - '(iii) a is the dual of 2 alpha_1, Q(a) = 1, s_a is the stored matrix on the box and the stored law at five rational u; identity modulo 2; image of the reflections is the 6 permutations; the 6 isometries onto the blade form are the permutations and exactly 1 commutes with all of them; the 3 nonzero classes with q = 0 are the axes; the blades of the three wall vectors have square -1 and generate 16 elements; each of the 168 ordered triples of classes spanning the lattice modulo 2 generates a group of the same order 16; the identity of the bounce modulo 2 is the pinned clause (iii)(b) of the result on the bounces and the relabellings, recomputed in these coordinates'
+    omits: 'nothing of clause (iii): s_a is linear and is checked on a box containing the axes; the stored law is compared at five rational values of u'
+  check_what_the_identity_does_not_say:
+    kind: complete
+    clauses:
+    - '(iv)(b) invariants of the blade forms of Cl(3,0), Cl(2,1), Cl(1,2), Cl(0,3) and equality of the lattice form with that of Cl(3,0) only; the frame m, e+, e- is orthonormal for Q with squares 1, 1, -1'
+    - '(iv)(c) the 64 forms on three bits fall in 5 classes of sizes 1, 7, 7, 21, 28 under the 168 linear bijections'
+    - '(iv)(d) the three sublattices: indices 4, 2, 2, no odd product under G, radical of dimension 3 and both values on it'
+    - '(iv)(e) the dual of alpha_1 is a/2 with Q = 1/4 and its reflection equals that of a on the box; on the lattice of a/2 and the two exchanges the least integer-valued multiple is 4 Q and it is the first coordinate modulo 2'
+    omits: '(iv)(a) is a remark on the proofs and has no computable content'
+  check_wall_vectors_in_three_to_ten_dimensions:
+    kind: complete
+    clauses:
+    - '(v) for d = 3..10: the dual of 2 beta_1 + beta_2 + ... + beta_{d-2} is eps_1 - eps_{d-1} - eps_d; all wall vectors have Q = 1; determinant of the basis -1 and determinant of the products under G equal to 1 - d; the wall blades generate a group of order 2^(d+1); radical, value on the radical and Gauss sum of the form; the Gauss sum of the blade form of Cl(1, d-1) equals that of Cl(d,0) for each d'
+    omits: 'd above 10 (the proof covers every d); spanning sets other than the wall vectors for d above 3 (the proof covers them); the hypothesis (W_d) is not a mathematical clause and is not checked'

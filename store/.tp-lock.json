@@ -52521,6 +52521,31 @@
   "status": "proved",
   "version": 1
  },
+ "synthesis.dewitt-form-on-integer-logarithmic-scales-modulo-2-is-the-blade-form": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "20699fc1cad82852",
+  "ledger": null,
+  "parts": {
+   "checks": "608eb90ba0e44c5f",
+   "proofs": "6ee5af1df60cc316",
+   "rest": "d3b65c89b700e77b",
+   "statement": "61e961f6c5ecc31a"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.diagonal-kasner-momentum-constraint": {
   "assumes": [],
   "credit": [
@@ -59607,6 +59632,31 @@
   },
   "status": "proved",
   "version": 5
+ },
+ "synthesis.kasner-bounces-and-axis-relabellings-integer-fractional-linear-maps-and-a-line-model": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "49d435758dad0b98",
+  "ledger": null,
+  "parts": {
+   "checks": "2282dea59bfa8912",
+   "proofs": "938476fb36e2d23e",
+   "rest": "76263749afa943a3",
+   "statement": "651ae167f86ea7b5"
+  },
+  "status": "proved",
+  "version": 1
  },
  "synthesis.kasner-curvature-wall-is-negative-weight-helicity": {
   "assumes": [],
