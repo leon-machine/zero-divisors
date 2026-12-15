@@ -1,0 +1,24 @@
+synthesis.witt-structures-at-a-null-momentum-give-anticommuting-pairs-and-no-canonical-commutator  (store/claims/synthesis.witt-structures-at-a-null-momentum-give-anticommuting-pairs-and-no-canonical-commutator)
+  I400  check_even_algebra_is_one_pair_with_the_photon_line_as_its_annihilators: pass in 0.11 s
+  I400  check_helicity_two_maps_have_no_scalar_bracket: pass in 0.08 s
+  I400  check_normalisation_of_the_reciprocal_of_a_null_momentum: pass in 0.06 s
+  I400  check_scope_of_the_statement_that_no_commutator_is_a_number: pass in 0.06 s
+  I405  declared premises no check function touches: 1 expected: synthesis.helicity-one-pair-modes-on-a-null-generator-are-quasi-spins
+tp lint: 1 entities, 4 check functions run; 0 error(s), 0 warning(s), 5 info; 0.6 s
+synthesis.witt-structures-at-a-null-momentum-give-anticommuting-pairs-and-no-canonical-commutator (version 1): The photon line as the annihilators of one anticommuting pair of the even algebra
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_even_algebra_is_one_pair_with_the_photon_line_as_its_annihilators
+  pass  check.py::check_helicity_two_maps_have_no_scalar_bracket
+  pass  check.py::check_scope_of_the_statement_that_no_commutator_is_a_number
+  pass  check.py::check_normalisation_of_the_reciprocal_of_a_null_momentum
+all 4 checks passed
+synthesis.witt-structures-at-a-null-momentum-give-anticommuting-pairs-and-no-canonical-commutator
+  check_even_algebra_is_one_pair_with_the_photon_line_as_its_annihilators: 0 of 8 sampled perturbations survive (28 literals; 8 killed by an exception, not an assert) ok
+  check_helicity_two_maps_have_no_scalar_bracket: 0 of 8 sampled perturbations survive (23 literals; 8 killed by an exception, not an assert) ok
+  check_scope_of_the_statement_that_no_commutator_is_a_number: 0 of 8 sampled perturbations survive (20 literals; 8 killed by an exception, not an assert) ok
+  check_normalisation_of_the_reciprocal_of_a_null_momentum: 1 of 8 sampled perturbations survive (11 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 229 col 56: 0 -> 1   values.append(add(m6(X, Y), m6(Y, X)).get((), F(0)))
+I405  synthesis.witt-structures-at-a-null-momentum-give-anticommuting-pairs-and-no-canonical-commutator
+      synthesis.helicity-one-pair-modes-on-a-null-generator-are-quasi-spins is declared and untouched, as expected: coverage.yaml: cited for clause (vi) and the Reading (the stored canonical helicity-zero case and the quasi-spins); no step here computes with it
+
+synthesis.witt-structures-at-a-null-momentum-give-anticommuting-pairs-and-no-canonical-commutator: 0 error(s), 1 other finding(s); check result: pass

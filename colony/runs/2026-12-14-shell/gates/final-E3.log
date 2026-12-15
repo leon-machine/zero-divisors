@@ -1,0 +1,24 @@
+synthesis.reciprocal-on-points-acts-on-free-first-order-fields-exactly-at-zero-mass-whatever-the-type-of-the-symbol  (store/claims/synthesis.reciprocal-on-points-acts-on-free-first-order-fields-exactly-at-zero-mass-whatever-the-type-of-the-symbol)
+  I400  check_grade_preserving_inversion_holds_only_in_the_middle_grade_with_one_type_of_symbol: pass in 0.55 s
+  I400  check_mass_is_carried_to_minus_m_over_q: pass in 0.07 s
+  I400  check_reciprocal_on_points_intertwines_the_vector_derivative: pass in 0.31 s
+  I400  check_reciprocal_preserves_every_polynomial_maxwell_solution_tested: pass in 0.30 s
+  I400  check_reciprocal_preserves_the_free_first_order_curvature_equation: pass in 2.41 s
+tp lint: 1 entities, 5 check functions run; 0 error(s), 0 warning(s), 5 info; 3.8 s
+synthesis.reciprocal-on-points-acts-on-free-first-order-fields-exactly-at-zero-mass-whatever-the-type-of-the-symbol (version 1): Reciprocal on points acts on free first-order fields exactly at zero mass
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_reciprocal_on_points_intertwines_the_vector_derivative
+  pass  check.py::check_mass_is_carried_to_minus_m_over_q
+  pass  check.py::check_reciprocal_preserves_every_polynomial_maxwell_solution_tested
+  pass  check.py::check_reciprocal_preserves_the_free_first_order_curvature_equation
+  pass  check.py::check_grade_preserving_inversion_holds_only_in_the_middle_grade_with_one_type_of_symbol
+all 5 checks passed
+synthesis.reciprocal-on-points-acts-on-free-first-order-fields-exactly-at-zero-mass-whatever-the-type-of-the-symbol
+  check_reciprocal_on_points_intertwines_the_vector_derivative: 0 of 8 sampled perturbations survive (30 literals; 8 killed by an exception, not an assert) ok
+  check_mass_is_carried_to_minus_m_over_q: 0 of 8 sampled perturbations survive (23 literals; 8 killed by an exception, not an assert) ok
+  check_reciprocal_preserves_every_polynomial_maxwell_solution_tested: 0 of 8 sampled perturbations survive (23 literals; 8 killed by an exception, not an assert) ok
+  check_reciprocal_preserves_the_free_first_order_curvature_equation: 0 of 8 sampled perturbations survive (16 literals; 8 killed by an exception, not an assert) ok
+  check_grade_preserving_inversion_holds_only_in_the_middle_grade_with_one_type_of_symbol: 1 of 8 sampled perturbations survive (43 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 446 col 57: 0 -> 1   for bl in GA.all_blades(n) if 0 < len(bl) < n)
+
+synthesis.reciprocal-on-points-acts-on-free-first-order-fields-exactly-at-zero-mass-whatever-the-type-of-the-symbol: 0 error(s), 0 other finding(s); check result: pass

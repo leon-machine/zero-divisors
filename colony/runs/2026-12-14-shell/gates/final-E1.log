@@ -1,0 +1,26 @@
+synthesis.mass-shell-as-the-zero-divisor-locus-of-the-momentum-symbol-types-n-and-p-and-the-powers-of-one-line  (store/claims/synthesis.mass-shell-as-the-zero-divisor-locus-of-the-momentum-symbol-types-n-and-p-and-the-powers-of-one-line)
+  I400  check_massive_shell_as_a_witt_pair_the_bracket_and_the_null_vector_one_generator_up: pass in 0.11 s
+  I400  check_shell_is_the_zero_divisor_locus_of_type_n_and_type_p: pass in 0.16 s
+  I400  check_symbols_of_the_four_stored_free_equations: pass in 0.49 s
+  I400  check_two_sided_annihilator_and_the_powers_of_the_spinor_line: pass in 1.51 s
+  I400  check_vacuum_on_the_incidence_line_is_the_spinor_line_of_a_null_momentum: pass in 0.42 s
+tp lint: 1 entities, 5 check functions run; 0 error(s), 0 warning(s), 5 info; 2.9 s
+synthesis.mass-shell-as-the-zero-divisor-locus-of-the-momentum-symbol-types-n-and-p-and-the-powers-of-one-line (version 1): The mass shell as the zero-divisor locus of the momentum symbol
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_symbols_of_the_four_stored_free_equations
+  pass  check.py::check_shell_is_the_zero_divisor_locus_of_type_n_and_type_p
+  pass  check.py::check_two_sided_annihilator_and_the_powers_of_the_spinor_line
+  pass  check.py::check_vacuum_on_the_incidence_line_is_the_spinor_line_of_a_null_momentum
+  pass  check.py::check_massive_shell_as_a_witt_pair_the_bracket_and_the_null_vector_one_generator_up
+all 5 checks passed
+synthesis.mass-shell-as-the-zero-divisor-locus-of-the-momentum-symbol-types-n-and-p-and-the-powers-of-one-line
+  check_symbols_of_the_four_stored_free_equations: 0 of 8 sampled perturbations survive (71 literals; 8 killed by an exception, not an assert) ok
+  check_shell_is_the_zero_divisor_locus_of_type_n_and_type_p: 1 of 8 sampled perturbations survive (55 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 440 col 22: 0 -> 1   kk = vec(NULLS[1][0])
+  check_two_sided_annihilator_and_the_powers_of_the_spinor_line: 0 of 8 sampled perturbations survive (61 literals; 8 killed by an exception, not an assert) ok
+  check_vacuum_on_the_incidence_line_is_the_spinor_line_of_a_null_momentum: 1 of 8 sampled perturbations survive (41 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 577 col 24: 1 -> 2   c, m1c, m2c = NULLS[1]
+  check_massive_shell_as_a_witt_pair_the_bracket_and_the_null_vector_one_generator_up: 1 of 8 sampled perturbations survive (65 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 615 col 58: 6 -> 7   z = [(x, y) for x in range(-6, 7) for y in range(-6, 7) if GA.eq(br, cmul((x, y), base))]
+
+synthesis.mass-shell-as-the-zero-divisor-locus-of-the-momentum-symbol-types-n-and-p-and-the-powers-of-one-line: 0 error(s), 0 other finding(s); check result: pass
