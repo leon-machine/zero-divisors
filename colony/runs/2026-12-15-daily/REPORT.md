@@ -188,7 +188,29 @@ requests #87, #88 and #89.
 - Thread 3 (the interacting Standard Model) has had no step yet and is first in line for day 3.
 
 ## Gates
-GATES_PLACEHOLDER
+All three entities: tp.lint 0 errors, 0 warnings; tp.checkone 8/8, 5/5, 8/8; tp.mutants no function flagged
+weak; check4 0 errors, 0 other findings (gates/final-E1.log to final-E3.log; in gates/ids.txt E2 is the delay
+entity and E3 the unseen-form entity). Past cones at limit 5000, read by id: Premise (TT) and Premise (P) in
+none. The delay entity has an empty past cone. The unseen-form entity has the four foundation postulates and
+no other. The conformal-action entity has 291 entities in its cone, with the four foundation postulates and
+thirteen others inherited through its two pins (the stored curvature theorem and the stored reciprocal
+theorem), and the imported palatial Fact through the same pins; no clause of it uses their content, and it
+does not claim the palatial relation.
+One maintainer's notation fix after the store-wide shape check: in the unseen-form entity the range of mode
+numbers of a copy, written "4i - 3, ..., 4i", was read as a bare imaginary unit (W222); it now reads
+"4(i - 1) + 1 to 4(i - 1) + 4". The statement is unchanged; lint, checkone and check4 were rerun on it
+(gates/final-E3-after-w222.log).
+Whole store, all six layers, in this workspace, on the final tree (final-check.log): 0 errors, 15 warnings,
+the same 15 as on 14 December and none on a new entity; layer 4 ran all 2566 entities from scratch (the
+repository's layer-4 cache is keyed to another Python version). No baseline on main was completed: the first
+whole-store check was lost after about 108 minutes when the workspace restarted, so the comparison is with the
+warnings recorded on 14 December. The final check was run through a wrapper kept outside the repository that
+saves the layer-4 cache every 40 entities and changes no toolkit file; the kernel killed one process for lack
+of memory during it, and no entity failed. Layers 1 to 3 store-wide after the notation fix: 0 errors, 0
+warnings (final-check-l123.log).
+No existing entity changed, so nothing to repin (I305: 0 dependants). Build: 2566 entities, 9318 edges, 0
+errors; layout, site and lock rerun; unit tests 468, OK (unittests.log).
+About 1.2M subagent tokens (attackers 0.30M and 0.45M, referee 0.26M, fix round the rest).
 
 ## Literature (prior art only, never a premise)
 Read in session in part, through a fetch tool that summarises pages (so paraphrased, not quoted; what was and

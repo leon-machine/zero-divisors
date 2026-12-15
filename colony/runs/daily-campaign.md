@@ -288,9 +288,19 @@ without comments; #89, open on 15 December) are in their reports.
 ## Notes for later runs
 
 - The layer-4 cache in the repository is keyed to another Python version than the workspace's (3.13), so a
-  full `tp check` reruns every check: about two hours and a half on two CPUs, longer with agents running.
-  Start it first, before the attack round, and let it finish; the final check is then incremental. Its log
-  stays empty until it ends.
+  full `tp check` reruns every check: about two hours on two CPUs, longer with agents running. Its log stays
+  empty until it ends. Do not start it before the attack round (the advice of day 1, withdrawn: see the next
+  note).
+- The workspace can restart in the middle of a run (it did on day 2, after about 108 minutes of a whole-store
+  check, and nothing of that check was kept because the layer-4 cache is written only at the end). Files in the
+  clone survive a restart; processes do not. So: commit and push the branch as soon as the fix round is over;
+  and run the whole-store check through colony/runs/2026-12-15-daily/work/resumable_check.py with TP_L4_CACHE
+  set to a file outside the repository (python3 <that file> check --store store --keep-going --author leon).
+  It saves the cache every 40 entities, changes no toolkit file, and a rerun after a restart replays what is
+  saved. One whole-store check of the final tree is enough when no existing entity changes: compare its
+  warnings with the last run's final-check.log instead of running a baseline first. On day 2 it took 107
+  minutes with nothing else running. All commands share 8 GB of memory: do not run a whole-store check while
+  two attackers are also running gates.
 - WebFetch refuses constructed arxiv.org/abs URLs; ar5iv links returned by WebSearch work. The fetch tool
   summarises about 100000 characters per call, so a long paper is read in parts and paraphrased, not quoted.
   A referee agent's fetch can be refused; do not make a referee's point depend on opening a paper.
