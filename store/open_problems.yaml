@@ -2174,6 +2174,29 @@
     the iteration does not distinguish models A, C and D. The attack item ends as it said it would: the iteration
     closes, and only with a premise of the kind of the field-space postulate. The success clause is not met and the
     status is unchanged.
+
+    (15 December 2026.) The attack item of 30 November (the bound on derivatives from the requirement of no signal
+    outside the light cone) was begun; it does not exclude model D and does not derive (Q$'$). Stored
+    (\claimref{synthesis.delay-maps-across-a-plane-fronted-field-see-the-profile-and-its-fourth-derivatives-only};
+    proved, elementary): a first-order displacement changes the profile of a plane-fronted first-order field by any
+    affine function of the transverse coordinates, so the common delay of one ray against the cone of the flat
+    background has no sign that is invariant under displacements that grow at large distance, and with the profile
+    fixed far away the delay relative to a reference impact parameter is invariant; and a linear map from harmonic
+    profiles to the maps of the two free directions that is covariant under rotations of the transverse plane is the
+    profile's value times $\alpha + \alpha'J_{N}$ plus $(\gamma + \gamma'J_{N})$ times the symmetric trace-free map
+    of fourth derivatives, with no term of one, two or three derivatives and with eigenvalues of both signs in the
+    trace-free part ($\pm 48\kappa/|b|^{4}$ for the logarithmic profile). That the delay of a crossing wave in a
+    given theory is such a map, depending on the profile only through its expansion at the impact point, is a
+    hypothesis, (DL), not derived for any theory. Under (DL), for a symmetric delay map, a dependence on the
+    polarisation needs a length and anticommutes with $J_{N}$ (it exchanges the two helicities). Computed in
+    working notes of the run and neither stored nor reviewed: for model D the part of the
+    self-source bilinear in a plane-fronted component and a wave of the two free directions, on shell, is on the two
+    polarisations a trace-free map of the fourth power of the transverse momentum, not zero. Not done: the passage
+    from that term to a delay, the term of Einstein's theory in the same normalisation, the regime in which an
+    advance would be resolvable, the characteristics of model D's equations. The requirement in the conventions
+    names no cone beyond first order. The published argument (Camanho, Edelstein, Maldacena and Zhiboedov 2014, and
+    the later papers on its regime of validity) was read in part through summaries; it is prior art and nothing is
+    imported. The success clause is not met and the status is unchanged.
   attack:
     - "The state on Weyl-curved fields: a Hadamard state where the Weyl curvature is nonzero, derived or imported, from which the renormalised stress, the source, can be built (shared with op.qft-on-gtg-fields)."
     - >-
@@ -3658,6 +3681,29 @@
     premise grants neither weights nor every rational flag. Open: five or more modes; whether any stored premise
     makes the unseen element a record label or forbids it; a reason for context-independence across flags. The
     success clause is not met.
+
+    (15 December 2026.) What separates the functionals of four modes $x \mapsto \br{(1 +
+    cf_{1}f_{2}f_{3}f_{4})x}_{0}$ with $|c| > 1$ from states was examined; the result is not an independence proof
+    (\claimref{synthesis.unseen-form-at-four-modes-kept-by-copies-and-split-preserving-maps-shown-by-one-reflection};
+    proved). Composition does not separate them: the product of any number of copies has the flag-sector weights of
+    the trace on every rational flag of all the modes adapted to the split, flags that mix the copies included (a
+    corollary of the four-mode result). Conjugation by vectors among the generators of one sign does not. No
+    condition closed under affine combinations holds exactly for $|c| \le 1$ (elementary: it holds for every $c$,
+    for one, or for none): invariance under the parity of one mode and vanishing interference between the atoms of
+    one flag hold only at $c = 0$, invariance under the total parity for every $c$. One even unitary that is not a
+    product of vectors of the split, followed by a flag record, does separate them: the weight is $(1 \pm c)/16$, so
+    flag weights are non-negative after every even unitary exactly when $|c| \le 1$. The element
+    $f_{1}f_{2}f_{3}f_{4}$ turns the reversion into the adjoint of the split. With the unit $I_{4}$ adjoined (the
+    algebra $\Cl_{\Q}(5,7)$), $-f_{1}f_{2}f_{3}f_{4}$ is the product of the parities of the two modes
+    $\tfrac12(f_{2} - I_{4}f_{1})$ and $\tfrac12(f_{4} - I_{4}f_{3})$, each made of two generators of one sign, and
+    a joint sector of them has the weight $(1 - c)/4$; so the two dimensions that flag sectors do not see at four
+    modes belong to rational scalars and to modes that pair a generator of square $+1$ with one of square $-1$.
+    Argued, on the conditions examined and with no list of premises by id and version: the two functionals agree on
+    everything the recording premise names when it is read as naming sectors; read as vanishing interference between
+    recorded atoms it gives $c = 0$, which removes states and other functionals together; hypothesis (RP) would
+    separate them. Whether a unitary of the separating kind occurs between a system and its record, and whether
+    modes made of two generators of one sign with the unit $I_{4}$ label records, are not decided by any stored
+    premise examined. (P) is neither derived nor shown independent; the success clause is not met.
   attack:
     - >-
       Derive (P) from the series' structure, for instance from the record-chain account of measurement
@@ -8367,6 +8413,25 @@
     reaches (AF) only with a further hypothesis (SQ), that the free part of the first-order gravitational gauge
     field is a Fock space over the storey's modules of helicity two, which is not constructed. Premise (TT) stays a
     postulate and the status is unchanged.
+
+    (15 December 2026.) The one-particle part of hypothesis (SQ) is reduced to four named hypotheses; (SQ) is not
+    constructed
+    (\claimref{synthesis.conformal-action-on-the-free-first-order-curvature-and-the-energy-levels-of-a-tube-point}).
+    The fifteen conformal generators act on the stored free first-order curvature equation with dilation weight $3$
+    (proved; standard). The polynomial solutions carry no invariant form of any kind for the real conformal algebra,
+    so with the real algebra acting they are not the storey's modules (proved). The maps $C_{t} =
+    T_{t}K_{2}T_{-t/2}$, $t = \pm I_{4}$, built from the stored reciprocal and the substitution of a tube point, are
+    antilinear for $I_{4}$ and are not elements of the real conformal group; they carry polynomial solutions of
+    degree $n$ to rational solutions regular on the whole of spacetime on which the compact generator
+    $\tfrac12(P_{e_{0}} - K_{e_{0}})$ is $t(3 + n)$, with the stored counts $(n+1)(n+5)$ (proved, with exact
+    instances on the two lowest levels); that the two signs are the two helicities is argued. An invariant Hermitian
+    form is unique on the two lowest levels up to one real constant for each sign and is definite there (computed),
+    so invariance does not fix its sign, and with the one unit $I_{4}$ a positive form and a positive energy hold
+    together on both spaces only with the unit $-I_{4}$ on the second, the assignment of the stored photon modes.
+    Helicity one behaves in the same way and agrees with the stored photon modes. Left as hypotheses: that the
+    storey's modules of helicity two have no proper submodule, generation of every level from the lowest, the
+    identification of the units, positivity on all levels; and the existence of states, which is the rest of (SQ)
+    and is untouched. Neither (AF) nor Premise (TT) is derived; (TT) stays a postulate and the status is unchanged.
   attack:
     - >-
       Answered (18 November;

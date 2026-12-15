@@ -1,0 +1,11 @@
+synthesis.unseen-form-at-four-modes-kept-by-copies-and-split-preserving-maps-shown-by-one-reflection (version 1): Unseen form at four modes: kept by copies and split-preserving maps, shown by a reflection
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_two_copies_have_the_trace_weights_on_flags_that_mix_the_copies
+  pass  check.py::check_b_minus_turns_the_reversion_into_the_adjoint_and_exchanges_opposite_atoms
+  pass  check.py::check_linear_conditions_remove_the_form_for_every_c_or_for_none
+  pass  check.py::check_conjugation_by_vectors_of_the_split_sends_flags_to_flags
+  pass  check.py::check_one_reflection_of_the_even_block_shows_the_form_on_a_flag_atom
+  pass  check.py::check_the_quartic_rotation_at_rational_angles_bounds_c_by_the_double_angle
+  pass  check.py::check_local_self_adjoint_elements_of_small_groups_do_not_see_the_form
+  pass  check.py::check_with_the_unit_of_spacetime_the_form_is_a_product_of_two_mode_parities
+all 8 checks passed

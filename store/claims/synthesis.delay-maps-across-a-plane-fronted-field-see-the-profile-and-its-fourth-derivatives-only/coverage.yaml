@@ -1,0 +1,27 @@
+functions:
+  check_a_displacement_changes_the_profile_by_an_affine_function:
+    kind: sampled
+    clauses:
+    - '(i) for three affine functions g and the front function 1 + 3 u^2, with polynomial fields in the four labels, the displacement of g X(u) k - X_2(u) beta is exactly 2 g chi(u) (a.k) k, a symmetric map with four nonzero components; without the second term the identity holds only for the sample with beta = 0'
+    omits: 'one front function and three affine functions; the identity for every front function with two primitives is the proof''s'
+  check_rotations_turn_the_free_directions_twice_and_trace_free_maps_four_times:
+    kind: sampled
+    clauses:
+    - '(ii) for the rotation with cosine 3/5 and sine 4/5, as conjugation by 2 + m_1 m_2: k is fixed, n_+ and n_x turn by the angle with cosine -7/25 and sine 24/25, the identity and J_N are fixed, S_+ and S_x turn by the angle with cosine -527/625 and sine -336/625, and S_+, S_x anticommute with J_N'
+    omits: 'one rotation; every angle is the proof''s'
+  check_covariant_maps_exist_only_from_degrees_zero_and_four:
+    kind: sampled
+    clauses:
+    - '(iii) for that one rotation the linear maps from the harmonic polynomials of degree m to the linear maps of the span of the free directions that commute with it have dimensions 2, 0, 0, 0, 2, 0, 0, 0, 0 for m from 0 to 8; the basis polynomials are harmonic; on degree 4 the rotation is by the angle with cosine -527/625'
+    omits: 'degrees up to 8 and one rotation of infinite order; all degrees and all rotations are the proof''s'
+  check_the_fourth_derivative_map_is_covariant_symmetric_and_trace_free:
+    kind: sampled
+    clauses:
+    - '(iii), (iv) the fourth-derivative map of p_4 and q_4 is 96 S_+ and 96 S_x; it is carried by the rotation to the rotated map on both; it vanishes at the origin on the harmonic polynomials of degrees 0, 1, 2, 3, 5, 6; on y_1^4, not harmonic, its trace is 24'
+    omits: 'one rotation; covariance for every rotation is the chain rule, in the proof'
+  check_the_logarithmic_profile_has_eigenvalues_of_both_signs_at_every_sampled_point:
+    kind: sampled
+    clauses:
+    - '(v) for the logarithmic profile with coefficient 1 at four rational points the profile is harmonic to the order computed, the fourth-derivative map is trace-free with d_++^2 + d_+x^2 = (48/|b|^4)^2, and its entries are -336/625, 1152/625 at (2, 1) and -12, 0 at (1, 1)'
+    omits: 'four points; every nonzero point is the proof''s'
+untouched_premises: {}

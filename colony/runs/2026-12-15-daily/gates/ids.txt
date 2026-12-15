@@ -1,0 +1,3 @@
+E1 synthesis.conformal-action-on-the-free-first-order-curvature-and-the-energy-levels-of-a-tube-point
+E2 synthesis.delay-maps-across-a-plane-fronted-field-see-the-profile-and-its-fourth-derivatives-only
+E3 synthesis.unseen-form-at-four-modes-kept-by-copies-and-split-preserving-maps-shown-by-one-reflection

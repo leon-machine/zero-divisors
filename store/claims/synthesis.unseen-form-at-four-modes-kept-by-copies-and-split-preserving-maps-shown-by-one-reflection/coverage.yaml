@@ -1,0 +1,46 @@
+functions:
+  check_two_copies_have_the_trace_weights_on_flags_that_mix_the_copies:
+    kind: sampled
+    clauses:
+    - '(i) eight modes: on six atoms of two flags, each with 7 of its sixteen vectors in both copies, the scalar parts against B_1, B_2, B_1 B_2 and the three e-companions vanish and the weight of the product functional at c = 2 is 1/256'
+    - '(i) the product property and the sign: the idempotent of s_{} - s_1234 has weight -1/16 at c = 2 on four modes and on either copy of eight, and the product of the two has weight 1/256'
+    omits: 'two flags and six atoms at two copies; the statement for every flag, every number of copies and every c is the proof''s (sector projectors are balanced, the terms of the product are not)'
+  check_b_minus_turns_the_reversion_into_the_adjoint_and_exchanges_opposite_atoms:
+    kind: sampled
+    clauses:
+    - '(ii) x^dagger = B_- x~ B_- on all 256 blades of four modes, which is the statement for every x by linearity'
+    - '(ii) B_- anticommutes with the 12 mode bivectors of three flags, exchanges opposite atoms on their 48 atoms, the sum of E B_- E over the atoms of each flag is zero, and B_- commutes with the pseudoscalar'
+    omits: 'three flags; the statements for every mode and every flag are the proof''s'
+  check_linear_conditions_remove_the_form_for_every_c_or_for_none:
+    kind: sampled
+    clauses:
+    - '(iii) on all 256 blades: conjugation by one mode bivector sends tau_c to tau_{-c} at four values of c, conjugation by the pseudoscalar keeps tau_c, and tau_2 differs from the scalar part on exactly one blade; the sum of E (1 + 2 B_-) E over the 16 atoms of one flag is 1 and the diagonal part of tau_2 is the scalar part on five sample elements'
+    omits: 'one mode bivector and one flag; the statement on sets closed under affine combinations is the proof''s and is not a computation'
+  check_conjugation_by_vectors_of_the_split_sends_flags_to_flags:
+    kind: sampled
+    clauses:
+    - '(iv) conjugation by three vectors of V_+ fixes B_- and by three vectors of V_- negates it; it commutes with the adjoint on four sample elements, carries the bivectors of a flag to balanced self-adjoint bivectors of square 1 and its 16 atoms to the atoms of the image, each of weight 1/16 at c = 2'
+    omits: 'six vectors and one flag; products of several vectors follow by composition, in the proof'
+  check_one_reflection_of_the_even_block_shows_the_form_on_a_flag_atom:
+    kind: complete
+    clauses:
+    - '(v) the two elements U = 1 - z z^dagger are even, self-adjoint and square to 1; the idempotent of s_{} + s_12 is the atom of signs (1,1,1,1) of the named flag and has weight 1/16 at each c; U carries it to the idempotent of s_{} +- s_1234; the weights after U at c = 2, 1, 1/2, -2 are 3/16, 1/8, 3/32, -1/16 and -1/16, 0, 1/32, 3/16'
+    omits: 'the equivalence of (a), (b), (c) is the proof''s; it uses these two elements only'
+  check_the_quartic_rotation_at_rational_angles_bounds_c_by_the_double_angle:
+    kind: sampled
+    clauses:
+    - '(vi) T^dagger = -T, T^3 = -T; at four rational angles the element 1 + (1 - cos) T^2 + sin T is an even unitary and carries P_0 to an idempotent of weight (1 + 2 C S c)/16 at four values of c, with 2 C S = 24/25, 120/169, 840/841, 28560/28561; at (3,4,5) and c = -2 the weight is -23/400'
+    omits: 'four angles; the formula for every rational point of the circle and the bound |2CS| < 1 are the proof''s'
+  check_local_self_adjoint_elements_of_small_groups_do_not_see_the_form:
+    kind: sampled
+    clauses:
+    - '(vii) a blade of m factors f is self-adjoint exactly for m = 0, 3, 4, 7, 8 among m <= 8; 4 and 8 are not sums of threes, 12 is'
+    - '(vii) at four modes, for one flag and the groups of one and of three modes, tau_2 equals the scalar part on all 108 products of the 3 and 36 self-adjoint blades of the two groups'
+    - '(vii) at three copies the product of the four self-adjoint odd elements f f f of the groups of three consecutive modes has the value 8 at c = 2 and scalar part 0'
+    omits: 'two copies with a partition are not computed (the proof''s count covers them); one flag and one partition at four modes'
+  check_with_the_unit_of_spacetime_the_form_is_a_product_of_two_mode_parities:
+    kind: complete
+    clauses:
+    - '(viii) in Cl(5,7): the unit I_4 of the four further generators squares to -1, is anti-self-adjoint and commutes with the generators of the modes; the two elements (f_2 - I_4 f_1)/2 and (f_4 - I_4 f_3)/2 are null with unit anticommutator with their adjoints and numbers (1 - I_4 f f)/2, commuting self-adjoint idempotents; the product of the two parities is -B_-; the four joint sectors have weights (1 - c)/4, (1 + c)/4, (1 + c)/4, (1 - c)/4 at four values of c'
+    omits: 'nothing of the clause; that such modes label records is not a statement of the clause'
+untouched_premises: {}

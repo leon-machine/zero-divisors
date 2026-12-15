@@ -1,0 +1,16 @@
+synthesis.unseen-form-at-four-modes-kept-by-copies-and-split-preserving-maps-shown-by-one-reflection
+  check_two_copies_have_the_trace_weights_on_flags_that_mix_the_copies: 0 of 8 sampled perturbations survive (36 literals; 8 killed by an exception, not an assert) ok
+  check_b_minus_turns_the_reversion_into_the_adjoint_and_exchanges_opposite_atoms: 1 of 8 sampled perturbations survive (19 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 242 col 28: 1 -> 2   flip_bad += 1
+  check_linear_conditions_remove_the_form_for_every_c_or_for_none: 2 of 8 sampled perturbations survive (33 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 256 col 20: 1 -> 2   blades = [{b: F(1)} for b in GA.all_blades(2 * FOUR)]
+   *survives  line 283 col 60: 1 -> 2   sample = [bm, ONE, GA.add(bm, GA.gen(0)), GA.mul(bm, bs[1], sq), rank_one(FOUR, GA.sub(s_vec(FOUR, (
+  check_conjugation_by_vectors_of_the_split_sends_flags_to_flags: 4 of 8 sampled perturbations survive (32 literals; 4 killed by an exception, not an assert) ok
+   *survives  line 304 col 21: 0 -> 1   sample = [GA.gen(0), GA.gen(FOUR + 1), GA.mul(GA.gen(1), GA.gen(FOUR + 2), sq), prod(sq, GA.gen(FOUR
+   *survives  line 304 col 132: 3 -> 4   sample = [GA.gen(0), GA.gen(FOUR + 1), GA.mul(GA.gen(1), GA.gen(FOUR + 2), sq), prod(sq, GA.gen(FOUR
+   *survives  line 320 col 32: 1 -> 2   flag_bad += 1
+   *survives  line 324 col 34: 1 -> 2   weight_bad += 1
+  check_one_reflection_of_the_even_block_shows_the_form_on_a_flag_atom: 0 of 8 sampled perturbations survive (34 literals; 8 killed by an exception, not an assert) ok
+  check_the_quartic_rotation_at_rational_angles_bounds_c_by_the_double_angle: 0 of 8 sampled perturbations survive (32 literals; 8 killed by an exception, not an assert) ok
+  check_local_self_adjoint_elements_of_small_groups_do_not_see_the_form: 0 of 8 sampled perturbations survive (33 literals; 8 killed by an exception, not an assert) ok
+  check_with_the_unit_of_spacetime_the_form_is_a_product_of_two_mode_parities: 0 of 8 sampled perturbations survive (30 literals; 8 killed by an exception, not an assert) ok

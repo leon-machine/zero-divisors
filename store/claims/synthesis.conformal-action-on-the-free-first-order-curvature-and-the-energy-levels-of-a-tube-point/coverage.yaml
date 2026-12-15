@@ -1,0 +1,42 @@
+functions:
+  check_special_conformal_generator_is_the_reciprocal_conjugate_of_a_translation:
+    kind: sampled
+    clauses:
+    - '(i), (vi) the identity K_2 K_a = P_a K_2 as the polynomial identity N(K_a p) = -Q a.grad(N p) + 2 (2w - 1 + n)(a.x) N p for the weights 3 and 2, on five fields of degree 0 and 1 with values in every map commuting with I4 (not only solutions) and three vectors a; N N = Q^4 (Q^2 at weight 2)'
+    omits: 'few fields and vectors; the first-order expansion is the proof''s'
+  check_fifteen_generators_close_into_the_conformal_algebra:
+    kind: sampled
+    clauses:
+    - '(i), (vi) the relations [D,P_a] = -P_a, [D,K_a] = K_a, [K_a,P_b] = 2 (a.b) D - 2 M_{a^b}, [K_a,K_b] = 0, [P_b,M_B] = P_{B.b} on four fields of degree at most 1 at both weights, frame vectors'
+    omits: 'the rotor relations among the M_B and their action on K_a are the proof''s (covariance); fields of low degree'
+  check_polynomial_solutions_are_a_graded_module_generated_by_the_constants:
+    kind: complete
+    clauses:
+    - '(iii), (vi) for n <= 2: real dimensions 10, 24, 42 (weight 3) and 6, 16, 30 (weight 2) by exact elimination; for n = 0, 1 every K_a p solves the equation, has values in the free curvatures, and the K_a p span the next degree; D = n + w'
+    omits: 'degrees above 2; the statement on stable subspaces is the proof''s'
+  check_no_invariant_form_on_the_polynomial_solutions_for_the_real_algebra:
+    kind: sampled
+    clauses:
+    - '(ii) D p = (n + w) p on two solutions of each degree n <= 2 at both weights, and n + m + 2w > 0'
+    omits: 'the step from the eigenvalue to the vanishing of the form is the proof''s'
+  check_tube_point_energy_on_the_lowest_level_is_the_weight:
+    kind: complete
+    clauses:
+    - '(iv)(1), (iv)(3), (vi) for t = I4 and -I4 at both weights: C_t v built exactly as a numerator over a power of Q(x - t e0) for a basis of the constants over span{1, I4} and one product with I4; it solves the equation; (H - t w) C_t v = 0 as a polynomial identity; the eigenvalue of the other sign fails; Q(x - I4 e0) = Q(x) - 1 - 2 I4 x^0'
+    omits: 'the absence of real zeros of the denominator is the proof''s; four of the five products with I4 at weight 3 follow by antilinearity and are not run'
+  check_tube_point_energy_on_level_one_is_the_weight_plus_one:
+    kind: sampled
+    clauses:
+    - '(iv)(1), (iv)(3), (vi) for both t and both weights, two solutions p of degree 1: C_t p solves the equation and (H - t (1 + w)) C_t p = 0 as a polynomial identity; the other sign fails'
+    omits: 'two solutions of the 24 (16); levels above 1; the conjugation identity in general is the proof''s'
+  check_lowering_and_raising_operators_of_the_tube_point_energy:
+    kind: sampled
+    clauses:
+    - '(iv)(4), (vi) for both t, both weights, two constants v and three vectors a: (X_a + t Y_a) C_t v = 0 and (1/4)(X_a - t Y_a) C_t v = C_t K_abar v as identities of rational fields'
+    omits: 'the lowest level only; the conjugation formulas in general are the proof''s'
+  check_invariant_form_is_positive_on_the_two_lowest_levels_and_degenerate_on_the_relations:
+    kind: complete
+    clauses:
+    - '(v), (vi) at both weights: h_0 positive definite on the constants (10 and 6 real dimensions), rotations skew and boosts symmetric on sampled pairs; the Gram matrix of level one on the 40 (24 at weight 2) real generators from -(1/4) h_0(v, P_a K_bbar w): symmetric, signature (24, 0, 16) and (16, 0, 8); rank of the generated fields 24 and 16; every relation among them is a null vector'
+    omits: 'levels above 1; the derivation of the Gram formula from invariance is the proof''s; invariance of h_0 is sampled'
+untouched_premises:

@@ -1,0 +1,11 @@
+synthesis.conformal-action-on-the-free-first-order-curvature-and-the-energy-levels-of-a-tube-point (version 1): Tube-point energy levels of the free first-order curvature: (SQ) reduced, not constructed
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_special_conformal_generator_is_the_reciprocal_conjugate_of_a_translation
+  pass  check.py::check_fifteen_generators_close_into_the_conformal_algebra
+  pass  check.py::check_polynomial_solutions_are_a_graded_module_generated_by_the_constants
+  pass  check.py::check_no_invariant_form_on_the_polynomial_solutions_for_the_real_algebra
+  pass  check.py::check_tube_point_energy_on_the_lowest_level_is_the_weight
+  pass  check.py::check_tube_point_energy_on_level_one_is_the_weight_plus_one
+  pass  check.py::check_lowering_and_raising_operators_of_the_tube_point_energy
+  pass  check.py::check_invariant_form_is_positive_on_the_two_lowest_levels_and_degenerate_on_the_relations
+all 8 checks passed
