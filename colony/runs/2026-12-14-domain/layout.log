@@ -1,0 +1,127 @@
+{
+ "random": {
+  "edge_length_ratio": 1.0062,
+  "neighbours_recovered": 0.0052,
+  "two_step_in_nearest_10": 0.0597,
+  "same_subject_in_nearest_10": 0.0574,
+  "global_order": -0.0049
+ },
+ "spectral": {
+  "edge_length_ratio": 0.1914,
+  "neighbours_recovered": 0.206,
+  "two_step_in_nearest_10": 0.4995,
+  "same_subject_in_nearest_10": 0.4581,
+  "global_order": 0.435
+ },
+ "stress": {
+  "edge_length_ratio": 0.2938,
+  "neighbours_recovered": 0.1511,
+  "two_step_in_nearest_10": 0.4895,
+  "same_subject_in_nearest_10": 0.4587,
+  "global_order": 0.665
+ },
+ "chosen": {
+  "edge_length_ratio": 0.2629,
+  "neighbours_recovered": 0.5586,
+  "two_step_in_nearest_10": 0.8798,
+  "same_subject_in_nearest_10": 0.8001,
+  "global_order": 0.4427,
+  "method": "t-SNE (perplexity 10) on graph distance, started from stress majorisation, subject cohesion 0.2, equal-volume ball"
+ },
+ "communities": {
+  "modularity_subjects": 0.5417,
+  "modularity_louvain": 0.6889,
+  "louvain_communities": 68,
+  "nmi_subjects_vs_louvain": 0.5622
+ },
+ "foundations": {
+  "edge_length_ratio": 0.3277,
+  "neighbours_recovered": 0.2813,
+  "two_step_in_nearest_10": 0.6678,
+  "same_subject_in_nearest_10": 0.6731,
+  "global_order": 0.5125,
+  "method": "directions of the chosen layout; radius by premise steps to the algebra core, equal volume per point with gaps between shells; results resting on postulates and imports but no core result in an outer zone",
+  "shells": [
+   {
+    "d": 0,
+    "lo": 0.0,
+    "hi": 0.2868,
+    "n": 81
+   },
+   {
+    "d": 1,
+    "lo": 0.3206,
+    "hi": 0.4393,
+    "n": 178
+   },
+   {
+    "d": 2,
+    "lo": 0.4549,
+    "hi": 0.5561,
+    "n": 267
+   },
+   {
+    "d": 3,
+    "lo": 0.566,
+    "hi": 0.6329,
+    "n": 248
+   },
+   {
+    "d": 4,
+    "lo": 0.6406,
+    "hi": 0.6846,
+    "n": 199
+   },
+   {
+    "d": 5,
+    "lo": 0.6912,
+    "hi": 0.702,
+    "n": 54
+   },
+   {
+    "d": 6,
+    "lo": 0.7083,
+    "hi": 0.7131,
+    "n": 25
+   },
+   {
+    "d": 7,
+    "lo": 0.7191,
+    "hi": 0.7208,
+    "n": 9
+   },
+   {
+    "d": 8,
+    "lo": 0.7268,
+    "hi": 0.7279,
+    "n": 6
+   },
+   {
+    "d": 9,
+    "lo": 0.7337,
+    "hi": 0.7341,
+    "n": 2
+   },
+   {
+    "d": 10,
+    "lo": 0.7398,
+    "hi": 0.74,
+    "n": 1
+   },
+   {
+    "d": -1,
+    "lo": 0.8,
+    "hi": 1.0,
+    "n": 600
+   }
+  ]
+ },
+ "core": {
+  "core": 81,
+  "reach_core": 1070,
+  "reach_core_by_premises_only": 1068,
+  "unconnected": 600,
+  "entities": 1670,
+  "max_distance": 10
+ }
+}

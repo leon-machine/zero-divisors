@@ -1,0 +1,34 @@
+synthesis.tube-points-as-splits-central-rotation-adjoint-boundary-and-de-sitter-horizon-algebra  (store/claims/synthesis.tube-points-as-splits-central-rotation-adjoint-boundary-and-de-sitter-horizon-algebra)
+  I400  check_adjoint_of_the_positive_structure_is_the_blade_inverse_of_the_split: pass in 0.16 s
+  I400  check_boundary_limit_is_a_nilpotent_bivector_at_the_stored_point: pass in 0.04 s
+  I400  check_central_rotation_formula_centraliser_and_equivariance: pass in 0.06 s
+  I400  check_component_and_orientation_signs_of_adapted_complex_structures: pass in 0.30 s
+  I400  check_de_sitter_central_rotation_is_the_compact_generator_of_the_horizon_algebra: pass in 0.05 s
+  I400  check_ladder_relations_through_a_central_rotation_and_transitivity_on_the_tube: pass in 0.05 s
+  I400  check_plane_of_a_tube_point_and_the_bijection_with_splits: pass in 0.05 s
+  I400  check_splits_adapted_to_null_pairs_inside_the_tube: pass in 0.05 s
+tp lint: 1 entities, 8 check functions run; 0 error(s), 0 warning(s), 8 info; 0.9 s
+synthesis.tube-points-as-splits-central-rotation-adjoint-boundary-and-de-sitter-horizon-algebra (version 1): Tube points as splits: central rotation, adjoint, boundary, de Sitter horizon algebra
+  pass  check.py::check_plane_of_a_tube_point_and_the_bijection_with_splits
+  pass  check.py::check_central_rotation_formula_centraliser_and_equivariance
+  pass  check.py::check_adjoint_of_the_positive_structure_is_the_blade_inverse_of_the_split
+  pass  check.py::check_splits_adapted_to_null_pairs_inside_the_tube
+  pass  check.py::check_component_and_orientation_signs_of_adapted_complex_structures
+  pass  check.py::check_boundary_limit_is_a_nilpotent_bivector_at_the_stored_point
+  pass  check.py::check_de_sitter_central_rotation_is_the_compact_generator_of_the_horizon_algebra
+  pass  check.py::check_ladder_relations_through_a_central_rotation_and_transitivity_on_the_tube
+  proof main: a written proof (read it with get_proof)
+all 8 checks passed
+synthesis.tube-points-as-splits-central-rotation-adjoint-boundary-and-de-sitter-horizon-algebra
+  check_plane_of_a_tube_point_and_the_bijection_with_splits: 0 of 8 sampled perturbations survive (40 literals; 8 killed by an exception, not an assert) ok
+  check_central_rotation_formula_centraliser_and_equivariance: 0 of 8 sampled perturbations survive (24 literals; 8 killed by an exception, not an assert) ok
+  check_adjoint_of_the_positive_structure_is_the_blade_inverse_of_the_split: 0 of 8 sampled perturbations survive (24 literals; 8 killed by an exception, not an assert) ok
+  check_splits_adapted_to_null_pairs_inside_the_tube: 0 of 8 sampled perturbations survive (110 literals; 8 killed by an exception, not an assert) ok
+  check_component_and_orientation_signs_of_adapted_complex_structures: 0 of 8 sampled perturbations survive (12 literals; 8 killed by an exception, not an assert) ok
+  check_boundary_limit_is_a_nilpotent_bivector_at_the_stored_point: 1 of 8 sampled perturbations survive (34 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 310 col 19: 7 -> 8   for t in (F(1, 7), F(3)):
+  check_de_sitter_central_rotation_is_the_compact_generator_of_the_horizon_algebra: 1 of 8 sampled perturbations survive (57 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 363 col 55: 2 -> 3   R2, S2 = ReX(x, g.scal(F(2), YU)), ImX(x, g.scal(F(2), YU))
+  check_ladder_relations_through_a_central_rotation_and_transitivity_on_the_tube: 0 of 8 sampled perturbations survive (57 literals; 8 killed by an exception, not an assert) ok
+
+synthesis.tube-points-as-splits-central-rotation-adjoint-boundary-and-de-sitter-horizon-algebra: 0 error(s), 0 other finding(s); check result: pass
