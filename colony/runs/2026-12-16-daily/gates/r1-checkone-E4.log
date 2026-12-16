@@ -1,0 +1,9 @@
+synthesis.stored-record-coupling-and-mode-phase-flows-against-the-unseen-form-at-four-modes (version 1): Record coupling and mode phase flows against the unseen form at four modes
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_stored_record_coupling_carries_a_flag_atom_to_a_pattern_and_its_complement
+  pass  check.py::check_lie_algebra_of_the_coupling_and_the_split_bivectors_is_every_antisymmetric_even_element
+  pass  check.py::check_phase_flow_of_two_mode_numbers_shows_the_form_on_a_rational_flag
+  pass  check.py::check_products_of_vectors_of_the_eight_self_adjoint_generators_stay_at_or_below_one_half
+  pass  check.py::check_three_modes_have_no_pairing_on_the_even_block_and_states_get_no_negative_weight
+all 5 checks passed
+exit 0

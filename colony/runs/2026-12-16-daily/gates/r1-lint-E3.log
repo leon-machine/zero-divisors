@@ -1,0 +1,9 @@
+synthesis.stored-contact-term-with-the-unit-generates-every-even-unitary-map-of-four-modes  (store/claims/synthesis.stored-contact-term-with-the-unit-generates-every-even-unitary-map-of-four-modes)
+  L409  check_lie_algebra_of_the_split_bivectors_and_the_contact_term_has_dimension_127 takes 3.2 s; the mutation test reruns it once per integer literal
+        fix: keep each check function under about 3 s
+  I400  check_lie_algebra_of_the_free_phases_and_the_contact_term_has_dimension_26: pass in 0.79 s
+  I400  check_lie_algebra_of_the_split_bivectors_and_the_contact_term_has_dimension_127: pass in 3.16 s
+  I400  check_separating_generator_and_rational_rotations_on_a_standard_flag_atom: pass in 0.47 s
+  I400  check_stored_contact_term_on_four_modes_and_its_exchange_part: pass in 0.31 s
+tp lint: 1 entities, 4 check functions run; 0 error(s), 1 warning(s), 4 info; 4.9 s
+exit 0

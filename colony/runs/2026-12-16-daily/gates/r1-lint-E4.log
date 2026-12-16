@@ -1,0 +1,10 @@
+synthesis.stored-record-coupling-and-mode-phase-flows-against-the-unseen-form-at-four-modes  (store/claims/synthesis.stored-record-coupling-and-mode-phase-flows-against-the-unseen-form-at-four-modes)
+  L409  check_products_of_vectors_of_the_eight_self_adjoint_generators_stay_at_or_below_one_half takes 4.8 s; the mutation test reruns it once per integer literal
+        fix: keep each check function under about 3 s
+  I400  check_lie_algebra_of_the_coupling_and_the_split_bivectors_is_every_antisymmetric_even_element: pass in 0.29 s
+  I400  check_phase_flow_of_two_mode_numbers_shows_the_form_on_a_rational_flag: pass in 0.48 s
+  I400  check_products_of_vectors_of_the_eight_self_adjoint_generators_stay_at_or_below_one_half: pass in 4.84 s
+  I400  check_stored_record_coupling_carries_a_flag_atom_to_a_pattern_and_its_complement: pass in 1.74 s
+  I400  check_three_modes_have_no_pairing_on_the_even_block_and_states_get_no_negative_weight: pass in 0.51 s
+tp lint: 1 entities, 5 check functions run; 0 error(s), 1 warning(s), 5 info; 8.1 s
+exit 0
