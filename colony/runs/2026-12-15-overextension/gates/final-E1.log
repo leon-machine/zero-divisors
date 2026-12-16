@@ -1,0 +1,35 @@
+synthesis.kasner-bounces-and-axis-relabellings-integer-fractional-linear-maps-and-a-line-model  (store/claims/synthesis.kasner-bounces-and-axis-relabellings-integer-fractional-linear-maps-and-a-line-model)
+  I400  check_axes_are_null_and_the_kasner_circle_is_the_null_cone: pass in 0.07 s
+  I400  check_bounce_law_and_exchanges_are_integer_versors: pass in 0.06 s
+  I400  check_orbits_tails_and_era_maps: pass in 0.06 s
+  I400  check_relations_reduction_modulo_two_and_integer_fractional_linear_maps: pass in 0.06 s
+  I400  check_scope_the_scale_and_the_era_lattice: pass in 0.06 s
+  I400  check_stored_model_of_a_line_and_the_era_map: pass in 0.06 s
+  I400  check_two_axes_are_a_switch_and_the_frame_lattice_is_not_preserved: pass in 0.06 s
+tp lint: 1 entities, 7 check functions run; 0 error(s), 0 warning(s), 7 info; 0.6 s
+== checkone
+synthesis.kasner-bounces-and-axis-relabellings-integer-fractional-linear-maps-and-a-line-model (version 1): Kasner bounces and axis relabellings: integer fractional linear maps, a line model
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_axes_are_null_and_the_kasner_circle_is_the_null_cone
+  pass  check.py::check_bounce_law_and_exchanges_are_integer_versors
+  pass  check.py::check_relations_reduction_modulo_two_and_integer_fractional_linear_maps
+  pass  check.py::check_stored_model_of_a_line_and_the_era_map
+  pass  check.py::check_two_axes_are_a_switch_and_the_frame_lattice_is_not_preserved
+  pass  check.py::check_scope_the_scale_and_the_era_lattice
+  pass  check.py::check_orbits_tails_and_era_maps
+all 7 checks passed
+== mutants
+synthesis.kasner-bounces-and-axis-relabellings-integer-fractional-linear-maps-and-a-line-model
+  check_axes_are_null_and_the_kasner_circle_is_the_null_cone: 1 of 8 sampled perturbations survive (27 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 440 col 26: 2 -> 3   gram = [[anti(s, t) / 2 for t in AXES] for s in AXES]
+  check_bounce_law_and_exchanges_are_integer_versors: 0 of 8 sampled perturbations survive (59 literals; 8 killed by an exception, not an assert) ok
+  check_relations_reduction_modulo_two_and_integer_fractional_linear_maps: 0 of 8 sampled perturbations survive (28 literals; 8 killed by an exception, not an assert) ok
+  check_stored_model_of_a_line_and_the_era_map: 0 of 8 sampled perturbations survive (49 literals; 8 killed by an exception, not an assert) ok
+  check_two_axes_are_a_switch_and_the_frame_lattice_is_not_preserved: 0 of 8 sampled perturbations survive (22 literals; 8 killed by an exception, not an assert) ok
+  check_scope_the_scale_and_the_era_lattice: 1 of 8 sampled perturbations survive (107 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 632 col 69: 2 -> 3   ok = ok and all(Q(add(T2, scal(s, T3))) == -s for s in (F(1), F(-2), F(1, 3)))
+  check_orbits_tails_and_era_maps: 0 of 8 sampled perturbations survive (87 literals; 8 killed by an exception, not an assert) ok
+== check4
+
+synthesis.kasner-bounces-and-axis-relabellings-integer-fractional-linear-maps-and-a-line-model: 0 error(s), 0 other finding(s); check result: pass
+check4 exit 0
