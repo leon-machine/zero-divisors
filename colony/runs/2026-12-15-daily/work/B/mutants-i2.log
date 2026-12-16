@@ -1,0 +1,8 @@
+synthesis.delay-maps-across-a-plane-fronted-field-see-the-profile-and-its-fourth-derivatives-only
+  check_a_displacement_changes_the_profile_by_an_affine_function: 1 of 8 sampled perturbations survive (15 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 235 col 46: 0 -> 1   delta, target = displacement_data(*AFFINE[0], True)
+  check_rotations_turn_the_free_directions_twice_and_trace_free_maps_four_times: 0 of 8 sampled perturbations survive (32 literals; 8 killed by an exception, not an assert) ok
+  check_covariant_maps_exist_only_from_degrees_zero_and_four: 0 of 8 sampled perturbations survive (20 literals; 8 killed by an exception, not an assert) ok
+  check_the_fourth_derivative_map_is_covariant_symmetric_and_trace_free: 1 of 8 sampled perturbations survive (32 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 297 col 15: 0 -> 1   y1 = label(0, 2)
+  check_the_logarithmic_profile_has_eigenvalues_of_both_signs_at_every_sampled_point: 0 of 8 sampled perturbations survive (53 literals; 8 killed by an exception, not an assert) ok

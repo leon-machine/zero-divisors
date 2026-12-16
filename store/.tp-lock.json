@@ -51552,6 +51552,31 @@
   "status": "proved",
   "version": 2
  },
+ "synthesis.conformal-action-on-the-free-first-order-curvature-and-the-energy-levels-of-a-tube-point": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "idea, direction and review",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "285b7473789bf96c",
+  "ledger": null,
+  "parts": {
+   "checks": "02257a5efdf53b0d",
+   "proofs": "38c0301c93f302d7",
+   "rest": "36880587349d3e5c",
+   "statement": "d2fdccc4aea81d20"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.conjugate-reading-up-down-split-is-t3r-odd-or-cp-odd": {
   "assumes": [],
   "credit": [
@@ -52435,6 +52460,31 @@
   },
   "status": "proved",
   "version": 2
+ },
+ "synthesis.delay-maps-across-a-plane-fronted-field-see-the-profile-and-its-fourth-derivatives-only": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "idea, direction and review",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "bba6cd15f5dab003",
+  "ledger": null,
+  "parts": {
+   "checks": "8394c40a28742dd9",
+   "proofs": "b5af26f04f4023ef",
+   "rest": "d3b65c89b700e77b",
+   "statement": "6c90a007e80d0a33"
+  },
+  "status": "proved",
+  "version": 1
  },
  "synthesis.density-modes-bosonise-only-along-one-null-direction": {
   "assumes": [],
@@ -68639,6 +68689,31 @@
    "proofs": "90536a9cb801a651",
    "rest": "217b8f3b71476fb7",
    "statement": "2d970cabedb4671b"
+  },
+  "status": "proved",
+  "version": 1
+ },
+ "synthesis.unseen-form-at-four-modes-kept-by-copies-and-split-preserving-maps-shown-by-one-reflection": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "idea, direction and review",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "57d1527fe8304095",
+  "ledger": null,
+  "parts": {
+   "checks": "db9c3dcb628acfe2",
+   "proofs": "ed60155a6d34f1d0",
+   "rest": "d3b65c89b700e77b",
+   "statement": "b11bf9d907b93cbb"
   },
   "status": "proved",
   "version": 1

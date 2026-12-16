@@ -1,0 +1,14 @@
+W413  synthesis.conformal-action-on-the-free-first-order-curvature-and-the-energy-levels-of-a-tube-point
+      6 of 8 perturbations of check_fifteen_generators_close_into_the_conformal_algebra's literals still pass: the check is weak
+W413  synthesis.conformal-action-on-the-free-first-order-curvature-and-the-energy-levels-of-a-tube-point
+      5 of 8 perturbations of check_polynomial_solutions_are_a_graded_module_generated_by_the_constants's literals still pass: the check is weak
+W413  synthesis.conformal-action-on-the-free-first-order-curvature-and-the-energy-levels-of-a-tube-point
+      7 of 8 perturbations of check_no_invariant_form_on_the_polynomial_solutions_for_the_real_algebra's literals still pass: the check is weak
+W413  synthesis.conformal-action-on-the-free-first-order-curvature-and-the-energy-levels-of-a-tube-point
+      2 of 3 perturbations of check_tube_point_energy_on_level_one_is_the_weight_plus_one's literals still pass: the check is weak
+W413  synthesis.conformal-action-on-the-free-first-order-curvature-and-the-energy-levels-of-a-tube-point
+      5 of 8 perturbations of check_lowering_and_raising_operators_of_the_tube_point_energy's literals still pass: the check is weak
+W413  synthesis.conformal-action-on-the-free-first-order-curvature-and-the-energy-levels-of-a-tube-point
+      7 of 8 perturbations of check_invariant_form_is_positive_on_the_two_lowest_levels_and_degenerate_on_the_relations's literals still pass: the check is weak
+
+synthesis.conformal-action-on-the-free-first-order-curvature-and-the-energy-levels-of-a-tube-point: 0 error(s), 6 other finding(s); check result: pass

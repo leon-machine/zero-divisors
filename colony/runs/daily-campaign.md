@@ -8,7 +8,7 @@ usual validation should occur and pull requests created."
 This file is the campaign's memory. Each day's run reads it first and updates it last. Runs are
 colony/runs/YYYY-MM-DD-daily, one pull request per day, titled "Daily run YYYY-MM-DD: ...".
 
-## Long-term threads, ranked by impact (ranking of 14 December; revise when the picture changes)
+## Long-term threads, ranked by impact (ranking of 14 December, kept on 15 December; revise when the picture changes)
 
 1. Einstein's equations from the field theory (op.einstein-from-the-field-theory, op.derive-loc-and-r-loc)
    and the gravitational field at null momentum (op.gravitational-field-at-null-momentum, Premise (TT)).
@@ -79,35 +79,103 @@ K2.1, K2.2 not fired (K2.2 sharpened: coarse sectors need context-independent we
 (relocation); K2.4 second prong fired, first prong not. K3.1 not fired under (NB2), (NB3), (ST), fired outside
 them; K3.2 fired; K3.3 reduced, (TT) in no cone; K3.4 not fired.
 
+## Day 2, 15 December 2026 (run 2026-12-15-daily)
+
+Ideas taken.
+- I1 (thread 1, step on an open problem, continues day 1's I3): hypothesis (SQ), the free first-order
+  curvature against the helicity-two modules of the storey.
+- I2 (thread 1, idea from outside the graph): the bound on derivatives from the requirement of no signal
+  outside the light cone (the published causality argument on cubic curvature terms, against model D).
+- I3 (thread 2, cross-pollination, continues day 1's I2): independence of positivity of values by two models at
+  four modes, tested against composition and the premises of other subjects.
+
+Achieved (three new entities, all proved, all transport-absent, all SOUND WITH FIXES by the blind referee,
+fixes applied).
+- I1: synthesis.conformal-action-on-the-free-first-order-curvature-and-the-energy-levels-of-a-tube-point. The
+  fifteen conformal generators act on the stored free equation with weight 3; the polynomial solutions carry no
+  invariant form for the real algebra; the maps C_t = T_t K_2 T_{-t/2}, t = +-I_4, carry them to rational
+  solutions regular everywhere on which H = (P_e0 - K_e0)/2 is t(3 + n) with the stored counts; the invariant
+  form is definite on levels 0 and 1 with one free real constant per sign. The one-particle part of (SQ) is
+  reduced to (H1) no proper submodule of the storey's modules, (H2) generation, (H3) the units, (H4) positivity
+  on all levels. (H5), the existence of states, is untouched.
+- I2: synthesis.delay-maps-across-a-plane-fronted-field-see-the-profile-and-its-fourth-derivatives-only (title:
+  "Rotation-covariant delay maps on the profile of a plane-fronted field"). A displacement adds any affine
+  function to the profile; a covariant linear map from profiles to maps of the two free directions is the
+  profile's value plus fourth derivatives, nothing between. Hypothesis (DL): the delay is such a map.
+- I3: synthesis.unseen-form-at-four-modes-kept-by-copies-and-split-preserving-maps-shown-by-one-reflection.
+  The functionals with |c| > 1 keep the trace's flag-sector weights under any number of copies and under maps
+  that respect the split; one even unitary then a flag record gives (1 +- c)/16; with I_4 a scalar, a product
+  of two mode parities gives (1 - c)/4.
+
+What failed, and why.
+- I1 does not construct (SQ). The identification needs an element outside the real conformal group (C_t is
+  antilinear for I_4); invariance does not fix the sign of the form; a positive form with positive energy on
+  both helicities needs units of opposite sign (the photon's assignment, a hypothesis here). The campaign's
+  wording of the step was wrong in two places: the counts (n+1)(n+5) are those of one space over span{1, I_4},
+  not per helicity, and the compact generator is P - K.
+- I2 does not exclude model D and does not derive (Q'). Claim (b) of the run plan (Einstein's delay is
+  non-negative against the background cone) is false as worded: the sign is not invariant under displacements
+  that grow at large distance. (DL) is a hypothesis for every theory. Model D's coefficient exists only as an
+  on-shell amplitude in working notes (work/A/i2_modelD_delay.py: a trace-free map of the fourth power of the
+  transverse momentum, not zero), unrefereed; the passage to a delay and Einstein's term in the same
+  normalisation are missing. The first wording of the verdict ("excluded under named hypotheses") overstated
+  what was filed and was corrected by the referee. The paper of Camanho and others was read only in part,
+  through summaries; its four-dimensional section was not reached.
+- I3 is not an independence proof. The registered criterion (a list of premises by id and version, each checked
+  on both models) was not met: the premise survey was a reading of one-liners. The model is separated from a
+  state by a flag record after one even unitary that is not a product of vectors of the split, and nothing
+  stored says whether such a map occurs between a system and its record.
+
+Kill conditions: K1.1 not fired; K1.2 not fired as a refutation, fired for the form first asked; K1.3 fired
+(second and third prongs); K1.4 reduced; K1.5 not fired (helicity one half not run). K2.1 not fired for the
+on-shell term, not established as a delay; K2.2 fired; K2.3 not fired for a closed model (argued), conditional
+otherwise; K2.4 not fired given (DL), no independent computation; K2.5 not derived. K3.1 not fired as a sign
+condition, fired in an unforeseen form (linear readings give c = 0); K3.2 not fired (proved, all copies); K3.3
+not met; K3.4 fired twice.
+
 ## Next steps per thread
 
 Thread 1, the storey and (TT).
-- (SQ): construct or refute an equivariant isomorphism between the polynomial solutions of the free
-  first-order curvature (stored counts (n+1)(n+5), degree at most 5) and the helicity +2 and -2 modules of the
-  positive polarisation. This is the one constructive step between the storey and (AF).
-- The scope statement on trilinear relations (Green's ansatz of order p on the conformal spinors: positive,
-  covariant, energy at least p, bracket not a number for p >= 2). Proved for one degree of freedom in
-  colony/runs/2026-12-14-daily/work/B/i3_green.py; write the check on the conformal spinors and file it.
-  Then ask whether "order one" can be replaced by masslessness of the one-particle modules.
-- Modules with a second factor: compute the anticommutator lift tensored with a module of positive energy
-  for the conformal spinors exactly (argued only so far).
+- (H1): prove in the oscillator model that each helicity module of the storey has no proper submodule (the
+  lowering operators kill only the lowest level; exact check at low levels). Then (SQ)'s one-particle part
+  loses a hypothesis.
+- The explicit map at the lowest level: the stored Penrose transform against C_t on the constants. One exact
+  comparison fixes the sign in (H3).
+- (H4): a closed formula for the Gram matrix on the levels (energy 3 + n), or an import after reading Mack 1977
+  (decision 8 of day 2).
+- The constant of the stored two-point function restricted to V_t at the lowest level.
+- From day 1, still open: the trilinear scope statement (Green's ansatz of order p on the conformal spinors),
+  proved for one degree of freedom in colony/runs/2026-12-14-daily/work/B/i3_green.py; modules with a second
+  factor.
 Thread 1, Einstein.
-- The self-coupling iteration is exhausted. Move to the hypotheses it leaves: test whether (BG) follows from
-  displacement and rotation gauge covariance of the stored definition; prove or refute that an identically
-  conserved symmetric map, quadratic in the first-order field with two derivatives in all, is the first-order
-  Einstein map of a quadratic field (then the self-source is unique within the derivative bound up to a
-  redefinition).
-- Model D as a cubic curvature density: the published causality argument on cubic terms (Camanho, Edelstein,
-  Maldacena, Zhiboedov 2014; to be read first) becomes a statement about a named density. An outside idea for
-  the bound on derivatives.
-- The unrun test of day 1: the density with the pseudoscalar part of the curvature contraction (same vacuum
-  equations? a contact term with spin?).
+- Einstein's cross term (plane-fronted component times a wave of the two free directions) in the normalisation
+  of colony/runs/2026-12-15-daily/work/A/i2_modelD_delay.py. By the stored classification with (DL) it must be
+  a multiple of the identity: a direct test of (DL) in the one theory where the answer is known, and the
+  "proves too much" test (K2.4) that day 2 did not run.
+- The eikonal step in geometric algebra: from the on-shell term to a delay, with the term in the derivative of
+  the front handled. With it and the item above, file model D's coefficient.
+- The characteristics of model D's equations linearised on a plane-fronted field.
+- A class statement in place of one model: within (DL), does every conserved self-source with a length have a
+  nonzero fourth-derivative coefficient? If one with more than two derivatives has none, this route cannot
+  give (Q').
+- Read the four-dimensional section of Camanho and others (not reached on day 2).
+- From day 1, still open: whether (BG) follows from gauge covariance of the stored definition; uniqueness of
+  the self-source within the derivative bound; the density with the pseudoscalar part of the curvature
+  contraction.
 Thread 2, the Born rule.
-- Five modes: the part flag sectors do not see (dimension at least 20), and whether linearity survives.
-- Context-independence across flags is the real residue: look for it in the superselection premises.
-- Whether any stored structure makes f1f2f3f4 a record label (it converts the adjoint of the split into the
-  reversion; the same pair of forms as in I3).
-- The sign over Q at four modes (a lemma on two quadratic forms; import or prove).
+- The scalars: the span of the sector projectors of all flags of modes with coefficients in span{1, I_4} at
+  three and four modes (expected: everything self-adjoint and even), and what in the store decides whether a
+  mode made of two generators of one sign is a mode of a measurement.
+- Which unitaries occur between a system and its record: search the measurement entities for a statement that
+  the coupling is bilinear in the modes; search the stored gauge couplings (thread 3) for a quartic one. If a
+  stored interaction is quartic, the non-positive functionals are excluded by a stored interaction.
+- The premise table that K3.3 asked for: every postulate that speaks of values, states or records, by id and
+  version, evaluated exactly on both functionals under each reading. Only worth doing after Leon's decision on
+  the reading of the recording premise (decision 3 of day 2).
+- Five modes: unchanged from day 1, and lower in priority until decision 5 of day 2 is taken.
+Thread 3, the interacting Standard Model: no step yet. First in line for day 3 (see the backlog: the two-loop
+vacuum polarisation by extension of distributions; identities with one contracted leg at one loop; the one-loop
+mass of the normal pair with finite parts).
 
 ## Backlog of candidate ideas (one line of reason each)
 
@@ -115,8 +183,24 @@ Thread 2, the Born rule.
   exact arithmetic; scheme independent).
 - Thread 3: the one-loop mass of the normal pair with finite parts (decides the restated gravitational-variable
   clause beyond the leading logarithm; shared by threads 1 and 3).
+- Thread 3: one-loop Slavnov-Taylor identities with one contracted leg and for vertices, at gauge parameter one
+  (the open item of the 9 December result; exact sums over the 24 roots of D_4).
 - Thread 3: the current algebra of the gauge factors along a generator beyond the band (Sugawara parts are
   stored; the interacting charge is the open item).
+- Threads 2 and 3, cross-pollination found on day 2: a quartic coupling among fermion modes is exactly the kind
+  of map that separates the non-positive functionals of four modes from states. Does a stored interaction
+  supply one between a system and its record?
+- Threads 1 and 2, cross-pollination found on day 2: the unseen element f1f2f3f4 turns the reversion into the
+  adjoint of the split; day 1 found the same pair of forms on the conformal spinors. "Which premise supplies
+  the split" and "is f1f2f3f4 a record label" are one question at four modes.
+- Thread 1, found on day 2: "why weight 3". The stored equation is exactly the condition that makes the
+  invariant form semi-definite at level one (the module sits at the unitarity bound); a one-line test that
+  could be stored with the every-helicity theorem.
+- Thread 1, found on day 2: a polarisation-dependent delay is an exchange of the two helicities (weight four
+  under transverse rotations). "No exchange of helicities at first order in a plane-fronted field" as a
+  candidate for the bound on derivatives (decision 9 of day 2).
+- Thread 2, found on day 2: the stationary states at the window resonance 1 + 7 = 3 + 5 of four modes against
+  the line of functionals 1 + c f1f2f3f4 (not computed).
 - Thread 5, outside idea: the spectrum as a response (holographic cosmology, McFadden and Skenderis; Afshordi
   and others 2017). A quick flag to check first: the stored stress two-point count 296 against what the
   published fits need. Ends at once if the count is far too small.
@@ -131,19 +215,43 @@ Thread 2, the Born rule.
 - Thread 6: washout of B - L through the Majorana element with and without Premise (R) (record item (b)).
 - Thread 1: the modular flow of the matter field theory as the source of (N+) and (Loc) (record item; no
   daily step identified yet).
-- Thread 1, cross-pollination noted on day 1: I1 and I3 have one shape. In both, the nonlinear or quantum
-  structure follows only after a statement that two things enter through one object (background plus field;
-  one bracket on the conformal spinors). Ask whether the field-space premise (FS) can be stated so that it
-  covers both.
+- Thread 1, cross-pollination noted on day 1: I1 and I3 of day 1 have one shape. In both, the nonlinear or
+  quantum structure follows only after a statement that two things enter through one object (background plus
+  field; one bracket on the conformal spinors). Ask whether the field-space premise (FS) can be stated so that
+  it covers both.
 - Thread 7: no step identified; revisit after op.pair-sector-current.
 
 ## Decisions waiting for Leon
 
-From day 1 (pull request "Daily run 2026-12-14"; answer in a comment there):
+From day 2 (pull request "Daily run 2026-12-15"; answer in a comment there):
+1. The cone of the requirement of no signal outside the light cone, beyond first order: the cone of matter,
+   the fastest characteristic cone, or open. Recommendation: say that the background's cone is not meant beyond
+   first order, and choose the cone of matter.
+2. Einstein record: name (DL) as the next thing to prove and reword the attack item of 30 November.
+   Recommendation: yes.
+3. The reading of the recording premise (labels only, or vanishing interference between recorded atoms).
+   Recommendation: vanishing interference; no independence statement on the four-mode family then.
+4. Name hypothesis (QF) (only maps sending flags to flags between a system and its record), neither adopted nor
+   rejected. Recommendation: yes, and test it against the stored interacting couplings.
+5. Can a record label a mode made of two generators of one sign with the unit I_4 (or J of rule U2)?
+   Recommendation: decide before more work on five modes.
+6. Conventions: the unit of a one-particle space of positive energy is +I_4 on positive helicity and -I_4 on
+   negative helicity; the duality rotation by I_4 is the storey's helicity generator, not its unit.
+   Recommendation: yes.
+7. A stored statement of (H1) once proved with a check. Recommendation: yes.
+8. Import Mack 1977 for (H4), after reading. Recommendation: only if the Gram formula is not proved in the
+   series' terms first.
+9. "No exchange of the two helicities at first order in a plane-fronted field" as a named candidate for (Q').
+   Recommendation: one more day's test first.
+10. Wording-only pointers in five stored entities (listed in the day's report). Recommendation: yes.
+11. Tooling: a layer-4 cache file per Python version. Recommendation: yes, through an issue.
+
+From day 1 (pull request #86, merged without comments; still open):
 1. Storey premise. Adopt "the algebra generated by the conformal spinors is a star algebra with a number
    bracket of one sign, with states positive for a star that commutes with the conformal algebra"? It would
    make the imported palatial relation a consequence and carry the positive norm of every attached field.
-   Recommendation: not yet; decide (SQ) first, since without it the premise does not reach (TT).
+   Recommendation: not yet; after day 2 the field side of (SQ) is explicit and (H1), (H2), (H4) are finite or
+   standard, so complete (H1) and the explicit map first.
 2. Record "order one" ((NB1), a number-valued bracket) as a named hypothesis in the note of
    field-theory.twistor-attachment. Recommendation: yes.
 3. Conventions: one sentence, the sign of the bracket's constant c is the relative sign of I_7 and right
@@ -174,12 +282,32 @@ From day 1 (pull request "Daily run 2026-12-14"; answer in a comment there):
 Still open from run 2026-12-13-tt-top-down (pull request #83, merged without comments): its decisions 1 to 6
 ((TT)'s wording; one postulate covering the photon and this mode; an energy hypothesis; two imports; relabel
 clause (vi) as proved; restate the statistics theorem for every degree). Day 1's decision 1 is a candidate
-for its decision 2.
+for its decision 2. The decisions of the three runs outside the campaign (pull requests #87 and #88, merged
+without comments; #89, open on 15 December) are in their reports.
 
 ## Notes for later runs
 
 - The layer-4 cache in the repository is keyed to another Python version than the workspace's (3.13), so a
-  full `tp check` reruns every check: about two hours and a half on two CPUs. Start it first, before the
-  attack round, and let it finish; the final check is then incremental.
-- WebFetch refuses constructed arxiv.org/abs URLs; ar5iv links returned by WebSearch work.
-- The cone tool truncates at its default limit and must be read by id, not by status.
+  full `tp check` reruns every check: about two hours on two CPUs, longer with agents running. Its log stays
+  empty until it ends. Do not start it before the attack round (the advice of day 1, withdrawn: see the next
+  note).
+- The workspace can restart in the middle of a run (it did on day 2, after about 108 minutes of a whole-store
+  check, and nothing of that check was kept because the layer-4 cache is written only at the end). Files in the
+  clone survive a restart; processes do not. So: commit and push the branch as soon as the fix round is over;
+  and run the whole-store check through colony/runs/2026-12-15-daily/work/resumable_check.py with TP_L4_CACHE
+  set to a file outside the repository (python3 <that file> check --store store --keep-going --author leon).
+  It saves the cache every 40 entities, changes no toolkit file, and a rerun after a restart replays what is
+  saved. One whole-store check of the final tree is enough when no existing entity changes: compare its
+  warnings with the last run's final-check.log instead of running a baseline first. On day 2 it took 107
+  minutes with nothing else running. All commands share 8 GB of memory: do not run a whole-store check while
+  two attackers are also running gates.
+- WebFetch refuses constructed arxiv.org/abs URLs; ar5iv links returned by WebSearch work. The fetch tool
+  summarises about 100000 characters per call, so a long paper is read in parts and paraphrased, not quoted.
+  A referee agent's fetch can be refused; do not make a referee's point depend on opening a paper.
+- The cone tool truncates at its default limit and must be read by id, not by status. It returns a list.
+- A pin used only for notation brings its whole past cone: make the setting self-contained and put the entity
+  in lineage.motivated_by (done on both days after the referee asked).
+- State a registered claim about a sign only against a stated reference: day 2's claim (b) of I2 was false as
+  worded.
+- Pull request #89 (not a daily run) was open on 15 December and rebuilds site/ and the lock too: whichever is
+  merged second needs main merged in and the site and lock rebuilt.

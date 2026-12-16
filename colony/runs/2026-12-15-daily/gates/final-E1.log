@@ -1,0 +1,41 @@
+== lint
+synthesis.conformal-action-on-the-free-first-order-curvature-and-the-energy-levels-of-a-tube-point  (store/claims/synthesis.conformal-action-on-the-free-first-order-curvature-and-the-energy-levels-of-a-tube-point)
+  I400  check_fifteen_generators_close_into_the_conformal_algebra: pass in 0.31 s
+  I400  check_invariant_form_is_positive_on_the_two_lowest_levels_and_degenerate_on_the_relations: pass in 0.37 s
+  I400  check_lowering_and_raising_operators_of_the_tube_point_energy: pass in 1.30 s
+  I400  check_no_invariant_form_on_the_polynomial_solutions_for_the_real_algebra: pass in 0.13 s
+  I400  check_polynomial_solutions_are_a_graded_module_generated_by_the_constants: pass in 0.55 s
+  I400  check_special_conformal_generator_is_the_reciprocal_conjugate_of_a_translation: pass in 0.33 s
+  I400  check_tube_point_energy_on_level_one_is_the_weight_plus_one: pass in 2.26 s
+  I400  check_tube_point_energy_on_the_lowest_level_is_the_weight: pass in 2.25 s
+tp lint: 1 entities, 8 check functions run; 0 error(s), 0 warning(s), 8 info; 7.7 s
+exit 0
+== checkone
+synthesis.conformal-action-on-the-free-first-order-curvature-and-the-energy-levels-of-a-tube-point (version 1): Tube-point energy levels of the free first-order curvature: (SQ) reduced, not constructed
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_special_conformal_generator_is_the_reciprocal_conjugate_of_a_translation
+  pass  check.py::check_fifteen_generators_close_into_the_conformal_algebra
+  pass  check.py::check_polynomial_solutions_are_a_graded_module_generated_by_the_constants
+  pass  check.py::check_no_invariant_form_on_the_polynomial_solutions_for_the_real_algebra
+  pass  check.py::check_tube_point_energy_on_the_lowest_level_is_the_weight
+  pass  check.py::check_tube_point_energy_on_level_one_is_the_weight_plus_one
+  pass  check.py::check_lowering_and_raising_operators_of_the_tube_point_energy
+  pass  check.py::check_invariant_form_is_positive_on_the_two_lowest_levels_and_degenerate_on_the_relations
+all 8 checks passed
+exit 0
+== mutants
+synthesis.conformal-action-on-the-free-first-order-curvature-and-the-energy-levels-of-a-tube-point
+  check_special_conformal_generator_is_the_reciprocal_conjugate_of_a_translation: 0 of 5 sampled perturbations survive (5 literals; 5 killed by an exception, not an assert) ok
+  check_fifteen_generators_close_into_the_conformal_algebra: 0 of 5 sampled perturbations survive (5 literals; 5 killed by an exception, not an assert) ok
+  check_polynomial_solutions_are_a_graded_module_generated_by_the_constants: 0 of 8 sampled perturbations survive (11 literals; 8 killed by an exception, not an assert) ok
+  check_no_invariant_form_on_the_polynomial_solutions_for_the_real_algebra: 0 of 4 sampled perturbations survive (4 literals; 4 killed by an exception, not an assert) ok
+  check_tube_point_energy_on_the_lowest_level_is_the_weight: 0 of 6 sampled perturbations survive (6 literals; 6 killed by an exception, not an assert) ok
+  check_tube_point_energy_on_level_one_is_the_weight_plus_one: 0 of 4 sampled perturbations survive (4 literals; 4 killed by an exception, not an assert) ok
+  check_lowering_and_raising_operators_of_the_tube_point_energy: 0 of 5 sampled perturbations survive (5 literals; 5 killed by an exception, not an assert) ok
+  check_invariant_form_is_positive_on_the_two_lowest_levels_and_degenerate_on_the_relations: 1 of 8 sampled perturbations survive (15 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 680 col 37: 1 -> 2   gram = [[scalar_part(scal(F(-1, 4), h0(v, P(a, img[j])))) for j in range(len(gens))]
+exit 0
+== check4
+
+synthesis.conformal-action-on-the-free-first-order-curvature-and-the-energy-levels-of-a-tube-point: 0 error(s), 0 other finding(s); check result: pass
+exit 0

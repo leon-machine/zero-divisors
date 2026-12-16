@@ -1,0 +1,47 @@
+synthesis.conformal-action-on-the-free-first-order-curvature-and-the-energy-levels-of-a-tube-point
+  check_special_conformal_generator_is_the_reciprocal_conjugate_of_a_translation: 4 of 8 sampled perturbations survive (23 literals; 4 killed by an exception, not an assert) ok
+   *survives  line 457 col 71: 0 -> 1   n = max(sum(e) for c in W for e in c) if not fzero(W) else 0
+   *survives  line 460 col 29: 0 -> 1   for a in ((1, 0, 0, 0), (0, 1, 0, 0), (2, 0, -1, 3)):
+   *survives  line 460 col 43: 0 -> 1   for a in ((1, 0, 0, 0), (0, 1, 0, 0), (2, 0, -1, 3)):
+   *survives  line 460 col 54: 0 -> 1   for a in ((1, 0, 0, 0), (0, 1, 0, 0), (2, 0, -1, 3)):
+  check_fifteen_generators_close_into_the_conformal_algebra: 6 of 8 sampled perturbations survive (36 literals; 2 killed by an exception, not an assert) W413
+   *survives  line 473 col 14: 1 -> 2   frame = [(1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)]
+   *survives  line 473 col 31: 1 -> 2   frame = [(1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)]
+   *survives  line 473 col 48: 1 -> 2   frame = [(1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)]
+   *survives  line 473 col 65: 1 -> 2   frame = [(1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)]
+   *survives  line 479 col 32: 0 -> 1   for a, b in ((frame[0], frame[0]), (frame[0], frame[1]), (frame[1], frame[1]), (frame[2], frame[3]),
+   *survives  line 479 col 86: 1 -> 2   for a, b in ((frame[0], frame[0]), (frame[0], frame[1]), (frame[1], frame[1]), (frame[2], frame[3]),
+  check_polynomial_solutions_are_a_graded_module_generated_by_the_constants: 5 of 8 sampled perturbations survive (24 literals; 3 killed by an exception, not an assert) W413
+   *survives  line 500 col 14: 1 -> 2   frame = [(1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)]
+   *survives  line 500 col 23: 0 -> 1   frame = [(1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)]
+   *survives  line 500 col 37: 0 -> 1   frame = [(1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)]
+   *survives  line 500 col 48: 1 -> 2   frame = [(1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)]
+   *survives  line 500 col 59: 0 -> 1   frame = [(1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)]
+  check_no_invariant_form_on_the_polynomial_solutions_for_the_real_algebra: 7 of 8 sampled perturbations survive (9 literals; 1 killed by an exception, not an assert) W413
+   *survives  line 658 col 17: 1 -> 2   for s in (2, 1):
+   *survives  line 660 col 18: 0 -> 1   for n in (0, 1, 2):
+   *survives  line 660 col 21: 1 -> 2   for n in (0, 1, 2):
+   *survives  line 661 col 38: 2 -> 3   for p in solutions(s, n)[:2]:
+   *survives  line 663 col 44: 0 -> 1   ok = ok and all((n + w) + (m + w) > 0 for n in range(6) for m in range(6))
+   *survives  line 663 col 61: 6 -> 7   ok = ok and all((n + w) + (m + w) > 0 for n in range(6) for m in range(6))
+   *survives  line 663 col 79: 6 -> 7   ok = ok and all((n + w) + (m + w) > 0 for n in range(6) for m in range(6))
+  check_tube_point_energy_on_the_lowest_level_is_the_weight: 2 of 6 sampled perturbations survive (6 literals; 4 killed by an exception, not an assert) ok
+   *survives  line 542 col 33: 0 -> 1   ok = all(_energy_level_ok(s, 0, LOWEST_PICKS[s]) for s in (2, 1))
+   *survives  line 542 col 66: 1 -> 2   ok = all(_energy_level_ok(s, 0, LOWEST_PICKS[s]) for s in (2, 1))
+  check_tube_point_energy_on_level_one_is_the_weight_plus_one: 2 of 3 sampled perturbations survive (3 literals; 1 killed by an exception, not an assert) W413
+   *survives  line 555 col 33: 1 -> 2   ok = all(_energy_level_ok(s, 1, LEVEL_ONE_PICKS) for s in (2, 1))
+   *survives  line 555 col 66: 1 -> 2   ok = all(_energy_level_ok(s, 1, LEVEL_ONE_PICKS) for s in (2, 1))
+  check_lowering_and_raising_operators_of_the_tube_point_energy: 5 of 8 sampled perturbations survive (24 literals; 3 killed by an exception, not an assert) W413
+   *survives  line 628 col 14: 1 -> 2   frame = [(1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 0, 1)]
+   *survives  line 628 col 23: 0 -> 1   frame = [(1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 0, 1)]
+   *survives  line 628 col 37: 0 -> 1   frame = [(1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 0, 1)]
+   *survives  line 628 col 48: 0 -> 1   frame = [(1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 0, 1)]
+   *survives  line 629 col 17: 1 -> 2   for s in (2, 1):
+  check_invariant_form_is_positive_on_the_two_lowest_levels_and_degenerate_on_the_relations: 7 of 8 sampled perturbations survive (30 literals; 1 killed by an exception, not an assert) W413
+   *survives  line 565 col 14: 1 -> 2   frame = [(1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)]
+   *survives  line 565 col 28: 0 -> 1   frame = [(1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)]
+   *survives  line 565 col 42: 0 -> 1   frame = [(1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)]
+   *survives  line 565 col 56: 0 -> 1   frame = [(1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)]
+   *survives  line 566 col 17: 1 -> 2   for s in (2, 1):
+   *survives  line 571 col 26: 2 -> 3   rot = mul(E[1], E[2], S)
+   *survives  line 574 col 28: 6 -> 7   for u in vals[2:6]:

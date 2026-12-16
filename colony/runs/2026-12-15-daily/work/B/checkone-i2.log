@@ -1,0 +1,8 @@
+synthesis.delay-maps-across-a-plane-fronted-field-see-the-profile-and-its-fourth-derivatives-only (version 1): Delay maps across a plane-fronted field: the profile and its fourth derivatives only
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_a_displacement_changes_the_profile_by_an_affine_function
+  pass  check.py::check_rotations_turn_the_free_directions_twice_and_trace_free_maps_four_times
+  pass  check.py::check_covariant_maps_exist_only_from_degrees_zero_and_four
+  pass  check.py::check_the_fourth_derivative_map_is_covariant_symmetric_and_trace_free
+  pass  check.py::check_the_logarithmic_profile_has_eigenvalues_of_both_signs_at_every_sampled_point
+all 5 checks passed

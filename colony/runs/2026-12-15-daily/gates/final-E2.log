@@ -1,0 +1,33 @@
+== lint
+synthesis.delay-maps-across-a-plane-fronted-field-see-the-profile-and-its-fourth-derivatives-only  (store/claims/synthesis.delay-maps-across-a-plane-fronted-field-see-the-profile-and-its-fourth-derivatives-only)
+  I400  check_a_displacement_changes_the_profile_by_an_affine_function: pass in 0.08 s
+  I400  check_covariant_maps_exist_only_from_degrees_zero_and_four: pass in 0.08 s
+  I400  check_rotations_turn_the_free_directions_twice_and_trace_free_maps_four_times: pass in 0.07 s
+  I400  check_the_fourth_derivative_map_is_covariant_symmetric_and_trace_free: pass in 0.07 s
+  I400  check_the_logarithmic_profile_has_eigenvalues_of_both_signs_at_every_sampled_point: pass in 0.07 s
+tp lint: 1 entities, 5 check functions run; 0 error(s), 0 warning(s), 5 info; 0.5 s
+exit 0
+== checkone
+synthesis.delay-maps-across-a-plane-fronted-field-see-the-profile-and-its-fourth-derivatives-only (version 1): Rotation-covariant delay maps on the profile of a plane-fronted field
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_a_displacement_changes_the_profile_by_an_affine_function
+  pass  check.py::check_rotations_turn_the_free_directions_twice_and_trace_free_maps_four_times
+  pass  check.py::check_covariant_maps_exist_only_from_degrees_zero_and_four
+  pass  check.py::check_the_fourth_derivative_map_is_covariant_symmetric_and_trace_free
+  pass  check.py::check_the_logarithmic_profile_has_eigenvalues_of_both_signs_at_every_sampled_point
+all 5 checks passed
+exit 0
+== mutants
+synthesis.delay-maps-across-a-plane-fronted-field-see-the-profile-and-its-fourth-derivatives-only
+  check_a_displacement_changes_the_profile_by_an_affine_function: 1 of 8 sampled perturbations survive (15 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 233 col 46: 0 -> 1   delta, target = displacement_data(*AFFINE[0], True)
+  check_rotations_turn_the_free_directions_twice_and_trace_free_maps_four_times: 0 of 8 sampled perturbations survive (32 literals; 8 killed by an exception, not an assert) ok
+  check_covariant_maps_exist_only_from_degrees_zero_and_four: 0 of 8 sampled perturbations survive (20 literals; 8 killed by an exception, not an assert) ok
+  check_the_fourth_derivative_map_is_covariant_symmetric_and_trace_free: 1 of 8 sampled perturbations survive (32 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 292 col 15: 0 -> 1   y1 = label(0, 2)
+  check_the_logarithmic_profile_has_eigenvalues_of_both_signs_at_every_sampled_point: 0 of 8 sampled perturbations survive (53 literals; 8 killed by an exception, not an assert) ok
+exit 0
+== check4
+
+synthesis.delay-maps-across-a-plane-fronted-field-see-the-profile-and-its-fourth-derivatives-only: 0 error(s), 0 other finding(s); check result: pass
+exit 0
