@@ -1,0 +1,21 @@
+functions:
+  check_colour_identities_on_the_stored_doublet_and_triplet:
+    kind: complete
+    clauses:
+    - '(i) on the stored gauge bivectors in Cl(9,0): the weak doublet (left multiplication on the even elements of the algebra of e0, e1, e2) and the colour triplet (the vectors e3..e8 under the commutator), with the invariant forms 4 kappa and 8 kappa: sum X_b X_b = -C_F, sum X_b X_a X_b = -(C_F - C/2) X_a and sum f_abc X_c X_b = -(C/2) X_a for two generators of each block, with (C, C_F) = (2, 3/4) and (3, 4/3)'
+    omits: 'other modules; the identities in general are the proof''s'
+  check_the_same_average_returns_the_stored_ghost_two_point_and_ghost_vertex_values:
+    kind: complete
+    clauses:
+    - 'the average used in (ii): the 24 roots of D4 with their second and fourth moments; applied to the stored ghost integrands it returns -1/2 for the ghost two-point function and 1/8 + 3/8 for the ghost vertex, the values of the gauge-loop theorem'
+    omits: 'the three-quantum vertex of the gauge-loop theorem is not recomputed'
+  check_dirac_line_logarithms_and_the_third_form_of_the_relation:
+    kind: complete
+    clauses:
+    - '(ii), (iii), (iv): the averages of the parts of degree -4 with the full contractions: sigma gives p - 4 m for m = 0 and m = 3 and for both routings of the loop momentum, lambda gives -h, nu gives -3h; then F_2 = C_F, the two parts of FV, FV - F_2 = C and b = -11/3 C + 4/3 T for (C, C_F, T) = (2, 3/4, 1/2) and (3, 4/3, 1/2), with the stored G_2 as a literal'
+    omits: 'one pair (p, h); independence of external momenta is the proof''s (degree count); the reading of b as the running coefficient is argued'
+  check_ward_pair_and_the_vertex_contracted_with_its_momentum:
+    kind: sampled
+    clauses:
+    - '(v) in Cl(1,3) with m = 4 at three momentum configurations: lambda(k; p - k, p; l) = sigma(p - k; l) - sigma(p; l) and the identity for nu(k; p, k; l), as identities of multivectors; the second fails at all three when the cubic vertex is removed or doubled; on an on-shell line the terms with the inverse line and the tree term vanish between the projectors; the scalar integrand 1/Q(l)^2 has average 1'
+    omits: 'three configurations; the identities in general are the proof''s; the integration under the shift hypothesis is not machine-checked'

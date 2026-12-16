@@ -1,0 +1,11 @@
+synthesis.stored-record-coupling-and-mode-phase-flows-against-the-unseen-form-at-four-modes
+  check_stored_record_coupling_carries_a_flag_atom_to_a_pattern_and_its_complement: 0 of 8 sampled perturbations survive (113 literals; 8 killed by an exception, not an assert) ok
+  check_lie_algebra_of_the_coupling_and_the_split_bivectors_is_every_antisymmetric_even_element: 2 of 8 sampled perturbations survive (21 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 217 col 55: 130 -> 131   d_all, ok_all = closure_dimension(bivectors + [t], 130)
+   *survives  line 222 col 26: 1 -> 2   blade = {b: F(1)}
+  check_phase_flow_of_two_mode_numbers_shows_the_form_on_a_rational_flag: 2 of 8 sampled perturbations survive (83 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 290 col 45: 1 -> 2   ok = ok and GA.commutes(prod(sq, b[0], b[1]), bminus, sq) and GA.anticommutes(b[0], bminus, sq)
+   *survives  line 293 col 74: 2 -> 3   ok = ok and prod(sq, uq, dagger(uq, sq)) == ONE and tau(sq, bminus, F(2), prod(sq, uq, atom, dagger(
+  check_products_of_vectors_of_the_eight_self_adjoint_generators_stay_at_or_below_one_half: 0 of 8 sampled perturbations survive (121 literals; 8 killed by an exception, not an assert) ok
+  check_three_modes_have_no_pairing_on_the_even_block_and_states_get_no_negative_weight: 1 of 8 sampled perturbations survive (72 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 446 col 74: 1 -> 2   weights += [tau(sq, bminus, c, image) for c in (F(0), F(1, 2), F(-1, 2), F(1), F(-1), F(3, 4))]

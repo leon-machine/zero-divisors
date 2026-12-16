@@ -1,0 +1,31 @@
+functions:
+  check_helicity_modules_counts_euler_identity_and_kernel_of_the_lowering_operators:
+    kind: complete
+    clauses:
+    - '(i)(1) to (4) at levels 0 to 4 of the modules of helicity 2, -2, 0, 1/2, 1, -1/2, 3/2: dimension (n+1)(n+2|s|+1); the common kernel of the four lowering operators by exact rank (all of level 0, zero above); the raising operators carry level n onto level n + 1; the identity sum R_ij L_ij = N_a N_b on every monomial of degree at most 3 in each variable; adjointness of raising and lowering for the factorial norms; the kernel of a_1^* a_2 on the lowest level of helicity 2 is one line'
+    omits: 'levels above 4 and other helicities are the proof''s (Euler''s identity); clause (i)(5) on real subspaces is the proof''s'
+  check_the_same_test_finds_the_submodules_of_reducible_modules:
+    kind: complete
+    clauses:
+    - 'controls for (i): on all helicities together at total degree 1 to 5 the same kernel computation returns dimensions 4, 6, 8, 10, 12 (the lowest levels of the two extreme helicities), not zero; with one raising operator only the span generated from the lowest level of helicity 2 has dimension 5 on levels 1 to 3 against 12, 21, 32'
+    omits: 'other reducible modules'
+  check_dictionary_between_the_bivectors_of_the_completion_and_the_field_generators:
+    kind: sampled
+    clauses:
+    - '(iii)(1), (iii)(2): in Cl(2,4), I6^2 = Z^2 = -1, e1 e2 e3 e_- = Z I6 with square 1, I6 commutes with every bivector, e_i e_j (1 - e1 e2 e3 e_-) = e_i e_j + e_k e_- for the three cyclic triples, Z = p_e0 - k_e0, e_j e_- = p_ej + k_ej; the translation (1 + s p_a) X(x) (1 - s p_a) = X(x + s a) at one point; lambda([A, B]) = [lambda(A), lambda(B)] for all 105 pairs of the fifteen bivector blades on one field of degree one that is not a solution, at both weights'
+    omits: 'one test field per weight; the bracket relations in general are the proof''s and the stored theorem''s'
+  check_lowest_level_of_each_tube_point_space_against_the_two_kinds_of_rotation:
+    kind: complete
+    clauses:
+    - '(iii)(3), (vi): for t = I4 and -I4, both signs and the three cyclic triples, lambda(e_i e_j + eps e_k e_-) applied to C_t v as an identity of rational fields, for a basis v of the constants over span{1, I4} (five at weight 3, three at weight 2): all vanish exactly when t eps = -I4'
+    omits: 'the products of the basis with I4 follow by antilinearity of C_t and are not run'
+  check_polynomial_solutions_generation_slice_data_and_the_casimir_values:
+    kind: sampled
+    clauses:
+    - '(iv), (vi): real dimensions of Pol_n for n <= 3 (10, 24, 42, 64 and 6, 16, 30, 48) by exact elimination; K(Pol_2) spans Pol_3; the restriction to the slice is injective on Pol_n, n <= 3 (exact rank); the constraint sum_j d_j (sigma_j | W(sigma_k)) = 0 on six solutions of each degree; the divergence of trace-free symmetric data is onto for n <= 6 with kernel (n+1)(n+5); sum_mu Q(e_mu) K_mu P_mu = -2 n (n + 2s) on six solutions of each degree n <= 3'
+    omits: 'degrees above 3 (above 6 for the divergence); the surjectivity of the divergence in general is the proof''s (the pairing by differentiation); the isomorphism itself is the proof''s, by clause (ii)'
+  check_invariant_form_is_positive_on_level_two:
+    kind: complete
+    clauses:
+    - '(v), (vi): the Gram matrix of level two on the generators K_abar K_bbar v, a <= b (100 at weight 3, 60 at weight 2), from (1/16) Re h_0(v, P_b P_a K_cbar K_dbar w): symmetric, signature (42, 0, 58) and (30, 0, 30); the rank of the generated fields is 42 and 30'
+    omits: 'levels above two are the proof''s (the Fock form carried by the isomorphism); the uniqueness of the form is the proof''s'
