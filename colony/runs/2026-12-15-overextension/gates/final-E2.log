@@ -1,0 +1,27 @@
+synthesis.dewitt-form-on-integer-logarithmic-scales-modulo-2-is-the-blade-form  (store/claims/synthesis.dewitt-form-on-integer-logarithmic-scales-modulo-2-is-the-blade-form)
+  I400  check_dewitt_form_is_minus_twice_e2_and_reduces_to_the_blade_form: pass in 0.08 s
+  I400  check_reflections_in_roots_act_on_blades_as_conjugations: pass in 0.12 s
+  I400  check_stored_law_is_the_identity_modulo_two_and_the_axes_fix_the_map: pass in 0.09 s
+  I400  check_wall_vectors_in_three_to_ten_dimensions: pass in 0.29 s
+  I400  check_what_the_identity_does_not_say: pass in 0.06 s
+tp lint: 1 entities, 5 check functions run; 0 error(s), 0 warning(s), 5 info; 0.7 s
+== checkone
+synthesis.dewitt-form-on-integer-logarithmic-scales-modulo-2-is-the-blade-form (version 1): The DeWitt form on integer logarithmic scales modulo 2 and the blade form
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_dewitt_form_is_minus_twice_e2_and_reduces_to_the_blade_form
+  pass  check.py::check_reflections_in_roots_act_on_blades_as_conjugations
+  pass  check.py::check_stored_law_is_the_identity_modulo_two_and_the_axes_fix_the_map
+  pass  check.py::check_what_the_identity_does_not_say
+  pass  check.py::check_wall_vectors_in_three_to_ten_dimensions
+all 5 checks passed
+== mutants
+synthesis.dewitt-form-on-integer-logarithmic-scales-modulo-2-is-the-blade-form
+  check_dewitt_form_is_minus_twice_e2_and_reduces_to_the_blade_form: 0 of 8 sampled perturbations survive (15 literals) ok
+  check_reflections_in_roots_act_on_blades_as_conjugations: 0 of 8 sampled perturbations survive (12 literals) ok
+  check_stored_law_is_the_identity_modulo_two_and_the_axes_fix_the_map: 0 of 8 sampled perturbations survive (18 literals) ok
+  check_what_the_identity_does_not_say: 0 of 8 sampled perturbations survive (73 literals) ok
+  check_wall_vectors_in_three_to_ten_dimensions: 0 of 8 sampled perturbations survive (103 literals) ok
+== check4
+
+synthesis.dewitt-form-on-integer-logarithmic-scales-modulo-2-is-the-blade-form: 0 error(s), 0 other finding(s); check result: pass
+check4 exit 0

@@ -432,4 +432,10 @@ without comments; #89, open on 15 December) are in their reports.
   pull request causes it and none can fix it); reported to Leon on day 3. Do not spend time on it in a run.
 - Day 3's pull request (#91) is stacked on day 2's (#90). If #90 is merged before the next run, branch from
   main only if #91 is merged or closed too; otherwise branch from the head of #91.
-
+- Never run the unit tests with TP_L4_CACHE set: they overwrite that file with the entries of a test store (it
+  happened on 17 December while main was being merged into the day 2 and day 3 branches; the cache was
+  restored from a copy). Keep a copy of the cache after each whole-store check, and set TP_L4_CACHE on the
+  check and build commands only.
+- 17 December: pull request #89 was merged, so main was merged into the day 2 branch (#90) and that into the
+  day 3 branch (#91); site and lock rebuilt on each. The next daily run branches from the head of the most
+  recent open daily pull request as before.
