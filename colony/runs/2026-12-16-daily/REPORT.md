@@ -219,7 +219,19 @@ pins and (J3) through the pin of the conformal-energy theorem; no proved clause 
 One maintainer's fix after the store-wide shape check: the proof of E1 did not cite one of its three premises
 (W215); the citation was added where the equation is used. Layers 1 to 3 store-wide after it: 0 errors, 0
 warnings (final-check-l123.log).
-CLOSEOUT_PLACEHOLDER
+After that edit, lint and check4 were rerun on E1 (gates/final-E1-after-w215.log): 0 errors, 0 warnings, pass.
+Whole store, all six layers, in this workspace. Baseline on the tree the run started from (the head of the day
+2 branch; baseline-check.log): 0 errors, 15 warnings; layer 4 ran all 2566 entities from scratch, because the
+repository's layer-4 cache is keyed to another Python version. Final tree (final-check.log): 0 errors, 15
+warnings, the same 15 line for line and none on a new entity; layer 4 ran the 4 new entities and replayed the
+2566 others from the baseline's cache, which is kept outside the repository. The baseline ran for about two
+hours beside the attack round, the review and the fix round; the final check took two minutes.
+No existing entity changed, so nothing to repin (I305: 0 dependants). Build: 2570 entities, 9358 edges, 0
+errors; layout, site and lock rerun; unit tests 468, OK (unittests.log).
+About 1.6M subagent tokens before the fix round (attackers 0.58M and 0.48M, referees 0.29M and 0.27M); the
+fix round's use was not reported separately. One
+scratch computation of an attacker was killed by the kernel for lack of memory during the attack round; no gate
+and no part of the whole-store check was affected.
 
 ## Literature (prior art only, never a premise)
 Read in session, through a fetch tool that summarises pages (paraphrased, not quoted): Bravyi and Kitaev,

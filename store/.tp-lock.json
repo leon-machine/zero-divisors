@@ -52681,6 +52681,31 @@
   "status": "proved",
   "version": 6
  },
+ "synthesis.dirac-line-one-loop-logarithms-at-gauge-parameter-one-and-the-contracted-vertex-identity": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "idea, direction and review",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "08e061209e511e47",
+  "ledger": null,
+  "parts": {
+   "checks": "f1922035695c4133",
+   "proofs": "55266d70334a3e84",
+   "rest": "3ae2f3aba227a8a2",
+   "statement": "1035ed7032222b4f"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.dirac-states-restrict-to-null-hypersurfaces-through-the-flux-contraction-and-are-thin-layer-limits-under-the-generator-car": {
   "assumes": [],
   "credit": [
@@ -67073,6 +67098,31 @@
   "status": "proved",
   "version": 2
  },
+ "synthesis.stored-contact-term-with-the-unit-against-the-unseen-form-at-four-modes": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "idea, direction and review",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "7ad6d1d7c476db4f",
+  "ledger": null,
+  "parts": {
+   "checks": "76c13b1cd05a06e3",
+   "proofs": "cdbcafe90a8e1a66",
+   "rest": "d3b65c89b700e77b",
+   "statement": "d8830916b57694f1"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.stored-fits-are-models-of-not-u": {
   "assumes": [],
   "credit": [
@@ -67102,6 +67152,56 @@
   },
   "status": "proved",
   "version": 2
+ },
+ "synthesis.stored-record-coupling-and-mode-phase-flows-against-the-unseen-form-at-four-modes": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "idea, direction and review",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "bf03435825c657cc",
+  "ledger": null,
+  "parts": {
+   "checks": "bcc4af69b6578c13",
+   "proofs": "affa5d8b66b2152e",
+   "rest": "d3b65c89b700e77b",
+   "statement": "5f2e5bee81d25494"
+  },
+  "status": "proved",
+  "version": 1
+ },
+ "synthesis.storey-helicity-modules-are-simple-and-are-the-tube-point-levels-of-the-free-first-order-curvature": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "idea, direction and review",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "14d57da0d94170ad",
+  "ledger": null,
+  "parts": {
+   "checks": "a8374e4a1d3e8e30",
+   "proofs": "acef7c07ecc4440b",
+   "rest": "36880587349d3e5c",
+   "statement": "05b609e68d3a4cb2"
+  },
+  "status": "proved",
+  "version": 1
  },
  "synthesis.stretched-horizon-count-on-kerr-is-a-multiple-of-the-area-by-construction": {
   "assumes": [],
