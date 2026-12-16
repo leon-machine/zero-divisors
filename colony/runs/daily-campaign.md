@@ -300,7 +300,7 @@ Thread 3, the interacting Standard Model.
 
 ## Decisions waiting for Leon
 
-From day 3 (pull request "Daily run 2026-12-16"; answer in a comment there):
+From day 3 (pull request #91, "Daily run 2026-12-16"; answer in a comment there):
 1. Thread 1: put the storey premise of day 1 forward as the candidate source of the existence of states now,
    or after the two exact computations (ratio of the constants, match with the form of (AF))? Recommendation:
    after the two computations.
@@ -427,4 +427,9 @@ without comments; #89, open on 15 December) are in their reports.
 - W215 (a proof that never cites a pinned premise) shows only in the store-wide layers 1 to 3, not in lint on
   one entity: run `python3 -m tp check --store store --layers 1,2,3 --keep-going --author leon` (20 seconds)
   right after the fix round.
+- On GitHub the required `check` passes in about six minutes. The `guard` workflow has ended in a startup
+  failure on every pull request since at least 14 December (it runs from main's copy of the workflow, so no
+  pull request causes it and none can fix it); reported to Leon on day 3. Do not spend time on it in a run.
+- Day 3's pull request (#91) is stacked on day 2's (#90). If #90 is merged before the next run, branch from
+  main only if #91 is merged or closed too; otherwise branch from the head of #91.
 
