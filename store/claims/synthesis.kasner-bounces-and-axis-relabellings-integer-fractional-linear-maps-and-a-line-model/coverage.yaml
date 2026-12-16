@@ -1,0 +1,39 @@
+functions:
+  check_axes_are_null_and_the_kasner_circle_is_the_null_cone:
+    kind: sampled
+    clauses:
+    - '(i) the axes are null with t_l t_m + t_m t_l = -1, signature (2, 1), Q = -C = G/2 at four vectors, positive on the plane of zero sum; N(u) null with N(u).N(u'') = -(u - u'')^2/2 at eight rational u, N(0) = t2, N(-1) = t1, N(u) = t2 + u e + u^2 t3, the stored p(u) recovered and pinned at u = 2'
+    omits: 'eight sample parameters for identities that are polynomial of degree at most four in u; that every null line other than that of t3 is some N(u) is the proof''s'
+  check_bounce_law_and_exchanges_are_integer_versors:
+    kind: sampled
+    clauses:
+    - '(ii) Q(a_l) = Q(c_lm) = 1; the versor action of a_l is v - 2 v_l a_l at four vectors and reproduces the stored law at five epochs (the stored value 52/133 pinned); the three integer matrices; the actions on u of s_1, s_2, s_3, x_12, x_23, x_13, the epoch step and the era step at eight parameters; s_2 and s_3 as conjugates of s_1'
+    omits: 'sample parameters for rational identities of low degree; the identification with the stored reflection R_omega is the proof''s one-line computation'
+  check_relations_reduction_modulo_two_and_integer_fractional_linear_maps:
+    kind: sampled
+    clauses:
+    - '(iii)(a) the relations, with the two unipotent products of one Jordan block and no finite order up to 60; (iii)(b) the walls trivial and the six permutations distinct modulo 2, the wall vectors of determinant -4 with odd coordinates; (iii)(c) on the ball of words of length at most 7 (74 elements) the matrix on S and the integer fractional linear map determine each other, the 20 maps with entries in {-1, 0, 1} occur, and g N(u) is proportional to N(g u) on a sample'
+    omits: 'faithfulness and surjectivity onto all integer maps of determinant +-1 are the proof''s (the two components of the negative cone, Euclid''s algorithm); the check sees a finite ball; the semidirect product is the proof''s'
+  check_stored_model_of_a_line_and_the_era_map:
+    kind: sampled
+    clauses:
+    - '(iv) the relations of n_0 = t2, n_inf = 2 t3, e = -a_1; N(u) = X(u e) at nine parameters; e_+ = t3 - t2 with the three stored conjugation identities and e_+ X(x) e_+ = -(Q(x) n_0 + x + n_inf/2) proportional to X(x/Q(x)); the epoch step as 1 - n_inf e/2 = -c_21 a_1 with R X(u e) R^-1 = X((u - 1) e) and R^3 pinned; the era step; u = 1 carried to the origin and then to the ideal point; the two fixed points of the reciprocal; the six frames'
+    omits: 'sample parameters; that the read-out is undefined at the ideal point is the stored Lemma''s statement, not recomputed'
+  check_two_axes_are_a_switch_and_the_frame_lattice_is_not_preserved:
+    kind: complete
+    clauses:
+    - '(v) the switch relations, (alpha v + beta w)^2 = alpha beta at three pairs, e^2 = 1 anticommuting with v and w, t1 = -e + v - w, e_+ = -(v + w), e_- = v - w; the eight products have rank 8 and all 64 products of two of them have integer coordinates (one pinned); the eight blades of the orthonormal frame have integer coordinates of determinant 16 in that basis; the frame has determinant 2, s_1 and x_23 preserve its lattice and x_12 sends e_+ to e + e_+/2 - e_-/2'
+    omits: 'that no ring homomorphism to an integer Clifford algebra exists is the stored no-switch Theorem applied in the proof, not recomputed'
+  check_scope_the_scale_and_the_era_lattice:
+    kind: sampled
+    clauses:
+    - '(vi)(a) with the DeWitt form: N(u) = n_0 + u e + G(ue, ue) t3/2, e_+'' = t3/2 - t2 acts as u -> 1/(2u), sends t1 out of the lattice, and its product with x_12 has order 4 against 3 for x_23; the squared cosine q/4 for q = 1, 2, 3; with the form 4Q and the frame t2/2, t3, -a_1/2 the model of (iv) holds again (unit step, product -1, X(ue) = N(u)/2, e_+ = (t3 - t2)/2 acting as u -> 1/u), and the same routine at the factor 1 returns the frame of (iv)'
+    - '(vi)(b) the Gram matrix of the era lattice, its radical, the signatures (1, 0, 1) and (2, 1, 0); Q(t2 + s t3) = -s; the determinant -2 (x + y)^2 on a grid of 343 triples and two pinned values; exactly four classes at k = 1 in a window; the classes of c_32 and of the DeWitt e_+; the reflection in a_1 - c_21 exchanges a_1 and c_21'
+    omits: 'the four classes are enumerated in a window of representatives with shifts up to 9; completeness of the two parities as invariants is the proof''s; the orders 3, 4, 6 for q = 1, 2, 3 follow from the cosines and only q = 1, 2 are computed as orders (in the two stored normalisations)'
+  check_orbits_tails_and_era_maps:
+    kind: sampled
+    clauses:
+    - '(vii)(b) the labelled orbits of u = 22/7 and u = 13/4, with their sequences of bouncing axes and final axes pinned'
+    - '(vii)(c) for five quadratic irrationals the period of the continued fraction is kept by u + 1, -u, 1/u and -1 - u (exact integer arithmetic), with two expansions pinned'
+    - '(vii)(d) the era maps with one and two epochs: matrix, characteristic polynomials, the action on N(u) with the factor (u - k)^2, no finite order up to 60'
+    omits: 'the two directions of (vii)(a) are the proof''s; Serret''s statement for all irrationals and the infinite order of every periodic product are the proof''s; Lagrange''s theorem is cited and not checked; rational orbits in general are the stored result'
