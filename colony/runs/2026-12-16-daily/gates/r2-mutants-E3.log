@@ -1,0 +1,10 @@
+synthesis.stored-contact-term-with-the-unit-against-the-unseen-form-at-four-modes
+  check_stored_contact_term_on_four_modes_and_its_exchange_part: 0 of 8 sampled perturbations survive (41 literals; 8 killed by an exception, not an assert) ok
+  check_separating_generator_and_rational_rotations_on_a_standard_flag_atom: 2 of 8 sampled perturbations survive (102 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 386 col 52: 1 -> 2   for c in (F(0), F(1), F(-1), F(2), F(-2), F(1, 2)):
+   *survives  line 414 col 97: 0 -> 1   ok = ok and Eu.get((), ZQ).re - k * overlap.re == F(-47, 1600) and F(1, 16) - k * F(1, 16) < 0
+  check_lie_algebra_of_the_free_phases_and_the_contact_term_has_dimension_26: 1 of 8 sampled perturbations survive (23 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 426 col 49: 0 -> 1   dim = closure_dimension(gens, 40) if ok else 0
+  check_lie_algebra_of_the_split_bivectors_and_the_contact_term_has_dimension_127: 1 of 8 sampled perturbations survive (32 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 446 col 54: 4 -> 5   gens += [blocks(mul(FV[i], FV[j])) for i in range(4) for j in range(i + 1, 4)]
+exit 0

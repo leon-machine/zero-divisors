@@ -1,0 +1,8 @@
+synthesis.stored-record-coupling-and-mode-phase-flows-against-the-unseen-form-at-four-modes  (store/claims/synthesis.stored-record-coupling-and-mode-phase-flows-against-the-unseen-form-at-four-modes)
+  I400  check_lie_algebra_of_the_coupling_and_the_split_bivectors_is_every_antisymmetric_even_element: pass in 0.21 s
+  I400  check_phase_flow_of_two_mode_numbers_shows_the_form_on_a_rational_flag: pass in 0.30 s
+  I400  check_products_of_vectors_of_the_eight_self_adjoint_generators_stay_at_or_below_one_half: pass in 0.90 s
+  I400  check_stored_record_coupling_carries_a_flag_atom_to_a_pattern_and_its_complement: pass in 1.35 s
+  I400  check_three_modes_have_no_pairing_on_the_even_block_and_states_get_no_negative_weight: pass in 0.44 s
+tp lint: 1 entities, 5 check functions run; 0 error(s), 0 warning(s), 5 info; 3.4 s
+exit 0
