@@ -1,0 +1,8 @@
+synthesis.stored-contact-term-with-the-unit-against-the-unseen-form-at-four-modes (version 1): Stored contact term with the unit against the unseen form at four modes, under (W) and (D)
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_stored_contact_term_on_four_modes_and_its_exchange_part
+  pass  check.py::check_separating_generator_and_rational_rotations_on_a_standard_flag_atom
+  pass  check.py::check_lie_algebra_of_the_free_phases_and_the_contact_term_has_dimension_26
+  pass  check.py::check_lie_algebra_of_the_split_bivectors_and_the_contact_term_has_dimension_127
+all 4 checks passed
+exit 0

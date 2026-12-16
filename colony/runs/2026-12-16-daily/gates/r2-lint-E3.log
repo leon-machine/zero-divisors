@@ -1,0 +1,7 @@
+synthesis.stored-contact-term-with-the-unit-against-the-unseen-form-at-four-modes  (store/claims/synthesis.stored-contact-term-with-the-unit-against-the-unseen-form-at-four-modes)
+  I400  check_lie_algebra_of_the_free_phases_and_the_contact_term_has_dimension_26: pass in 0.61 s
+  I400  check_lie_algebra_of_the_split_bivectors_and_the_contact_term_has_dimension_127: pass in 1.96 s
+  I400  check_separating_generator_and_rational_rotations_on_a_standard_flag_atom: pass in 0.42 s
+  I400  check_stored_contact_term_on_four_modes_and_its_exchange_part: pass in 0.25 s
+tp lint: 1 entities, 4 check functions run; 0 error(s), 0 warning(s), 4 info; 3.4 s
+exit 0

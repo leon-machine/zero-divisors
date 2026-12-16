@@ -1,0 +1,10 @@
+synthesis.dirac-line-one-loop-logarithms-at-gauge-parameter-one-and-the-contracted-vertex-identity
+  check_colour_identities_on_the_stored_doublet_and_triplet: 0 of 8 sampled perturbations survive (25 literals; 8 killed by an exception, not an assert) ok
+  check_the_same_average_returns_the_stored_ghost_two_point_and_ghost_vertex_values: 3 of 8 sampled perturbations survive (36 literals; 5 killed by an exception, not an assert) ok
+   *survives  line 229 col 21: 0 -> 1   x4 = sum((p.get((0,), F(0)) ** 4 for p in pts), F(0)) / (4 * len(pts))
+   *survives  line 232 col 23: 2 -> 3   p, al = vec((1, 3, 2, -1)), vec((2, 1, 0, 1))
+   *survives  line 232 col 46: 1 -> 2   p, al = vec((1, 3, 2, -1)), vec((2, 1, 0, 1))
+  check_dirac_line_logarithms_and_the_third_form_of_the_relation: 2 of 8 sampled perturbations survive (56 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 260 col 16: 1 -> 2   p, h = vec((1, 2, -1, 3)), vec((2, 0, 1, 1))
+   *survives  line 262 col 16: 0 -> 1   for m in (F(0), F(3)):
+  check_ward_pair_and_the_vertex_contracted_with_its_momentum: 0 of 8 sampled perturbations survive (68 literals; 8 killed by an exception, not an assert) ok

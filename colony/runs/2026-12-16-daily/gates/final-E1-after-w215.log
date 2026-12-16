@@ -1,0 +1,12 @@
+synthesis.storey-helicity-modules-are-simple-and-are-the-tube-point-levels-of-the-free-first-order-curvature  (store/claims/synthesis.storey-helicity-modules-are-simple-and-are-the-tube-point-levels-of-the-free-first-order-curvature)
+  I400  check_dictionary_between_the_bivectors_of_the_completion_and_the_field_generators: pass in 0.73 s
+  I400  check_helicity_modules_counts_euler_identity_and_kernel_of_the_lowering_operators: pass in 0.15 s
+  I400  check_invariant_form_is_positive_on_level_two: pass in 1.60 s
+  I400  check_lowest_level_of_each_tube_point_space_against_the_two_kinds_of_rotation: pass in 1.45 s
+  I400  check_polynomial_solutions_generation_slice_data_and_the_casimir_values: pass in 1.10 s
+  I400  check_the_same_test_finds_the_submodules_of_reducible_modules: pass in 0.05 s
+tp lint: 1 entities, 6 check functions run; 0 error(s), 0 warning(s), 6 info; 5.3 s
+exit 0
+
+synthesis.storey-helicity-modules-are-simple-and-are-the-tube-point-levels-of-the-free-first-order-curvature: 0 error(s), 0 other finding(s); check result: pass
+exit 0

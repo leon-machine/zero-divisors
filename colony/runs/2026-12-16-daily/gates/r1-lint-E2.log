@@ -1,0 +1,7 @@
+synthesis.dirac-line-one-loop-logarithms-at-gauge-parameter-one-and-the-contracted-vertex-identity  (store/claims/synthesis.dirac-line-one-loop-logarithms-at-gauge-parameter-one-and-the-contracted-vertex-identity)
+  I400  check_colour_identities_on_the_stored_doublet_and_triplet: pass in 0.19 s
+  I400  check_dirac_line_logarithms_and_the_third_form_of_the_relation: pass in 0.15 s
+  I400  check_the_same_average_returns_the_stored_ghost_two_point_and_ghost_vertex_values: pass in 0.13 s
+  I400  check_ward_pair_and_the_vertex_contracted_with_its_momentum: pass in 0.13 s
+tp lint: 1 entities, 4 check functions run; 0 error(s), 0 warning(s), 4 info; 0.8 s
+exit 0

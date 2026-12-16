@@ -1,0 +1,8 @@
+synthesis.dirac-line-one-loop-logarithms-at-gauge-parameter-one-and-the-contracted-vertex-identity (version 1): Dirac-line logarithms at gauge parameter one and the contracted vertex, given loop rules
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_colour_identities_on_the_stored_doublet_and_triplet
+  pass  check.py::check_the_same_average_returns_the_stored_ghost_two_point_and_ghost_vertex_values
+  pass  check.py::check_dirac_line_logarithms_and_the_third_form_of_the_relation
+  pass  check.py::check_ward_pair_and_the_vertex_contracted_with_its_momentum
+all 4 checks passed
+exit 0

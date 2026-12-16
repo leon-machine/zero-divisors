@@ -1,0 +1,10 @@
+synthesis.storey-helicity-modules-are-simple-and-are-the-tube-point-levels-of-the-free-first-order-curvature (version 1): Storey helicity modules are the tube-point levels: one-particle part of (SQ), not (H5)
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_helicity_modules_counts_euler_identity_and_kernel_of_the_lowering_operators
+  pass  check.py::check_the_same_test_finds_the_submodules_of_reducible_modules
+  pass  check.py::check_dictionary_between_the_bivectors_of_the_completion_and_the_field_generators
+  pass  check.py::check_lowest_level_of_each_tube_point_space_against_the_two_kinds_of_rotation
+  pass  check.py::check_polynomial_solutions_generation_slice_data_and_the_casimir_values
+  pass  check.py::check_invariant_form_is_positive_on_level_two
+all 6 checks passed
+exit 0

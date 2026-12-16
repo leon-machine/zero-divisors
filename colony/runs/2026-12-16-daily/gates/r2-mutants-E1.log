@@ -1,0 +1,16 @@
+synthesis.storey-helicity-modules-are-simple-and-are-the-tube-point-levels-of-the-free-first-order-curvature
+  check_helicity_modules_counts_euler_identity_and_kernel_of_the_lowering_operators: 0 of 8 sampled perturbations survive (105 literals; 8 killed by an exception, not an assert) ok
+  check_the_same_test_finds_the_submodules_of_reducible_modules: 2 of 8 sampled perturbations survive (27 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 703 col 44: 1 -> 2   tgt = [k for k in product(range(d + 1), repeat=4) if sum(k) == d - 2]
+   *survives  line 710 col 32: 0 -> 1   gen = sorted({raise_(0, 0, k) for k in gen})
+  check_dictionary_between_the_bivectors_of_the_completion_and_the_field_generators: 3 of 8 sampled perturbations survive (29 literals; 5 killed by an exception, not an assert) ok
+   *survives  line 730 col 97: 2 -> 3   ok = ok and all(GA.eq(m6(G6[j], G6[EM]), add(biv_p(FRAME[j]), biv_k(FRAME[j]))) for j in (1, 2, 3))
+   *survives  line 735 col 22: 1 -> 2   x, a, t = (2, 1, -1, 3), (1, 0, 2, -1), F(3, 2)
+   *survives  line 735 col 36: 2 -> 3   x, a, t = (2, 1, -1, 3), (1, 0, 2, -1), F(3, 2)
+  check_lowest_level_of_each_tube_point_space_against_the_two_kinds_of_rotation: 2 of 8 sampled perturbations survive (21 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 769 col 87: 3 -> 4   for B in (m6(G6[i], G6[j]), m6(G6[k], G6[EM]), add(m6(G6[i], G6[j]), scal(-3, m6(G6[k], G6[EM])))):
+   *survives  line 773 col 34: 2 -> 3   half = vals[:len(vals) // 2]
+  check_polynomial_solutions_generation_slice_data_and_the_casimir_values: 0 of 8 sampled perturbations survive (54 literals; 8 killed by an exception, not an assert) ok
+  check_invariant_form_is_positive_on_level_two: 1 of 8 sampled perturbations survive (14 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 844 col 39: 16 -> 17   gram = [[scalar_part(scal(F(1, 16), h0(v, low[pairs.index((a, b))][j]))) for j in range(len(gens))]
+exit 0
