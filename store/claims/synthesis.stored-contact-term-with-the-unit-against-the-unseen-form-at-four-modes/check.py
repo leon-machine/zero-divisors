@@ -247,30 +247,49 @@ def rep(x):
     return [[cols[j][i] for j in range(16)] for i in range(16)]
 
 
-def mcomm(A, B):
-    out = [[ZQ] * 16 for _ in range(16)]
-    for i in range(16):
-        for k in range(16):
+EVI = [i for i in range(16) if PARITY[i] == 0]
+ODI = [i for i in range(16) if PARITY[i] == 1]
+
+
+def block_diagonal(A):
+    return all(A[i][j] == ZQ for i in range(16) for j in range(16) if PARITY[i] != PARITY[j])
+
+
+def blocks(x):
+    """The two parity blocks (8 by 8, entries in span{1, I4}) of an even element, or None if it is not block
+    diagonal on the module."""
+    A = rep(x)
+    if not block_diagonal(A):
+        return None
+    return [[[A[i][j] for j in idx] for i in idx] for idx in (EVI, ODI)]
+
+
+def _comm8(A, B):
+    n = len(A)
+    out = [[ZQ] * n for _ in range(n)]
+    for i in range(n):
+        for k in range(n):
             a = A[i][k]
             if a != ZQ:
-                for j in range(16):
+                for j in range(n):
                     if B[k][j] != ZQ:
                         out[i][j] = out[i][j] + a * B[k][j]
             b = B[i][k]
             if b != ZQ:
-                for j in range(16):
+                for j in range(n):
                     if A[k][j] != ZQ:
                         out[i][j] = out[i][j] - b * A[k][j]
     return out
 
 
+def mcomm(A, B):
+    """Commutator of two block-diagonal elements held as pairs of blocks."""
+    return [_comm8(A[0], B[0]), _comm8(A[1], B[1])]
+
+
 def real_vector(A):
-    """Real coordinates of the block-diagonal part (the two parity blocks)."""
-    return [x for i in range(16) for j in range(16) if PARITY[i] == PARITY[j] for x in (A[i][j].re, A[i][j].im)]
-
-
-def block_diagonal(A):
-    return all(A[i][j] == ZQ for i in range(16) for j in range(16) if PARITY[i] != PARITY[j])
+    """Real coordinates of a pair of blocks."""
+    return [x for blk in A for row in blk for z in row for x in (z.re, z.im)]
 
 
 def closure_dimension(gens, cap):
@@ -386,6 +405,12 @@ def check_separating_generator_and_rational_rotations_on_a_standard_flag_atom():
     overlap = mul(Pi, Eu).get((), ZQ)
     k = F(3, 2)
     ok = ok and subq(mul(Pi, Pi), Pi) == {} and Pi.get((), ZQ) == QI(F(1, 16)) and overlap == QI(F(49, 800))
+    # Pi = g Pi_+ g^dagger with g = e1 (I4 f2) and Pi_+ the idempotent of s_empty + s_1234
+    yp = addq(P0, mul(mul(mul(V[0], V[1]), mul(V[2], V[3])), P0))
+    Pip = sc(F(1, 2), mul(yp, dag(yp)))
+    g = sc(UNIT, mul(EV[0], FV[1]))
+    ok = ok and subq(mul(g, dag(g)), ID8) == {} and subq(mul(Pip, Pip), Pip) == {}
+    ok = ok and subq(Pi, mul(mul(g, Pip), dag(g))) == {}
     ok = ok and Eu.get((), ZQ).re - k * overlap.re == F(-47, 1600) and F(1, 16) - k * F(1, 16) < 0
     GA.check("separating generator from the stored contact term; weights at c = 2: %s" % sorted(table.values()), ok)
     return ok
@@ -396,9 +421,9 @@ def check_lie_algebra_of_the_free_phases_and_the_contact_term_has_dimension_26()
     anti-self-adjoint elements commuting with both charges (dimension 36)."""
     premise(CONTACT_ID)
     H = to_tower(stored_contact_term()[0])
-    gens = [rep(sc(UNIT, ON[j])) for j in range(4)] + [rep(sc(UNIT, H))]
-    ok = all(block_diagonal(g) for g in gens)
-    dim = closure_dimension(gens, 40)
+    gens = [blocks(sc(UNIT, ON[j])) for j in range(4)] + [blocks(sc(UNIT, H))]
+    ok = all(g is not None for g in gens)
+    dim = closure_dimension(gens, 40) if ok else 0
     # the commutant of the two charges on the module: blocks of sizes 1, 2, 1, 2, 4, 2, 1, 2, 1
     sizes = {}
     for I in SUBSETS:
@@ -417,20 +442,19 @@ def check_lie_algebra_of_the_split_bivectors_and_the_contact_term_has_dimension_
     anti-self-adjoint even elements with equal traces on the two blocks."""
     premise(CONTACT_ID)
     H = to_tower(stored_contact_term()[0])
-    gens = [rep(mul(EV[i], EV[j])) for i in range(4) for j in range(i + 1, 4)]
-    gens += [rep(mul(FV[i], FV[j])) for i in range(4) for j in range(i + 1, 4)]
-    gens.append(rep(sc(UNIT, H)))
+    gens = [blocks(mul(EV[i], EV[j])) for i in range(4) for j in range(i + 1, 4)]
+    gens += [blocks(mul(FV[i], FV[j])) for i in range(4) for j in range(i + 1, 4)]
+    gens.append(blocks(sc(UNIT, H)))
+    ok = len(gens) == 13 and all(g is not None for g in gens)
     elems = []
     for (g, par) in WORDS:
         elems.append(gens[g] if par < 0 else mcomm(gens[g], elems[par]))
-    ok = len(gens) == 13 and len(elems) == 127 and all(block_diagonal(x) for x in elems)
-    ok = ok and all(elems[n][i][j] == ZQ - elems[n][j][i].conj() for n in (12, 40, 126) for i in range(16)
-                    for j in range(16))
+    ok = ok and len(elems) == 127
+    ok = ok and all(blk[i][j] == ZQ - blk[j][i].conj() for n in (12, 40, 126) for blk in elems[n]
+                    for i in range(8) for j in range(8))
     rank = GA.rank_of_vectors([real_vector(x) for x in elems])
-    ev = [i for i in range(16) if PARITY[i] == 0]
-    od = [i for i in range(16) if PARITY[i] == 1]
-    tr = [(sum((g[i][i] for i in ev), ZQ), sum((g[i][i] for i in od), ZQ)) for g in gens]
-    ok = ok and rank == 127 and len(ev) == 8 and len(od) == 8
+    tr = [tuple(sum((blk[i][i] for i in range(8)), ZQ) for blk in g) for g in gens]
+    ok = ok and rank == 127 and len(EVI) == 8 and len(ODI) == 8
     ok = ok and all(t == (ZQ, ZQ) for t in tr[:12]) and tr[12] == (QI(0, F(7, 4)), QI(0, F(7, 4)))
     # the twelve bivectors alone close: every commutator of two of them is in their span
     twelve = [real_vector(g) for g in gens[:12]]

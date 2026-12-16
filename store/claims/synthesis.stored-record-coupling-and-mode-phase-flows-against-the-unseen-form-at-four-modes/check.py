@@ -321,14 +321,20 @@ def check_products_of_vectors_of_the_eight_self_adjoint_generators_stay_at_or_be
             if c:
                 y = GA.add(y, GA.scal(F(c), g))
         vectors.append((y, sum(F(c) * F(c) for c in coeffs)))
-    # coefficients of a vector of the ideal: s_I^dagger psi = (a1 + a2 I_4) P_0, read off the scalar parts
+    # coefficients of a vector psi = sum_I (a1 + a2 I_4) s_I of the ideal.  The blade e_I (the product of the
+    # e_i, i in I) occurs in s_I and in no other s_J (a blade of s_J is odd exactly in the modes of J), so the
+    # coefficient is read off that blade and off the blade I_4 e_I
     patterns = [subset for k in range(FOUR + 1) for subset in combinations(range(FOUR), k)]
     basis = {subset: prod(sq, *([v[i] for i in subset] + [p0])) for subset in patterns}
-    minus_i4 = GA.neg(i4)
+    ok = ok and all(sum(subset in basis[other] for other in patterns) == 1 for subset in patterns)
+    lead = {}
+    for subset in patterns:
+        (blade, sign), = prod(sq, i4, {subset: F(1)}).items()
+        lead[subset] = (basis[subset][subset], blade, sign * basis[subset][subset])
 
     def coefficient(subset, psi):
-        x = prod(sq, dagger(basis[subset], sq), psi)
-        return (16 * scalar(x), 16 * scalar(prod(sq, minus_i4, x)))
+        c_re, blade_im, c_im = lead[subset]
+        return (psi.get(subset, F(0)) / c_re, psi.get(blade_im, F(0)) / c_im)
 
     def times(a, b):
         return (a[0] * b[0] - a[1] * b[1], a[0] * b[1] + a[1] * b[0])
@@ -358,7 +364,13 @@ def check_products_of_vectors_of_the_eight_self_adjoint_generators_stay_at_or_be
         val = modulus2(a) / (32 * norm)
         ok = ok and 0 <= val <= F(1, 32)
         if word == (0, 1):
-            # the same by the algebra, once: the reversion pairing of g P_0 with itself, the value on g P_0 g^-1
+            # the same by the algebra, once: the expansion in the s_I, the reversion pairing of g P_0 with
+            # itself, the value on g P_0 g^-1
+            rebuilt = {}
+            for subset in patterns:
+                a1, a2 = phi[subset]
+                rebuilt = GA.add(rebuilt, GA.scal(a1, basis[subset]), GA.scal(a2, prod(sq, i4, basis[subset])))
+            ok = ok and rebuilt == psi
             image = GA.scal(1 / norm, prod(sq, g, p0, GA.reverse(g)))
             ok = ok and prod(sq, GA.reverse(psi), psi) == {} and scalar(prod(sq, piplus, image)) == val
             ok = ok and image == GA.scal(1 / norm, prod(sq, psi, dagger(psi, sq)))
@@ -368,7 +380,11 @@ def check_products_of_vectors_of_the_eight_self_adjoint_generators_stay_at_or_be
     ok = ok and all(SIXTEENTH - 2 * val >= 0 for val in values) and scalar(prod(sq, GA.sub(ONE, GA.scal(F(2), piplus)), piplus)) == F(-1, 16)
     # the quartic rotation exceeds one half: (1 + 2 C S)/32
     t4 = GA.sub(prod(sq, v[0], v[1], v[2], v[3]), prod(sq, w[3], w[2], w[1], w[0]))
+    ok = ok and dagger(t4, sq) == GA.neg(t4) and prod(sq, t4, t4, t4) == GA.neg(t4)
+    ok = ok and prod(sq, t4, p0) == full and prod(sq, t4, full) == GA.neg(p0)
+    ok = ok and prod(sq, t4, t4) == GA.neg(GA.add(prod(sq, *on), p0))
     u4 = rotation(sq, t4, F(3, 5), F(4, 5))
+    ok = ok and prod(sq, u4, dagger(u4, sq)) == ONE
     ok = ok and scalar(prod(sq, piplus, u4, p0, dagger(u4, sq))) == F(49, 800)
     # the record coupling reaches the whole of the idempotent of s_14 - s_23 (value 1/16)
     t = record_generator(sq, v, w, on)
@@ -401,11 +417,12 @@ def check_products_of_vectors_of_the_eight_self_adjoint_generators_stay_at_or_be
     GA.check("(iv) in Cl(5,7): the eight elements e_j, I_4 f_j are self-adjoint, of square 1, anticommuting and "
              "fixed by the reversion; P_0 is null for the reversion pairing and s_{} + s_1234 is not; for seven "
              "products g of six sample vectors, g~ g is the product of the squares, g P_0 has squared norm that "
-             "product and is null (the quadric of its sixteen coefficients vanishes; for one product of two "
-             "vectors also by the algebra), and the value of the idempotent of s_{} + s_1234 on g P_0 g^-1 is 1/32, "
+             "product and is null (the quadric of its sixteen coefficients, read off the blades e_I and I_4 e_I, "
+             "vanishes; for one product of two vectors the expansion and the pairing also by the algebra), and the value of the idempotent of s_{} + s_1234 on g P_0 g^-1 is 1/32, "
              "1/224, 5/1568, 29/3136, 1/56, 1/32 (the phase turn 3 + 4 I_4 e1 f1 of one mode) and 0 "
              "(an odd product), never above 1/32; the functional with density 1 - 2 Pi_+ is non-negative on them and -1/16 on Pi_+; the "
-             "quartic rotation at (3,4,5) gives 49/800 and the record coupling gives 1/16 on the idempotent of "
+             "quartic element T_4 has T_4^dagger = -T_4, T_4^3 = -T_4, T_4 s_{} = s_1234, T_4 s_1234 = -s_{}, T_4^2 minus the two extreme strings, its "
+             "rotation at (3,4,5) is unitary and gives 49/800 and the record coupling gives 1/16 on the idempotent of "
              "s_14 - s_23, which is the image of Pi_+ under e1 e4; Pi_- is the image of Pi_+ under e1 (I_4 f1); the reverse of each of "
              "the sixteen atoms of a skew flag is the opposite atom", ok)
     return ok

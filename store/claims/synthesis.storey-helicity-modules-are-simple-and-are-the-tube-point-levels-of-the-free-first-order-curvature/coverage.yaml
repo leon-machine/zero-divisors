@@ -17,7 +17,7 @@ functions:
   check_lowest_level_of_each_tube_point_space_against_the_two_kinds_of_rotation:
     kind: complete
     clauses:
-    - '(iii)(3), (vi): for t = I4 and -I4, both signs and the three cyclic triples, lambda(e_i e_j + eps e_k e_-) applied to C_t v as an identity of rational fields, for a basis v of the constants over span{1, I4} (five at weight 3, three at weight 2): all vanish exactly when t eps = -I4'
+    - '(iii)(3), (vi): for t = I4 and -I4, both signs and the three cyclic triples, lambda(e_i e_j + eps e_k e_-) applied to C_t v as an identity of rational fields, for a basis v of the constants over span{1, I4} (five at weight 3, three at weight 2): all vanish exactly when t eps = -I4; the operator on rational fields is tied to the lambda of the homomorphism check: for nine bivectors B and one polynomial field W at each weight, lambda(B)(q W) with q = Q(x - I4 e0) computed by both codings agrees and is not zero'
     omits: 'the products of the basis with I4 follow by antilinearity of C_t and are not run'
   check_polynomial_solutions_generation_slice_data_and_the_casimir_values:
     kind: sampled

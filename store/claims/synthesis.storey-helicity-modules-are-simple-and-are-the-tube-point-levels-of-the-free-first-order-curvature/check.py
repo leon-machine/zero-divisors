@@ -754,23 +754,34 @@ def check_dictionary_between_the_bivectors_of_the_completion_and_the_field_gener
 
 def check_lowest_level_of_each_tube_point_space_against_the_two_kinds_of_rotation():
     """lambda(e_i e_j + eps e_k e_-), (i, j, k) cyclic, on the lowest level C_t(constants): it vanishes exactly
-    for (t, eps) = (-I4, +1) and (+I4, -1), at both weights, on a basis of the constants over span{1, I4}."""
+    for (t, eps) = (-I4, +1) and (+I4, -1), at both weights, on a basis of the constants over span{1, I4}. The
+    operator on rational fields used here is tied to the operator lambda of the homomorphism check: on a
+    polynomial field W and the polynomial q = Q(x - I4 e0), q^0 lambda(B)(q W) computed both ways agree."""
     premise(TUBE_ID)
     premise(STOREY_ID)
     expected = {(1, 1): False, (1, -1): True, (-1, 1): True, (-1, -1): False}
     got = {}
     ok = True
+    q_test = shift_time(QP, I4)
     for s in HELICITIES:
+        W = _test_fields(s)[-1]
+        for (i, j, k) in CYCLIC:
+            for B in (m6(G6[i], G6[j]), m6(G6[k], G6[EM]), add(m6(G6[i], G6[j]), scal(-3, m6(G6[k], G6[EM])))):
+                ok = ok and fzero(fsub(rat_lam(B, W, q_test, -1), lam(B, fpmul(q_test, W))))
+                ok = ok and not fzero(lam(B, fpmul(q_test, W)))
         vals = value_basis(s)
         half = vals[:len(vals) // 2]
         for sgn in TUBE:
             images = [cayley(v, 0, sgn) for v in half]
+            killed = {1: 0, -1: 0}
+            for (i, j, k) in CYCLIC:
+                for (num, q, pw) in images:
+                    rot = rat_lam(m6(G6[i], G6[j]), num, q, pw)
+                    tra = rat_lam(m6(G6[k], G6[EM]), num, q, pw)
+                    killed[1] += fzero(fadd(rot, tra))
+                    killed[-1] += fzero(fsub(rot, tra))
             for eps in (1, -1):
-                killed = 0
-                for (i, j, k) in CYCLIC:
-                    B = add(m6(G6[i], G6[j]), scal(eps, m6(G6[k], G6[EM])))
-                    killed += sum(fzero(rat_lam(B, num, q, pw)) for (num, q, pw) in images)
-                allz = killed == len(CYCLIC) * len(images)
+                allz = killed[eps] == len(CYCLIC) * len(images)
                 if (sgn, eps) in got:
                     ok = ok and got[(sgn, eps)] == allz
                 got[(sgn, eps)] = allz
