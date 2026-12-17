@@ -1,0 +1,9 @@
+synthesis.washout-of-b-minus-l-by-heavy-singlet-exchange-at-low-energy-in-a-thermal-plasma (version 1): Change of B - L by heavy-singlet exchange at low energy in a thermal plasma
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_heavy_line_between_vertices_of_one_chirality_and_the_contact_coefficient
+  pass  check.py::check_squared_amplitudes_scalar_part_of_the_chiral_product_and_the_doublet_sum
+  pass  check.py::check_kinetic_bookkeeping_by_enumeration_of_every_process
+  pass  check.py::check_rational_coefficients_of_cross_sections_reaction_densities_and_the_damping_rate
+  pass  check.py::check_enclosure_of_the_temperature_and_the_bound_at_the_stored_cap
+all 5 checks passed
+exit 0
