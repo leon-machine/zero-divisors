@@ -390,7 +390,7 @@ Thread 6, the matter asymmetry.
 
 ## Decisions waiting for Leon
 
-From day 4 (pull request "Daily run 2026-12-17"; answer in a comment there):
+From day 4 (pull request #92, "Daily run 2026-12-17"; answer in a comment there):
 1. Einstein record: reword the attack item of 30 November (the first-order translation is computed; what is
    needed is the step from a translation to a signal, and the cone). Recommendation: yes.
 2. Hypothesis (DL) in the stored delay-maps result: add that polarisations are compared through the null
@@ -564,3 +564,7 @@ without comments; #89, open on 15 December) are in their reports.
   loaded; compare with the first gate round before asking for a change.
 - Day 4: a referee's "add a derivation or add a pin" is answered with the derivation or a qualification in the
   fix round: a pin added after review brings a cone no referee has read.
+- Day 4's pull request is #92, branched from main (the pull requests of days 1 to 3 were merged on
+  16 December; the note above on stacking #91 on #90 is spent). If #92 is still open at the next run, branch
+  from its head and say "Stacked on #92: merge that first"; if it is merged or closed, branch from main.
+- `tp build` needs `--author leon` (without it the people checks report E602 and the build exits 1).
