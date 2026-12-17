@@ -64993,6 +64993,31 @@
   "status": "proved",
   "version": 1
  },
+ "synthesis.reflections-and-the-reciprocal-on-the-tube-point-spaces-of-the-free-first-order-curvature": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "idea, direction and review",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "b0d3c30703043ae2",
+  "ledger": null,
+  "parts": {
+   "checks": "a8fc6517e6d1a1b2",
+   "proofs": "64d300a3401e4bf2",
+   "rest": "d3b65c89b700e77b",
+   "statement": "d8f3687382a3bbdc"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.regge-wheeler-gauge-reached-uniquely-and-algebraically-for-l-at-least-two": {
   "assumes": [],
   "credit": [
@@ -69024,6 +69049,56 @@
   },
   "status": "proved",
   "version": 3
+ },
+ "synthesis.washout-of-b-minus-l-by-heavy-singlet-exchange-at-low-energy-in-a-thermal-plasma": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "idea, direction and review",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "13f653cc7b510576",
+  "ledger": null,
+  "parts": {
+   "checks": "10674fbca4d35fd1",
+   "proofs": "7fe90ced78c0f449",
+   "rest": "d3b65c89b700e77b",
+   "statement": "6fec3857360267b1"
+  },
+  "status": "proved",
+  "version": 1
+ },
+ "synthesis.wave-of-the-two-free-directions-crossing-a-plane-fronted-field-at-first-order": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "idea, direction and review",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "69bbd3b463a842c6",
+  "ledger": null,
+  "parts": {
+   "checks": "b6e5b4bd2008e292",
+   "proofs": "591ef6daf2f29336",
+   "rest": "36880587349d3e5c",
+   "statement": "4bafdc8656f79853"
+  },
+  "status": "proved",
+  "version": 1
  },
  "synthesis.weak-factor-rotor-lattice-strong-coupling-area-law": {
   "assumes": [],

@@ -1,0 +1,11 @@
+synthesis.reflections-and-the-reciprocal-on-the-tube-point-spaces-of-the-free-first-order-curvature
+  check_conjugation_table_of_the_two_reflections: 1 of 8 sampled perturbations survive (8 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 615 col 29: 1 -> 2   W = fadd(*[fscal(i + 1, V) for i, V in enumerate(_test_fields(s))])      # a generic field of degree
+  check_reflections_exchange_the_two_tube_point_spaces_on_levels_zero_to_two: 1 of 8 sampled perturbations survive (26 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 631 col 30: 1 -> 2   picks = {0: ((0, 1), (3, -1)), 1: ((5, 1), (15, -1)), 2: ((0, 1),)}
+  check_reciprocal_keeps_each_tube_point_space_on_the_lowest_level: 0 of 8 sampled perturbations survive (9 literals; 8 killed by an exception, not an assert) ok
+  check_reciprocal_on_level_one_samples: 2 of 8 sampled perturbations survive (10 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 687 col 16: 15 -> 16   pick = {2: (15, 1), 1: (5, -1)}
+   *survives  line 687 col 28: 5 -> 6   pick = {2: (15, 1), 1: (5, -1)}
+  check_forms_under_the_reflections_and_the_compact_generators_on_the_lowest_level: 0 of 8 sampled perturbations survive (14 literals; 8 killed by an exception, not an assert) ok
+exit 0
