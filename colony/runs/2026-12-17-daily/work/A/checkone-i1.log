@@ -1,0 +1,9 @@
+synthesis.wave-of-the-two-free-directions-crossing-a-plane-fronted-field-at-first-order (version 1): A wave of the two free directions across a plane-fronted field, at first order
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_first_order_symbol_is_symmetric_and_scales_the_outgoing_free_directions
+  pass  check.py::check_einstein_cross_term_is_minus_the_square_of_k_dot_l_times_the_identity
+  pass  check.py::check_curvature_squared_cross_term_is_trace_free_on_the_cone_plus_a_front_term
+  pass  check.py::check_on_the_cone_displacements_and_rotation_parts_of_either_leg_change_nothing
+  pass  check.py::check_off_the_cone_the_plane_fronted_leg_changes_the_pairing_by_a_multiple_of_the_square_of_p
+  pass  check.py::check_equation_along_the_front_pole_part_and_the_logarithmic_profile
+all 6 checks passed

@@ -1,0 +1,31 @@
+functions:
+  check_first_order_symbol_is_symmetric_and_scales_the_outgoing_free_directions:
+    kind: complete
+    clauses:
+    - '(i): the eps coefficient of the Einstein map of id + eps M e^{p.x} equals E_p[-(M + M^T)] on the sixteen unit maps and the ten momenta e_i, e_i + e_j (both sides are linear in M and quadratic forms in p, so this is the identity); at four momenta, three off the cone, n_+'' and n_x'' are trace-free, annihilate p and k, have pairings 2, 2, 0 and E_p[n''] = (Q(p)/2) n''; Q(p) = Q(q) + 2 lambda k.l; Reading: the bilinear stress of null dust along k pairs to zero with the outgoing directions at the four momenta; one exact instance of another identification of the free directions (a rotation with entries 7/25, 24/25)'
+    omits: 'the symmetry of E_p for the pairing is checked on one pair of symmetric maps at four momenta; in general it is the proof''s'
+  check_einstein_cross_term_is_minus_the_square_of_k_dot_l_times_the_identity:
+    kind: complete
+    clauses:
+    - '(ii): at k = e_0 + e_3, l = e_0 - e_3 the pairings of the bilinear part of the second order of the Einstein map with n_+, n_x are -(k.l)^2 delta and those with the symmetrised m_j k and with P_k are zero, at the ten points 0, +-e_i, e_i + e_j of (q_1, q_2, lambda), which fix a polynomial of total degree two; with the outgoing directions the value -(k.l)^2 id at three further momenta with k.l = 4, 6, 2'
+    omits: 'the bound on the degree, the expansion of the outgoing directions in the fixed maps and the reduction of a general configuration to this one are the proof''s'
+  check_curvature_squared_cross_term_is_trace_free_on_the_cone_plus_a_front_term:
+    kind: complete
+    clauses:
+    - '(iii): the paired curvature-squared cross term equals the stated expression on the grid q_1, q_2 in {-3..3}, lambda in {0, 1, -2} (degrees at most 6, 6, 2); it is symmetric and annihilates p at each grid point; pinned values on the cone at three momenta and one value off the cone'
+    omits: 'the bound on the degrees and the reduction of a general configuration are the proof''s'
+  check_on_the_cone_displacements_and_rotation_parts_of_either_leg_change_nothing:
+    kind: sampled
+    clauses:
+    - '(iv): at one momentum on the cone a displacement and an antisymmetric part on each leg leave Einstein''s pairing at -(k.l)^2 id; the curvature symbol of a displacement vanishes; two wave legs off the free directions give a pairing that is not a multiple of the identity'
+    omits: 'one momentum, two displacement vectors and one antisymmetric map; the general statement for Einstein''s term is not proved here (the stored second-order result states it and is not used)'
+  check_off_the_cone_the_plane_fronted_leg_changes_the_pairing_by_a_multiple_of_the_square_of_p:
+    kind: sampled
+    clauses:
+    - '(iv): at two momenta off the cone a displacement and an antisymmetric part of the plane-fronted leg change Einstein''s pairing by Q(p) times a matrix that is the same at both; a displacement of the wave leg changes nothing at one of them; the bilinear Einstein term annihilates p there'
+    omits: 'two values of lambda at one q; one displacement vector and one antisymmetric map'
+  check_equation_along_the_front_pole_part_and_the_logarithmic_profile:
+    kind: sampled
+    clauses:
+    - '(v), (vii): at three momenta the curvature-squared pairing is affine in lambda with slope -(1/2)(k.l)^3 Q(q) times the identity, and for a polynomial X_0 with chi = X_0'' - lambda_0 X_0 the stated A solves the equation along the front entry by entry; for the logarithmic profile at three points the fourth-derivative map is trace-free and half of it has eigenvalues of size 24/|b|^4, and both of its entries equal the closed form in z^-4'
+    omits: 'one polynomial X_0; uniqueness of the retarded solution, the bound of (vi) for a thin front and the translation reading are the proof''s'
