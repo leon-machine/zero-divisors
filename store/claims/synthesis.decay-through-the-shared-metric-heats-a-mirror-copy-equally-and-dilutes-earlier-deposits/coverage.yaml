@@ -1,0 +1,21 @@
+functions:
+  check_share_lemma_for_decoupled_radiation_sectors:
+    kind: sampled
+    clauses:
+    - '(i) u_1 = kappa u_2 coefficient by coefficient for two sources and two rate functions (one constant, one time-dependent), kappa = 21/5, to the truncation order of exact power series in t'
+    - '(i) with unequal contents at the start the difference u_1 - kappa u_2 keeps its first value 3/5; the densities for a^4 = (1 + t/2)^4 have ratio kappa as series'
+    - '(ii) the uniqueness step on an exact stepped system whose rate depends on the sector''s own density: equal parameters and data give equal densities; a coupling ratio 1/5 gives a share below 1/25; unequal data stay unequal'
+    omits: 'sampled sources, rates and one stepped system; the statement for every scale factor, source and rate is the proof''s one-line identity and the uniqueness theorem for ordinary differential equations; hypotheses (G) and (T) are not tested'
+  check_mirror_share_and_the_stored_cap:
+    kind: complete
+    clauses:
+    - '(ii) Delta N_eff at xi = 1 between 7.447 and 7.448 from the stored bracket of (8/7)(11/4)^(4/3); the factors 24.8 to 24.9 and 14.8 to 14.9; the deposit 3/(4 Y_B) between 8.6e9 and 8.7e9 against the stored window'
+    - '(iii) the rate ratio between 0.04028 and 0.04029 with 0.448^4 below and 0.449^4 above; 0.0671 to 0.0672 for the value 0.5; the coupling ratio between 0.2006 and 0.2008'
+    omits: 'that the mirror''s content and parameters equal this tower''s is the cited theorem with the common ceiling coupling premise, touched and not recomputed; the cap 0.3 and Y_B = 8.7e-11 are literals transcribed from the cited results; the literature''s rate formulas quoted in the proof are not used'
+  check_dilution_of_a_charge_deposited_on_the_stage:
+    kind: complete
+    clauses:
+    - '(iv) the Fermi-ball relation rho = (3/4) n k per species, equal filling as the least energy on a grid of twenty pairs, the fourth-power form of n_max and the factor T/(4 Mbar^2 H_e^2)'
+    - '(iv) e^77 < X_1 < e^78 at T = 1e8 GeV and e^13 < X_2 < e^14 at T = 1e10 GeV, H_e = 1e13 GeV, with the stored reduced Planck mass, g = 116, g_d = 48, H_d = 1.5e14 GeV, Y_B = 8.7e-11; the monotone dependence on T, H_d and H_e as exact scalings'
+    omits: 'the inputs H_d, H_e, T are literals (ranges the standard formulas give for the stage in view, not derived here); hypotheses (Q) and (O) are not tested; convexity is checked on a grid for two species and is the proof''s for g_d species; interacting carriers are not treated'
+untouched_premises: {}
