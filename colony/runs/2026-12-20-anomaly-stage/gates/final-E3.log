@@ -1,0 +1,29 @@
+## lint
+synthesis.decay-through-the-shared-metric-heats-a-mirror-copy-equally-and-the-stage-dilutes-earlier-deposits  (store/claims/synthesis.decay-through-the-shared-metric-heats-a-mirror-copy-equally-and-the-stage-dilutes-earlier-deposits)
+  I400  check_dilution_of_a_charge_deposited_on_the_stage: pass in 0.05 s
+  I400  check_mirror_share_and_the_stored_cap: pass in 0.04 s
+  I400  check_share_lemma_for_decoupled_radiation_sectors: pass in 0.04 s
+tp lint: 1 entities, 3 check functions run; 0 error(s), 0 warning(s), 3 info; 0.2 s
+## checkone
+synthesis.decay-through-the-shared-metric-heats-a-mirror-copy-equally-and-the-stage-dilutes-earlier-deposits (version 1): Decay through the shared metric: equal mirror share; earlier deposits diluted by the stage
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_share_lemma_for_decoupled_radiation_sectors
+  pass  check.py::check_mirror_share_and_the_stored_cap
+  pass  check.py::check_dilution_of_a_charge_deposited_on_the_stage
+all 3 checks passed
+## mutants
+synthesis.decay-through-the-shared-metric-heats-a-mirror-copy-equally-and-the-stage-dilutes-earlier-deposits
+  check_share_lemma_for_decoupled_radiation_sectors: 0 of 8 sampled perturbations survive (111 literals; 8 killed by an exception, not an assert) ok
+  check_mirror_share_and_the_stored_cap: 3 of 8 sampled perturbations survive (62 literals; 5 killed by an exception, not an assert) ok
+   *survives  line 109 col 27: 10 -> 11   ok = ok and all(F(248, 10) < m / cap < F(249, 10) for m in (m_lo, m_hi))
+   *survives  line 114 col 30: 4 -> 5   ok = ok and F(2006, 10 ** 4) ** 2 < k_lo and k_hi < F(2008, 10 ** 4) ** 2
+   *survives  line 123 col 88: 25 -> 26   ok = ok and eps_equal / eps_cap == F(1000, 448) ** 4 and 24 < eps_equal / eps_cap < 25
+  check_dilution_of_a_charge_deposited_on_the_stage: 3 of 8 sampled perturbations survive (116 literals; 5 killed by an exception, not an assert) ok
+   *survives  line 156 col 36: 3 -> 4   for kb in (F(1), F(2), F(1, 3), F(5, 2), F(7)):
+   *survives  line 170 col 19: 10 -> 11   hd, he = F(15, 10) * 10 ** 14, F(10) ** 13
+   *survives  line 182 col 90: 0 -> 1   ok = ok and series.exp_bounds(4 * 13)[1] < x2_lo <= x2_hi < series.exp_bounds(4 * 14)[0]
+mutants exit 0
+## check4
+
+synthesis.decay-through-the-shared-metric-heats-a-mirror-copy-equally-and-the-stage-dilutes-earlier-deposits: 0 error(s), 0 other finding(s); check result: pass
+check4 exit 0

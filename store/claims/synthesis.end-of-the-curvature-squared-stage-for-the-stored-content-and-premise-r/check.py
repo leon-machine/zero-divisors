@@ -61,6 +61,10 @@ def check_decay_rate_of_the_stored_content_under_dr():
     ok = ok and F(70) ** 2 < gamma2(N0_HI, PI_LO) and gamma2(N0_LO, PI_HI) < F(75) ** 2
     # M/Gamma = 24 pi |b| = N0^2/(pi A_s): the number of radians of oscillation in one lifetime
     ok = ok and F(43, 10) * 10 ** 11 < N0_LO ** 2 / (PI_HI * AS) and N0_HI ** 2 / (PI_LO * AS) < F(45, 10) * 10 ** 11
+    # what is neglected during the stage: (Gamma/H_k)^2 = (3/N0) (pi A_s/N0^2)^2, Gamma/H_k about 5e-13
+    r2_hi = (3 / N0_LO) * (PI_HI * AS / N0_LO ** 2) ** 2
+    r2_lo = (3 / N0_HI) * (PI_LO * AS / N0_HI ** 2) ** 2
+    ok = ok and (F(5, 10 ** 13)) ** 2 < r2_lo and r2_hi < (F(6, 10 ** 13)) ** 2
     GA.check("decay under (DR): Gamma = 8 M^3/(192 pi Mbar^2) = M/(24 pi |b|), between 70 and 75 GeV for the "
              "stored content", ok)
     return ok
@@ -112,6 +116,8 @@ def check_temperature_against_the_stored_cap_in_each_reading():
     c_hi = tr4_over_mbar4(S_HI ** 2 / G_STAR, N0C_LO, PI_HI) * Mbar ** 4
     ok = ok and (F(20, 10) * 10 ** 8) ** 4 < c_lo and c_hi < (F(45, 10) * 10 ** 8) ** 4
     ok = ok and c_hi < (F(62, 100) * CAP) ** 4 and c_lo > (F(27, 100) * CAP) ** 4
+    # the density of (DR): rho_o = 3 Mbar^2 Hbar^2 with Hbar = 2/(3t) is (4/3) Mbar^2/t^2, not the mean 2 Mbar^2/t^2
+    ok = ok and 3 * F(2, 3) ** 2 == F(4, 3) and 3 * F(2, 3) != 3 * F(2, 3) ** 2
     # before H = Gamma: rho_o = (4/3) Mbar^2/t^2, a = K t^(2/3), (rho_r a^4)' = Gamma rho_o a^4 gives
     # rho_r = (3/5) Gamma t rho_o = (4/5) Gamma Mbar^2/t, so (T/T_r)^4 = (4/5)/(3 Gamma t) = 4/(15 Gamma t)
     ok = ok and F(3, 5) * F(4, 3) == F(4, 5) and F(4, 5) / 3 == F(4, 15)

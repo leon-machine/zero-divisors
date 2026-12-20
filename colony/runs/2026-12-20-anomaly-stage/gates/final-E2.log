@@ -1,0 +1,35 @@
+## lint
+synthesis.end-of-the-curvature-squared-stage-for-the-stored-content-and-premise-r  (store/claims/synthesis.end-of-the-curvature-squared-stage-for-the-stored-content-and-premise-r)
+  I400  check_decay_rate_of_the_stored_content_under_dr: pass in 0.19 s
+  I400  check_pivot_value_of_n0_from_the_matching_equation: pass in 1.99 s
+  I400  check_predicted_numbers_against_the_stored_record: pass in 0.04 s
+  I400  check_temperature_against_the_stored_cap_in_each_reading: pass in 0.13 s
+tp lint: 1 entities, 4 check functions run; 0 error(s), 0 warning(s), 4 info; 2.5 s
+## checkone
+synthesis.end-of-the-curvature-squared-stage-for-the-stored-content-and-premise-r (version 1): End of the curvature-squared stage for the stored content and Premise (R)
+  pass  check.py::check_decay_rate_of_the_stored_content_under_dr
+  pass  check.py::check_temperature_against_the_stored_cap_in_each_reading
+  pass  check.py::check_pivot_value_of_n0_from_the_matching_equation
+  pass  check.py::check_predicted_numbers_against_the_stored_record
+all 4 checks passed
+## mutants
+synthesis.end-of-the-curvature-squared-stage-for-the-stored-content-and-premise-r
+  check_decay_rate_of_the_stored_content_under_dr: 2 of 8 sampled perturbations survive (68 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 63 col 48: 2 -> 3   ok = ok and F(43, 10) * 10 ** 11 < N0_LO ** 2 / (PI_HI * AS) and N0_HI ** 2 / (PI_LO * AS) < F(45, 1
+   *survives  line 66 col 13: 3 -> 4   r2_lo = (3 / N0_HI) * (PI_LO * AS / N0_HI ** 2) ** 2
+  check_temperature_against_the_stored_cap_in_each_reading: 3 of 8 sampled perturbations survive (183 literals; 5 killed by an exception, not an assert) ok
+   *survives  line 92 col 19: 94 -> 95   ok = ok and (F(94, 10) * CAP) ** 4 < t_lo and t_hi < (F(99, 10) * CAP) ** 4
+   *survives  line 108 col 18: 4 -> 5   lowest = tgp4(4, N0_HI, PI_LO)
+   *survives  line 117 col 86: 4 -> 5   ok = ok and (F(20, 10) * 10 ** 8) ** 4 < c_lo and c_hi < (F(45, 10) * 10 ** 8) ** 4
+  check_pivot_value_of_n0_from_the_matching_equation: 1 of 8 sampled perturbations survive (20 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 208 col 65: 2 -> 3   g_lo, g_hi = matching(POINTS[1], F(N_SCAL // 2), F(N_SCAL // 2))
+  check_predicted_numbers_against_the_stored_record: 4 of 8 sampled perturbations survive (91 literals; 4 killed by an exception, not an assert) ok
+   *survives  line 230 col 54: 2 -> 3   ok = ok and F(-70, 100000) < -2 / N0_LO ** 2 and -2 / N0_HI ** 2 < F(-67, 100000)
+   *survives  line 236 col 22: 10 -> 11   ok = ok and F(32, 10) < (ns_new - ns_hi) / sig_new and (ns_new - ns_lo) / sig_new < F(35, 10)
+   *survives  line 239 col 58: 593 -> 594   ok = ok and F(575, 100) * 10 ** 9 < b_lo and b_hi < F(593, 100) * 10 ** 9
+   *survives  line 244 col 76: 100 -> 101   ok = ok and ns_obs - 3 * sig < nc_lo and (ns_obs - nc_lo) / sig < F(75, 100)
+mutants exit 0
+## check4
+
+synthesis.end-of-the-curvature-squared-stage-for-the-stored-content-and-premise-r: 0 error(s), 0 other finding(s); check result: pass
+check4 exit 0

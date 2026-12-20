@@ -1,0 +1,37 @@
+## lint
+synthesis.curvature-squared-stage-of-the-anomaly-corrected-equation-at-negative-free-coefficient  (store/claims/synthesis.curvature-squared-stage-of-the-anomaly-corrected-equation-at-negative-free-coefficient)
+  I400  check_free_term_in_the_hubble_rate_and_the_stable_sign: pass in 0.06 s
+  I400  check_oscillating_phase_amplitude_law_and_mean_expansion: pass in 0.14 s
+  I400  check_spectrum_under_sr_by_the_stored_criterion_and_the_coefficient_from_the_stored_amplitude: pass in 0.21 s
+  I400  check_square_root_variable_and_the_lyapunov_function: pass in 0.12 s
+  I400  check_stage_identity_barriers_and_efold_bounds: pass in 0.21 s
+tp lint: 1 entities, 5 check functions run; 0 error(s), 0 warning(s), 5 info; 1.0 s
+## checkone
+synthesis.curvature-squared-stage-of-the-anomaly-corrected-equation-at-negative-free-coefficient (version 1): Curvature-squared stage of the anomaly-corrected equation at negative free coefficient
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_free_term_in_the_hubble_rate_and_the_stable_sign
+  pass  check.py::check_square_root_variable_and_the_lyapunov_function
+  pass  check.py::check_stage_identity_barriers_and_efold_bounds
+  pass  check.py::check_oscillating_phase_amplitude_law_and_mean_expansion
+  pass  check.py::check_spectrum_under_sr_by_the_stored_criterion_and_the_coefficient_from_the_stored_amplitude
+all 5 checks passed
+## mutants
+synthesis.curvature-squared-stage-of-the-anomaly-corrected-equation-at-negative-free-coefficient
+  check_free_term_in_the_hubble_rate_and_the_stable_sign: 1 of 8 sampled perturbations survive (52 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 149 col 26: 1 -> 2   coshm = [F(0)] * (N + 1)
+  check_square_root_variable_and_the_lyapunov_function: 1 of 8 sampled perturbations survive (107 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 183 col 31: 3 -> 4   a = _scale_factor(H, F(3, 2))
+  check_stage_identity_barriers_and_efold_bounds: 4 of 8 sampled perturbations survive (192 literals; 4 killed by an exception, not an assert) ok
+   *survives  line 244 col 40: 4 -> 5   for (h0, hd0, M2, al, c, a0) in ((F(4), F(-1, 6) + F(1, 3456), F(1), F(0), F(0), F(1)),
+   *survives  line 246 col 69: 1 -> 2   (F(25, 4), F(-3, 8), F(9, 4), F(1, 7), F(2, 3), F(3, 2))):
+   *survives  line 262 col 96: 9 -> 10   ok = ok and _udot(F(0), Hh, 1, 0, 0) == 1 / (72 * Hh) and _udot(F(0), Hh, 1, F(1, 10 ** 9), F(1, 10 
+   *survives  line 275 col 76: 6 -> 7   ok = ok and slope(F(1, 200), Hh) < 0 and F(1, 200) / Hh ** 2 < F(1, 6)
+  check_oscillating_phase_amplitude_law_and_mean_expansion: 0 of 8 sampled perturbations survive (72 literals; 8 killed by an exception, not an assert) ok
+  check_spectrum_under_sr_by_the_stored_criterion_and_the_coefficient_from_the_stored_amplitude: 2 of 8 sampled perturbations survive (210 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 413 col 67: 1 -> 2   ok = ok and 1 < ratio_Q < 1 + 1 / N0 and 1 < ratio_F < 1 + 1 / N0
+   *survives  line 424 col 17: 50 -> 51   for N0 in (F(50), F(54), F(60)):
+mutants exit 0
+## check4
+
+synthesis.curvature-squared-stage-of-the-anomaly-corrected-equation-at-negative-free-coefficient: 0 error(s), 0 other finding(s); check result: pass
+check4 exit 0

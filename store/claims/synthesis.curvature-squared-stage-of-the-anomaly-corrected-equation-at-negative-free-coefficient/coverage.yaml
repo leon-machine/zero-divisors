@@ -3,6 +3,7 @@ functions:
     kind: sampled
     clauses:
     - '(i) the stored scalar 6(addot/a + H^2) on the Robertson-Walker gauge field at three rational instants'
+    - '(iv) the relation between the derivative of the equation and its trace holds with C/a^4 nonzero and no term for it in the trace (the same series identity as the next clause)'
     - '(i) H R'' - R^2/12 + H^2 R = 6 H H'''' + 18 H^2 H'' - 3 H''^2 and the relation between the derivative of the equation and its trace, as identities of truncated series for two scale factors with ten arbitrary rational Taylor coefficients'
     - '(i) b R'''' = Mbar^2 R solved by cos(M t) exactly when b M^2 = -Mbar^2 and by cosh when b mu^2 = +Mbar^2, to the truncation order'
     - '(i) the stored quadratic of clause (iv) at b < 0: negative at 1/2 + alpha/(12 b), positive at 1/2; the stored instance p = 1/3'
@@ -11,6 +12,7 @@ functions:
     kind: sampled
     clauses:
     - '(ii) the stored equation times M^2/(3 Mbar^2) equals 4 w^3 times the oscillator equation minus the radiation term, for arbitrary series w, with and without alpha and C; the sign of the linear term for b > 0'
+    - '(ii) the same identity for L - alpha M^2 w^6/(12 Mbar^2) with alpha nonzero; its potential stationary at w^4 = Mbar^2/(2 alpha) with value M^2 w^2/12'
     - '(ii) L'' + 3 w^2 w''^2 = w'' times the oscillator equation; along three exact series solutions L = H''^2/(8H) + M^2 H/8 has L'' = -(3/4) H''^2; one value of L pinned'
     omits: 'boundedness and convergence to the flat field are the proof''s (LaSalle); the saddle for b > 0 is checked only through the linear rate mu/2'
   check_stage_identity_barriers_and_efold_bounds:
@@ -23,8 +25,8 @@ functions:
   check_oscillating_phase_amplitude_law_and_mean_expansion:
     kind: complete
     clauses:
-    - '(iv) the resonant coefficient -3/8 of 3 w^2 w'' for w = A cos(theta), equal to the Lyapunov rate from the mean 1/32; A^2 = 4/(3t); mean H = 2/(3t), mean H^2 = 2/(3 t^2); R = -3 A^2 M sin(2 theta); the correction -(3/16) A^3 sin(3 theta)'
-    omits: 'the validity of first-order averaging (no error bound) and the three floating-point numbers of clause (iv) (0.386, -1.1437, the fall of the radiation share) are not checked; the statement that under (A) nothing damps the oscillation is argued in the proof'
+    - 'Reading, after the stage (argued in the entity): the resonant coefficient -3/8 of 3 w^2 w'' for w = A cos(theta), equal to the Lyapunov rate from the mean 1/32; A^2 = 4/(3t); mean H = 2/(3t), mean H^2 = 2/(3 t^2); R = -3 A^2 M sin(2 theta); the correction -(3/16) A^3 sin(3 theta)'
+    omits: 'the validity of first-order averaging (no error bound) and the three floating-point numbers of the Reading (0.386, -1.1437, the fall of the radiation share) are not checked; that the oscillating phase persists under (A) is argued in the entity'
   check_spectrum_under_sr_by_the_stored_criterion_and_the_coefficient_from_the_stored_amplitude:
     kind: sampled
     clauses:

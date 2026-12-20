@@ -173,7 +173,8 @@ def check_free_term_in_the_hubble_rate_and_the_stable_sign():
 def check_square_root_variable_and_the_lyapunov_function():
     """(ii): with H = w^2 and b = -Mbar^2/M^2 the stored equation times M^2/(3 Mbar^2) is
     4 w^3 [w'' + 3 w^2 w' + (M^2/4) w (1 - 2 alpha w^4)] - M^2 C/(3 a^4); for b = +Mbar^2/mu^2 the linear term
-    is -(mu^2/4) w; L = w'^2/2 + M^2 w^2/8 has L' + 3 w^2 w'^2 = w' (w'' + 3 w^2 w' + M^2 w/4); along an exact
+    is -(mu^2/4) w; L = w'^2/2 + M^2 w^2/8 has L' + 3 w^2 w'^2 = w' (w'' + 3 w^2 w' + M^2 w/4), and with alpha
+    L - alpha M^2 w^6/(12 Mbar^2) has the same derivative, its potential turning over at the root; along an exact
     series solution at alpha = C = 0, L = H'^2/(8H) + M^2 H/8 and L' = -(3/4) H'^2."""
     premise(ANOM)
     ok = True
@@ -197,6 +198,17 @@ def check_square_root_variable_and_the_lyapunov_function():
         L = _add(_sc(F(1, 2), _m(wd, wd)), _sc(M2 / 8, _m(w, w)))
         osc0 = _add(wdd, _sc(3, _m(w, w, wd)), _sc(M2 / 4, w))
         ok = ok and _zero(_sub(_add(_d(L), _sc(3, _m(w, w, wd, wd))), _m(wd, osc0)), ORD3)
+        # with alpha: L_alpha = L - alpha M^2 w^6/12 has L_alpha' + 3 w^2 w'^2 = w' (oscillator equation with alpha)
+        al = F(1, 7)
+        w6 = _m(w, w, w, w, w, w)
+        La = _sub(L, _sc(al * M2 / 12, w6))
+        osca = _add(osc0, _sc(-al * M2 / 2, _m(w, w, w, w, w)))
+        ok = ok and _zero(_sub(_add(_d(La), _sc(3, _m(w, w, wd, wd))), _m(wd, osca)), ORD3)
+    # the potential (1/8) w^2 - alpha w^6/12 (M = Mbar = 1) turns over at w^4 = 1/(2 alpha), where it is w^2/12
+    for (al, wm) in ((F(1, 32), F(2)), (F(8), F(1, 2))):
+        ok = ok and wm ** 4 == 1 / (2 * al)
+        ok = ok and F(1, 4) * wm - al * wm ** 5 / 2 == 0
+        ok = ok and F(1, 8) * wm ** 2 - al * wm ** 6 / 12 == wm ** 2 / 12
     # growth about the flat field for b > 0: w = exp(lam t) solves w'' = (mu^2/4) w exactly at lam = mu/2
     mu, lam = F(3), F(3, 2)
     ok = ok and lam * lam == mu * mu / 4
@@ -327,7 +339,7 @@ class Trig:
 
 
 def check_oscillating_phase_amplitude_law_and_mean_expansion():
-    """(iv): for w = A cos th, th' = M/2 (units M = 1): the term 3 w^2 w' is -(3/8) A^3 (sin th + sin 3 th), so
+    """Reading, after the stage (argued there; the coefficients are exact): for w = A cos th, th' = M/2 (units M = 1): the term 3 w^2 w' is -(3/8) A^3 (sin th + sin 3 th), so
     the resonance condition is A' = -(3/8) A^3, the same as the Lyapunov rate with mean(w^2 w'^2) = A^4/32;
     A^2 = 4/(3t); mean H = 2/(3t), mean H^2 = 2/(3 t^2), R = -(4/t) sin(2 th); first harmonic correction
     -(3/16) A^3 sin 3 th."""
