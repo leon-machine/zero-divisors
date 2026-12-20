@@ -29916,6 +29916,31 @@
   "status": "remark",
   "version": 1
  },
+ "note.synthesis.trace-anomaly-count-is-one-towers-and-the-doublets-coupling": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "drafting",
+    null
+   ]
+  ],
+  "hash": "2c325687c214f6f9",
+  "ledger": null,
+  "parts": {
+   "checks": "c3f5c97be96adb97",
+   "proofs": "2ced0a75ebab5a10",
+   "rest": "1b947957bf8107f4",
+   "statement": "49f985525a5ede26"
+  },
+  "status": "remark",
+  "version": 1
+ },
  "note.synthesis.two-orders-of-construction-ladder-and-switch": {
   "assumes": [],
   "credit": [
@@ -37116,18 +37141,23 @@
     "Claude Fable 5.2",
     "the sentence quoting the seeding floor restated (5.2e-4 -> 6.6e-4, still eleven orders at the floor); prediction, kill condition, threshold and status unchanged",
     6
+   ],
+   [
+    "Claude Fable 5.2",
+    "the requirement on whatever starts this tower's radiation field stated: a field of this tower, or the mirror's seeded temperature a datum of the descent; prediction, kill condition, threshold and status unchanged",
+    7
    ]
   ],
-  "hash": "48b9e27e2eea01d8",
+  "hash": "2480c8eb3ad4b953",
   "ledger": null,
   "parts": {
    "checks": "c3f5c97be96adb97",
    "proofs": "810492be45b734c1",
    "rest": "826b6ad9b83750df",
-   "statement": "f64fee7cb7137a68"
+   "statement": "01aa194d4ccff46d"
   },
   "status": "live",
-  "version": 6
+  "version": 7
  },
  "pred.no-gravitational-settling": {
   "assumes": [],

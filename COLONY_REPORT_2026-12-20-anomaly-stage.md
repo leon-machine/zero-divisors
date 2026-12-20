@@ -131,3 +131,28 @@ negative for adoption, with findings. About 1.3M subagent tokens before the fix 
   not to wait on a fetch.
 - Lint refuses proof text on a conjectured entity (E108): the derivation keeps its uses and drops `proof:`.
 - Renaming a new entity before the fix round, by the orchestrator, avoided two agents editing references to it.
+
+## Leon's decisions of 20 December 2026 (taken after the report; applied in the same pull request)
+
+1. The record of op.descent-state-and-spectrum: add "one costed standard mechanism, not adopted, with its
+   prices". Applied: a dated paragraph in "known", the three entities in its list, the source line.
+2. Entities: all three enter.
+3. The cold mirror as a requirement on any reheating agent: yes. Applied: pred.no-dark-radiation version 6 to 7
+   (a restatement: one sentence at the formal, technical and lay levels; prediction, kill condition, threshold
+   and status unchanged; no dependant pins it).
+4. The doublets' curvature coupling: note the tension only. Applied as a note (below); neither reading changed.
+5. The series' position on a stage before the radiation field: keep "no stage". The dating conjecture stands;
+   recorded in the open problem's paragraph.
+6. The four roles of the descent: add the attack item, decide nothing now. Applied.
+7. Hypothesis (G): stays a named hypothesis of the third entity. Nothing to apply.
+8. How the two towers of a reversal pair share the connection (the sign of the frozen point, or the discrete
+   element): open a problem. Applied: op.reversal-pair-shared-connection (dark-matter, substantial, open).
+9. The trace-anomaly result's count: add the scope sentence. Applied as a note,
+   note.synthesis.trace-anomaly-count-is-one-towers-and-the-doublets-coupling, commenting on that result, not as
+   an edit of it: the validator counts any change to a formal level as substantive (E206), and a version bump
+   for a scope remark would have had six dependants repinned for nothing. The note carries decisions 4 and 9.
+10. (SR) and (DR): stay named hypotheses. Nothing to apply.
+11. The newer value of the index: not imported. Recorded in the open problem's paragraph as not stored.
+
+After the decisions: store-wide layers 1 to 3, 0 errors, 0 warnings; build, layout, site and lock rebuilt; unit
+tests rerun. No status of any existing entity changed; no postulate, import or assumes edge added.

@@ -382,7 +382,7 @@ I213  transport.where-obstruction-lies-commuting-square
       only 17% of its 12 logical neighbours share its subject; most are in 'clifford-structure'
       fix:   check the subject; a bridging result may rightly stay where it is and carry a tag for the other side
 I305  store
-      this change touches 3 entities; 0 claims and 0 documents depend on them and need re-confirmation (the build marks a claim stale only when every derivation of it is broken)
+      this change touches 2 entities; 0 claims and 3 documents depend on them and need re-confirmation (the build marks a claim stale only when every derivation of it is broken)
 
 summary: 0 error(s), 0 warning(s), 129 information finding(s)
   I126      1  coverage records, store-wide
