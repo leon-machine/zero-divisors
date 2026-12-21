@@ -29916,6 +29916,31 @@
   "status": "remark",
   "version": 1
  },
+ "note.synthesis.trace-anomaly-count-is-one-towers-and-the-doublets-coupling": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "drafting",
+    null
+   ]
+  ],
+  "hash": "2c325687c214f6f9",
+  "ledger": null,
+  "parts": {
+   "checks": "c3f5c97be96adb97",
+   "proofs": "2ced0a75ebab5a10",
+   "rest": "1b947957bf8107f4",
+   "statement": "49f985525a5ede26"
+  },
+  "status": "remark",
+  "version": 1
+ },
  "note.synthesis.two-orders-of-construction-ladder-and-switch": {
   "assumes": [],
   "credit": [
@@ -37116,18 +37141,23 @@
     "Claude Fable 5.2",
     "the sentence quoting the seeding floor restated (5.2e-4 -> 6.6e-4, still eleven orders at the floor); prediction, kill condition, threshold and status unchanged",
     6
+   ],
+   [
+    "Claude Fable 5.2",
+    "the requirement on whatever starts this tower's radiation field stated: a field of this tower, or the mirror's seeded temperature a datum of the descent; prediction, kill condition, threshold and status unchanged",
+    7
    ]
   ],
-  "hash": "48b9e27e2eea01d8",
+  "hash": "2480c8eb3ad4b953",
   "ledger": null,
   "parts": {
    "checks": "c3f5c97be96adb97",
    "proofs": "810492be45b734c1",
    "rest": "826b6ad9b83750df",
-   "statement": "f64fee7cb7137a68"
+   "statement": "01aa194d4ccff46d"
   },
   "status": "live",
-  "version": 6
+  "version": 7
  },
  "pred.no-gravitational-settling": {
   "assumes": [],
@@ -52029,6 +52059,31 @@
   "status": "proved",
   "version": 3
  },
+ "synthesis.curvature-squared-stage-of-the-anomaly-corrected-equation-at-negative-free-coefficient": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "399dcffeb82a185c",
+  "ledger": null,
+  "parts": {
+   "checks": "19f91897002d3a8e",
+   "proofs": "00e2c8abd096a90d",
+   "rest": "36880587349d3e5c",
+   "statement": "e2eaf4716cee5ec0"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.curved-field-vacuum-polarisation-freedom-is-five-local-covariant-constants-of-which-one-is-transverse": {
   "assumes": [],
   "credit": [
@@ -52400,6 +52455,31 @@
   },
   "status": "proved",
   "version": 4
+ },
+ "synthesis.decay-through-the-shared-metric-heats-a-mirror-copy-equally-and-the-stage-dilutes-earlier-deposits": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "d0ba13dc3adfc208",
+  "ledger": null,
+  "parts": {
+   "checks": "bfbd80b085d28c0c",
+   "proofs": "8f3c2468135efcac",
+   "rest": "36880587349d3e5c",
+   "statement": "24330aeae0a924d6"
+  },
+  "status": "proved",
+  "version": 1
  },
  "synthesis.definite-side-rung-count-on-every-quarter-turn-lens-wall-is-the-level": {
   "assumes": [],
@@ -53094,6 +53174,31 @@
   },
   "status": "proved",
   "version": 4
+ },
+ "synthesis.end-of-the-curvature-squared-stage-for-the-stored-content-and-premise-r": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Fable 5.2",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "586db3aba41a58bf",
+  "ledger": null,
+  "parts": {
+   "checks": "81b3d2b63e0545b5",
+   "proofs": "4ba9c11d4814d821",
+   "rest": "2fb5ff3e36c13966",
+   "statement": "ed03ae5cd872a8f0"
+  },
+  "status": "conjectured",
+  "version": 1
  },
  "synthesis.euler-entropy-first-order-rate-on-local-patches": {
   "assumes": [],

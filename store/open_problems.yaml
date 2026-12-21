@@ -7738,7 +7738,7 @@
   kind: research
   difficulty: frontier
   status: reformulated
-  source: 'T07, successor problem (5); T16, successor problem (5); T17, open directions 5 and 10; maintainer decisions of 23 and 26 October; the results of 31 October; the results and Leon''s decisions of 1 November, including the premise question answered for the coupling and the pre-descent Kasner stage postulated; the deposit-state results and Leon''s decision of 1 November recording the spectrum as the deposit''s infrared datum; the criterion, ledger and Kasner scalar-sector results and Leon''s decision of 10 November keeping no mechanism; the slice-datum results and Leon''s decisions of 16 November'
+  source: 'T07, successor problem (5); T16, successor problem (5); T17, open directions 5 and 10; maintainer decisions of 23 and 26 October; the results of 31 October; the results and Leon''s decisions of 1 November, including the premise question answered for the coupling and the pre-descent Kasner stage postulated; the deposit-state results and Leon''s decision of 1 November recording the spectrum as the deposit''s infrared datum; the criterion, ledger and Kasner scalar-sector results and Leon''s decision of 10 November keeping no mechanism; the slice-datum results and Leon''s decisions of 16 November; the two-model and weight-zero results of 30 November; the curvature-squared stage, its prices and Leon''s decisions of 20 December'
   statement: >-
     As stored, the series has no mechanism for the measured primordial spectrum. With the descent at the
     origin and no inflationary stage, no mode at or below the pivot scale leaves the Hubble length after the
@@ -8034,6 +8034,45 @@
     (\claimref{synthesis.weight-zero-scalars-against-the-anomaly-weights-the-count-and-the-order-of-the-equation}).
     The position is unchanged: no mechanism, and the amplitude and index are free initial data of the
     descent on the present postulates.
+    Results and Leon's decisions of 20 December: one costed standard mechanism, not adopted. The stored
+    anomaly-corrected equation with its free coefficient $b$ negative and large has a stage of slowly
+    decreasing Hubble rate with an exit of de Sitter type, the curvature-squared stage of Starobinsky
+    (standard physics, transport-absent;
+    \claimref{synthesis.curvature-squared-stage-of-the-anomaly-corrected-equation-at-negative-free-coefficient},
+    given hypotheses (A) and (E) of the stored equation). It is the one stage in the store with such an
+    exit and no added field, and its start is free initial data that nothing in the series supplies. Given
+    the literature's spectrum as a named hypothesis (SR), the stored amplitude fixes $|b|$ between $5.75
+    \times 10^{9}$ and $5.93 \times 10^{9}$, and with the stored content the pivot has $N_{0}$ between
+    $53.8$ and $53.95$, $n_{s}$ between $0.9626$ and $0.9632$, about half a stored standard deviation
+    below the stored index, and $r = 0.0041$
+    (\claimref{synthesis.end-of-the-curvature-squared-stage-for-the-stored-content-and-premise-r},
+    conjectured, given (SR) and the literature's decay rates (DR) as named hypotheses). Its prices in
+    stored premises. (1) $b$ is a new free number, fitted to the amplitude; of nine stored scales and
+    counts listed before computing, none is within a factor of two (argued, not a stored result). (2)
+    Under (A) the radiation term has no source, so the stage joins a radiation field only through content
+    outside (A), the doublets at their stored tree-level coupling $\xi_{R} = 0$; that the oscillation
+    otherwise persists is argued. (3) The spectrum needs a state on the scalar direction of the
+    gravitational gauge field, outside Premise (TT). (4) With the doublets at $\xi_{R} = 0$ the radiation
+    field begins between $6.95 \times 10^{9}$ and $7.11 \times 10^{9}$ GeV, $9.4$ to $9.9$ times the cap
+    $7.3 \times 10^{8}$ GeV of Premise (R) with the untuned fit; with conformally coupled doublets it
+    begins below the cap, on a bracket that is not derived. (5) The decay acts through the one shared
+    gravitational gauge field, so a mirror copy receives an equal share, $T'/T = 1$ and $\Delta
+    N_{\mathrm{eff}} = 7.447$ against the cap $0.3$, on the stated hypotheses, among them that the
+    mirror's fields are present during the decay
+    (\claimref{synthesis.decay-through-the-shared-metric-heats-a-mirror-copy-equally-and-the-stage-dilutes-earlier-deposits}).
+    (6) A conserved number carried by free fermions and deposited $26$ or more e-folds before the end of
+    such a stage, or $5$ or more given a mean density falling as $a^{-3}$ after it, cannot be the record's
+    at the stated inputs; so the event that deposits the charges cannot sit at the origin of a stage of
+    this kind (the same result, clause (iv)). Prices (5) and (6) bind any mechanism with an exit of de
+    Sitter type, not only this one: the cold mirror requires the agent that starts this tower's radiation
+    field to be a field of this tower, or the mirror's seeded temperature to be a datum of the descent,
+    which the no-dark-radiation stance now states. Not stored: against the newer combination of Planck,
+    ACT and DESI the index is $3.2$ to $3.5$ standard deviations low at face value (the one paper read on
+    it reports about two for a direct fit); by Leon's decision that value is not imported. By Leon's
+    decisions of 20 December the dating's position stands, no stage before the radiation field, (SR) and
+    (DR) stay named hypotheses, and no mechanism is adopted: this paragraph is the record of why the
+    standard alternative is closed to the series as it stands. The position is unchanged: no mechanism,
+    and the amplitude and index are free initial data of the descent on the present postulates.
   attack:
     - >-
       Test whether a red or non-Gaussian modulator of the deposit can carry an occupation law $n_{k} \propto
@@ -8121,6 +8160,14 @@
       and only there does the item of 24 November on added content that cancels the Euler weight remain
       open. The working branch of the rung field has elementary doublets; whether the other branch is
       recorded as a route is the maintainer's decision.
+    - >-
+      New (20 December). The four roles of the descent: the origin of the metric phase, the freezing of
+      the frozen point, the one event between towers, which deposits the charges, and the start of the
+      radiation field. Decide which are one event. A stage with an exit forces them apart, and the
+      dilution bound of
+      \claimref{synthesis.decay-through-the-shared-metric-heats-a-mirror-copy-equally-and-the-stage-dilutes-earlier-deposits}(iv)
+      says which separations are possible. It ends if a stored result forces all four to coincide, which
+      with that bound would exclude every stage with an exit after the descent.
   success: >-
     A mechanism in the series for the measured amplitude and index, with a computed $n_{s}$ to set against the
     measured value; or a proof that the series cannot fix the deposited occupation numbers and that no
@@ -8140,6 +8187,9 @@
     - synthesis.sparse-fermion-deposit-reaches-the-amplitude-on-a-flat-slice-only-with-super-planckian-quanta
     - synthesis.band-data-of-the-descent-two-models-against-the-postulates-and-later-sources-on-a-scope
     - synthesis.weight-zero-scalars-against-the-anomaly-weights-the-count-and-the-order-of-the-equation
+    - synthesis.curvature-squared-stage-of-the-anomaly-corrected-equation-at-negative-free-coefficient
+    - synthesis.end-of-the-curvature-squared-stage-for-the-stored-content-and-premise-r
+    - synthesis.decay-through-the-shared-metric-heats-a-mirror-copy-equally-and-the-stage-dilutes-earlier-deposits
   added: '2026-10-22'
 - id: op.eigenbundle-class-of-degenerations
   title: "The eigenbundle class of a degenerating family, beyond tame walls"
@@ -8809,3 +8859,56 @@
     - synthesis.audited-scale-relations-under-the-rescaling-that-moves-n-at-fixed-g
     - synthesis.de-sitter-rate-and-frozen-point-norm-differ-by-the-vacuum-value-of-the-rung-potential
   added: 2026-11-18
+- id: op.reversal-pair-shared-connection
+  title: 'How the two towers of a reversal pair share the gravitational connection'
+  area: dark-matter
+  kind: research
+  difficulty: substantial
+  status: open
+  source: 'The remark on the tower of reversed signature in synthesis.frozen-point-unique-for-the-field-space-connection; the mirror result and Leon''s decision of 20 December 2026'
+  statement: >-
+    The two towers of a reversal pair can share one covariant derivative up to the sign of the frozen
+    point or the discrete element $\operatorname{Ad}(I_{4})$
+    (\claimref{synthesis.frozen-point-unique-for-the-field-space-connection}, the Remark on the tower of
+    reversed signature, its reading argued). That they share it is the hypothesis ``one connection'' of
+    \claimref{dark-matter.p1-single-frozen-point}, and which of the two readings holds is not stored.
+    Decide which, or show that no stored result depends on the choice; and in each reading say with what
+    sign and weight the mirror tower's stress is a source for the gauge field this tower reads, and
+    whether a source in that field feeds the mirror's fields at this tower's rate.
+  why: >-
+    It is the one stored open item that bears on whether an effect between towers could relax the cold
+    mirror. The equal share of
+    \claimref{synthesis.decay-through-the-shared-metric-heats-a-mirror-copy-equally-and-the-stage-dilutes-earlier-deposits}
+    assumes a universal rate, its hypothesis (G), which carries (P1a) and (P1c); and the mirror's unit
+    share of the dark total (\claimref{dark-matter.mirror-tower-copy-one}) assumes that its matter is a
+    source for this tower's field as this tower's matter is.
+  known: >-
+    In the sign reading $I' = -I_{\rho}$, and in the reversed tower's own labels $\Lambda' = -\Lambda$
+    (the stored Remark). The constants $c_{r} = \pm 1$ are the metric clause of P1 and stay a premise.
+    Argued on 20 December and not stored results: a rate quadratic in the coupling does not see a sign;
+    and if the mirror's stress were a source of the opposite sign, its matter would not count toward the
+    dark total as stored, so a sign alone does not relax the cold mirror.
+  attack:
+    - >-
+      The frame equation of the field-space functional for two towers on one connection, in each reading:
+      read off the sign and weight with which the second tower's stress is a source.
+    - >-
+      The rate: the coupling of a homogeneous oscillation of the scalar part of the field strength to a
+      scalar field of the reversed tower, in each reading, against hypothesis (G) of
+      \claimref{synthesis.decay-through-the-shared-metric-heats-a-mirror-copy-equally-and-the-stage-dilutes-earlier-deposits}.
+      It ends if both readings give this tower's rate, which leaves the requirement on the cold mirror as
+      the no-dark-radiation stance states it.
+    - >-
+      A counter-model: a reading in which the mirror's radiation is a source of one sign and its matter of
+      the other. It ends if the stress enters only as a whole, so that no such reading exists.
+  success: >-
+    A stored result that fixes the reading, or shows that the stored results are the same in both, with
+    the sign and weight of the mirror's stress as a source and the mirror's rate in each reading that
+    survives.
+  entities:
+    - synthesis.frozen-point-unique-for-the-field-space-connection
+    - dark-matter.p1-single-frozen-point
+    - dark-matter.mirror-tower-copy-one
+    - synthesis.decay-through-the-shared-metric-heats-a-mirror-copy-equally-and-the-stage-dilutes-earlier-deposits
+    - pred.no-dark-radiation
+  added: 2026-12-20

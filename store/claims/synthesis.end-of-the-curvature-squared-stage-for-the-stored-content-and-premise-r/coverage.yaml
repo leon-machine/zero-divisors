@@ -1,0 +1,26 @@
+functions:
+  check_decay_rate_of_the_stored_content_under_dr:
+    kind: complete
+    clauses:
+    - '(i) Gamma = 8 M^3/(192 pi Mbar^2) = M^3/(24 pi Mbar^2); g = 116; the factor (1 - 6 xi)^2 at three couplings; the fermion channel against one scalar channel; Gamma between 70 and 75 GeV and M/Gamma between 4.3e11 and 4.5e11 on the bracket of N0; Gamma/H_k between 5e-13 and 6e-13'
+    omits: 'the rates of (DR) are entered as stated, not derived; that the doublets'' masses are far below M is the proof''s remark'
+  check_temperature_against_the_stored_cap_in_each_reading:
+    kind: complete
+    clauses:
+    - '(ii) the coefficient 135/4 and 540/29; T_r between 6.9e9 and 7.2e9 GeV; the factor 0.636 of the published coefficient; the lowest reading above 3.1e9 GeV'
+    - '(v) T_r between 9.4 and 9.9 times the cap; every reading above twice the cap; for N0 from 50 to 60, T_r between 5.9e9 and 7.9e9 GeV and the lowest reading above 2.6e9 GeV; the coupling window between 0.0171 and 0.0176'
+    - '(vi) conformal doublets: T_r between 2.0e8 and 4.5e8 GeV, between 0.27 and 0.62 of the cap'
+    - 'Reading: rho_r = (4/5) Gamma Mbar^2/t before H = Gamma and (T/T_r)^4 = 4/(15 Gamma t), above 300^4 at M t = 10'
+    omits: 'the cap 7.3e8 GeV is a literal transcribed from the cited result, which is not a premise of this one; the bracket of the anomaly factor s is an input; thermalisation of the radiation is part of (DR); that the departures of (DR) may be neglected during the stage is argued, the check gives only their size'
+  check_pivot_value_of_n0_from_the_matching_equation:
+    kind: complete
+    clauses:
+    - '(iii) T_0/k_* from the stored quantities; the matching function negative at 53.5 and 53.8 and positive at 53.95 and 54.3 for eight components over the brackets of the two numerical constants; negative at 52.4 and positive at 53.2 over the bracket of s; the shift ln(4)/12'
+    omits: 'the two numerical constants c and c_R are floating-point results entered as rational brackets; the derivation of the matching equation and the monotonicity of Z are the proof''s; g_s0 = 43/11 is the standard value, entered as such; no entropy release after T_r and the count g = 116 of one tower are assumptions of the matching'
+  check_predicted_numbers_against_the_stored_record:
+    kind: complete
+    clauses:
+    - '(iv) n_s, r, the running and |b| on 53.5 < N0 < 54.3; the distance from the stored index in stored standard deviations; the three-sigma interval; the exposure against 0.9743 +- 0.0034'
+    - '(vi) n_s on 52.4 < N0 < 53.2'
+    omits: 'the stored index and amplitude and the value 0.9743 +- 0.0034 (not stored) are entered as literals; corrections of relative order 1/N0 are not computed'
+untouched_premises: {}
