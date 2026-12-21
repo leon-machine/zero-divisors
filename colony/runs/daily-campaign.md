@@ -8,7 +8,7 @@ usual validation should occur and pull requests created."
 This file is the campaign's memory. Each day's run reads it first and updates it last. Runs are
 colony/runs/YYYY-MM-DD-daily, one pull request per day, titled "Daily run YYYY-MM-DD: ...".
 
-## Long-term threads, ranked by impact (ranking of 14 December, kept on 15 and 16 December; revise when the picture changes)
+## Long-term threads, ranked by impact (ranking of 14 December, kept on 15, 16 and 17 December; revise when the picture changes)
 
 1. Einstein's equations from the field theory (op.einstein-from-the-field-theory, op.derive-loc-and-r-loc)
    and the gravitational field at null momentum (op.gravitational-field-at-null-momentum, Premise (TT)).
@@ -18,6 +18,9 @@ colony/runs/YYYY-MM-DD-daily, one pull request per day, titled "Daily run YYYY-M
    On 16 December the one-particle mathematics between the storey and (AF) was closed ((H1), (H2), (H4) proved,
    (H3) fixed relative to conventions): on the storey side what is left is the existence of states, which is
    the premise itself, so the Einstein half of this thread now has the more reachable steps.
+   On 17 December hypothesis (DL) passed its test in Einstein's theory and model D got an exact coefficient at
+   first order; and the ratio of the two constants of the storey's forms was shown not to be fixed by any
+   symmetry of the two spaces (it needs a reflection as an isometry, or locality).
 2. Positivity of values and the Born rule (op.positivity-of-values, op.outcome-selector-premises).
    Why second: the measurement account rests on Premise (P), which is assumed. The open fork is which
    projectors can label a record.
@@ -30,7 +33,8 @@ colony/runs/YYYY-MM-DD-daily, one pull request per day, titled "Daily run YYYY-M
    op.deposit-state-is-hadamard). No mechanism stored; several negative results; the negative settlement by
    two models is the reachable target.
 6. The matter asymmetry (op.matter-asymmetry-origin). Conditional inheritance of B - L is stored; washout and
-   completeness are open.
+   completeness are open. On 17 December the washout by exchange of virtual heavy singlets was derived and
+   bounded under the stored cap; singlets on the mass shell are the open half of hypothesis (W).
 7. The 207 (op.non-gaussian-completion). Needs a selection rule for a non-Gaussian frozen vacuum; no
    reachable daily step found yet.
 
@@ -195,34 +199,100 @@ not fired for the record coupling and the contact term, fired for maps commuting
 K3.2 not fired as worded; K3.3 met as "reduced"; K3.4 fired for bilinear maps with the unit and for the contact
 term with the phase flows alone, not fired with the split bivectors; K3.5 not fired.
 
+## Day 4, 17 December 2026 (run 2026-12-17-daily; branched from main, days 1 to 3 merged)
+
+Ideas taken.
+- I1 (thread 1, step on an open problem, continues day 2's I2; a published argument as prior art): Einstein's
+  cross term on a plane-fronted field, the step from the on-shell term to the wave behind the front, model D's
+  coefficient.
+- I2 (thread 1, step on an open problem, continues day 3's I1): the storey against the free first-order
+  curvature: the explicit map, the ratio of the two constants, the match with the form of (AF).
+- I3 (thread 6, idea from outside the graph, the first step on this thread): hypothesis (W) of the stored
+  inheritance theorem, the rate of exchange of a virtual heavy singlet against the expansion rate.
+
+Achieved (three new entities, all proved as conditional theorems, all transport-absent, all SOUND WITH FIXES by
+two blind referees, fixes applied).
+- I1: synthesis.wave-of-the-two-free-directions-crossing-a-plane-fronted-field-at-first-order. Einstein's cross
+  term paired with the outgoing free directions is -(k.l)^2 times the identity for every transverse momentum
+  and front variable, with the polarisations identified by the null rotation that fixes k (two independent
+  computations and the referee's own); model D's term is -(1/4)(k.l)^2 times a trace-free map of the fourth
+  power of the transverse momentum plus a term that vanishes on the cone. Behind a thin front with a harmonic
+  profile the wave changes by the first order of a translation along k by (X/2)(f(b) + (l^4/2) D^4 f(b)): so
+  alpha = X/2 in Einstein's theory and gamma = X l^4/4 in model D, opposite terms 12 X |kappa| l^4/|b|^4 on the
+  logarithmic profile. Hypothesis (NS) (the bilinear matter stress left out) is shown to cost nothing for null
+  dust along k.
+- I3: synthesis.washout-of-b-minus-l-by-heavy-singlet-exchange-at-low-energy-in-a-thermal-plasma. From the
+  stored seesaw, in the spacetime algebra: the contact coefficient -2m/v^2, cross-sections 3|m_ab|^2/(2 pi v^4)
+  per class, dL/dt = -sum_a 3 (m m~)_aa L_a T^3/(pi^3 v^4) (classical statistics), slower than the expansion
+  below T_W between 1.48 and 2.14 x 10^13 GeV, and a change of B - L under 1/19999 after a reheating below the
+  stored cap 7.3 x 10^8 GeV. Agrees with the published rate (read in session twice).
+- I2: synthesis.reflections-and-the-reciprocal-on-the-tube-point-spaces-of-the-free-first-order-curvature. The
+  two reflections exchange the two tube-point spaces level by level and carry the invariant form with constant
+  c to the form with the same constant (levels 0 and 1); the reciprocal keeps each space (levels 0 to 2); no
+  map commuting with the fifteen generators relates the two spaces. So the two constants are equal exactly
+  when a reflection is an isometry, a hypothesis.
+
+What failed, and why.
+- I1 excludes nothing and derives nothing of (Q'). The reading of the first-order translation as a delay of the
+  front is argued. Gauge invariance of Einstein's term is computed on samples. Whether the fourth-derivative
+  term is resolvable for a short wave behind a thin front is not decided. Model C was no control: it is stored
+  at first order only and its plane-fronted fields are Einstein's. "A multiple of the identity" is relative to
+  the identification of polarisations modulo k; in other frames the same map is a rotation or a reflection.
+- I3 does not strike (W) and does not prove the inheritance. The smallness follows from the stored cap, not
+  from (R) alone (on the tuned rows (R) allows reheating within a factor of about 5 to 24 of T_W), and it needs
+  a reheating far below the lightest heavy mass, which neither (R) nor the cap supplies. Classical statistics
+  only (a margin of ten is harmless). Singlets on the mass shell: one argued remark ((R) with equality does not
+  keep the degenerate pair out of the plasma). The first draft stated a damping rate per flavour that is false;
+  the referee caught it.
+- I2 is a negative result and half of what was planned. The match with the form of (AF) was not computed (it
+  is reduced on paper to one exact comparison at level one; findings/attack-B.md of the day), and no explicit
+  map on the lowest states was written. The forms are compared on levels 0 and 1 only; the route to every
+  level (pin the day 3 storey theorem, clauses (iv) and (v)) is the referee's and is not taken.
+- Process: the constructive attacker ended its first pass after about a third of the time with one entity and
+  an account of I3, and never reached I2. It was restarted on I3 and the adversarial attacker took I2 as the
+  constructive side. Both then filed. The order of priority in the run plan put I2 last, and it shows.
+
+Kill conditions: K1.1 not fired; K1.2 not fired on the cone, the dependence off the cone stated; K1.3 not
+fired; K1.4 not fired; K1.5 partly met (model C not run); K1.6 met. K2.1 fired, with a proof; K2.2 and K2.3
+not tested; K2.4 not fired; K2.5 not fired; K2.6 met. K3.1 not fired (margin above 20000); K3.2 handled as
+registered (the expansion law is a named hypothesis); K3.3 fired as registered (classical statistics only);
+K3.4 not fired; K3.5 met; K3.6 met.
+
 ## Next steps per thread
 
-Thread 1, Einstein (first in line for day 4; untouched on day 3).
-- Einstein's cross term (plane-fronted component times a wave of the two free directions) in the normalisation
-  of colony/runs/2026-12-15-daily/work/A/i2_modelD_delay.py. By the stored classification with (DL) it must be
-  a multiple of the identity: a direct test of (DL) in the one theory where the answer is known, and the
-  "proves too much" test (K2.4 of day 2) that was not run.
-- The eikonal step in geometric algebra: from the on-shell term to a delay, with the term in the derivative of
-  the front handled. With it and the item above, file model D's coefficient.
-- The characteristics of model D's equations linearised on a plane-fronted field.
+Thread 1, Einstein.
+- The inequality under which the fourth-derivative term of model D is resolved (size of the opposite
+  translations against the wavelength at the edge of first order, with many crossings), using the published
+  criterion; then what a requirement of no signal outside a named cone says. Needs day 2's decision 1 (the cone).
+- Second order in the plane-fronted field: does the first-order translation exponentiate; is the exact
+  plane-fronted field still a solution of model D (one exact computation: the self-source of a single
+  plane-fronted field at one null direction is expected to vanish).
+- A general proof that Einstein's cross term is invariant under displacements and rotations of either leg on
+  the cone (computed on samples on day 4; off the cone the change is a multiple of Q(p), and under a
+  displacement of the wave a multiple of the transverse Laplacian of the profile).
 - A class statement in place of one model: within (DL), does every conserved self-source with a length have a
-  nonzero fourth-derivative coefficient?
-- Read the four-dimensional section of Camanho and others (not reached on day 2).
+  nonzero fourth-derivative coefficient? Model C's second-order completion (the square of the curvature
+  scalar) as a real control.
+- Helicity one on the same field in the store's own Maxwell coupling.
+- The characteristics of model D's equations linearised on a plane-fronted field (from day 2, still open).
 - From day 1, still open: whether (BG) follows from gauge covariance of the stored definition; uniqueness of
   the self-source within the derivative bound; the density with the pseudoscalar part of the curvature
   contraction.
-Thread 1, the storey and (TT).
-- The explicit map on the five lowest states (state to field), checked against the first raising element. It
-  gives the constant of the stored two-point function on the tube-point spaces.
-- The ratio of the two constants of the form: is it fixed by a stored map that exchanges the helicities? One
-  exact computation with the reciprocal or the reflection of e_-.
-- The match with the form of hypothesis (AF) across momenta.
+Thread 1, the storey and (TT) (first in line for day 5: one exact computation decides decision 1 of day 3).
+- The level-one comparison of the invariant form of a tube-point space with a form of constant weights on
+  plane waves (the match with (AF)); the reduction is written in colony/runs/2026-12-17-daily/findings/
+  attack-B.md under I2. Then the same at helicity one against the stored Maxwell modes.
+- The reflection of all four directions (or of space) against the storey's exchange of the two kinds of
+  oscillator variables, through the day 3 dictionary. If they correspond, the storey's one Fock form fixes the
+  ratio of the two constants with no appeal to locality.
+- The forms under the reflections at every level: pin the day 3 storey theorem (clauses (iv), (v)) with the
+  referee's pullback argument (colony/runs/2026-12-17-daily/verify/R2.md); do it with the self-contained pass.
+- The explicit map on the five lowest states (state to field), checked against the first raising element.
 - Completeness of the two spaces among the solutions of finite invariant norm: needs a topology; probably an
   import after reading (Gross 1964; Jakobsen and Vergne 1977, both from memory).
 - A small companion: (H1) fails for a bracket of order two (the free module has 8 singular vectors at level
   one for helicity two; in work/B of day 3).
-- (H5), the existence of states, is where this half now stands; it is Premise (TT)'s content at first order.
-  The candidate source is the storey premise of day 1 (decision 1 of day 1; decision 1 of day 3).
+- (H5), the existence of states, is where this half stands; it is Premise (TT)'s content at first order.
 - From day 1, still open: the trilinear scope statement (Green's ansatz of order p on the conformal spinors).
 Thread 2, the Born rule.
 - (W) carries the four-mode question now. Look for a stored statement of how values are carried by a map that
@@ -242,6 +312,14 @@ Thread 3, the interacting Standard Model.
 - The Dirac vertex at a general gauge parameter: the self-energy is xi C_F (working notes of day 3); expected
   for the difference C(3 + xi)/4 (from memory), a sharp test off gauge parameter one.
 - The Dirac triangle 4/3 T by the second-variation route (the one stored number neither side recomputed).
+Thread 6, the matter asymmetry.
+- Singlets on the mass shell as a theorem: the coupling of the degenerate heavy pair after the breaking on the
+  stored matrices (its washout strength; argued on day 4 to be about 8 or more from the stored masses), and a
+  bound on the erasure with a stated margin between the descent's temperature and the lower heavy scale.
+- A rational bound on the correction from Fermi and Bose statistics to the day 4 rate.
+- The rung doublet's potential and the redistribution among species (the factor between the doublets' lepton
+  number and B - L); which lepton directions the pair washes against the direction of the datum.
+- Hypothesis (T): does the descent reheat above the freeze-out of the anomalous weak process and thermalise?
 
 ## Backlog of candidate ideas (one line of reason each)
 
@@ -289,7 +367,19 @@ Thread 3, the interacting Standard Model.
   by a multiple of the identity and is absorbed in the integration constant; make the argued remark of
   30 November a reviewed result with the phase-transition caveat (only differences of vacuum values gravitate).
   Partly stored already (synthesis.einstein-route-makes-n-initial-data); small.
-- Thread 6: washout of B - L through the Majorana element with and without Premise (R) (record item (b)).
+- Thread 6: washout of B - L through the Majorana element with and without Premise (R) (record item (b)). Taken
+  on day 4 for virtual singlets; the on-shell half is in the next steps.
+- Threads 1 and 6, found on day 4: the off-shell washout temperature is T_W = pi^2 v^2/(12 K m_3) on the
+  rank-one branch, with K the washout strength the stored leptogenesis result brackets in (43, 48): no new
+  constant enters hypothesis (W). And the stored mass-sum floor bounds the pair's on-shell strength from below,
+  so pred.neutrino-mass-sum-floor and Premise (R) are linked.
+- Thread 1, found on day 4: Einstein's cross term being the identity modulo k and the stored covariance
+  condition "J(k) is a multiple of k" (four-models result, clause (i)) are one fact seen twice: the
+  polarisation is carried by the null rotation 1 + (1/2) k v about k.
+- Threads 1 and 3, found on day 4: the reciprocal on the free curvature keeps helicity and the exchange of
+  helicities needs a reflection of a spacetime direction; the stored frequency-sign result for spinors (flips
+  exactly under P and PT) is the same statement at helicity one half. Bears on the "assumed, not shown"
+  identification of the orientation bit (backlog item of day 3).
 - Thread 1: the modular flow of the matter field theory as the source of (N+) and (Loc) (record item; no
   daily step identified yet).
 - Thread 1, cross-pollination noted on day 1: I1 and I3 of day 1 have one shape. In both, the nonlinear or
@@ -299,6 +389,31 @@ Thread 3, the interacting Standard Model.
 - Thread 7: no step identified; revisit after op.pair-sector-current.
 
 ## Decisions waiting for Leon
+
+From day 4 (pull request #92, "Daily run 2026-12-17"; answer in a comment there):
+1. Einstein record: reword the attack item of 30 November (the first-order translation is computed; what is
+   needed is the step from a translation to a signal, and the cone). Recommendation: yes.
+2. Hypothesis (DL) in the stored delay-maps result: add that polarisations are compared through the null
+   rotation about k. Recommendation: yes.
+3. Day 2's decision 9 with exact content: name "no exchange of the two helicities at first order in a
+   plane-fronted field" (gamma = 0, polarisations identified modulo k) as a candidate for (Q').
+   Recommendation: name it as a candidate.
+4. Day 2's decision 1 (the cone beyond first order) is still needed. Recommendation unchanged.
+5. Hypothesis (W) of the inheritance theorem: split into the exchange of virtual singlets (bounded by the day 4
+   result under the stored cap and a margin below the lightest heavy mass) and singlets on the mass shell
+   (open). Recommendation: yes; do not strike (W).
+6. Premise (R): with equality it does not keep the degenerate pair out of the plasma and gives no margin for
+   the low-energy condition. Restate with a margin or record the gap. Recommendation: record now; restate after
+   the pair's coupling is computed.
+7. Import the expansion law of a radiation plasma (non-reduced Planck mass) and the equilibrium mass as stored
+   Facts or quantities. Recommendation: yes.
+8. The ratio of the storey's two constants: a reflection as an isometry (a new named hypothesis) or locality
+   (inside (AF)) as its source? Recommendation: locality; name the reflection as the alternative.
+9. Decision 1 of day 3: one of its two computations is done and says the storey premise does not fix the ratio
+   by itself. Recommendation: wait for the level-one match with (AF).
+10. A self-contained version of the day 4 storey-side entity and its extension to every level, with decision
+    10 of day 3. Recommendation: yes, in one later pass.
+11. Wording-only pointers in six stored entities (listed in the day's report). Recommendation: yes.
 
 From day 3 (pull request #91, "Daily run 2026-12-16"; answer in a comment there):
 1. Thread 1: put the storey premise of day 1 forward as the candidate source of the existence of states now,
@@ -439,3 +554,17 @@ without comments; #89, open on 15 December) are in their reports.
 - 17 December: pull request #89 was merged, so main was merged into the day 2 branch (#90) and that into the
   day 3 branch (#91); site and lock rebuilt on each. The next daily run branches from the head of the most
   recent open daily pull request as before.
+- Day 4: an attacker can end early. The constructive attacker returned after about 33 minutes with one of three
+  ideas filed; it was resumed with a second brief for one idea, and the adversarial attacker with a brief for
+  the other, and both filed within half an hour. Plan the attack round as two halves from the start, and give
+  each attacker one idea to own in the second half.
+- Day 4: under the attack round, the referees and the gates, the whole-store check through the wrapper ran at
+  about half its idle speed (half the store in two hours). Start it in the first minutes, as on day 3.
+- Day 4: a lint timing notice (L409, a check function over about 3 s) can appear only because the machine is
+  loaded; compare with the first gate round before asking for a change.
+- Day 4: a referee's "add a derivation or add a pin" is answered with the derivation or a qualification in the
+  fix round: a pin added after review brings a cone no referee has read.
+- Day 4's pull request is #92, branched from main (the pull requests of days 1 to 3 were merged on
+  16 December; the note above on stacking #91 on #90 is spent). If #92 is still open at the next run, branch
+  from its head and say "Stacked on #92: merge that first"; if it is merged or closed, branch from main.
+- `tp build` needs `--author leon` (without it the people checks report E602 and the build exits 1).

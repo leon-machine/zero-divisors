@@ -1,0 +1,13 @@
+synthesis.washout-of-b-minus-l-by-heavy-singlet-exchange-at-low-energy-in-a-thermal-plasma
+  check_heavy_line_between_vertices_of_one_chirality_and_the_contact_coefficient: 0 of 8 sampled perturbations survive (58 literals; 8 killed by an exception, not an assert) ok
+  check_squared_amplitudes_scalar_part_of_the_chiral_product_and_the_doublet_sum: 2 of 8 sampled perturbations survive (54 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 135 col 31: 0 -> 1   s = 4 * chain[0].get((), F(0))
+   *survives  line 141 col 13: 0 -> 1   q1 = (w, 0, 0, w)
+  check_kinetic_bookkeeping_by_enumeration_of_every_process: 0 of 8 sampled perturbations survive (48 literals; 8 killed by an exception, not an assert) ok
+  check_rational_coefficients_of_cross_sections_reaction_densities_and_the_damping_rate: 0 of 8 sampled perturbations survive (75 literals; 8 killed by an exception, not an assert) ok
+  check_enclosure_of_the_temperature_and_the_bound_at_the_stored_cap: 4 of 8 sampled perturbations survive (62 literals; 4 killed by an exception, not an assert) ok
+   *survives  line 265 col 10: 427 -> 428   g = F(427, 4)
+   *survives  line 267 col 41: 1000 -> 1001   m_lo, m_hi = F(50, 1000) * ev, F(60, 1000) * ev
+   *survives  line 274 col 55: 10 -> 11   inside = (F(148) * 10 ** 11) ** 2 < lo < (F(149) * 10 ** 11) ** 2 and (F(213) * 10 ** 11) ** 2 < hi 
+   *survives  line 275 col 23: 11 -> 12   F(214) * 10 ** 11) ** 2
+exit 0
