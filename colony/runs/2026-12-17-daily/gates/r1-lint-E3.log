@@ -1,0 +1,8 @@
+synthesis.reflections-and-the-reciprocal-on-the-tube-point-spaces-of-the-free-first-order-curvature  (store/claims/synthesis.reflections-and-the-reciprocal-on-the-tube-point-spaces-of-the-free-first-order-curvature)
+  I400  check_conjugation_table_of_the_two_reflections: pass in 0.50 s
+  I400  check_forms_under_the_reflections_and_the_compact_generators_on_the_lowest_level: pass in 1.08 s
+  I400  check_reciprocal_keeps_each_tube_point_space_on_the_lowest_level: pass in 2.02 s
+  I400  check_reciprocal_on_level_one_samples: pass in 0.81 s
+  I400  check_reflections_exchange_the_two_tube_point_spaces_on_levels_zero_to_two: pass in 0.85 s
+tp lint: 1 entities, 5 check functions run; 0 error(s), 0 warning(s), 5 info; 5.4 s
+exit 0

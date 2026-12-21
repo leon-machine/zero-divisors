@@ -2216,6 +2216,27 @@
     names no cone beyond first order. The published argument (Camanho, Edelstein, Maldacena and Zhiboedov 2014, and
     the later papers on its regime of validity) was read in part through summaries; it is prior art and nothing is
     imported. The success clause is not met and the status is unchanged.
+
+    (17 December 2026.) The two items listed as not done on 15 December are done at first order in the
+    plane-fronted field
+    (\claimref{synthesis.wave-of-the-two-free-directions-crossing-a-plane-fronted-field-at-first-order}; proved,
+    under the named hypothesis (NS) that the part of the matter's stress bilinear in the two fields is left out,
+    which is shown there to cost nothing for null dust along $k$). The part of the second order of the Einstein
+    map bilinear in a component of a plane-fronted field and a wave of the two free directions, paired with the
+    outgoing free directions, is $-(k \cdot l)^{2}$ times the identity for every transverse momentum and every
+    front function, when the free directions at the two momenta are identified by the rotor that fixes $k$; with
+    another identification the same map is that multiple of a rotation. The term of the stored model D in the same
+    pairing is a trace-free map of the fourth power of the transverse momentum plus a multiple of the identity
+    that vanishes on the cone. Gauge invariance on the cone is proved for model D's term and computed on samples
+    for Einstein's. The pairing obeys a scalar equation whose retarded solution behind the front has the pairing
+    on the cone as its amplitude; just behind a thin front with a harmonic profile the wave changes by the first
+    order of a translation along $k$ by $\tfrac{X}{2}(f(b) + \tfrac{\ell^{4}}{2}D^{4}f(b))$, $X$ the integral of
+    the front function. So the stored classification under (DL) passes its test in Einstein's theory ($\alpha =
+    X/2$ and nothing else), and model D has $\gamma = X\ell^{4}/4$: terms of opposite sign and size
+    $12X|\kappa|\ell^{4}/|b|^{4}$ for the two polarisations on the logarithmic profile. Not done: the step from a
+    first-order translation to a delay of the front (argued), the regime in which the trace-free part is
+    resolvable, second order in the plane-fronted field, the cone. Model D is not excluded and (Q$'$) is not
+    derived. The success clause is not met and the status is unchanged.
   attack:
     - "The state on Weyl-curved fields: a Hadamard state where the Weyl curvature is nonzero, derived or imported, from which the renormalised stress, the source, can be built (shared with op.qft-on-gtg-fields)."
     - >-
@@ -7561,6 +7582,25 @@
     mode algebra and the three four-forms (the commutant with three families beyond multiplicity and lepton
     flavour, instantons of the larger groups at the unification scale, higher-dimension operators); and so any
     proof that the list of channels is complete.
+
+    (17 December 2026.) The rate of the exchange of virtual heavy singlets is derived from the stored seesaw
+    (\claimref{synthesis.washout-of-b-minus-l-by-heavy-singlet-exchange-at-low-energy-in-a-thermal-plasma};
+    proved, for a thermal plasma with classical statistics, the radiation expansion law as a named hypothesis,
+    energies far below the heavy masses and no potential for the rung doublet). The exchange is one contact term
+    with coefficient $-2m/v^{2}$, $m$ the stored light block; the total lepton number obeys $dL/dt =
+    -\sum_{\alpha}\Gamma_{\alpha}L_{\alpha}$ with $\Gamma_{\alpha} = 3(m\tilde
+    m)_{\alpha\alpha}T^{3}/(\pi^{3}v^{4})$ (a single flavour is not damped at $\Gamma_{\alpha}$: the equations per
+    flavour couple the flavours), which is $T/T_{W}$ of the expansion rate with $T_{W}$ between $1.48$ and $2.14
+    \times 10^{13}$ GeV for the stored masses. After a reheating below the stored cap $7.3 \times 10^{8}$ GeV and
+    far below the lightest heavy mass, with the asymmetry in the lepton doublets, $B - L$ changes by under one
+    part in $19999$ (under one in $1999$ if the true rate is ten times larger). The rate agrees in form with the
+    published one (Buchmuller, Di Bari and Plumacher 2004, read in session; prior art, not imported). So item (W)
+    is answered for virtual singlets on the branch of the stored cap: the smallness follows from the cap (Premise
+    (R), Premise (EW) and a representative untuned fit), not from Premise (R) alone, which on the stored tuned
+    rows allows reheating within a factor of about $5$ to $24$ of $T_{W}$. Not covered: singlets on the mass shell
+    (argued in the run of that day: Premise (R) with equality allowed does not keep the degenerate pair out of the
+    plasma), quantum statistics, non-thermal injection, hypotheses (T) and (Gr). Hypothesis (W) of the stored
+    theorem is unchanged. The success clause is not met and the status is unchanged.
   attack:
     - >-
       First computation: the split and widths of the degenerate heavy pair after the breaking, and from them the
@@ -8554,6 +8594,20 @@
     three items not shown, the completeness of the two spaces among the regular solutions, the ratio of the two
     constants of the form, and the match with the form of hypothesis (AF) across momenta. Neither (AF) nor Premise
     (TT) is derived; (TT) stays a postulate and the status is unchanged.
+
+    (17 December 2026.) Of the three items left beside the existence of states on 16 December, the ratio of the
+    two constants is examined
+    (\claimref{synthesis.reflections-and-the-reciprocal-on-the-tube-point-spaces-of-the-free-first-order-curvature};
+    proved). No nonzero real-linear map commuting with the fifteen generators relates the two tube-point spaces.
+    The reflection of all four directions (linear for $I_{4}$) and the reflection of space (antilinear) exchange
+    the two spaces level by level and carry the invariant form with constant $c$ on one to the form with the same
+    constant on the other (levels $0$ and $1$); the reciprocal keeps each space (levels $0$ to $2$) and puts no
+    condition on the constants. So the two constants are equal exactly when a reflection is taken as an isometry,
+    which is a hypothesis and is not stored; the stored locality theorem fixes the modulus of the ratio for a
+    quantum field of the two-part form, a different hypothesis. Not done: the match of the invariant form with the
+    form of hypothesis (AF) (reduced, in working notes, to one exact comparison at level one), the explicit map on
+    the lowest states, completeness. Neither (AF) nor Premise (TT) is derived. The success clause is not met and
+    the status is unchanged.
   attack:
     - >-
       Answered (18 November;

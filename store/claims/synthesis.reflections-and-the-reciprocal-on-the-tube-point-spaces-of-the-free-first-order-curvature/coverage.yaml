@@ -1,0 +1,26 @@
+functions:
+  check_conjugation_table_of_the_two_reflections:
+    kind: sampled
+    clauses:
+    - '(i) on four fields of degree at most one with values in every map commuting with I4 (not only solutions), weights 3 and 2: Theta anticommutes with P_a and K_a and commutes with D and M_B; Pi P_a = P_abar Pi, Pi K_a = K_abar Pi, Pi D = D Pi, Pi M_B = M_{e0 B e0} Pi for five vectors and three bivectors; Pi antilinear and Theta linear for I4; both involutions; both commute with the map N of the reciprocal; on a generic field of degree one, of the fifteen generators of the frame Theta commutes with exactly 7 and anticommutes with exactly 8, Pi with 6 and 9'
+    omits: 'few fields; the general statement is the proof''s (parity in x, and the automorphism e0 . e0)'
+  check_reflections_exchange_the_two_tube_point_spaces_on_levels_zero_to_two:
+    kind: sampled
+    clauses:
+    - '(ii) Theta C_t p = (-1)^n C_{-t} p and Pi C_t p = C_{-t} Pi p as exact rational fields (numerators and the denominators Q(x -+ I4 e0)), for two solutions of degree 0, two of degree 1 and one of degree 2, with one sign of t each (both signs occur), weights 3 and 2; the real dimensions 10, 24, 42 and 6, 16, 30 of the solution spaces and the exponents 5 + n and 3 + n; control: the opposite sign of (-1)^n fails'
+    omits: 'other solutions of each level; the general statement is the proof''s'
+  check_reciprocal_keeps_each_tube_point_space_on_the_lowest_level:
+    kind: complete
+    clauses:
+    - '(iii) K_2 C_t v = -C_t Pi v on a basis of the constants over span{1, I4} (five fields; the other five of the real basis are their products with I4, checked, and both sides are antilinear) for both signs of t, as an exact identity of rational fields with the powers of Q cleared (exponent n + 2s); +C_t Pi v at weight 2 on three bivectors; control: the opposite constant fails'
+    omits: 'levels one and two are the proof''s (raising)'
+  check_reciprocal_on_level_one_samples:
+    kind: sampled
+    clauses:
+    - '(iii) the same identity on one solution of degree one at each weight, one sign of t each; control: the opposite constant fails'
+    omits: 'the rest of level one and level two; they follow in the proof from the lowest level by the raising operators'
+  check_forms_under_the_reflections_and_the_compact_generators_on_the_lowest_level:
+    kind: sampled
+    clauses:
+    - '(iv), (v) h0(Pi v, Pi u) is the conjugate of h0(v, u) and h0(Pi v, P_abar K_b Pi u) the conjugate of h0(v, P_a K_bbar u) on samples, with a pair on which h0 is not real; (P_a + K_a)/2 C_t v = -t C_t(M_{a ^ e0} v) exactly for two spatial a, three values, both signs; M_{a ^ e0} v is not zero on 10 of the 10 basis values at weight 3 and on 4 of 6 at weight 2; the real-linear maps of the constants commuting with I4 and the three spatial rotations form a space of real dimension 2 (kernel of 4 n^2 equations, n = 10 or 6)'
+    omits: 'the argument from these facts to the absence of an intertwiner is the proof''s'

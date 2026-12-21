@@ -1,5 +1,5 @@
 I126  store
-      coverage records: 3940 check function(s) in 1086 entities (exact 858, complete 397, sampled 2441, partial 244); 0 check function(s) in those entities have no record
+      coverage records: 3956 check function(s) in 1089 entities (exact 858, complete 405, sampled 2449, partial 244); 0 check function(s) in those entities have no record
 I213  angle.imported-conformal-model-null-rotations
       only 0% of its 3 logical neighbours share its subject; most are in 'completion'
       fix:   check the subject; a bridging result may rightly stay where it is and carry a tag for the other side
@@ -381,15 +381,11 @@ I213  transport.type-p-self-repairing
 I213  transport.where-obstruction-lies-commuting-square
       only 17% of its 12 logical neighbours share its subject; most are in 'clifford-structure'
       fix:   check the subject; a bridging result may rightly stay where it is and carry a tag for the other side
-I305  store
-      this change touches 2 entities; 0 claims and 3 documents depend on them and need re-confirmation (the build marks a claim stale only when every derivation of it is broken)
 
-summary: 0 error(s), 0 warning(s), 129 information finding(s)
+summary: 0 error(s), 0 warning(s), 128 information finding(s)
   I126      1  coverage records, store-wide
                store
   I213    127  
                angle.imported-conformal-model-null-rotations, conformal.nilpotent-ideal-becomes-unit-ideal, dark-energy.forcing-half-schwarzschild-wall-residue-sense, +124 more
-  I305      1  
-               store
 
 layers run: [1, 2, 3]; 0 error(s), 0 warning(s)

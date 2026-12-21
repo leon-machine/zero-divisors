@@ -1,0 +1,26 @@
+functions:
+  check_heavy_line_between_vertices_of_one_chirality_and_the_contact_coefficient:
+    kind: sampled
+    clauses:
+    - '(i): (k - M)(k + M) = Q(k) - M^2 at one momentum; the chirality element squares to one and anticommutes with the momentum; the projectors are idempotent and orthogonal; between two projectors of one chirality the line k + M leaves M and between opposite ones k; on an example with three flavours and two singlets the exchange coefficient at zero invariant is Y M^{-1} Y~ and stays within the stated bound at a small invariant; the light block after the exact congruence is -(v^2/2) kappa'
+    omits: 'one momentum and one example; the identities for every momentum and the elimination of the singlets are the proof''s'
+  check_squared_amplitudes_scalar_part_of_the_chiral_product_and_the_doublet_sum:
+    kind: complete
+    clauses:
+    - '(ii): the sum over the four doublet indices of the squared symbol is 12 (all sixteen index values), with cross sum 2 and the two symmetries; at one pair of null momenta 4 <P p_1 p_2>_0 = 2 p_1.p_2 with no part along the unit; the average of 2 p_1.p_3 over six directions is half of 2 p_1.p_2'
+    omits: 'the scalar part for every pair of momenta and the average over the sphere are the proof''s'
+  check_kinetic_bookkeeping_by_enumeration_of_every_process:
+    kind: complete
+    clauses:
+    - '(iv): on an example with three flavours, every process of the two classes is enumerated with its change of the lepton number of each flavour and its symmetry factors; the reaction densities are 3/16 and 3/8 times Tr(kappa kappa~); flavour by flavour the first-order change is -(3/2) sum_b |kappa_ab|^2 (mu_a + mu_b)/T and in total -3 sum_a (kappa kappa~)_aa mu_a/T, in units of T^6/pi^5; the change of one flavour differs from -Gamma_a L_a; the second class with weights that are not symmetric fixes the potential as that of the initial doublet'
+    omits: 'the phase-space and thermal integrals, which enter as the factors 1/16 and 1/32, are the proof''s; one example of couplings and potentials'
+  check_rational_coefficients_of_cross_sections_reaction_densities_and_the_damping_rate:
+    kind: complete
+    clauses:
+    - '(iii), (iv), (v): the rational coefficients and powers of pi of the summed cross-sections (3/8, -1), the reaction densities (3/16 and 3/8, -5), the damping rate (3/4, -3; in the light block 3, -3) and of T_W^2 (4 g/405, 9)'
+    omits: 'the integrals behind the factors 1/(8 pi) and 1/(2 pi^4) are the proof''s'
+  check_enclosure_of_the_temperature_and_the_bound_at_the_stored_cap:
+    kind: complete
+    clauses:
+    - '(v): with rational bounds on pi and the numbers of (N), T_W^2 lies between the squares of 1.48 and 2.14 x 10^13 GeV; its lower end exceeds the square of 20000 times 7.3 x 10^8 GeV; the published form in the stored conventions is the same rational expression; the bounds 1/19999 and 1/1999'
+    omits: 'the inequality e^x - 1 <= x/(1 - x) and the integral over temperature are the proof''s'

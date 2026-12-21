@@ -156,3 +156,11 @@ negative for adoption, with findings. About 1.3M subagent tokens before the fix 
 
 After the decisions: store-wide layers 1 to 3, 0 errors, 0 warnings; build, layout, site and lock rebuilt; unit
 tests rerun. No status of any existing entity changed; no postulate, import or assumes edge added.
+
+## Merge of main, 21 December 2026
+Pull request #92 (the daily run of 17 December) went into main after this branch was cut, and the two collided
+in one line of the ledger history and in the generated site files. Main is merged into the branch: both
+ledger lines kept in date order, the site, layout and lock regenerated from the merged store. No store file
+conflicted; the open-problem record merged cleanly (42 problems, no duplicate id). After the merge: store-wide
+layers 1 to 3, 0 errors, 0 warnings; the three entities' checks pass (5, 4, 3); build 2579 entities, 9420
+edges, 0 errors; unit tests 468, OK.

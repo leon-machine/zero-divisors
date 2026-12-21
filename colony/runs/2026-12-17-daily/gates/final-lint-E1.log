@@ -1,0 +1,9 @@
+synthesis.wave-of-the-two-free-directions-crossing-a-plane-fronted-field-at-first-order  (store/claims/synthesis.wave-of-the-two-free-directions-crossing-a-plane-fronted-field-at-first-order)
+  I400  check_curvature_squared_cross_term_is_trace_free_on_the_cone_plus_a_front_term: pass in 1.59 s
+  I400  check_einstein_cross_term_is_minus_the_square_of_k_dot_l_times_the_identity: pass in 1.05 s
+  I400  check_equation_along_the_front_pole_part_and_the_logarithmic_profile: pass in 0.15 s
+  I400  check_first_order_symbol_is_symmetric_and_scales_the_outgoing_free_directions: pass in 0.77 s
+  I400  check_off_the_cone_the_plane_fronted_leg_changes_the_pairing_by_a_multiple_of_the_square_of_p: pass in 2.44 s
+  I400  check_on_the_cone_displacements_and_rotation_parts_of_either_leg_change_nothing: pass in 2.29 s
+tp lint: 1 entities, 6 check functions run; 0 error(s), 0 warning(s), 6 info; 8.4 s
+exit 0
