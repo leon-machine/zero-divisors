@@ -1,0 +1,29 @@
+synthesis.which-displacements-of-masses-have-a-local-dressing-and-one-mass-dressed-on-a-ray (version 1): Which displacements of masses have a local dressing, and one mass dressed on a ray
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_dressable_rearrangements_are_those_without_monopole_and_dipole
+  pass  check.py::check_one_mass_moved_alone_is_dressed_on_a_ray
+  pass  check.py::check_the_curvature_follows_the_ray
+  pass  check.py::check_on_the_periodic_lattice_the_line_closes
+  pass  check.py::check_a_recoil_partner_on_the_axis_makes_the_dressing_finite
+  pass  check.py::check_the_dressed_detection_of_one_mass_is_an_observable
+all 6 checks passed
+exit 0
+synthesis.which-displacements-of-masses-have-a-local-dressing-and-one-mass-dressed-on-a-ray
+  check_dressable_rearrangements_are_those_without_monopole_and_dipole: 1 of 8 sampled perturbations survive (31 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 143 col 19: 6 -> 7   for c in range(6):
+  check_one_mass_moved_alone_is_dressed_on_a_ray: 1 of 8 sampled perturbations survive (43 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 158 col 8: 12 -> 13   n = 12
+  check_the_curvature_follows_the_ray: 6 of 8 sampled perturbations survive (31 literals; 2 killed by an exception, not an assert) W413
+   *survives  line 178 col 11: 14 -> 15   n, d = 14, 2
+   *survives  line 179 col 51: 1 -> 2   phi = {(x, 0, 0): F(-min(x, d)) for x in range(1, n)}
+   *survives  line 184 col 79: 2 -> 3   ok = ok and slab(5) != {} and all(slab(m) == slab(5) for m in range(4, n - 2))
+   *survives  line 185 col 69: 0 -> 1   ok = ok and len(slab(5)) == 15 and D_of(axis_field(phi)).get((6, 0, 0), 0) == 0
+   *survives  line 188 col 34: 0 -> 1   for y in (-1, 0, 1) for z in (-1, 0, 1))
+   *survives  line 188 col 57: 1 -> 2   for y in (-1, 0, 1) for z in (-1, 0, 1))
+  check_on_the_periodic_lattice_the_line_closes: 1 of 8 sampled perturbations survive (19 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 206 col 37: 1 -> 2   ok = ok and all(min(y, L - y) <= 1 and min(z, L - z) <= 1 for y, z in on)
+  check_a_recoil_partner_on_the_axis_makes_the_dressing_finite: 0 of 8 sampled perturbations survive (56 literals; 8 killed by an exception, not an assert) ok
+  check_the_dressed_detection_of_one_mass_is_an_observable: 2 of 8 sampled perturbations survive (33 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 254 col 8: 9 -> 10   L = 9
+   *survives  line 275 col 56: 2 -> 3   sites = [(x, y, 0) for x in range(L) for y in range(2)]
+mutants exit 1

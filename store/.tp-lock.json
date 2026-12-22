@@ -19653,18 +19653,23 @@
     "Claude Opus 5.5",
     "proposal and drafting",
     null
+   ],
+   [
+    "Claude Opus 5.5",
+    "maintainer pass: one sentence added on the denominators of primitive idempotents for k rungs",
+    2
    ]
   ],
-  "hash": "6740c67bf9ffab1f",
+  "hash": "4c7106e1e6d378b0",
   "ledger": null,
   "parts": {
    "checks": "c3f5c97be96adb97",
    "proofs": "2ced0a75ebab5a10",
    "rest": "a335002c7195cdb8",
-   "statement": "e8789a2ea3f29d9d"
+   "statement": "fba7eb5c552f0be1"
   },
   "status": "remark",
-  "version": 1
+  "version": 2
  },
  "note.one-relation.two-residues-named-so-synthesis-can": {
   "assumes": [],
@@ -29992,6 +29997,31 @@
    "proofs": "2ced0a75ebab5a10",
    "rest": "eeafe6d877e03d69",
    "statement": "edbae72f0a546cb7"
+  },
+  "status": "remark",
+  "version": 1
+ },
+ "note.synthesis.unit-ball-fit-to-the-primordial-tilt": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction; the question whether unit balls could give the tilt, and the decision to keep the fit as an observation",
+    null
+   ],
+   [
+    "Claude Opus 5.6",
+    "search, tests and drafting",
+    null
+   ]
+  ],
+  "hash": "9a7131b40f90f922",
+  "ledger": null,
+  "parts": {
+   "checks": "c3f5c97be96adb97",
+   "proofs": "2ced0a75ebab5a10",
+   "rest": "911d7ec8ccd9734a",
+   "statement": "f022bdc34078900d"
   },
   "status": "remark",
   "version": 1
@@ -53690,6 +53720,31 @@
   "status": "proved",
   "version": 1
  },
+ "synthesis.external-tensor-powers-of-a-dying-line-need-boundedly-many-rungs": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "proposal and drafting",
+    null
+   ]
+  ],
+  "hash": "e0c4577ee137b3bd",
+  "ledger": null,
+  "parts": {
+   "checks": "e4301586e6d2c4dd",
+   "proofs": "c77d3216ba9c089f",
+   "rest": "041e5e93613c38a1",
+   "statement": "87b36637d942dfd5"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.face-mass-form-unit-plus-gram": {
   "assumes": [],
   "credit": [
@@ -55505,6 +55560,31 @@
    "proofs": "7012161dd930622a",
    "rest": "33009deb10105397",
    "statement": "ec6f6465c517750f"
+  },
+  "status": "proved",
+  "version": 1
+ },
+ "synthesis.helicity-three-halves-gauge-freedom-on-the-frozen-point-connection-is-the-vacuum-field-equation": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Opus 5.6",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "7d3e8ba961378616",
+  "ledger": null,
+  "parts": {
+   "checks": "6431595dd0b113e3",
+   "proofs": "6757d7a1e0ef81b2",
+   "rest": "36880587349d3e5c",
+   "statement": "dbeccc7bdb9b396d"
   },
   "status": "proved",
   "version": 1
@@ -57985,6 +58065,31 @@
   },
   "status": "imported",
   "version": 3
+ },
+ "synthesis.imported-mod-two-kunneth-formula": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "proposal and drafting",
+    null
+   ]
+  ],
+  "hash": "706310e3bfcd8c50",
+  "ledger": null,
+  "parts": {
+   "checks": "c3f5c97be96adb97",
+   "proofs": "2ced0a75ebab5a10",
+   "rest": "a23421c84e5e4bd0",
+   "statement": "e310fb7d7cf827ad"
+  },
+  "status": "imported",
+  "version": 1
  },
  "synthesis.imported-modular-conjugation-of-the-chiral-fermi-field-is-the-twisted-reflection": {
   "assumes": [],
@@ -61781,6 +61886,31 @@
   "status": "proved",
   "version": 1
  },
+ "synthesis.mirror-stress-sources-the-shared-connection-with-this-towers-sign-in-both-readings": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Opus 5.6",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "6c4728f75e393425",
+  "ledger": null,
+  "parts": {
+   "checks": "0354f70a960f4d47",
+   "proofs": "27e42760cd374fd2",
+   "rest": "36880587349d3e5c",
+   "statement": "6acbb369d2a4814e"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.mirror-temperature-measures-deposit-under-r": {
   "assumes": [
    "neutrino.r-descent-reheats-below-lower-heavy@1"
@@ -63624,6 +63754,31 @@
   },
   "status": "proved",
   "version": 5
+ },
+ "synthesis.plateau-stage-of-copied-scalars-on-one-gravitational-field-settles-to-equal-shares": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Opus 5.6",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "b8223d92af59b50b",
+  "ledger": null,
+  "parts": {
+   "checks": "6d8a97cde7fa804a",
+   "proofs": "285c546cbf3b8486",
+   "rest": "36880587349d3e5c",
+   "statement": "d9ec21fdbbf51aeb"
+  },
+  "status": "proved",
+  "version": 1
  },
  "synthesis.point-spectrum-boost-admits-no-half-sided-translations": {
   "assumes": [],
@@ -69351,6 +69506,31 @@
    "proofs": "80e775b2b390c9e7",
    "rest": "36880587349d3e5c",
    "statement": "186a9e6a95d18b4a"
+  },
+  "status": "proved",
+  "version": 1
+ },
+ "synthesis.which-displacements-of-masses-have-a-local-dressing-and-one-mass-dressed-on-a-ray": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Opus 5.6",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "70421700a26c0ed3",
+  "ledger": null,
+  "parts": {
+   "checks": "bd40f01d23d60d14",
+   "proofs": "3d8408f0f1dae3ec",
+   "rest": "d3b65c89b700e77b",
+   "statement": "0c7752761d41b99a"
   },
   "status": "proved",
   "version": 1

@@ -1,0 +1,45 @@
+synthesis.helicity-three-halves-gauge-freedom-on-the-frozen-point-connection-is-the-vacuum-field-equation (version 1): Helicity 3/2 on the frozen-point connection: gauge freedom is the vacuum equation
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_pure_gauge_field_solves_exactly_when_the_vacuum_equation_holds
+  pass  check.py::check_divergence_identity_gives_an_algebraic_constraint
+  pass  check.py::check_every_first_order_operator_but_two_ratios_gives_the_same_equation
+  pass  check.py::check_a_null_stress_leaves_half_of_the_spinors_and_no_other_stress_does
+  pass  check.py::check_the_tractor_connection_sees_the_cotton_term_only
+  pass  check.py::check_with_a_compensator_every_field_is_admitted
+all 6 checks passed
+exit 0
+synthesis.helicity-three-halves-gauge-freedom-on-the-frozen-point-connection-is-the-vacuum-field-equation
+  check_pure_gauge_field_solves_exactly_when_the_vacuum_equation_holds: 7 of 8 sampled perturbations survive (9 literals; 1 killed by an exception, not an assert) W413
+   *survives  line 136 col 23: 7 -> 8   for seed, rho in ((7, F(2, 3)), (19, F(-1, 2)), (31, F(0))):
+   *survives  line 136 col 28: 2 -> 3   for seed, rho in ((7, F(2, 3)), (19, F(-1, 2)), (31, F(0))):
+   *survives  line 136 col 31: 3 -> 4   for seed, rho in ((7, F(2, 3)), (19, F(-1, 2)), (31, F(0))):
+   *survives  line 136 col 37: 19 -> 20   for seed, rho in ((7, F(2, 3)), (19, F(-1, 2)), (31, F(0))):
+   *survives  line 136 col 47: 2 -> 3   for seed, rho in ((7, F(2, 3)), (19, F(-1, 2)), (31, F(0))):
+   *survives  line 136 col 53: 31 -> 32   for seed, rho in ((7, F(2, 3)), (19, F(-1, 2)), (31, F(0))):
+   *survives  line 136 col 59: 0 -> 1   for seed, rho in ((7, F(2, 3)), (19, F(-1, 2)), (31, F(0))):
+  check_divergence_identity_gives_an_algebraic_constraint: 5 of 6 sampled perturbations survive (6 literals; 1 killed by an exception, not an assert) W413
+   *survives  line 156 col 23: 43 -> 44   for seed, rho in ((43, F(3, 4)), (59, F(-2))):
+   *survives  line 156 col 29: 3 -> 4   for seed, rho in ((43, F(3, 4)), (59, F(-2))):
+   *survives  line 156 col 32: 4 -> 5   for seed, rho in ((43, F(3, 4)), (59, F(-2))):
+   *survives  line 156 col 38: 59 -> 60   for seed, rho in ((43, F(3, 4)), (59, F(-2))):
+   *survives  line 156 col 45: 2 -> 3   for seed, rho in ((43, F(3, 4)), (59, F(-2))):
+  check_every_first_order_operator_but_two_ratios_gives_the_same_equation: 5 of 8 sampled perturbations survive (24 literals; 3 killed by an exception, not an assert) W413
+   *survives  line 204 col 18: 83 -> 84   num = Numbers(83)
+   *survives  line 206 col 28: 2 -> 3   for lam in (F(3), F(-3, 2)):
+   *survives  line 212 col 38: 2 -> 3   for x, z in ((F(1), F(0)), (F(2), F(3)), (F(-1), F(5))):
+   *survives  line 212 col 59: 5 -> 6   for x, z in ((F(1), F(0)), (F(2), F(3)), (F(-1), F(5))):
+   *survives  line 221 col 46: 0 -> 1   ok = ok and t == c * tr and tr != 0
+  check_a_null_stress_leaves_half_of_the_spinors_and_no_other_stress_does: 3 of 8 sampled perturbations survive (18 literals; 5 killed by an exception, not an assert) ok
+   *survives  line 232 col 46: 0 -> 1   ok = ok and even_left_kernel_dimension([e[0]]) == 0
+   *survives  line 233 col 51: 3 -> 4   ok = ok and even_left_kernel_dimension([m_scal(3, e[0]), e[1], e[2], e[3]]) == 0
+   *survives  line 233 col 69: 2 -> 3   ok = ok and even_left_kernel_dimension([m_scal(3, e[0]), e[1], e[2], e[3]]) == 0
+  check_the_tractor_connection_sees_the_cotton_term_only: 3 of 8 sampled perturbations survive (18 literals; 5 killed by an exception, not an assert) ok
+   *survives  line 267 col 26: 101 -> 102   f, num = sample_field(101, 3)
+   *survives  line 282 col 36: 1 -> 2   f = friedmann(F(1), F(1, 3), F(-1, 5))
+   *survives  line 289 col 62: 0 -> 1   ok = ok and ric[0].get((0,), 0) == 2 and ric[1].get((1,), 0) == F(8, 3)
+  check_with_a_compensator_every_field_is_admitted: 4 of 5 sampled perturbations survive (5 literals; 1 killed by an exception, not an assert) W413
+   *survives  line 296 col 13: 1 -> 2   rho = F(-1, 2)
+   *survives  line 296 col 16: 2 -> 3   rho = F(-1, 2)
+   *survives  line 298 col 26: 127 -> 128   f, num = sample_field(127, 3)
+   *survives  line 298 col 31: 3 -> 4   f, num = sample_field(127, 3)
+mutants exit 1
