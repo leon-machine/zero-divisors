@@ -1,0 +1,39 @@
+synthesis.mirror-stress-sources-the-shared-connection-with-this-towers-sign-in-both-readings (version 1): The mirror sources a shared connection with this tower's sign in both readings
+  proof main: a written proof (read it with get_proof)
+  pass  check.py::check_both_readings_carry_this_towers_covariant_derivative
+  pass  check.py::check_the_frozen_point_functional_is_the_same_in_both_readings
+  pass  check.py::check_the_reversed_field_has_this_towers_einstein_form
+  pass  check.py::check_the_stress_form_of_each_kind_of_matter_is_the_same
+  pass  check.py::check_the_scalar_equation_is_the_same
+all 5 checks passed
+exit 0
+synthesis.mirror-stress-sources-the-shared-connection-with-this-towers-sign-in-both-readings
+  check_both_readings_carry_this_towers_covariant_derivative: 3 of 8 sampled perturbations survive (20 literals; 5 killed by an exception, not an assert) ok
+   *survives  line 65 col 18: 5 -> 6   num = Numbers(5)
+   *survives  line 68 col 21: 3 -> 4   for rho in (F(2, 3), F(-1, 2)):
+   *survives  line 68 col 31: 2 -> 3   for rho in (F(2, 3), F(-1, 2)):
+  check_the_frozen_point_functional_is_the_same_in_both_readings: 6 of 8 sampled perturbations survive (19 literals; 2 killed by an exception, not an assert) W413
+   *survives  line 97 col 18: 11 -> 12   num = Numbers(11)
+   *survives  line 99 col 28: 5 -> 6   for rho in (F(3, 4), F(-5, 2)):
+   *survives  line 102 col 52: 6 -> 7   F0 = {(m, n): {(i, j): num() for i in range(6) for j in range(i + 1, 6)} for m in range(4) for n in 
+   *survives  line 102 col 121: 4 -> 5   F0 = {(m, n): {(i, j): num() for i in range(6) for j in range(i + 1, 6)} for m in range(4) for n in 
+   *survives  line 105 col 50: 1 -> 2   for sq, no, ni, r, frame in readings(rho)[1:]:
+   *survives  line 107 col 36: 2 -> 3   V = lin((1, no), (-1 / (2 * r), I))
+  check_the_reversed_field_has_this_towers_einstein_form: 5 of 8 sampled perturbations survive (13 literals; 3 killed by an exception, not an assert) W413
+   *survives  line 126 col 18: 23 -> 24   num = Numbers(23)
+   *survives  line 136 col 51: 4 -> 5   TH = [[poly(1 if a == m else 0) for m in range(4)] for a in range(4)]
+   *survives  line 142 col 76: 4 -> 5   ok = ok and E0 == E1 and s1 == -s0 != 0 and any(E0[m][n] for m in range(4) for n in range(4))
+   *survives  line 144 col 12: 7 -> 8   lam = F(7, 3)
+   *survives  line 144 col 15: 3 -> 4   lam = F(7, 3)
+  check_the_stress_form_of_each_kind_of_matter_is_the_same: 2 of 8 sampled perturbations survive (37 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 152 col 18: 37 -> 38   num = Numbers(37)
+   *survives  line 157 col 75: 6 -> 7   rho, p, m2, phi, vac = num() + 9, num(), num() + 5, num(), num() + 6
+  check_the_scalar_equation_is_the_same: 7 of 8 sampled perturbations survive (14 literals; 1 killed by an exception, not an assert) W413
+   *survives  line 188 col 18: 53 -> 54   num = Numbers(53)
+   *survives  line 191 col 35: 4 -> 5   dd = [num() for _ in range(4)]
+   *survives  line 192 col 38: 1 -> 2   m2, xi, phi, R = num() + 5, F(1, 6) + num(), num() + 5, num() + 5
+   *survives  line 192 col 61: 5 -> 6   m2, xi, phi, R = num() + 5, F(1, 6) + num(), num() + 5, num() + 5
+   *survives  line 192 col 72: 5 -> 6   m2, xi, phi, R = num() + 5, F(1, 6) + num(), num() + 5, num() + 5
+   *survives  line 197 col 25: 0 -> 1   ok = ok and vals[0] == vals[1] and vals[0] != m2 * phi
+   *survives  line 197 col 48: 0 -> 1   ok = ok and vals[0] == vals[1] and vals[0] != m2 * phi
+mutants exit 1
