@@ -5,7 +5,8 @@ op.reversal-pair-shared-connection.
 Request (Leon, 22 December 2026): read the graph's open problems for fresh angles of attack before committing to one;
 then "Go ahead" on one angle and two closures. Method: registration committed before the attack round (40779ca), with
 the chat pre-tests disclosed in it; one attacker, the orchestrator (Claude Opus 5.6); two blind referees in parallel;
-one fix round; gates rerun centrally. No existing entity, premise, convention or open-problem record is changed.
+one fix round; gates rerun centrally. No existing entity, premise or convention is changed; three open-problem records
+are, by the decisions at the end.
 
 The referees ran on Claude Opus 5.6. Opus 5.5 was asked for; the session's only Opus choice starts 5.6. So the
 referees are the same model as the attacker, in separate contexts, and share its blind spots.
@@ -88,3 +89,14 @@ tests: 468 run, OK (1 skipped). Layer 4 on the whole store is left to CI.
 ## Ledger
 3 problems, 3 proposals, 3 survived review (SOUND WITH FIXES), 0 overstated or wrong. Outcomes: negative, proved-partial,
 proved-partial. Tokens: 201,080 for referee R1; the count of R2 was not kept, and ledger.jsonl holds 0 for its two rows.
+
+## Leon's decisions of 22 December 2026 (taken after the report; applied in the same pull request)
+1. The three entities enter.
+2. op.einstein-from-the-field-theory and op.gravitational-field-at-null-momentum: a dated paragraph in "known" and the
+   entity in each list. Status unchanged.
+3. op.reversal-pair-shared-connection: open to partial, with a dated paragraph, the entity in its list and the source
+   line. Left open there: the time orientation with clause (P1b), gauge fields through the trace anomaly, Dirac matter.
+
+Items 5 and 6 of the list above were not put to him: the hypothesis of item 5 stays unnamed and the two angles of item 6
+stay unregistered. No status of an existing entity changed; no postulate, import or assumes edge added. The gates were
+rerun after the decisions: store layers 1 to 3, build, layout, site, lock and unit tests.
