@@ -1,0 +1,44 @@
+== runcheck
+PASS  mass 1 moved by 2 and mass 2 moved by -1 on one axis are dressed on the six sites between them
+PASS check_a_recoil_partner_on_the_axis_makes_the_dressing_finite   premises touched: []
+PASS  each b_i b_j and each Delta_i at a site is D of a field at that site; on a box of 27 sites the 45 unit fields whose D stays in the box give a space of dimension 23 = 27 - 4
+PASS check_dressable_rearrangements_are_those_without_monopole_and_dipole   premises touched: []
+PASS  on the periodic lattice of 729 sites one mass moved by one site is dressed on a closed line of 9 sites (8 with a nonzero value); its curvature is nonzero on 158 of the 4374 components, all within one site of the line
+PASS check_on_the_periodic_lattice_the_line_closes   premises touched: []
+PASS  a mass moved by 1, 2 or 5 sites is dressed by the field with phi = -min(x, d) on the ray from the old site, and a mass moved by one site by h_12 = -1/2 on a ray across the motion; the only other value of D is at the cut
+PASS check_one_mass_moved_alone_is_dressed_on_a_ray   premises touched: []
+PASS  the curvature of the ray's field lies within one site of the ray, repeats unchanged on 15 components of every cross-section of the plateau, and has no trace there; its pairing with the field is d^2 = 4 on each cross-section; C_i[G[h]] = 0 and tr G[h] = -D[h]/2 for the six unit fields
+PASS check_the_curvature_follows_the_ray   premises touched: []
+PASS  the detection of one mass on two sites, dressed on the closed line, commutes with the constraint at the sites tried, the bare one does not; its commutator with a curvature component is g p q G[f] X
+PASS check_the_dressed_detection_of_one_mass_is_an_observable   premises touched: []
+exit 0
+== lint
+synthesis.which-displacements-of-masses-have-a-local-dressing-and-one-mass-dressed-on-a-ray  (store/claims/synthesis.which-displacements-of-masses-have-a-local-dressing-and-one-mass-dressed-on-a-ray)
+  I400  check_a_recoil_partner_on_the_axis_makes_the_dressing_finite: pass in 0.04 s
+  I400  check_dressable_rearrangements_are_those_without_monopole_and_dipole: pass in 0.07 s
+  I400  check_on_the_periodic_lattice_the_line_closes: pass in 0.04 s
+  I400  check_one_mass_moved_alone_is_dressed_on_a_ray: pass in 0.05 s
+  I400  check_the_curvature_follows_the_ray: pass in 0.05 s
+  I400  check_the_dressed_detection_of_one_mass_is_an_observable: pass in 0.09 s
+tp lint: 1 entities, 6 check functions run; 0 error(s), 0 warning(s), 6 info; 0.5 s
+exit 0
+== mutants
+synthesis.which-displacements-of-masses-have-a-local-dressing-and-one-mass-dressed-on-a-ray
+  check_dressable_rearrangements_are_those_without_monopole_and_dipole: 1 of 8 sampled perturbations survive (31 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 143 col 19: 6 -> 7   for c in range(6):
+  check_one_mass_moved_alone_is_dressed_on_a_ray: 1 of 8 sampled perturbations survive (88 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 158 col 8: 12 -> 13   n = 12
+  check_the_curvature_follows_the_ray: 2 of 8 sampled perturbations survive (27 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 222 col 33: 2 -> 3   same = [m for m in range(-n, 2 * n) if section(m) == SECTION]
+   *survives  line 227 col 29: 2 -> 3   weight = [1, 1, 1, 2, 2, 2]
+  check_on_the_periodic_lattice_the_line_closes: 1 of 8 sampled perturbations survive (19 literals; 7 killed by an exception, not an assert) ok
+   *survives  line 248 col 37: 1 -> 2   ok = ok and all(min(y, L - y) <= 1 and min(z, L - z) <= 1 for y, z in on)
+  check_a_recoil_partner_on_the_axis_makes_the_dressing_finite: 0 of 8 sampled perturbations survive (56 literals; 8 killed by an exception, not an assert) ok
+  check_the_dressed_detection_of_one_mass_is_an_observable: 2 of 8 sampled perturbations survive (33 literals; 6 killed by an exception, not an assert) ok
+   *survives  line 296 col 8: 9 -> 10   L = 9
+   *survives  line 317 col 56: 2 -> 3   sites = [(x, y, 0) for x in range(L) for y in range(2)]
+exit 0
+== check4
+
+synthesis.which-displacements-of-masses-have-a-local-dressing-and-one-mass-dressed-on-a-ray: 0 error(s), 0 other finding(s); check result: pass
+exit 0

@@ -55509,6 +55509,31 @@
   "status": "proved",
   "version": 1
  },
+ "synthesis.helicity-three-halves-gauge-freedom-on-the-frozen-point-connection-is-the-vacuum-field-equation": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Opus 5.6",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "7d3e8ba961378616",
+  "ledger": null,
+  "parts": {
+   "checks": "6431595dd0b113e3",
+   "proofs": "6757d7a1e0ef81b2",
+   "rest": "36880587349d3e5c",
+   "statement": "dbeccc7bdb9b396d"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.helicity-two-composites-of-light-ray-fermions-on-a-generator-and-off-the-null-plane": {
   "assumes": [],
   "credit": [
@@ -61777,6 +61802,31 @@
    "proofs": "1f24842c97dfbf99",
    "rest": "d3b65c89b700e77b",
    "statement": "c90f45e3c99cf7ce"
+  },
+  "status": "proved",
+  "version": 1
+ },
+ "synthesis.mirror-stress-sources-the-shared-connection-with-this-towers-sign-in-both-readings": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Opus 5.6",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "6c4728f75e393425",
+  "ledger": null,
+  "parts": {
+   "checks": "0354f70a960f4d47",
+   "proofs": "27e42760cd374fd2",
+   "rest": "36880587349d3e5c",
+   "statement": "6acbb369d2a4814e"
   },
   "status": "proved",
   "version": 1
@@ -69351,6 +69401,31 @@
    "proofs": "80e775b2b390c9e7",
    "rest": "36880587349d3e5c",
    "statement": "186a9e6a95d18b4a"
+  },
+  "status": "proved",
+  "version": 1
+ },
+ "synthesis.which-displacements-of-masses-have-a-local-dressing-and-one-mass-dressed-on-a-ray": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Opus 5.6",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "70421700a26c0ed3",
+  "ledger": null,
+  "parts": {
+   "checks": "bd40f01d23d60d14",
+   "proofs": "3d8408f0f1dae3ec",
+   "rest": "d3b65c89b700e77b",
+   "statement": "0c7752761d41b99a"
   },
   "status": "proved",
   "version": 1

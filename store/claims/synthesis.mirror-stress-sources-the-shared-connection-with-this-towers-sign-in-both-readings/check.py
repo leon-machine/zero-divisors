@@ -5,7 +5,7 @@ square negated, Cl(4,2).  n_0 = (e_4 + e_5)/2, n_inf = e_4 - e_5.  A connection 
 element A acts by A x v = (1/2)(A v - v A) in the algebra at hand.  Fractions only.
 
 (i)   the two readings give the covariant derivative of this tower, with I' = -I, V' = V or I' = I, V' = -V;
-(ii)  the frozen-point functional has the value of this tower's in both;
+(ii)  with F' computed from A', the frozen-point functional has the value of this tower's in both;
 (iii) the Einstein form of the reversed field, from the torsion-free connection, is this tower's;
 (iv)  the stress forms of a fluid, a scalar field, a Maxwell field and a vacuum term;
 (v)   the scalar field equation.
@@ -24,6 +24,10 @@ HALF = F(1, 2)
 NO = {(4,): HALF, (5,): HALF}
 NI = {(4,): F(1), (5,): F(-1)}
 VOL = tuple(range(6))
+# values on the sample fields, so that a slip common to the two sides of an identity is seen
+PIN_FUNCTIONAL = [F(4832, 3), F(-62096, 5)]
+PIN_EINSTEIN = (F(3, 4), F(-26, 9), F(-257, 18))
+PIN_SCALAR = [F(-989, 27), F(283, 54), F(427, 12)]
 
 
 class Numbers(object):
@@ -93,24 +97,46 @@ def functional(sq, I, V, Fs):
     return tot / GA.dot(I, I, sq)
 
 
+def field_strength(A, dA, sq):
+    """F(e_m, e_n) = d_m A_n - d_n A_m + A_m x A_n in the algebra with squares sq."""
+    return {(m, n): GA.add(GA.sub(dA[m][n], dA[n][m]), act(A[m], A[n], sq)) for m in range(4) for n in range(m + 1, 4)}
+
+
 def check_the_frozen_point_functional_is_the_same_in_both_readings():
     num = Numbers(11)
     ok = True
+    values = []
     for rho in (F(3, 4), F(-5, 2)):
-        I0, _ = frozen(rho, NO, NI)
+        def biv():
+            return {(i, j): num() for i in range(4) for j in range(i + 1, 4)}
+
+        def vec():
+            return {(i,): num() for i in range(4)}
+        # Omega and the frame with their first derivatives at a point, given freely
+        Om, g = [biv() for _ in range(4)], [vec() for _ in range(4)]
+        dOm, dg = [[biv() for _ in range(4)] for _ in range(4)], [[vec() for _ in range(4)] for _ in range(4)]
+        I0, u0 = frozen(rho, NO, NI)
         V0 = lin((1, NO), (-1 / (2 * rho), I0))
-        F0 = {(m, n): {(i, j): num() for i in range(6) for j in range(i + 1, 6)} for m in range(4) for n in range(m + 1, 4)}
+        F0 = field_strength([GA.sub(Om[m], ext(u0, g[m])) for m in range(4)],
+                            [[GA.sub(dOm[m][n], ext(u0, dg[m][n])) for n in range(4)] for m in range(4)], SQ)
         val = functional(SQ, I0, V0, F0)
-        ok = ok and val != 0
+        values.append(val)
         for sq, no, ni, r, frame in readings(rho)[1:]:
-            I, _ = frozen(r, no, ni)
+            I, u = frozen(r, no, ni)
             V = lin((1, no), (-1 / (2 * r), I))
-            Fr = {k: GA.neg(B) for k, B in F0.items()}
+            Fr = field_strength([GA.sub(GA.neg(Om[m]), ext(u, GA.scal(frame, g[m]))) for m in range(4)],
+                                [[GA.sub(GA.neg(dOm[m][n]), ext(u, GA.scal(frame, dg[m][n]))) for n in range(4)]
+                                 for m in range(4)], sq)
+            ok = ok and all(GA.eq(Fr[k], GA.neg(F0[k])) for k in F0)
             ok = ok and functional(sq, I, V, Fr) == val
             # the numerator alone changes sign, and so does the prefactor
             ok = ok and functional(SQ, I, V, Fr) == -val
-    GA.check("Q(I)^{-1} eps(I, V, F, F) of the reversed tower equals this tower's for both readings, the signs of the "
-             "numerator and of Q(I) both changing", ok)
+            # the reversed tower's own element of grade six has the opposite orientation in both readings
+            own = ext(*([GA.gen(i) for i in range(4)] + [lin((1, no), (HALF, ni)), lin((1, no), (-HALF, ni))]))
+            ok = ok and own == {VOL: F(-1)}
+    ok = ok and values == PIN_FUNCTIONAL
+    GA.check("with F' computed from A' in Cl(4,2), F' = -F and Q(I)^{-1} eps(I, V, F, F) of the reversed tower equals "
+             "this tower's for both readings along one fixed element; its own element has the opposite orientation", ok)
     return ok
 
 
@@ -122,8 +148,9 @@ def einstein_form(fld, sq):
     return [[gtg.vdot(gv[m], gtg.einstein(Rc, gv[n], sq), sq) for n in range(4)] for m in range(4)], s, gv
 
 
-def check_the_reversed_field_has_this_towers_einstein_form():
-    num = Numbers(23)
+def sample_fields(seed):
+    """one generic coframe, read in Cl(1,3) and in Cl(3,1), with its torsion-free rotation fields."""
+    num = Numbers(seed)
 
     def poly(v0):
         X = [Jet.var(i, 0, 4, 2) for i in range(4)]
@@ -134,12 +161,17 @@ def check_the_reversed_field_has_this_towers_einstein_form():
                 j = j + X[i] * X[k] * num() * HALF
         return j
     TH = [[poly(1 if a == m else 0) for m in range(4)] for a in range(4)]
-    f, fr = gtg.Field(TH, sq=S4), gtg.Field(TH, sq=R4)
+    return gtg.Field(TH, sq=S4), gtg.Field(TH, sq=R4)
+
+
+def check_the_reversed_field_has_this_towers_einstein_form():
+    f, fr = sample_fields(23)
     ok = f.torsion_free() and fr.torsion_free()
     ok = ok and all(gtg.m_val(fr.Om[m]) == gtg.m_neg(gtg.m_val(f.Om[m])) for m in range(4))
     E0, s0, gv = einstein_form(f, S4)
     E1, s1, _ = einstein_form(fr, R4)
     ok = ok and E0 == E1 and s1 == -s0 != 0 and any(E0[m][n] for m in range(4) for n in range(4))
+    ok = ok and (E0[0][0], E0[1][2], s0) == PIN_EINSTEIN
     # Lambda g(a, b) is unchanged under (g, Lambda) -> (-g, -Lambda)
     lam = F(7, 3)
     ok = ok and all(lam * gtg.vdot(gv[m], gv[n], S4) == -lam * gtg.vdot(gv[m], gv[n], R4) for m in range(4) for n in range(4))
@@ -184,16 +216,22 @@ def check_the_stress_form_of_each_kind_of_matter_is_the_same():
 
 
 def check_the_scalar_equation_is_the_same():
-    # s g^{ij} d_i d_j phi + m^2 phi - s xi R phi on a jet, R the scalar with sign that flips with g
+    # s g^{ij} d_i d_j phi + m^2 phi - s xi R phi on a jet, with R = -(the store's scalar) of each tower's own field
     num = Numbers(53)
-    ok = True
+    f, fr = sample_fields(23)
+    R = {1: -einstein_form(f, S4)[1], -1: -einstein_form(fr, R4)[1]}
+    ok = R[1] != 0
+    first = []
     for _ in range(3):
         dd = [num() for _ in range(4)]
-        m2, xi, phi, R = num() + 5, F(1, 6) + num(), num() + 5, num() + 5
+        m2, xi, phi = num() + 5, F(1, 6) + num(), num() + 5
         vals = []
         for s, sq in ((1, S4), (-1, R4)):
             box = sum(sq[i] * dd[i] for i in range(4))
-            vals.append(s * box + m2 * phi - s * xi * (s * R) * phi)
-        ok = ok and vals[0] == vals[1] and vals[0] != m2 * phi
-    GA.check("the scalar equation with mass and curvature coupling, written in each signature, is one equation", ok)
+            vals.append(s * box + m2 * phi - s * xi * R[s] * phi)
+        ok = ok and vals[0] == vals[1]
+        first.append(vals[0])
+    ok = ok and first == PIN_SCALAR
+    GA.check("the scalar equation with mass and curvature coupling, written in each signature with the scalar of the "
+             "field computed there, is one equation", ok)
     return ok

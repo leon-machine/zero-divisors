@@ -25,6 +25,14 @@ ETA = gtg.S13
 HALF = F(1, 2)
 NO = {(4,): HALF, (5,): HALF}
 NI = {(4,): F(1), (5,): F(-1)}
+# sums of all components on the sample fields, so that a slip common to the two sides of an identity is seen
+PIN_GAUGE = [F(118, 9), F(11), F(1, 12)]
+PIN_DIVERGENCE = [F(1100, 9), F(-500, 9)]
+PIN_FAMILY = [
+    F(23, 2), F(2), F(-25, 2), F(-35), F(109, 2), F(64), F(157, 2), F(101), F(41), F(98), F(185), F(320),
+    F(88), F(-69, 4), F(79, 4), F(159, 4), F(-33, 4), F(141, 4), F(-7, 4), F(-87, 4), F(105, 4), F(267, 2),
+    F(-177, 2), F(-417, 2), F(159, 2), F(24)]
+PIN_COMPENSATOR = [F(-21, 2), F(-2117, 108)]
 BLADES = [(), (0, 1), (2, 4), (1, 2, 3, 5), (0, 4), (3, 5)]
 
 
@@ -37,6 +45,10 @@ class Numbers(object):
     def __call__(self, n=3):
         self.s = (self.s * 1103515245 + 12345) % 2147483648
         return F((self.s // 256) % (2 * n + 1) - n)
+
+
+def total(*Ms):
+    return sum((c for M in Ms for c in m_val(M).values()), F(0))
 
 
 def poly(num, v0, order):
@@ -132,7 +144,7 @@ def even_left_kernel_dimension(vectors):
 
 
 def check_pure_gauge_field_solves_exactly_when_the_vacuum_equation_holds():
-    ok = True
+    ok, seen = True, []
     for seed, rho in ((7, F(2, 3)), (19, F(-1, 2)), (31, F(0))):
         f, num = sample_field(seed)
         A, lam, Rc = frozen_connection(f, rho), 6 * rho, f.curvature()
@@ -146,13 +158,15 @@ def check_pure_gauge_field_solves_exactly_when_the_vacuum_equation_holds():
             ok = ok and m_val(S[m]) == rhs
             some = some or bool(rhs)
         ok = ok and some
+        seen.append(total(*S))
+    ok = ok and seen == PIN_GAUGE
     GA.check("on three torsion-free fields and rho = 2/3, -1/2, 0: g^mu^g^nu^g^lam D_nu D_lam chi = "
              "-1/2 (G + 6 rho)(g^mu) chi, not zero there", ok)
     return ok
 
 
 def check_divergence_identity_gives_an_algebraic_constraint():
-    ok = True
+    ok, seen = True, []
     for seed, rho in ((43, F(3, 4)), (59, F(-2))):
         f, num = sample_field(seed)
         A, lam, Rc = frozen_connection(f, rho), 6 * rho, f.curvature()
@@ -160,6 +174,8 @@ def check_divergence_identity_gives_an_algebraic_constraint():
         S, G = S_op(f, A, Psi)
         rhs = m_add(*[m_mul(gtg.einstein_residual(Rc, m_val(G[k]), lam), m_val(Psi[k]), SQ) for k in range(D)])
         ok = ok and rhs != {} and hat_divergence(f, rho, S) == m_scal(-HALF, rhs)
+        seen.append(total(rhs))
+    ok = ok and seen == PIN_DIVERGENCE
     GA.check("for arbitrary Psi on two fields the conjugate divergence of S[Psi] is "
              "-1/2 sum (G + 6 rho)(g^lam) Psi_lam", ok)
     return ok
@@ -200,9 +216,9 @@ def sample_operator(num):
     return R
 
 
-def check_every_first_order_operator_but_two_ratios_gives_the_same_equation():
+def check_two_parameter_family_of_first_order_operators_has_two_exceptional_ratios():
     num = Numbers(83)
-    ok = True
+    ok, seen = True, []
     for lam in (F(3), F(-3, 2)):
         R = sample_operator(num)
 
@@ -215,10 +231,13 @@ def check_every_first_order_operator_but_two_ratios_gives_the_same_equation():
                 E = m_sub(gtg.ricci(R, a), m_scal(lam, a))
                 want = m_add(m_scal((z - x) * HALF, E), m_scal(x * F(1, 4) * tr, a))
                 ok = ok and E != {} and obstruction(L, x, z, a) == want
+                seen.append(total(want))
         # the trace of the obstruction is (1/2)(z + x) times the trace of E: two exceptional ratios
         for x, z, c in ((F(1), F(1), F(1)), (F(1), F(-1), F(0)), (F(2), F(3), F(5, 2))):
             t = sum(vdot(GA.scal(ETA[m], GA.gen(m)), obstruction(L, x, z, GA.gen(m)), ETA) for m in range(D))
             ok = ok and t == c * tr and tr != 0
+        seen.append(tr)
+    ok = ok and seen == PIN_FAMILY
     GA.check("the obstruction of x g^g^g + z g.(g^g) is (1/2)(z - x)(R(a) - Lambda a) + (x/4)(R - 4 Lambda) a, of "
              "trace (1/2)(z + x)(R - 4 Lambda): it vanishes only for R(a) = Lambda a unless z = x or z = -x", ok)
     return ok
@@ -312,6 +331,7 @@ def check_with_a_compensator_every_field_is_admitted():
     lhs = hat_divergence(f, rho, [m_mul(tau[m], eta, SQ) for m in range(D)])
     rhs = m_add(*[m_mul(m_val(tau[m]), m_val(cov(A, m, eta)), SQ) for m in range(D)])
     ok = ok and rhs != {} and lhs == rhs
+    ok = ok and [total(*S), total(rhs)] == PIN_COMPENSATOR
     GA.check("on a sample field that solves nothing, S[Psi] = -1/2 (G + Lambda)(g^mu) eta is invariant under "
              "Psi -> Psi + D chi, eta -> eta + chi, and the conjugate divergence of tau(g^mu) eta is "
              "tau(g^mu) D_mu eta", ok)

@@ -168,26 +168,68 @@ def check_one_mass_moved_alone_is_dressed_on_a_ray():
     got = D_of(field(h12=h12))
     ok = ok and {x: v for x, v in got.items() if x[1] < n} == {(1, 0, 0): 1, (0, 0, 0): -1}
     ok = ok and {x: v for x, v in got.items() if x[1] >= n} == {(1, n, 0): -1, (0, n, 0): 1}
+    # along a path with a bend, a step back and a climb: one field at one site for each step, telescoping
+    steps = [(1, 1), (1, 1), (0, 1), (2, 1), (0, -1), (0, -1), (2, -1), (1, 1), (1, 1)]
+    y, f = (0, 0, 0), {}
+    for j, s in steps:
+        if j == 0:
+            piece = axis_field({shift(y, E[0]): F(1)} if s == 1 else {y: F(-1)})
+        else:
+            at = y if s == 1 else shift(y, E[j], -1)
+            piece = {(COMP[(0, j)], at): F(s, 2)}
+        f = plus(f, times(-1, piece))
+        y = shift(y, E[j], s)
+    end = {y: F(1), shift(y, E[0]): F(-1)}
+    ok = ok and y == (-1, 4, 0) and D_of(f) == plus({(1, 0, 0): F(1), (0, 0, 0): F(-1)}, end)
     GA.check("a mass moved by 1, 2 or 5 sites is dressed by the field with phi = -min(x, d) on the ray from the old "
              "site, and a mass moved by one site by h_12 = -1/2 on a ray across the motion; the only other value of "
              "D is at the cut", ok)
     return ok
 
 
+def bianchi_and_trace_hold(c):
+    """C_i[G[h]] = s_i G_ii + sum_j b_j G_ij = 0 and tr G[h] = -D[h]/2 for the unit field in component c."""
+    h = {(c, (0, 0, 0)): F(1)}
+    Gh = curvature(h)
+    for i in AX:
+        acc = fwd(i, part(Gh, i, i))
+        for j in AX:
+            if j != i:
+                acc = plus(acc, bwd(j, part(Gh, i, j)))
+        if acc != {}:
+            return False
+    return Gh != {} and plus(*[part(Gh, i, i) for i in AX]) == times(F(-1, 2), D_of(h))
+
+
+# the 15 components of the curvature on a cross-section of the plateau for d = 2: component, offset across the ray, value
+SECTION = {
+    (0, (-1, 0)): F(1, 2), (0, (0, -1)): F(1, 2), (0, (0, 0)): F(-2), (0, (0, 1)): F(1, 2),
+    (0, (1, 0)): F(1, 2), (1, (0, -1)): F(-1, 2), (1, (0, 0)): F(1), (1, (0, 1)): F(-1, 2),
+    (2, (-1, 0)): F(-1, 2), (2, (0, 0)): F(1), (2, (1, 0)): F(-1, 2), (5, (-1, -1)): F(1, 2),
+    (5, (-1, 0)): F(-1, 2), (5, (0, -1)): F(-1, 2), (5, (0, 0)): F(1, 2)}
+
+
 def check_the_curvature_follows_the_ray():
     n, d = 14, 2
     phi = {(x, 0, 0): F(-min(x, d)) for x in range(1, n)}
-    G = curvature(axis_field(phi))
-    ok = G != {} and all(dist_to_axis_ray(x, 1) <= 1 for (_, x) in G)
-    # on the plateau the curvature is the same at every site along the ray
-    slab = lambda m: {(c, (x[1], x[2])): v for (c, x), v in G.items() if x[0] == m}
-    ok = ok and slab(5) != {} and all(slab(m) == slab(5) for m in range(4, n - 2))
-    ok = ok and len(slab(5)) == 15 and D_of(axis_field(phi)).get((6, 0, 0), 0) == 0
-    # the trace of the curvature is -D/2: it vanishes along the plateau
-    ok = ok and all(sum(G.get((c, (m, y, z)), 0) for c in AX) == 0 for m in range(4, n - 2)
-                    for y in (-1, 0, 1) for z in (-1, 0, 1))
+    f = axis_field(phi)
+    G = curvature(f)
+    ok = all(dist_to_axis_ray(x, 1) <= 1 for (_, x) in G)
+
+    def section(m):
+        return {(c, (x[1], x[2])): v for (c, x), v in G.items() if x[0] == m}
+    # the same at every site whose two neighbours along the ray lie where phi is constant: from d + 1 to n - 2
+    same = [m for m in range(-n, 2 * n) if section(m) == SECTION]
+    ok = ok and same == list(range(3, 13)) == list(range(d + 1, n - 1)) and len(SECTION) == 15
+    ok = ok and [m for m in range(-n, 2 * n) if section(m)] == list(range(0, 15))
+    # no trace on the plateau, and the pairing of the field with its curvature on a cross-section is d^2
+    ok = ok and all(sum(v for (c, y), v in SECTION.items() if c in AX and y == z) == 0 for (_, z) in SECTION)
+    weight = [1, 1, 1, 2, 2, 2]
+    ok = ok and sum(weight[c] * f.get((c, (6,) + y), 0) * v for (c, y), v in SECTION.items()) == 4
+    ok = ok and all(bianchi_and_trace_hold(c) for c in range(6))
     GA.check("the curvature of the ray's field lies within one site of the ray, repeats unchanged on 15 components of "
-             "every cross-section of the plateau, and has no trace there", ok)
+             "every cross-section of the plateau, and has no trace there; its pairing with the field is d^2 = 4 on each "
+             "cross-section; C_i[G[h]] = 0 and tr G[h] = -D[h]/2 for the six unit fields", ok)
     return ok
 
 
