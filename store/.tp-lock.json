@@ -19653,18 +19653,23 @@
     "Claude Opus 5.5",
     "proposal and drafting",
     null
+   ],
+   [
+    "Claude Opus 5.5",
+    "maintainer pass: one sentence added on the denominators of primitive idempotents for k rungs",
+    2
    ]
   ],
-  "hash": "6740c67bf9ffab1f",
+  "hash": "4c7106e1e6d378b0",
   "ledger": null,
   "parts": {
    "checks": "c3f5c97be96adb97",
    "proofs": "2ced0a75ebab5a10",
    "rest": "a335002c7195cdb8",
-   "statement": "e8789a2ea3f29d9d"
+   "statement": "fba7eb5c552f0be1"
   },
   "status": "remark",
-  "version": 1
+  "version": 2
  },
  "note.one-relation.two-residues-named-so-synthesis-can": {
   "assumes": [],
@@ -53690,6 +53695,31 @@
   "status": "proved",
   "version": 1
  },
+ "synthesis.external-tensor-powers-of-a-dying-line-need-boundedly-many-rungs": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "proposal and drafting",
+    null
+   ]
+  ],
+  "hash": "e0c4577ee137b3bd",
+  "ledger": null,
+  "parts": {
+   "checks": "e4301586e6d2c4dd",
+   "proofs": "c77d3216ba9c089f",
+   "rest": "041e5e93613c38a1",
+   "statement": "87b36637d942dfd5"
+  },
+  "status": "proved",
+  "version": 1
+ },
  "synthesis.face-mass-form-unit-plus-gram": {
   "assumes": [],
   "credit": [
@@ -58010,6 +58040,31 @@
   },
   "status": "imported",
   "version": 3
+ },
+ "synthesis.imported-mod-two-kunneth-formula": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Opus 5.5",
+    "proposal and drafting",
+    null
+   ]
+  ],
+  "hash": "706310e3bfcd8c50",
+  "ledger": null,
+  "parts": {
+   "checks": "c3f5c97be96adb97",
+   "proofs": "2ced0a75ebab5a10",
+   "rest": "a23421c84e5e4bd0",
+   "statement": "e310fb7d7cf827ad"
+  },
+  "status": "imported",
+  "version": 1
  },
  "synthesis.imported-modular-conjugation-of-the-chiral-fermi-field-is-the-twisted-reflection": {
   "assumes": [],

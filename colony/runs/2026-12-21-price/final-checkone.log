@@ -1,0 +1,8 @@
+== check-one synthesis.external-tensor-powers-of-a-dying-line-need-boundedly-many-rungs
+  pass  check.py::check_height_of_a_sum_of_classes
+  pass  check.py::check_quarter_turn_square_map_on_two_lens_factors
+  pass  check.py::check_rung_tables
+all 6 checks passed
+== check-one synthesis.imported-mod-two-kunneth-formula
+synthesis.imported-mod-two-kunneth-formula (version 1): Imported: the mod-2 Künneth formula for products of finite cell complexes
+  no checks recorded

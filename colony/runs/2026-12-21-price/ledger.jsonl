@@ -1,0 +1,5 @@
+{"t": 1797885046.2889986, "problem": "T1 rungs as a price (op.wall-class-invariant)", "tokens": 477920, "outcome": "proved-partial", "proposal": "synthesis.external-tensor-powers-of-a-dying-line-need-boundedly-many-rungs", "verdict": "OVERSTATED, restated; gates clean"}
+{"t": 1797885046.32271, "problem": "T2 states as prices (op.positivity-of-values, premise Q)", "tokens": 194547, "outcome": "negative", "proposal": "", "verdict": "dead: K3 and K4 fired"}
+{"t": 1797885046.350137, "problem": "T3 position as filling fraction", "tokens": 148007, "outcome": "negative", "proposal": "", "verdict": "dead: K5 fired"}
+{"t": 1797885046.3775601, "problem": "T4 rungs as denominator bits", "tokens": 156972, "outcome": "negative", "proposal": "", "verdict": "already stored (K6); second size dead"}
+{"t": 1797885046.405777, "problem": "B adversary and no-go restatement", "tokens": 197077, "outcome": "findings", "proposal": "", "verdict": "rewording only; one counter-model"}
