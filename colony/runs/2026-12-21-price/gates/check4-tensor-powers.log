@@ -1,0 +1,6 @@
+
+synthesis.tensor-powers-of-a-dying-line-need-boundedly-many-rungs: 0 error(s), 0 other finding(s); check result: pass
+
+real	0m17.778s
+user	0m16.482s
+sys	0m0.940s
