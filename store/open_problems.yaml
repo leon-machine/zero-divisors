@@ -3225,6 +3225,22 @@
     computation in the cell model cannot decide it. The conjectured secondary obstruction $x \cup \rho(a)^{2}$ is
     a statement about definite sides only: on $L^{5}(4)$ that class is not zero, yet four rungs complete every
     side with $p \le 4$.
+
+    (22 December 2026.) How the count behaves when walls are combined was tested. The store has no product of tame
+    walls (the product of two degenerations has corank two where the walls cross), so the result is stated for the
+    product of wall data, the product of the cross-sections with the external tensor product of the dying lines,
+    and for any tame wall that carries such data, without asserting that one exists
+    (\claimref{synthesis.external-tensor-powers-of-a-dying-line-need-boundedly-many-rungs}). On definite sides the
+    count of a product is at least the larger of the two counts and at most their sum minus one; on the $N$-fold
+    powers of any wall datum it is bounded, on every side, by the dimension of a left ideal of $\Cl(0, e - 1)$, $e
+    = e(\mathcal L)$, whatever $N$ (proved). On powers of $\mathbb{RP}^{n}$, $n \le 8$, it is the next power of
+    two at or above $n + 1$ from two factors on, on every side, given the mod-2 Künneth formula, imported as a
+    Fact (\claimref{synthesis.imported-mod-two-kunneth-formula}, cited from memory, primary text not read). So the
+    limit of the normalised count $k(\Sigma^{N})/N$ is zero for every wall datum, and it is not a new invariant of
+    the kind this problem asks for. Not decided: subadditivity on sides that are not
+    definite, and the stable count on powers of the lens walls ($3$ or $4$ for $L(4,1)$ on definite sides). The
+    mathematics is classical bundle theory and transport-absent; no new rung count of a single wall is obtained,
+    and the problem is unchanged.
   attack:
     - >-
       Answered in the negative (9 November) on lens-space walls, given the
@@ -3774,6 +3790,20 @@
     functionals that are not states; whether any stored result says that an interaction acts before a record; a
     derivation of the model coupling from a stored interaction; odd elements; more than four modes. (P) is neither
     derived nor shown independent; the success clause is not met.
+
+    (22 December 2026.) A product rule was tested as a further condition on weights: a state that adds over
+    orthogonal projectors is also asked to be multiplicative across the stored rung copies, the commuting copies
+    of $\Cl(1,1)$ given by the mode split with its Klein twist
+    (\claimref{synthesis.mode-split-of-the-clifford-algebra-and-its-klein-twist-to-the-tensor-product}). Over the
+    stored scalars, $\mathrm{span}\{1, I_{4}\}$ with rational coefficients, exactly the product states of the rungs
+    remain (computed for two and three modes, proved for every number of modes in working notes of 21 December, not
+    stored as a result). The rule fixes no weight: every occupation of every rung survives. It supplies no sign: a
+    normalised linear functional that is a product and is negative on one rung obeys it, so it reduces (P) to (P)
+    on each rung and does not derive it. It depends on the split: a rational rotation of two modes that keeps the
+    adjoint takes an even product state with unequal occupations to one that is not a product (computed). So it
+    gives nothing for (P), and nothing for premise (Q) on the $s$-wave modes
+    (\claimref{singularity.q-joint-quasi-freeness-s-wave}), whose weight clause it does not touch. All of this is
+    transport-absent; (P) is neither derived nor shown independent, and the success clause is not met.
   attack:
     - >-
       Derive (P) from the series' structure, for instance from the record-chain account of measurement
