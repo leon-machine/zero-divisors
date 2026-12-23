@@ -30001,6 +30001,31 @@
   "status": "remark",
   "version": 1
  },
+ "note.synthesis.unit-ball-fit-to-the-primordial-tilt": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction; the question whether unit balls could give the tilt, and the decision to keep the fit as an observation",
+    null
+   ],
+   [
+    "Claude Opus 5.6",
+    "search, tests and drafting",
+    null
+   ]
+  ],
+  "hash": "9a7131b40f90f922",
+  "ledger": null,
+  "parts": {
+   "checks": "c3f5c97be96adb97",
+   "proofs": "2ced0a75ebab5a10",
+   "rest": "911d7ec8ccd9734a",
+   "statement": "f022bdc34078900d"
+  },
+  "status": "remark",
+  "version": 1
+ },
  "note.synthesis.what-n-is-counted": {
   "assumes": [],
   "credit": [
@@ -63729,6 +63754,31 @@
   },
   "status": "proved",
   "version": 5
+ },
+ "synthesis.plateau-stage-of-copied-scalars-on-one-gravitational-field-settles-to-equal-shares": {
+  "assumes": [],
+  "credit": [
+   [
+    "Leon Butler",
+    "direction",
+    null
+   ],
+   [
+    "Claude Opus 5.6",
+    "proposal, proof and drafting",
+    null
+   ]
+  ],
+  "hash": "b8223d92af59b50b",
+  "ledger": null,
+  "parts": {
+   "checks": "6d8a97cde7fa804a",
+   "proofs": "285c546cbf3b8486",
+   "rest": "36880587349d3e5c",
+   "statement": "d9ec21fdbbf51aeb"
+  },
+  "status": "proved",
+  "version": 1
  },
  "synthesis.point-spectrum-boost-admits-no-half-sided-translations": {
   "assumes": [],

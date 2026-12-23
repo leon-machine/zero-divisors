@@ -1,0 +1,28 @@
+functions:
+  check_equal_fields_are_the_only_minimum_at_fixed_radius:
+    kind: sampled
+    clauses:
+    - '(i) the identity for the angular profile and its minimum, at the 168 nonzero integer points with |h|, |k| <= 6'
+    omits: 'the identity for all real h, k is the proof''s one line'
+  check_mass_across_the_ray_of_one_tower_alone:
+    kind: sampled
+    clauses:
+    - '(ii) the closed form of mu and the bound at four field values, four couplings and both values of sigma, from second-order jets of U and G with the full connection of G; two values in full; the line is a gradient line; the case without a curvature coupling'
+    omits: 'the closed form for all h and xi is the proof''s; hypotheses (Sc), (F), (V) and the rescaling that gives U and G are not tested'
+  check_mass_across_the_ray_of_equal_fields:
+    kind: sampled
+    clauses:
+    - '(iii) the closed form of mu and the bound at the same 32 points; two values in full; the line is a gradient line'
+    omits: 'as for (ii); the fall of the difference as e^(-3N/2) is the proof''s'
+  check_growth_rate_and_the_free_number_from_the_stored_amplitude:
+    kind: complete
+    clauses:
+    - '(ii) the bracket 344 < s < 346 at xi = 10^4'
+    - '(iv) the brackets of xi^2/lambda and xi/lambda at N = 54 with pi in a rational bracket'
+    omits: 'the leading-order slow-roll formulas are the proof''s; A_s = 2.1e-9 and N = 54 are entered as literals; the number 7.447 of the Reading is the cited theorem''s and is touched, not recomputed'
+  check_opposite_sign_of_the_second_coupling:
+    kind: sampled
+    clauses:
+    - '(v) the closed form of mu and its sign at the same 32 points; two values in full'
+    omits: 'what happens after the stage is not computed'
+untouched_premises: {}

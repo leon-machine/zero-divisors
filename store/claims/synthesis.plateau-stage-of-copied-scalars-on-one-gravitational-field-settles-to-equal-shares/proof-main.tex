@@ -1,0 +1,37 @@
+\emph{The rescaled gauge field.} Let the action density be $\det(\hb)^{-1}$ times the sum of the curvature term with factor $F/2$, the kinetic terms $\tfrac12Q(\hb(\nabla h)) + \tfrac12Q(\hb(\nabla k))$ and $-V$, $V = \tfrac{\lambda}{4}(h^{4} + k^{4})$, the fields being those of (Sc): the scalar and its copy under Theorem \claimref{dark-matter.mirror-tower-copy-one}(i), (iii), with equal parameters by \claimref{synthesis.common-ceiling-coupling-premise}. Put $\hb = F^{1/2}\hb'$. In four dimensions $\det(\hb)^{-1} = F^{-2}\det(\hb')^{-1}$. The scalar curvature, as a function of $\hb$ and $\Omega$ taken as independent, is of degree two in $\hb$, so the curvature term becomes $\tfrac12F \cdot F \cdot F^{-2} = \tfrac12$ times the same function of $\hb'$ and $\Omega$. The kinetic terms are of degree two in $\hb$ and get the factor $1/F$; the potential gets $F^{-2}$. If $\Omega$ is varied independently, its equation is now the one of constant factor for $\hb'$, and nothing is added: $\sigma = 0$. If $\Omega$ is held to its torsion-free value for $\hb$, writing it through that of $\hb'$ adds, up to a total divergence, $\tfrac34Q(\hb'(\nabla \ln F))$, the standard result of a rescaling by $F$; this is the term with $\sigma = 1$. So the density is $\tfrac12$ curvature, plus $\tfrac12G(\partial, \partial)$, minus $U$, with $G$ and $U$ as stated.
+
+\emph{(i).} $(h^{2} + k^{2})^{2} + (h^{2} - k^{2})^{2} = 2(h^{4} + k^{4})$. At fixed $R$ the factor $F$ is fixed, so $U$ is least exactly where $h^{2} = k^{2}$, and there $h^{4} + k^{4} = \tfrac12R^{4}$, against $R^{4}$ at $k = 0$.
+
+\emph{(ii).} All functions are even in $k$, so on $k = 0$ one has $\partial_{k}U = 0$ and $G_{hk} = 0$: the gradient is along the line. There
+\[
+G_{hh} = \frac{F + 6\sigma\xi^{2}h^{2}}{F^{2}}, \qquad G_{kk} = \frac1F, \qquad \partial_{k}G_{hk} = \frac{6\sigma\xi^{2}h}{F^{2}}, \qquad \partial_{h}G_{kk} = -\frac{2\xi h}{F^{2}},
+\]
+so the connection coefficient is
+\[
+\Gamma^{h}{}_{kk} = \frac{\partial_{k}G_{hk} - \tfrac12\partial_{h}G_{kk}}{G_{hh}} = \frac{\xi h(1 + 6\sigma\xi)}{F + 6\sigma\xi^{2}h^{2}} .
+\]
+From $U \propto (h^{4} + k^{4})F^{-2}$, $\partial_{k}^{2}U/U = -4\xi/F$ and $\partial_{h}U/U = 4/(hF)$ at $k = 0$. Hence
+\[
+\frac{(\nabla^{2}U)_{kk}}{G_{kk}\,U} = F\Bigl(-\frac{4\xi}{F} - \frac{4}{hF}\,\Gamma^{h}{}_{kk}\Bigr) = -4\xi\Bigl(1 + \frac{1 + 6\sigma\xi}{F + 6\sigma\xi^{2}h^{2}}\Bigr),
+\]
+and $H^{2} = U/3$ by (V) gives the stated $\mu$. The second term in the bracket is positive, so $\mu < -12\xi$. For a small homogeneous $k$, with $y$ its length in $G$ and $H$ constant, $y'' + 3y' + \mu y = 0$ in e-folds, up to terms of the order of the slow-roll parameter; with $\mu < -12\xi$ the growing solution grows at least as fast as for $\mu = -12\xi$, whose exponent solves $s^{2} + 3s = 12\xi$. At $\xi = 10^{4}$ the polynomial $s^{2} + 3s - 12\xi$ is $-632$ at $s = 344$ and $754$ at $s = 346$.
+
+\emph{(iii).} All functions are symmetric under the exchange of $h$ and $k$, so on $h = k$ the gradient is along the line and $e \propto (1, -1)$ is orthogonal to it in $G$. In the coordinates $R$ and the angle $\theta$, $h = R\cos\theta$, $k = R\sin\theta$, $F$ depends on $R$ only and
+\[
+G = \frac{F + 6\sigma\xi^{2}R^{2}}{F^{2}}\,dR^{2} + \frac{R^{2}}{F}\,d\theta^{2}, \qquad U = \frac{\lambda R^{4}}{4F^{2}}\Bigl(\frac34 + \frac14\cos4\theta\Bigr).
+\]
+At $\theta = \pi/4$, $\partial_{\theta}^{2}U/U = 8$ and $\partial_{R}U/U = 4/(RF)$, and with $\partial_{R}(R^{2}/F) = 2R/F^{2}$
+\[
+\Gamma^{R}{}_{\theta\theta} = -\frac{R/F^{2}}{(F + 6\sigma\xi^{2}R^{2})/F^{2}} = -\frac{R}{F + 6\sigma\xi^{2}R^{2}} .
+\]
+So $(\nabla^{2}U)_{\theta\theta}/(G_{\theta\theta}U) = \tfrac{F}{R^{2}}\bigl(8 + \tfrac{4}{F(F + 6\sigma\xi^{2}R^{2})}\bigr)$, and three times this is the stated $\mu$. It exceeds $24F/R^{2} = 24\xi + 24/R^{2} > 24\xi$. The roots of $s^{2} + 3s + \mu = 0$ have real part $-\tfrac32$ and are complex when $\mu > \tfrac94$, which $\xi > \tfrac{3}{32}$ ensures. (The same coordinates at $\theta = 0$, where $\partial_{\theta}^{2}U/U = -4$, give (ii) again: $\tfrac{F}{R^{2}}\bigl(-4 + \tfrac{4}{F(F + 6\sigma\xi^{2}R^{2})}\bigr)$ is the expression in (ii), since $F = 1 + \xi R^{2}$.)
+
+\emph{(iv).} On $h = k$ the potential is that of one field $R$ with quartic $\tfrac{\lambda}{2}$: $U = \tfrac{\lambda}{8}R^{4}/F^{2}$, and $U \to \lambda/(8\xi^{2})$ for $\xi R^{2} \gg 1$. With $\epsilon = \tfrac12(\partial_{R}U/U)^{2}/G_{RR}$, $N = \int G_{RR}\,(U/\partial_{R}U)\,dR$ and $A_{s} = U/(24\pi^{2}\epsilon)$, the standard slow-roll expressions for one field: at $\sigma = 1$ and $\xi \gg 1$, $G_{RR} \to 6/R^{2}$, $N \to \tfrac34\xi R^{2}$, $\epsilon \to 3/(4N^{2})$ and $A_{s} = \lambda N^{2}/(144\pi^{2}\xi^{2})$; at $\sigma = 0$, $G_{RR} = 1/F$, $N \to R^{2}/8$, $\epsilon \to 1/(8\xi N^{2})$ and $A_{s} = \lambda N^{2}/(24\pi^{2}\xi)$. The amplitude of Fact \claimref{synthesis.imported-planck-2018-lcdm-parameters} at $N = 54$ gives the stated brackets with $\pi$ in a rational bracket. For one tower alone the quartic is $\lambda$ and both ratios double.
+
+\emph{(v).} With $F = 1 + \xi(h^{2} - k^{2})$, on $k = 0$: $\partial_{k}^{2}U/U = 4\xi/F$, $\partial_{k}G_{hk} = -6\sigma\xi^{2}h/F^{2}$, and $G_{hh}$, $G_{kk}$, $\partial_{h}G_{kk}$ are as in (ii). So $\Gamma^{h}{}_{kk} = \xi h(1 - 6\sigma\xi)/(F + 6\sigma\xi^{2}h^{2})$ and
+\[
+\mu = 12\xi\Bigl(1 - \frac{1 - 6\sigma\xi}{F + 6\sigma\xi^{2}h^{2}}\Bigr) = \frac{12\xi\bigl(\xi h^{2} + 6\sigma\xi^{2}h^{2} + 6\sigma\xi\bigr)}{F + 6\sigma\xi^{2}h^{2}},
+\]
+which is the stated form with $F = 1 + \xi h^{2}$; every term is positive.
+
+\emph{The Reading.} The number of e-folds that vacuum fluctuations need: at $\xi = 10^{4}$ the starting value is of order $H$, five or so powers of ten below $h$, so a growth by $e^{12}$ suffices, which takes $12/344$ of an e-fold; at $\xi = 1$ the exponent is $s = (-3 + \sqrt{57})/2$, about $2.3$, and it takes a few e-folds. The energy of the two scalars at the end of the stage is equal by symmetry once $h = k$. The step to $\Delta\Neff$ is clause (ii) of Theorem \claimref{synthesis.decay-through-the-shared-metric-heats-a-mirror-copy-equally-and-the-stage-dilutes-earlier-deposits}, whose number for equal temperatures is used; its share lemma is not, since here each scalar feeds its own tower and equal decays are assumed.
