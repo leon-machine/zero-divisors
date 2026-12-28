@@ -1,7 +1,7 @@
 ---
 id: dark-matter.superselected-hence-dark-exactly-stable
 kind: claim
-version: 5
+version: 6
 title: Superselected, hence dark and exactly stable
 status: proved
 region: dark-matter
@@ -17,6 +17,14 @@ credit:
 - name: Claude Fable 5
   role: mathematics and drafting
   source: authorship disclosure of T14, deposited version
+- name: Claude Fable 5.2
+  role: 'assumes edge to the sector-decomposition premise added at the maintainers decision'
+  version: 6
+  source: 'maintainer pass 2026-12-28 (assumption audit)'
+amendments:
+- version: 6
+  kind: correction
+  defect: 'step 1 is proved given the frozen-phase sector decomposition, a hypothesis carried by a definition and so listed among no results premises'
 review: typed
 about:
 - obj.dark-matter.frozen-phase-operators
@@ -29,6 +37,7 @@ derivations:
   - sheaf.infinite-wall-sequence@4
   assumes:
   - dark-matter.p1-single-frozen-point@3
+  - dark-matter.premise-frozen-phase-sector-decomposition@1
   proof: proof-main.tex
 checked_by:
 - kind: proof
@@ -45,6 +54,10 @@ locators:
   label: prop:stable
   line: 306
 extraction:
+  maintainer_pass:
+    by: maintainer-2026-12-28
+    date: '2026-12-28'
+    note: 'Correction: Assumes edge added to the sector-decomposition premise (dark-matter.premise-frozen-phase-sector-decomposition), at Leon''s decision of 24 December 2026 (assumption audit), item 5: step 1 is proved given the sector decomposition, which was a hypothesis inside a definition. The statement is unchanged. Version 5 -> 6.'
   maintainer_pass_tests:
     by: maintainer-2026-10-23-tests
     date: '2026-10-23'
