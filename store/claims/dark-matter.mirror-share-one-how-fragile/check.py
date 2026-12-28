@@ -15,6 +15,10 @@ the bound. One Dirac flavour (Delta b = 2/3) at Lambda_6 = 0.3 GeV over the ceil
 (below 5.364), (21.3, 21.5) at the top with b_6 = 7, and above 5.364 at the other two corners.
 A coupling departure delta moves Lambda_2/Lambda_6 by e^(-2 pi delta/b): e^(2 pi/7) in (2.45, 2.46),
 and at b = 7 the share stays within ten percent of one for delta = +-0.106 but not for 0.107.
+Since 28 December 2026 clause (ii) is stated for a ceiling that is not valued: at 1e10 GeV with b_6 = 11 the
+factor is in (3.98, 4.00), at 1.1e16 GeV with b_6 = 7 in (27.5, 27.7) and with b_6 = 11 in (8.8, 8.9), at the
+stored fits' heaviest Majorana mass 1.47e11 GeV with b_6 = 7 in (10.3, 10.5), and on the b_6 = 11 branch it
+passes 5.364 between 1.7e12 and 1.8e12 GeV.
 (iii) is a scope statement and is not computed.
 """
 from fractions import Fraction as F
@@ -136,6 +140,22 @@ def check_one_flavour_factors_over_the_ceiling_range():
     GA.check("prop:massbound(ii): one Dirac flavour moves the share by 4.89 (bottom, b6 = 11) to 21.4 (top, "
              "b6 = 7), past 5.364 except at the bottom on the b6 = 11 branch", ok)
     return ok
+
+def check_one_flavour_factors_for_a_symbolic_ceiling():
+    """(ii), restated 28 December 2026: the factor (M/Lambda_6)^(Db/(b6 + Db)) for a ceiling M that is not valued."""
+    premise("dark-matter.mirror-tower-copy-one")
+    lo_m, fit_m, hi_m = F(10) ** 10 / LAM6, F(147) * 10 ** 9 / LAM6, F(11) * 10 ** 15 / LAM6
+    obs = F(5364, 1000)
+    ok = frac_power_between(lo_m, 2, 35, F(398, 100), F(400, 100))        # 3.99 at 1e10 GeV, b6 = 11
+    ok = ok and frac_power_between(hi_m, 2, 23, F(275, 10), F(277, 10))   # 27.6 at 1.1e16 GeV, b6 = 7
+    ok = ok and frac_power_between(hi_m, 2, 35, F(88, 10), F(89, 10))     # 8.8 at 1.1e16 GeV, b6 = 11
+    ok = ok and frac_power_between(fit_m, 2, 23, F(103, 10), F(105, 10))  # 10.4 at 1.47e11 GeV, b6 = 7
+    # on the b6 = 11 branch the factor passes 5.364 between 1.7e12 and 1.8e12 GeV
+    ok = ok and (F(17) * 10 ** 11 / LAM6) ** 2 < obs ** 35 < (F(18) * 10 ** 11 / LAM6) ** 2
+    GA.check("prop:massbound(ii): for a ceiling from 1e10 to 1.1e16 GeV the one-flavour factor runs from 3.99 to "
+             "27.6; 10.4 at 1.47e11 GeV; on the b6 = 11 branch it passes 5.364 near 1.7e12 GeV", ok)
+    return ok
+
 
 
 def check_coupling_departure_window():

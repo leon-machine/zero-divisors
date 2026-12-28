@@ -11,6 +11,10 @@ functions:
     kind: exact
     clauses: ["(ii) one Dirac flavour moves the share by a factor between 4.89 and 21.4, past 5.364 except at the bottom of the range with b_6 = 11"]
     omits: "one-loop assumptions (common ceiling and coupling) are inputs; the range 3.5e11 to 6e14 GeV is taken from the check's constants"
+  check_one_flavour_factors_for_a_symbolic_ceiling:
+    kind: exact
+    clauses: ["(ii) for a ceiling between 1e10 and 1.1e16 GeV the factor lies between 3.99 and 27.6; 10.4 at the stored fits' heaviest Majorana mass; past 5.364 on the b_6 = 11 branch only above about 1.7e12 GeV"]
+    omits: "the ceiling is not valued; one-loop assumptions (common ceiling and coupling) are inputs; the fits' heaviest Majorana mass 1.47e11 GeV is taken from the check's constants"
   check_coupling_departure_window:
     kind: exact
     clauses: ["(ii) a factor 2.45 per unit at b = 7", "within ten percent of one only for |delta| < 0.106"]

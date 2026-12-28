@@ -1,7 +1,7 @@
 ---
 id: neutrino.leptogenesis-suppressed-alignment-reheating-premise-new
 kind: claim
-version: 8
+version: 9
 title: 'Leptogenesis suppressed: the alignment, the reheating premise, and a new stance'
 status: proved
 region: neutrino
@@ -21,6 +21,14 @@ credit:
   role: notation pass, imaginary unit written as the geometric-algebra pseudoscalar
   version: 8
   source: maintainer pass 2026-11-07 (GA units)
+- name: Claude Fable 5.2
+  role: 'note at the maintainers decision: Hypothesis (U) retired as a valuation'
+  version: 9
+  source: 'maintainer pass 2026-12-28 (assumption audit)'
+amendments:
+- version: 9
+  kind: restatement
+  defect: 'the result quoted the scales of Hypothesis (U) as the series values of the heavy scale; that hypothesis is retired as a valuation'
 review: typed
 derivations:
 - name: main
@@ -53,6 +61,10 @@ locators:
   label: prop:leptogenesis
   line: 733
 extraction:
+  maintainer_pass:
+    by: maintainer-2026-12-28
+    date: '2026-12-28'
+    note: 'The formal level restated: Leon''s decision of 24 December 2026 (assumption audit), item 25: note that Hypothesis (U) is retired as a valuation; this result stands as a statement under (U). Version 8 -> 9. The one-liner level restated: Leon''s decision of 24 December 2026 (assumption audit), item 25: note that Hypothesis (U) is retired as a valuation; this result stands as a statement under (U).'
   maintainer_pass_pin_review:
     by: maintainer-2026-11-07
     date: '2026-11-07'
@@ -130,6 +142,8 @@ $T_{\mathrm{desc}} \le \alpha = \min(\alpha, M_{3})$, with $\alpha$ on the branc
 \end{enumerate}
 The corollary is registered as the framework's fifth stance: the Dirac phase of lepton mixing is trivial, $\delta_{CP} \in \{0, \pi\}$. The current record leaves this allowed and, notably, allowed precisely in the ordering the framework predicts: the joint long-baseline analysis finds CP conservation allowed within the three-sigma interval for \emph{normal} ordering while excluding it at three sigma under \emph{inverted} ordering \cite{T2KNOvA2025}, so the stance's survival and the framework's ordering prediction are now the same experimental question. Should $\delta_{CP}$ prove nontrivial with normal ordering established, the real-breaking assumption fails, the double-beta values of Proposition \claimref{neutrino.rank-one-seesaw-ordering-sum-double}(3) revert to their hull, and subdominance would demand the injected asymmetry, $\delta^{2}\sin\varphi$ from $N_{u'}$ and $O(\sin\varphi)$ from the pair, below the asymmetry a successful leptogenesis needs, of order $10^{-7}$ in the standard treatments \cite{DavidsonNardiNir2008}, a tuning this framework would then have to record. (1) is proved at leading order; (2) is a premise; (3) is conditional on the real-breaking assumption.
 
+\emph{Note (28 December 2026).} Hypothesis (U) is retired as the series' valuation of the heavy scale (\claimref{dark-matter.hyp-u-equal-rank-one-eigenvalues}). This result stands as a statement under (U); its values are not the series' values of the heavy scale, which is the registered Majorana-scale input (stored neighbour synthesis.majorana-scale-free-input; mentioned, not used) read on the stored fits, with heaviest Majorana mass $10^{10}$ to $1.5 \times 10^{11}$ GeV (a calculation of 24 December 2026, not stored). Read on the stored fits the heavy masses are lower than under (U), and the step of this result that uses (U)'s scales holds with more room (the same unstored calculation).
+
 ## technical
 The heavy neutrinos of the rank-one seesaw are the textbook mechanism of leptogenesis, and had it operated it would have made an asymmetry in this tower alone, breaking the universality on which the dark-tower count and the arrow's accounting rest. Step (1), proved at leading order: with $Y_{D} = y\J$ and $M_{R} = \alpha\mathbf{1} + \beta\J$, every heavy eigenbasis contains $u'$ and $Y_{D}^{\dagger}Y_{D} = 3|y|^{2}\J$ has no off-diagonal entry there, so every decay asymmetry $\epsilon_{i} \propto \sum_{j \neq i}\mathrm{Im}\bigl[((Y_{D}^{\dagger}Y_{D})_{ij})^{2}\bigr]f(M_{j}/M_{i})$ vanishes, and the pair $N_{\perp}$ has no Dirac coupling.
 
@@ -139,4 +153,4 @@ Step (2): the washout of the democratic flavour direction, of strength $K \appro
 Heavy neutrinos are the standard explanation of why the universe has more matter than antimatter, but in this framework that imbalance must be inherited, not made here. The paper shows that at first approximation these heavy neutrinos cannot create an imbalance, that they would neither have erased the inherited one nor made a new one provided the early universe never got hot enough to make them (Premise (R), an assumption), and that if the small symmetry breaking is real no CP-violating phase arises. With the heavy scale set under Hypothesis (U), the same premise also means the universe never got back to the temperature at which the forces unify. That gives a testable stance: the leptonic CP phase should be trivial.
 
 ## one-liner
-Leptogenesis is suppressed by the alignment at leading order, by Premise (R) against washout and the resonant pair, and by real breaking for the phases, giving, with the scales of Hypothesis (U), the stance $\delta_{CP} \in \{0, \pi\}$.
+Leptogenesis is suppressed by the alignment at leading order, by Premise (R) against washout and the resonant pair, and by real breaking for the phases, giving, with the scales of Hypothesis (U), the stance $\delta_{CP} \in \{0, \pi\}$. Hypothesis (U) is retired as a valuation since 28 December 2026; this stands as a statement under it.
