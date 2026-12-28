@@ -7644,6 +7644,20 @@
     (argued in the run of that day: Premise (R) with equality allowed does not keep the degenerate pair out of the
     plasma), quantum statistics, non-thermal injection, hypotheses (T) and (Gr). Hypothesis (W) of the stored
     theorem is unchanged. The success clause is not met and the status is unchanged.
+
+    (28 December 2026.) The mirror's ratio. Equal conversion, the mirror's ratio of baryon number to $B - L$
+    equalling this tower's, is no longer a hypothesis inside three results: it is carried by a registered
+    premise on the state of the mirror's deposit
+    (\claimref{dark-matter.premise-mirror-deposit-thermal-in-conserved-charges}), with a scope in the mirror
+    temperature ratio, $\xi$ above about $2 \times 10^{-3}$. What is behind the scope is a calculation of 24
+    December 2026 that is not stored: at fixed $B - L$ the charge itself favours the broken phase, by a term
+    $-\tfrac{48}{6241}\tfrac{N^{2}}{6}(v/T)^{2}T^{4}$ in the free energy ($N$ the $B - L$ in units of
+    $T^{3}/6$), and with a mean-field thermal mass the mirror has no phase of unbroken weak symmetry below $\xi$
+    of about $1.8$ to $1.9 \times 10^{-3}$ and no anomalous weak process below about $1.7 \times 10^{-3}$. There
+    the mirror's baryon number is whatever the descent deposited, and the share $f_{2}$ can lie anywhere between
+    zero (all of $B - L$ in leptons) and about $2.9$ (all in baryons). Recorded by the maintainer's decision of
+    24 December 2026 to record this now and derive it later; the mirror-share results are not asserted below the
+    scope, and no statement about that region is stored.
   attack:
     - >-
       First computation: the split and widths of the degenerate heavy pair after the breaking, and from them the
@@ -7755,6 +7769,16 @@
       completeness over the stored fields is argued, not proved, and the physical colour angle is a registered
       free input (\claimref{synthesis.colour-angle-registered-free-input}). The item reopens only if a field
       outside those examined is stored.
+    - >-
+      (l) The mirror's conversion at low mirror temperature (added 28 December 2026). Compute the effective
+      potential of the rung doublet in the mirror at fixed $B - L$ and temperature ratio $\xi$, beyond mean field,
+      and from it the lowest $\xi$ at which the mirror has a phase of unbroken weak symmetry and the anomalous
+      weak process is active; the unstored estimate is $1.7$ to $1.9 \times 10^{-3}$. Then store, as a result with
+      a check, the stationarity of the full-equilibrium state and the sensitivity of the mirror share to a deposit
+      that is not thermal in its conserved charges ($1 + \tfrac{7821}{6734}y_{e}$ and $1 + \tfrac{1221}{922}y_{e}$
+      in the two phases, unstored), and decide what the series says about a mirror below the scope of
+      \claimref{dark-matter.premise-mirror-deposit-thermal-in-conserved-charges}: a premise on the deposit's split
+      between baryons and leptons, or no claim.
   success: >-
     Either a stored calculation in which a dynamics of the series produces the asymmetry, with a value to set
     against the measured baryon density (this refutes the premise as registered and replaces it), or a proof,
