@@ -25,7 +25,7 @@ derivations:
   - synthesis.kasner-approach-coupled-modes-reach-measured-tilt-only-by-a-fitted-curvature-coupling@4
   - synthesis.kasner-approach-gives-horizon-exit-and-index-three@5
   - synthesis.kasner-hidden-scale-coupled-scalars-stay-blue@4
-  - synthesis.tree-level-curvature-couplings-stay-blue-at-the-isotropic-kasner-point@4
+  - synthesis.tree-level-curvature-couplings-stay-blue-at-the-isotropic-kasner-point@5
   - synthesis.imported-wands-duality-of-perturbation-spectra@1
   - synthesis.frozen-phase-spectrum-not-red@4
   - synthesis.frozen-point-geometry-reads-descent-as-vacuum@3

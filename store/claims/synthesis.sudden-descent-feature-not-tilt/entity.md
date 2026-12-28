@@ -26,7 +26,7 @@ derivations:
 - name: main
   uses:
   - synthesis.frozen-phase-spectrum-not-red@4
-  - mass.de-sitter-scale-frozen-point@6
+  - mass.de-sitter-scale-frozen-point@7
   proof: proof-main.tex
 checked_by:
 - kind: check

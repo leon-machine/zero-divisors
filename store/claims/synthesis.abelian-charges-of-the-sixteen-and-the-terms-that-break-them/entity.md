@@ -32,8 +32,8 @@ derivations:
   - standard-model.proton-decay-only-through-slot-pair@5
   - standard-model.imported-anomaly-coefficients@1
   - dark-tower-matter.mirrors-composition@5
-  - dark-matter.superselected-hence-dark-exactly-stable@5
-  - dark-matter.stored-asymmetry-charge-not-number@13
+  - dark-matter.superselected-hence-dark-exactly-stable@6
+  - dark-matter.stored-asymmetry-charge-not-number@14
   - standard-model.bidoublet-complex@11
   proof: proof-main.tex
 checked_by:

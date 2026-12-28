@@ -24,12 +24,12 @@ derivations:
   - synthesis.slot-module-light-ray-arrays-are-weyl-components@3
   - synthesis.null-plane-photon-data-and-the-pair-currents-of-the-generators@1
   - synthesis.light-ray-good-part-of-a-spinor-is-two-chirality-arrays@5
-  - standard-model.connection-forced@5
+  - standard-model.connection-forced@6
   - synthesis.linear-rung-field-has-a-neutral-normal-pair-in-the-scalon-sum@5
   - synthesis.attachment-modules-give-sakharov-weights-cancelling-at-three-separate-generations@4
   - synthesis.null-ordering-of-counted-units-is-zeta-symmetric@4
   assumes:
-  - singularity.q-joint-quasi-freeness-s-wave@5
+  - singularity.q-joint-quasi-freeness-s-wave@6
   - synthesis.window-reading-array-killing-energy@3
   proof: proof-main.tex
 checked_by:

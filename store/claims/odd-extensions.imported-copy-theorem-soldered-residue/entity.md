@@ -21,9 +21,9 @@ review: typed
 derivations:
 - name: main
   uses:
-  - dark-matter.mirror-tower-copy-one@11
+  - dark-matter.mirror-tower-copy-one@12
   - dark-matter.residue-soldered-invariant-not-algebraic-one@5
-  - dark-matter.superselected-hence-dark-exactly-stable@5
+  - dark-matter.superselected-hence-dark-exactly-stable@6
   proof: proof-main.tex
 checked_by:
 - kind: proof

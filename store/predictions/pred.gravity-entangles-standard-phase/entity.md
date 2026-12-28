@@ -114,7 +114,7 @@ extraction:
 derivations:
 - name: basis
   uses:
-  - field-theory.operator-newtonian-coupling@4
+  - field-theory.operator-newtonian-coupling@5
   assumes:
   - synthesis.premise-element-reading-and-premises-of-the-entangling-phase@1
 ---

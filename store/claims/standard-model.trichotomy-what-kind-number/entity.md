@@ -34,7 +34,7 @@ derivations:
 - name: main
   uses:
   - standard-model.four-dimensions-forces-converse@4
-  - standard-model.gauge-algebra-minimal-massive-composite@4
+  - standard-model.gauge-algebra-minimal-massive-composite@5
   - standard-model.global-form-quotient-determined@4
   - standard-model.hypercharge-global-form-pair-counting-consistency@5
   - standard-model.imported-frozen-point-dictionary@9

@@ -42,10 +42,10 @@ review: typed
 derivations:
 - name: main
   uses:
-  - dark-matter.mirror-share-one-how-fragile@10
-  - dark-matter.mirror-tower-copy-one@11
+  - dark-matter.mirror-share-one-how-fragile@11
+  - dark-matter.mirror-tower-copy-one@12
   - dark-matter.radiation-audit-what-theorem-closes-what@10
-  - dark-matter.stored-asymmetry-charge-not-number@13
+  - dark-matter.stored-asymmetry-charge-not-number@14
   proof: proof-main.tex
 checked_by:
 - kind: proof

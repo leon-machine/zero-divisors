@@ -24,7 +24,7 @@ derivations:
   - singularity.eviction-window-thermal-product-radiation-entropy@7
   assumes:
   - singularity.rate-models-kinematic-inputs-l-u@2
-  - singularity.l-boundary-mode-locality@2
+  - singularity.l-boundary-mode-locality@3
   proof: proof-main.tex
 checked_by:
 - kind: legacy

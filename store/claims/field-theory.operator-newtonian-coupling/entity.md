@@ -85,7 +85,7 @@ extraction:
     cited:
     - field-theory.conserved-numbers-mass-block
 supports:
-- pred.gravity-entangles-standard-phase@4
+- pred.gravity-entangles-standard-phase@5
 ---
 
 ## formal

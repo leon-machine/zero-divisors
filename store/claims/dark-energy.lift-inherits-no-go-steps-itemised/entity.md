@@ -25,9 +25,9 @@ derivations:
   - dark-energy.imported-walls-sphere-theorem@7
   - dark-energy.point-infinity-has-no-physical-fluctuation@4
   - interior.imported-equivalence-einstein-equations@3
-  - scrambling.principality-indifference-sphere@4
+  - scrambling.principality-indifference-sphere@5
   assumes:
-  - scrambling.indifference-structural-premise-series@2
+  - scrambling.indifference-structural-premise-series@3
   proof: proof-main.tex
 checked_by:
 - kind: check

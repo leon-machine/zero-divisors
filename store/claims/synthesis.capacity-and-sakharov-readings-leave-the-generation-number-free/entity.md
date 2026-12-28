@@ -29,7 +29,7 @@ derivations:
   - synthesis.light-ray-good-part-of-a-spinor-is-two-chirality-arrays@5
   - synthesis.array-ln2-is-zero-mode-doublet-one-tower@6
   - synthesis.slot-module-light-ray-arrays-are-weyl-components@3
-  - standard-model.connection-forced@5
+  - standard-model.connection-forced@6
   - synthesis.linear-rung-field-has-a-neutral-normal-pair-in-the-scalon-sum@5
   - hawking.helicity-lift-joints-itemised@8
   - synthesis.attachment-modules-give-sakharov-weights-cancelling-at-three-separate-generations@4

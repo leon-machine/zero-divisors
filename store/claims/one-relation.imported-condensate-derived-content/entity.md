@@ -23,13 +23,13 @@ about:
 derivations:
 - name: main
   uses:
-  - families.alignment-computed-thirteenth-refutation-democracy-one@4
+  - families.alignment-computed-thirteenth-refutation-democracy-one@5
   - families.bracket-fixed-join@5
   - families.source-term-linear-tilt-mass-functional@4
-  - mass.de-sitter-scale-frozen-point@6
+  - mass.de-sitter-scale-frozen-point@7
   - mass.exact-join@8
   - mass.mass-weight-dictionary@4
-  - standard-model.connection-forced@5
+  - standard-model.connection-forced@6
   proof: proof-main.tex
 checked_by:
 - kind: proof

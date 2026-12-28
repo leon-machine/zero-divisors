@@ -30,7 +30,7 @@ derivations:
 - name: main
   uses:
   - synthesis.de-sitter-static-boost-frozen-point@6
-  - mass.de-sitter-scale-frozen-point@6
+  - mass.de-sitter-scale-frozen-point@7
   - dark-energy.imported-frozen-point-geometry@7
   - singularity.pseudo-inverse-identities-hyperbolic-atom@4
   - singularity.modular-structure-completed-pair@5

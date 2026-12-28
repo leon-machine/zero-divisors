@@ -23,7 +23,7 @@ derivations:
   uses:
   - scrambling.imported-collars-coframe-exceptional-set-helicity@6
   - scrambling.integer-holographic-form-identification@2
-  - singularity.area-law-test@5
+  - singularity.area-law-test@6
   proof: proof-main.tex
 checked_by:
 - kind: legacy

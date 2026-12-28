@@ -21,7 +21,7 @@ review: typed
 derivations:
 - name: main
   assumes:
-  - scrambling.indifference-structural-premise-series@2
+  - scrambling.indifference-structural-premise-series@3
   proof: proof-main.tex
 checked_by:
 - kind: proof

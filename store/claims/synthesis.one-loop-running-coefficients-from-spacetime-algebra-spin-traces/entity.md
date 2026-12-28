@@ -33,7 +33,7 @@ derivations:
   uses:
   - field-theory.second-quantisation@6
   - field-theory.fock-space-maxwell-modes@5
-  - standard-model.gauge-algebra-minimal-massive-composite@4
+  - standard-model.gauge-algebra-minimal-massive-composite@5
   - standard-model.hypercharge-global-form-pair-counting-consistency@5
   - standard-model.imported-one-loop-running-trace-ratio@1
   - synthesis.imported-heat-kernel-coefficients-and-background-field-gauge@2

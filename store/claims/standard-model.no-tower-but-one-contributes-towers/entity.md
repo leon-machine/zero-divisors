@@ -21,8 +21,8 @@ review: typed
 derivations:
 - name: main
   uses:
-  - standard-model.connection-forced@5
-  - standard-model.gauge-algebra-minimal-massive-composite@4
+  - standard-model.connection-forced@6
+  - standard-model.gauge-algebra-minimal-massive-composite@5
   - standard-model.imported-coefficient-sum-indices@1
   - standard-model.imported-sectors-superselection-mirror-copy@4
   proof: proof-main.tex

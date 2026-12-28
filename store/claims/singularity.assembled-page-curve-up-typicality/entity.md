@@ -26,7 +26,7 @@ derivations:
   uses:
   - singularity.eviction-window-thermal-product-radiation-entropy@7
   - singularity.stretched-singularity-count@9
-  - singularity.area-law-test@5
+  - singularity.area-law-test@6
   - singularity.imported-page-average-entropy-subsystem@1
   proof: proof-main.tex
 checked_by:

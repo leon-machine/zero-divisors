@@ -25,7 +25,7 @@ derivations:
   uses:
   - dark-matter.imported-eight-towers-mod-8-clock@4
   - dark-matter.imported-schwinger-discharge-charged-hole@1
-  - dark-matter.superselected-hence-dark-exactly-stable@5
+  - dark-matter.superselected-hence-dark-exactly-stable@6
   - hawking.greybody-inheritance-under-interface-premise@6
   assumes:
   - dark-matter.p1-single-frozen-point@3

@@ -25,7 +25,7 @@ derivations:
   uses:
   - interior.imported-tractor-connection@3
   - interior.scale-tractor-leaves-cone@8
-  - mass.de-sitter-scale-frozen-point@6
+  - mass.de-sitter-scale-frozen-point@7
   - synthesis.imported-gtg-dictionary@2
   - dark-energy.stelle-west-vector-frozen-point@6
   proof: proof-main.tex

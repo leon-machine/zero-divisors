@@ -61,7 +61,7 @@ extraction:
   maintainer_pass:
     by: maintainer-2026-12-28
     date: '2026-12-28'
-    note: 'Correction: Assumes edge added to Premise (T-sing) (synthesis.premise-completed-pair-at-a-singularity-is-a-physical-mode), at Leon''s decision of 24 December 2026 (assumption audit), item 1: the I-state is the first result that puts a state on the boundary-mode algebra, and that the boundary modes are physical degrees of freedom is that premise. The statement is unchanged. Version 4 -> 5.'
+    note: 'Correction: Assumes edge added to Premise (T-sing) (synthesis.premise-completed-pair-at-a-singularity-is-a-physical-mode), at Leon''s decision of 24 December 2026 (assumption audit), item 1: the I-state is the first result that puts a state on the boundary-mode algebra, and that the boundary modes are physical degrees of freedom is that premise. The statement is unchanged. Version 4 -> 5. The technical level restated: Leon''s decision of 24 December 2026 (assumption audit), item 1: the plain levels name the premise the result now assumes. The lay level restated: Leon''s decision of 24 December 2026 (assumption audit), item 1: the plain levels name the premise the result now assumes. The one-liner level restated: Leon''s decision of 24 December 2026 (assumption audit), item 1: the plain levels name the premise the result now assumes.'
   maintainer_pass_resolve_units:
     by: maintainer-2026-11-07
     date: '2026-11-07'
@@ -111,8 +111,10 @@ Take the boundary-mode algebra $\mathfrak{A}$ with its boost dynamics $\tau$ at 
 
 Within the quasi-free class the converse holds. Applying the KMS identity to two creation operators shows that the pairing vanishes, so a quasi-free $\tau$-KMS state at $\beta$ is automatically gauge-invariant. Applying it to a creation and an annihilation operator, with the CAR, gives $A(1+e^{-\beta h}) = e^{-\beta h}$, hence $A = A_I$: the two-point data are forced, and $\omega_I$ is the unique quasi-free state whose modular clock is the geometry's clock.
 
+The result is a statement about a physical state under Premise (T$_{\mathrm{sing}}$), assumed since 28 December 2026: the ladder pairs the completion carries over the singular boundary are physical modes of the hole.
+
 ## lay
-The boundary modes in this black-hole setting can be placed in a thermal state at the Hawking temperature, each mode filled according to the Fermi-Dirac rule. This result shows that this state exists and is thermal in the precise algebraic sense, both on every finite set of modes and on the whole system. It also shows that among the simple Gaussian (quasi-free) states it is the only one that is thermal for the geometry's boost time evolution, which turns the phase of each mode at its own frequency, so its occupation numbers are derived rather than chosen.
+The boundary modes in this black-hole setting can be placed in a thermal state at the Hawking temperature, each mode filled according to the Fermi-Dirac rule. This result shows that this state exists and is thermal in the precise algebraic sense, both on every finite set of modes and on the whole system. It also shows that among the simple Gaussian (quasi-free) states it is the only one that is thermal for the geometry's boost time evolution, which turns the phase of each mode at its own frequency, so its occupation numbers are derived rather than chosen. This assumes that the modes the framework places at the singularity are real physical parts of the black hole, which is a registered assumption and not something the mathematics proves.
 
 ## one-liner
-At the Hawking temperature the Fermi-Dirac quasi-free state on the boundary-mode algebra is KMS for the boost dynamics, and it is the only quasi-free state that is, with gauge invariance and its symbol both forced.
+At the Hawking temperature the Fermi-Dirac quasi-free state on the boundary-mode algebra is KMS for the boost dynamics, and it is the only quasi-free state that is, with gauge invariance and its symbol both forced. It holds under the premise that the completed pair at a singularity is a physical mode.

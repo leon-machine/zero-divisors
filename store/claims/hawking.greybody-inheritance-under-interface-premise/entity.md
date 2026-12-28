@@ -27,7 +27,7 @@ derivations:
   - hawking.imported-modular-descent-premises-geometric-normalisation@10
   proof: proof-main.tex
   assumes:
-  - hawking.premise-i-interface-identification@1
+  - hawking.premise-i-interface-identification@2
 checked_by:
 - kind: proof
   derivation: main

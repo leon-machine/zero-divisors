@@ -40,7 +40,7 @@ derivations:
   - singularity.p-univalence@3
   proof: proof-main.tex
   assumes:
-  - singularity.l-boundary-mode-locality@2
+  - singularity.l-boundary-mode-locality@3
 checked_by:
 - kind: legacy
   script: verify_T05.py

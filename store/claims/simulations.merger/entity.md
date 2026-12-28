@@ -81,7 +81,7 @@ derivations:
   - simulations.imported-mirror@8
   assumes:
   - simulations.s1-one-species-per-tower@3
-  - simulations.s2-sheet-fluid@3
+  - simulations.s2-sheet-fluid@4
   - simulations.s3-mirror-cluster@4
   - simulations.s4-our-matter@2
   - simulations.s5-halos@2

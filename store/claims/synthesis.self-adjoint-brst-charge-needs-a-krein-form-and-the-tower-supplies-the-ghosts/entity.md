@@ -42,7 +42,7 @@ derivations:
   - field-theory.imported-tower-limit@3
   - field-theory.imported-statistics-no-go-palatial-algebra@2
   - field-theory.fock-space-maxwell-modes@5
-  - standard-model.gauge-algebra-minimal-massive-composite@4
+  - standard-model.gauge-algebra-minimal-massive-composite@5
   - field-theory.twistor-attachment@6
   - field-theory.path-integral-inside-tower@3
   - synthesis.positive-structure-is-twistor-form-at-imaginary-time@5

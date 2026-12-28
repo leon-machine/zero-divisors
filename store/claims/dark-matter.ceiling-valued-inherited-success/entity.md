@@ -29,9 +29,9 @@ review: typed
 derivations:
 - name: main
   uses:
-  - families.alignment-computed-thirteenth-refutation-democracy-one@4
+  - families.alignment-computed-thirteenth-refutation-democracy-one@5
   assumes:
-  - dark-matter.hyp-u-equal-rank-one-eigenvalues@3
+  - dark-matter.hyp-u-equal-rank-one-eigenvalues@4
   proof: proof-main.tex
 checked_by:
 - kind: legacy

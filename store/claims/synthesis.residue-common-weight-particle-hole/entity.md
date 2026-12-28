@@ -27,7 +27,7 @@ about:
 derivations:
 - name: main
   uses:
-  - scrambling.principality-indifference-sphere@4
+  - scrambling.principality-indifference-sphere@5
   - scrambling.imported-kostant-madore-partition-data@1
   - scrambling.boundary-mode-space-matrix@4
   - hawking.imported-quasi-free-states-car-algebra@2

@@ -22,7 +22,7 @@ derivations:
 - name: main
   uses:
   - mass.mass-symplectic-area-two-twistor-formula@3
-  - standard-model.gauge-algebra-minimal-massive-composite@4
+  - standard-model.gauge-algebra-minimal-massive-composite@5
   - standard-model.global-form-quotient-determined@4
   - standard-model.hypercharge-global-form-pair-counting-consistency@5
   - standard-model.imported-pair-systems-two-chirality-halves@5

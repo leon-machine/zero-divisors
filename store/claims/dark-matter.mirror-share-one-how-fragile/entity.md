@@ -57,9 +57,9 @@ review: typed
 derivations:
 - name: main
   uses:
-  - dark-matter.mirror-tower-copy-one@11
+  - dark-matter.mirror-tower-copy-one@12
   - dark-matter.no-coupling-rule-odd-towers-follows@6
-  - dark-matter.ceiling-valued-inherited-success@5
+  - dark-matter.ceiling-valued-inherited-success@6
   assumes:
   - synthesis.common-ceiling-coupling-premise@1
   - dark-matter.premise-mirror-deposit-thermal-in-conserved-charges@1

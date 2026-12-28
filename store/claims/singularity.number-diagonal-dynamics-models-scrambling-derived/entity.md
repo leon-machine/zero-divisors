@@ -27,7 +27,7 @@ derivations:
   uses:
   - singularity.ascended-marginals-are-diagonal@6
   assumes:
-  - singularity.l-boundary-mode-locality@2
+  - singularity.l-boundary-mode-locality@3
   - synthesis.premise-univalence-outside-the-edge-premise@2
   proof: proof-main.tex
 checked_by:

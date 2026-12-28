@@ -32,7 +32,7 @@ derivations:
   - standard-model.imported-coefficient-sum-indices@1
   - standard-model.matching-traces@4
   - standard-model.spectrum-run@6
-  - standard-model.chain@8
+  - standard-model.chain@9
   - synthesis.majorana-scale-free-on-pati-salam-route@6
   proof: proof-main.tex
 checked_by:

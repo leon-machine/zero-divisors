@@ -25,7 +25,7 @@ review: typed
 derivations:
 - name: main
   uses:
-  - standard-model.gauge-algebra-minimal-massive-composite@4
+  - standard-model.gauge-algebra-minimal-massive-composite@5
   - standard-model.global-form-quotient-determined@4
   - standard-model.quarks-leptons-two-level-fermion-content@5
   proof: proof-main.tex

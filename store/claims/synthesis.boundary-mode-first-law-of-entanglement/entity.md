@@ -33,7 +33,7 @@ review: draft
 derivations:
 - name: main
   uses:
-  - hawking.i-state@4
+  - hawking.i-state@5
   - state-selection.partner-purification-are-canonical@5
   - synthesis.boundary-mode-thermal-entropy@4
   - angle.imported-theorems-deliver-their-hypotheses@3

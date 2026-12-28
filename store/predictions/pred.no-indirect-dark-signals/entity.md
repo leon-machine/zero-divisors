@@ -103,8 +103,8 @@ extraction:
 derivations:
 - name: basis
   uses:
-  - dark-matter.superselected-hence-dark-exactly-stable@5
-  - dark-matter.stored-asymmetry-charge-not-number@13
+  - dark-matter.superselected-hence-dark-exactly-stable@6
+  - dark-matter.stored-asymmetry-charge-not-number@14
 ---
 
 ## formal

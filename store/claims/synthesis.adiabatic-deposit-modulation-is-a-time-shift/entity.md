@@ -44,7 +44,7 @@ derivations:
 - name: main
   uses:
   - synthesis.mirror-temperature-measures-deposit-under-r@3
-  - dark-matter.stored-asymmetry-charge-not-number@13
+  - dark-matter.stored-asymmetry-charge-not-number@14
   - synthesis.imported-planck-2018-lcdm-parameters@3
   - synthesis.quasi-free-deposit-is-vacuum-plus-shot-noise@5
   - synthesis.finite-range-descent-deposit-cannot-seed-cmb@6

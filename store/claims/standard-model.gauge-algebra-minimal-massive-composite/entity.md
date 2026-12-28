@@ -53,7 +53,7 @@ extraction:
   maintainer_pass:
     by: maintainer-2026-12-28
     date: '2026-12-28'
-    note: 'Correction: Assumes edge added to Premise H2 (dark-tower-matter.h2-identification), at Leons decision of 24 December 2026 (assumption audit, item 2): the theorem computes an automorphism algebra, and its use downstream as the gauge algebra is that premise. The statement is unchanged. Version 4 -> 5.'
+    note: 'Correction: Assumes edge added to Premise H2 (dark-tower-matter.h2-identification), at Leons decision of 24 December 2026 (assumption audit, item 2): the theorem computes an automorphism algebra, and its use downstream as the gauge algebra is that premise. The statement is unchanged. Version 4 -> 5. The technical level restated: Leon''s decision of 24 December 2026 (assumption audit), item 2: the plain levels name the premise the result now assumes. The lay level restated: Leon''s decision of 24 December 2026 (assumption audit), item 2: the plain levels name the premise the result now assumes. The one-liner level restated: Leon''s decision of 24 December 2026 (assumption audit), item 2: the plain levels name the premise the result now assumes.'
   maintainer_pass_tests:
     by: maintainer-2026-10-23-tests
     date: '2026-10-23'
@@ -98,8 +98,10 @@ An automorphism of the hierarchy $\C^{m} \otimes \C^{k}$ acts as $A \otimes B$ w
 
 Since mass first exists at two constituents, the minimal massive hierarchy is $\C^{2} \otimes \C^{3}$, whose automorphisms form $(U(2) \times U(3))/U(1)$ with Lie algebra $\su(2) \oplus \su(3) \oplus \uu(1)$, of dimension $4 + 9 - 1 = 12 = 3 + 8 + 1$: the Standard Model Lie algebra exactly.
 
+That this automorphism algebra is the algebra of the gauge fields acting on matter is under Premise H2, assumed since 28 December 2026; the computation of the algebra does not use it.
+
 ## lay
-A composite of basic spinor states of the conformal algebra has a two-level internal structure: which spinor state, and which of its three internal pairs. The rotations that respect both levels form a symmetry algebra. For the smallest composite that can have mass, two spinor states of three pairs each, that algebra is exactly the one behind the strong, weak and hypercharge forces; for three spinor states it is too large.
+A composite of basic spinor states of the conformal algebra has a two-level internal structure: which spinor state, and which of its three internal pairs. The rotations that respect both levels form a symmetry algebra. For the smallest composite that can have mass, two spinor states of three pairs each, that algebra is exactly the one behind the strong, weak and hypercharge forces; for three spinor states it is too large. Reading this algebra as the forces of nature assumes that matter's gauge fields are the symmetries of its hierarchy, which is a registered assumption.
 
 ## one-liner
-The automorphism algebra of the minimal massive hierarchy $\C^{2} \otimes \C^{3}$ is $\su(2) \oplus \su(3) \oplus \uu(1)$, exactly the Standard Model's, while that of $\C^{3} \otimes \C^{3}$ is seventeen-dimensional.
+The automorphism algebra of the minimal massive hierarchy $\C^{2} \otimes \C^{3}$ is $\su(2) \oplus \su(3) \oplus \uu(1)$, exactly the Standard Model's, while that of $\C^{3} \otimes \C^{3}$ is seventeen-dimensional. Its reading as the gauge algebra of matter holds under Premise H2.

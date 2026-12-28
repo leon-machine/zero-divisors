@@ -32,7 +32,7 @@ derivations:
   uses:
   - synthesis.weyl-flat-variations-carry-only-the-stress-trace-and-the-whole-stress-clause-is-the-trace-free-channel@1
   - synthesis.gravitational-pair-production-from-the-operator-source-at-first-order@2
-  - field-theory.operator-newtonian-coupling@4
+  - field-theory.operator-newtonian-coupling@5
   - field-theory.fock-space-maxwell-modes@5
   - synthesis.dimmed-burst-time-rescaled-copy@2
   proof: proof-main.tex

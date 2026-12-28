@@ -21,7 +21,7 @@ review: draft
 derivations:
 - name: main
   uses:
-  - standard-model.gauge-algebra-minimal-massive-composite@4
+  - standard-model.gauge-algebra-minimal-massive-composite@5
   - standard-model.four-dimensions-forces-converse@4
   - standard-model.pair-count-dimension@4
   - standard-model.internal-symmetry-ladder@4
@@ -34,12 +34,12 @@ derivations:
   - dark-tower-matter.third-pairs-unit-five-dimensions@5
   - dark-tower-matter.mirror-algebra@4
   assumes:
-  - dark-tower-matter.h2-identification@1
+  - dark-tower-matter.h2-identification@2
   - dark-tower-matter.u-transposition-rule@4
   - dark-tower-matter.h1-momentum@2
   proof: proof-main.tex
 supports:
-- dark-matter.mirror-tower-copy-one@11
+- dark-matter.mirror-tower-copy-one@12
 checked_by:
 - kind: check
   ref: check.py::test_gauge_algebra_by_tower

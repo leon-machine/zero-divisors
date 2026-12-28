@@ -33,7 +33,7 @@ derivations:
 - name: main
   uses:
   - synthesis.set-and-clear-of-a-bit-generate-the-hyperbolic-plane@1
-  - field-theory.operator-newtonian-coupling@4
+  - field-theory.operator-newtonian-coupling@5
   - synthesis.locality-of-the-attached-free-fields-fixes-their-statistics@5
   - field-theory.no-canonical-commutation-relations-tower@3
   - synthesis.weyl-flat-variations-carry-only-the-stress-trace-and-the-whole-stress-clause-is-the-trace-free-channel@1

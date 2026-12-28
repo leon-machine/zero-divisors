@@ -36,7 +36,7 @@ derivations:
   - dark-matter.flag-bit-exists-exactly-tower-dimension@3
   - dark-matter.imported-derived-generation-flag@6
   - dark-matter.imported-trichotomy-descents-data@6
-  - dark-matter.mirror-tower-copy-one@11
+  - dark-matter.mirror-tower-copy-one@12
   proof: proof-main.tex
 checked_by:
 - kind: legacy

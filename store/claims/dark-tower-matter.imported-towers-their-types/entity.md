@@ -22,7 +22,7 @@ derivations:
 - name: main
   uses:
   - dark-matter.flag-bit-exists-exactly-tower-dimension@3
-  - dark-matter.superselected-hence-dark-exactly-stable@5
+  - dark-matter.superselected-hence-dark-exactly-stable@6
   - dark-matter.towers-are-residues-single-clock-filter@5
   - dark-matter.type-residue-what-each-tower-can@5
   - tower.rigidity-clock-frozen@5

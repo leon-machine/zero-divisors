@@ -41,11 +41,11 @@ review: typed
 derivations:
 - name: main
   uses:
-  - dark-matter.mirror-share-one-how-fragile@10
-  - dark-matter.mirror-tower-copy-one@11
+  - dark-matter.mirror-share-one-how-fragile@11
+  - dark-matter.mirror-tower-copy-one@12
   - dark-matter.no-coupling-rule-odd-towers-follows@6
   - dark-matter.projection-every-towers-content-dilutes-ones@3
-  - dark-matter.superselected-hence-dark-exactly-stable@5
+  - dark-matter.superselected-hence-dark-exactly-stable@6
   - dark-matter.which-towers-can-carry-arrow@6
   assumes:
   - dark-matter.p1-single-frozen-point@3

@@ -23,14 +23,14 @@ about:
 derivations:
 - name: main
   uses:
-  - synthesis.radical-normal-tame-wall-is-a-regular-initial-surface-whose-smoothness-selects-no-state@5
+  - synthesis.radical-normal-tame-wall-is-a-regular-initial-surface-whose-smoothness-selects-no-state@6
   - synthesis.imported-heat-kernel-coefficients-and-background-field-gauge@2
   - synthesis.imported-sakharov-induced-gravity-coefficients@2
   - synthesis.attachment-modules-give-sakharov-weights-cancelling-at-three-separate-generations@4
   - synthesis.krein-quartet-drops-from-the-induced-einstein-hilbert-coefficient-only-under-a-regulator-that-treats-it-alike@3
   - synthesis.imported-renormalised-stress-tensor-of-hadamard-dirac-states@1
   - synthesis.imported-einstein-cartan-matter-coupling@1
-  - dark-matter.ceiling-valued-inherited-success@5
+  - dark-matter.ceiling-valued-inherited-success@6
   proof: proof-main.tex
 quantities:
 - quantity.reduced-planck-mass@1

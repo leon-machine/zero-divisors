@@ -31,7 +31,7 @@ derivations:
   uses:
   - interior.covariant-form-vacuum-equations@5
   - interior.scale-tractor-leaves-cone@8
-  - mass.de-sitter-scale-frozen-point@6
+  - mass.de-sitter-scale-frozen-point@7
   - mass.mass-weight-dictionary@4
   - mass.weight-polynomial-two-series@6
   - standard-model.imported-frozen-point-dictionary-external@2

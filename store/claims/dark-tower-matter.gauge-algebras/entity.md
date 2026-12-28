@@ -28,7 +28,7 @@ derivations:
   - dark-tower-matter.where-mass-begins@2
   assumes:
   - dark-tower-matter.u-transposition-rule@4
-  - dark-tower-matter.h2-identification@1
+  - dark-tower-matter.h2-identification@2
   - dark-tower-matter.h1-momentum@2
   proof: proof-main.tex
 checked_by:

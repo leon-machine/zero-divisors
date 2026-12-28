@@ -33,13 +33,13 @@ review: typed
 derivations:
 - name: main
   uses:
-  - neutrino.imported-ceiling-under-hypothesis-u-arrow@6
+  - neutrino.imported-ceiling-under-hypothesis-u-arrow@7
   - neutrino.imported-indifference-faces-democratic-alignment-rank@6
   - neutrino.invariant-symmetric-matrices@2
   - neutrino.rank-one-seesaw-ordering-sum-double@9
   assumes:
   - neutrino.r-descent-reheats-below-lower-heavy@1
-  - dark-matter.hyp-u-equal-rank-one-eigenvalues@3
+  - dark-matter.hyp-u-equal-rank-one-eigenvalues@4
   - neutrino.real-breaking-assumption@2
   proof: proof-main.tex
 checked_by:

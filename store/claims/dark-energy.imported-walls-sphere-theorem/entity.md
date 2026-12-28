@@ -30,13 +30,13 @@ derivations:
   uses:
   - scrambling.boundary-mode-space-matrix@4
   - scrambling.consistency-car-construction-i-states-insensitivity@5
-  - scrambling.principality-indifference-sphere@4
+  - scrambling.principality-indifference-sphere@5
   - sheaf.degeneration-sheaf@7
   - sheaf.localised-transport@6
   - sheaf.metrics-residue-square-root-twist@6
   - std-algebra.vector-squares@1
   assumes:
-  - scrambling.indifference-structural-premise-series@2
+  - scrambling.indifference-structural-premise-series@3
   proof: proof-main.tex
 checked_by:
 - kind: proof

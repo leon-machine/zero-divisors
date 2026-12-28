@@ -21,7 +21,7 @@ review: typed
 derivations:
 - name: main
   uses:
-  - mass.de-sitter-scale-frozen-point@6
+  - mass.de-sitter-scale-frozen-point@7
   - mass.imported-flat-model-twistor-chart-infinity@7
   - mass.imported-frozen-point-tractor-connection@6
   proof: proof-main.tex

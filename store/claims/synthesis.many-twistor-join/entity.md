@@ -29,7 +29,7 @@ derivations:
   uses:
   - mass.exact-join@8
   - mass.chart-form-spin-isomorphism@6
-  - mass.de-sitter-scale-frozen-point@6
+  - mass.de-sitter-scale-frozen-point@7
   - mass.imported-flat-model-twistor-chart-infinity@7
   - mass.casimir-form-join@8
   proof: proof-main.tex

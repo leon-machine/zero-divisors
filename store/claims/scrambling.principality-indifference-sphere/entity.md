@@ -34,7 +34,7 @@ derivations:
   - scrambling.imported-time-plane-modular-data@1
   - synthesis.principality-is-genericity@1
   assumes:
-  - scrambling.indifference-structural-premise-series@2
+  - scrambling.indifference-structural-premise-series@3
   proof: proof-main.tex
 checked_by:
 - kind: legacy

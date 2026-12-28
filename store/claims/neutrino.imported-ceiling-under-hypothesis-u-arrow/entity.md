@@ -30,11 +30,11 @@ derivations:
 - name: main
   uses:
   - dark-matter.asymmetry-arrow-counted-fifteenth-refutation@8
-  - dark-matter.ceiling-valued-inherited-success@5
+  - dark-matter.ceiling-valued-inherited-success@6
   - dark-matter.orientation-arrow-seventeenth-refutation@10
   - standard-model.hyp-s-slot-statistics@10
   assumes:
-  - dark-matter.hyp-u-equal-rank-one-eigenvalues@3
+  - dark-matter.hyp-u-equal-rank-one-eigenvalues@4
   - dark-matter.premise-cpt-covariance@4
   proof: proof-main.tex
 checked_by:

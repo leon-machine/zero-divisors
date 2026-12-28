@@ -40,10 +40,10 @@ derivations:
   uses:
   - dark-matter.seeding-gravity-floor-dark-towers-temperature@6
   - dark-matter.coefficients-floors-they-give-what-gravity@6
-  - dark-matter.stored-asymmetry-charge-not-number@13
+  - dark-matter.stored-asymmetry-charge-not-number@14
   - dark-tower-matter.mirrors-composition@5
   - dark-matter.open-channels-their-costs@7
-  - dark-matter.mirror-tower-copy-one@11
+  - dark-matter.mirror-tower-copy-one@12
   assumes:
   - neutrino.r-descent-reheats-below-lower-heavy@1
   proof: proof-main.tex

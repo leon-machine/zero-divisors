@@ -36,7 +36,7 @@ derivations:
   - hawking.imported-algebra-boundary-modes-car-algebra@6
   - tower.answers-iteration-question@6
   - hawking.gibbs-states-are-kms-conversely-finite@4
-  - hawking.i-state@4
+  - hawking.i-state@5
   proof: proof-main.tex
 checked_by:
 - kind: check

@@ -35,8 +35,8 @@ derivations:
 - name: main
   uses:
   - hawking.imported-quasi-free-states-car-algebra@2
-  - hawking.i-state@4
-  - synthesis.quadratic-flows-cannot-thermalise-descent@3
+  - hawking.i-state@5
+  - synthesis.quadratic-flows-cannot-thermalise-descent@4
   - singularity.descent-parity-average@5
   - singularity.imported-descent-one-way-conditional-expectation@7
   - synthesis.finite-range-descent-deposit-cannot-seed-cmb@6

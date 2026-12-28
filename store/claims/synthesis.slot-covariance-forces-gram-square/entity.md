@@ -25,7 +25,7 @@ derivations:
   - standard-model.internal-symmetry-ladder@4
   - families.chart-computation-sign-twist-bracket-form@6
   assumes:
-  - families.slot-covariance-of-mass-law@1
+  - families.slot-covariance-of-mass-law@2
   proof: proof-main.tex
 checked_by:
 - kind: check

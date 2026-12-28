@@ -58,7 +58,7 @@ extraction:
 derivations:
 - name: basis
   uses:
-  - dark-matter.superselected-hence-dark-exactly-stable@5
+  - dark-matter.superselected-hence-dark-exactly-stable@6
 ---
 
 ## formal
