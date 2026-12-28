@@ -1,7 +1,7 @@
 ---
 id: synthesis.radical-normal-tame-wall-is-a-regular-initial-surface-whose-smoothness-selects-no-state
 kind: claim
-version: 5
+version: 6
 title: 'A radical-normal tame wall is a regular initial surface that selects no state'
 status: proved
 region: synthesis
@@ -33,7 +33,14 @@ credit:
   role: maintainer pass, tameness moved from assumes to about (it is a definition)
   version: 5
   source: maintainer pass 2026-12-04
+- name: Claude Fable 5.2
+  role: 'proof wording at the maintainers decision: the retired Kasner premise named in words'
+  version: 6
+  source: 'maintainer pass 2026-12-28 (assumption audit)'
 amendments:
+- version: 6
+  kind: correction
+  defect: 'the proof and the lineage referred to a premise that is retired'
 - version: 4
   kind: restatement
   defect: 'the statement did not say that clauses (i) and (iv), read of the series'' descended field, use the wall itself (a flat half-space with Cauchy slices down to the wall; the radiation origin as the initial slice of half of Minkowski space), which the radiation-type descent hypothesis as restated for the collar does not assert, and that with the whole expected stress as source the exact radiation field is not a solution given hypotheses (A) and (E) of the trace-anomaly result; clauses (i) to (iv), the proof and the checks are unchanged'
@@ -73,8 +80,11 @@ lineage:
   - standard-model.dating-descent
   - synthesis.imported-propagation-of-hadamard-form
   - dark-energy.gravity-pre-metric-forces-degenerate-exactly
-  - synthesis.pre-descent-state-carried-into-descended-phase-premise
 extraction:
+  maintainer_pass_2:
+    by: maintainer-2026-12-28
+    date: '2026-12-28'
+    note: 'Correction: Leon''s decision of 24 December 2026 (assumption audit), item 23: the two Kasner premises are retired; they remain hypotheses of the Kasner-exit results. The proof names hypothesis (P2) in words in place of the retired premise, and the lineage entry is removed. The statement is unchanged. Version 5 -> 6.'
   maintainer_pass_2026_11_24_three_routes:
     by: maintainer-2026-11-24
     date: '2026-11-24'

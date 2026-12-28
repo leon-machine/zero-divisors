@@ -1,7 +1,7 @@
 ---
 id: synthesis.kasner-exit-needs-a-contracting-metric-stage-and-a-wall-matching
 kind: claim
-version: 4
+version: 5
 title: 'Kasner exit needs a contracting stage and a wall matching'
 status: proved
 region: synthesis
@@ -25,6 +25,14 @@ credit:
   role: GA rewrite (wall curvature as the store-sign curvature operator)
   version: 4
   source: maintainer pass 2026-11-07 (consistency)
+- name: Claude Fable 5.2
+  role: 'note at the maintainers decision: the two Kasner premises retired'
+  version: 5
+  source: 'maintainer pass 2026-12-28 (assumption audit)'
+amendments:
+- version: 5
+  kind: restatement
+  defect: 'the note said hypotheses (P1) and (P2) are registered premises of the series; they are retired'
 review: draft
 derivations:
 - name: main
@@ -50,6 +58,10 @@ lineage:
   - dark-energy.gravity-pre-metric-forces-degenerate-exactly
   - synthesis.finite-range-descent-deposit-cannot-seed-cmb
 extraction:
+  maintainer_pass_2:
+    by: maintainer-2026-12-28
+    date: '2026-12-28'
+    note: 'The formal level restated: Leon''s decision of 24 December 2026 (assumption audit), item 23: the two Kasner premises are retired; they remain hypotheses of the Kasner-exit results. Version 4 -> 5.'
   maintainer_pass_ga_rewrite:
     by: maintainer-2026-11-07
     date: '2026-11-07'
@@ -94,7 +106,7 @@ which equals $-16p_{1}p_{2}p_{3}$ on the four-dimensional vacuum circle. With $\
 \end{enumerate}
 \emph{Reading (argued).} Assume the dating's placement of the descent at the origin and the hypothesis that the descended phase expands monotonically from the descent (no recollapse and bounce after it; the record supports expansion back to nucleosynthesis). Then the descended phase can contain a Kasner stage only on an expanding branch, where by (i) no mode exits and by (ii) the state at the wall is the descent's deposited state, the open datum of Theorem \claimref{synthesis.finite-range-descent-deposit-cannot-seed-cmb}: such a stage supplies no spectrum of its own. A Kasner source of the measured spectrum therefore needs two hypotheses the store does not hold: (P1) a metric stage before the descent, contracting toward a wall; (P2) a rule carrying the exited state from that contracting stage into the descended phase, across the wall if the approach reaches it, or across whatever ends the approach before it. By (iii) the wall is a curvature singularity at every stored Kasner point except the five-dimensional Milne end, and there, by the argument of Theorem \claimref{dark-energy.frozen-point-datum-kasner-wall}(i) (a diverging curvature scalar), the frozen-point datum extends regularly in no chart; if the descent ends the approach at finite $\tau$, after the modes have left, the rule is a matching across the descent itself; either way a turn from contraction to expansion under Einstein's equations needs a singularity or a violation of the null energy condition, so (P2) is needed in every case. The dating reads pre-descent physics as pre-metric (\claimref{standard-model.dating-descent}, reading (iii), a conjecture), which denies (P1); no proved result denies it, since gravity's polynomial action is defined across the singular locus (\claimref{dark-energy.gravity-pre-metric-forces-degenerate-exactly}(2)). So a pre-descent Kasner stage is excluded by the dating's reading and admitted only with (P1) and (P2) as hypotheses, whose tension with that reading is not resolved here. Granting (P1) and (P2) does not supply the tilt: at tree level every curvature coupling the series fixes leaves the exited spectrum blue at the Kasner points the store fixes (\claimref{synthesis.tree-level-curvature-couplings-stay-blue-at-the-isotropic-kasner-point}), so the tilt-matching coupling stays a free parameter. At the five-dimensional Milne end the wall is the collapse of the hidden circle in flat five-dimensional spacetime, the compactified Milne geometry of the ekpyrotic and cyclic models, whose matching is not settled there either (cited from memory).
 
-\emph{Note (premises, 2026-11-01).} The two hypotheses of the reading are now registered as premises of the series: (P1) as Premise \claimref{synthesis.pre-descent-contracting-kasner-stage-premise} and (P2), in the general form stated above, as Premise \claimref{synthesis.pre-descent-state-carried-into-descended-phase-premise}, each with its tension with the dating's pre-metric reading recorded and not resolved. This result states them as hypotheses of its argued reading and does not rest on them: (i)-(iii) hold without them, and the sentence above that the store does not hold them describes the store before their registration.
+\emph{Note (premises, 2026-11-01).} The two hypotheses of the reading were registered as premises of the series on 1 November 2026, (P1) a contracting Kasner stage before the descent and (P2), in the general form stated above, a rule carrying its state into the descended phase, each with its tension with the dating's pre-metric reading recorded. Both premises were retired on 28 December 2026: by the decision of 20 December 2026 the series keeps no stage before the radiation field, which the text of (P1) itself recorded as denying it, and no result rested on either. This result states them as hypotheses of its argued reading and does not rest on them: (i)-(iii) hold without them, and the sentence above that the store does not hold them describes the store before their registration and since their retirement.
 
 ## technical
 The stored Kasner results compute the spectrum of fields leaving the Hubble length as a wall is approached. Leaving needs the approach, as the stored result remarked for the simplest field, and the same holds for every field: the wavelength along an axis shrinks more slowly than the Hubble length only while the volume contracts toward the wall, for every field whose mode equation reduces to Bessel's, whatever its order. Run the other way, away from a wall, every mode starts outside and comes in. In the Liouville form in $s$ the mode is an oscillator of frequency squared $1 + (\tfrac14 - \nu^{2})/s^{2}$; at the wall the adiabatic parameter is at least $2$ for orders below $\tfrac12$, the mode does not oscillate for orders above it, and only the order $\tfrac12$ is exactly adiabatic. So an expanding stage fixes no state at its wall: the state there is initial data, which for the descended phase is the descent's deposit. The curvature at a Kasner wall is computed from the exponents alone; with exponents summing to one the Kretschmann scalar vanishes only at the flat Milne points, so every other wall the store holds, the isotropic point and one of the two five-dimensional ends included, is a curvature singularity. Read with the descent at the origin and the descended phase expanding from it (argued), a Kasner source of the spectrum therefore needs a metric contracting stage before the descent, which the dating's reading denies, and a rule carrying its state into the descended phase, across a singular wall if the approach reaches it, which no stored result supplies. Even with both granted, the curvature couplings the series fixes leave the spectrum blue at tree level.

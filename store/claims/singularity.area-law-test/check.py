@@ -43,7 +43,7 @@ def check_capacity_matches_entropy_iff_calibration():
 
 def check_leading_order_and_epoch_scale():
     premise("singularity.c1-curvature-cutoff")
-    premise("singularity.c3-counted-epoch")
+    premise("scrambling.intrinsic-clock-ic-flagged-premise")
     premise("singularity.causal-epoch-computed-exactly")
     c = GA.RF.var()
     twoM = c * c * c

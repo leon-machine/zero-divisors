@@ -65,8 +65,9 @@ conventions of notation and of the imaginary units that the texts assume.
   `namesakes`. Read the statement, not the letter.
   P1, P2 are T14's single frozen point and indifference
   (`dark-matter.p1-single-frozen-point`, `dark-matter.p2-indifference`); (P1), (P2) in the
-  Kasner-exit results are `synthesis.pre-descent-contracting-kasner-stage-premise` and
-  `synthesis.pre-descent-state-carried-into-descended-phase-premise`.
+  Kasner-exit results are hypotheses of those results (a contracting Kasner stage before the descent, and a rule
+  carrying its state across); the premise entities that carried them from 1 November 2026 were retired on
+  28 December 2026.
 - **Contradictions.** A pinned `contradicts` between two proved results would
   make the store inconsistent (error E303). Between hypotheses (at least one
   side a postulate) it records that they cannot both hold, for example T14's

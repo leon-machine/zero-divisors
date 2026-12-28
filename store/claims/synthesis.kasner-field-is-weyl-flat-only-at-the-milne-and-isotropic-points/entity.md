@@ -1,7 +1,7 @@
 ---
 id: synthesis.kasner-field-is-weyl-flat-only-at-the-milne-and-isotropic-points
 kind: claim
-version: 2
+version: 3
 title: 'Kasner fields are Weyl-flat only at the Milne and isotropic points'
 status: proved
 region: synthesis
@@ -29,6 +29,14 @@ credit:
   role: 'GTG review fixes (referee F3): uses edge to the GTG dictionary; stale pins reviewed'
   version: 2
   source: maintainer pass 2026-11-07 (GTG review fixes)
+- name: Claude Fable 5.2
+  role: 'wording at the maintainers decision: the two Kasner premises retired'
+  version: 3
+  source: 'maintainer pass 2026-12-28 (assumption audit)'
+amendments:
+- version: 3
+  kind: restatement
+  defect: 'clause (iii) cited the two Kasner premises as registered premises; they are retired and are named as hypotheses of the Kasner-exit result'
 review: draft
 about:
 - obj.synthesis.gtg-flat-spacetime-gauge-fields
@@ -53,10 +61,12 @@ checked_by:
   ref: check.py::check_gtg_kasner_field_strength_and_weyl_map
 lineage:
   motivated_by:
-  - synthesis.pre-descent-contracting-kasner-stage-premise
-  - synthesis.pre-descent-state-carried-into-descended-phase-premise
   - synthesis.attachment-transport-is-flat-only-where-weyl-vanishes
 extraction:
+  maintainer_pass:
+    by: maintainer-2026-12-28
+    date: '2026-12-28'
+    note: 'The formal level restated: Leon''s decision of 24 December 2026 (assumption audit), item 23: the two Kasner premises are retired; they remain hypotheses of the Kasner-exit results. Version 2 -> 3.'
   maintainer_pass_gtg_review:
     by: maintainer-2026-11-07
     date: '2026-11-07'
@@ -98,7 +108,7 @@ Let $(\hb, \Omega)$ be a gravitational field on flat spacetime (Definition \clai
 \begin{enumerate}
 \item[(i)] \emph{(The Weyl map; proved.)} The Weyl map on bivectors has the frame bivectors $e_{0}\wedge e_{i}$ and their duals $I_{4}\,e_{0}\wedge e_{i}$ as eigenvectors, with the same eigenvalue $\lambda_{i}$ on both ($\{i, j, k\} = \{1, 2, 3\}$; in components the mixed Weyl component $C_{0i}{}^{0i} = C_{jk}{}^{jk}$): $\lambda_{i} = (p_{i}^{2} - p_{i} + \tfrac{1 - S}{3})\,t^{-2}$, so $\lambda_{1} = E_{1}/(3t^{2})$, $\lambda_{2} = -E_{2}/(3t^{2})$, $\lambda_{1} + \lambda_{2} + \lambda_{3} = 0$. So the Weyl curvature vanishes exactly where $E_{1} = E_{2} = 0$, and elsewhere it is nonzero at every $t > 0$ and grows as $t^{-2}$ toward the wall.
 \item[(ii)] \emph{(The Weyl-flat points; proved.)} On the plane $E_{1} = E_{2} = 0$ holds exactly at the Milne points $(1, 0, 0)$, $(0, 1, 0)$, $(0, 0, 1)$, where $g_{p}$ is flat, and at the isotropic point $(\tfrac13, \tfrac13, \tfrac13)$, where $Rt^{2} = -\tfrac23$.
-\item[(iii)] \emph{(No attached state at the wall; proved, a corollary.)} At every other point of the plane the Weyl curvature is nonzero on all of $t > 0$, so by Theorem \claimref{synthesis.attachment-transport-is-flat-only-where-weyl-vanishes} the tractor transport of the attachment supplies no state on any neighbourhood of the wall: on a four-dimensional Kasner approach as in Premise \claimref{synthesis.pre-descent-contracting-kasner-stage-premise} (P1), the state carried into the descended phase is not the attachment's, and must be supplied by the rule of Premise \claimref{synthesis.pre-descent-state-carried-into-descended-phase-premise} (P2).
+\item[(iii)] \emph{(No attached state at the wall; proved, a corollary.)} At every other point of the plane the Weyl curvature is nonzero on all of $t > 0$, so by Theorem \claimref{synthesis.attachment-transport-is-flat-only-where-weyl-vanishes} the tractor transport of the attachment supplies no state on any neighbourhood of the wall: on a four-dimensional Kasner approach as in hypothesis (P1) of the Kasner-exit result (registered premises of the series from 1 November to 28 December 2026, now retired: by the decision of 20 December 2026 the series keeps no stage before the radiation field), the state carried into the descended phase is not the attachment's, and must be supplied by the rule of that result's hypothesis (P2).
 \item[(iv)] \emph{(Not tame walls in cosmic time; proved.)} In the smooth structure of the cosmic coordinate $t$ neither Weyl-flat case is a tame corank-one wall (in the sense of the wall Fact \claimref{dark-energy.imported-walls-sphere-theorem}): at the isotropic point $g_{p} = t^{2/3}$ times a flat bracket whose cometric degenerates at order $\tfrac23$, and at a Milne point the metric itself degenerates at order two while the cometric has a pole. In its conformal time $\eta = \tfrac32 t^{2/3}$, and $t' = \eta^{2}/4$, the isotropic bracket is the radical-normal wall $-t'^{-1}dt'^{2} + \delta$, as for every decelerating power law (\claimref{synthesis.radical-normal-tame-wall-is-a-regular-initial-surface-whose-smoothness-selects-no-state}), (iv)).
 \end{enumerate}
 

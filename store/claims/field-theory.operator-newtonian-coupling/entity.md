@@ -1,7 +1,7 @@
 ---
 id: field-theory.operator-newtonian-coupling
 kind: claim
-version: 4
+version: 5
 title: The operator Newtonian coupling
 status: proved
 region: field-theory
@@ -17,6 +17,14 @@ credit:
 - name: Claude Fable 5
   role: mathematics and drafting
   source: 'authorship disclosure of FT, the series'' standard disclaimer'
+- name: Claude Fable 5.2
+  role: 'supports entry removed at the maintainers decision'
+  version: 5
+  source: 'maintainer pass 2026-12-28 (assumption audit)'
+amendments:
+- version: 5
+  kind: correction
+  defect: 'the result listed a prediction that is withdrawn among those it supports'
 review: typed
 about:
 - obj.field-theory.single-algebra-field
@@ -52,6 +60,10 @@ locators:
   label: prop:newton
   line: 254
 extraction:
+  maintainer_pass:
+    by: maintainer-2026-12-28
+    date: '2026-12-28'
+    note: 'Correction: Leon''s decision of 24 December 2026 (assumption audit), item 27: pred.no-gravitational-settling withdrawn in favour of pred.no-objective-collapse. The supports entry for the withdrawn prediction is removed. The statement is unchanged. Version 4 -> 5.'
   maintainer_pass_tests:
     by: maintainer-2026-10-23-tests
     date: '2026-10-23'
@@ -74,7 +86,6 @@ extraction:
     - field-theory.conserved-numbers-mass-block
 supports:
 - pred.gravity-entangles-standard-phase@4
-- pred.no-gravitational-settling@1
 ---
 
 ## formal
