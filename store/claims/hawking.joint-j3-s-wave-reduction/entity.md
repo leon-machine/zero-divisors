@@ -1,7 +1,7 @@
 ---
 id: hawking.joint-j3-s-wave-reduction
 kind: claim
-version: 5
+version: 6
 title: 'Joint J3: field channels realised by boundary-mode densities (modelling)'
 status: postulate
 region: hawking
@@ -33,7 +33,14 @@ credit:
   role: 'maintainer pass, version 5: the premise restated so that its only content is the realisation of each field channel by a harmonic combination of boundary-mode densities; the even-parity spin-2 channel-reduction clause dropped; the proved isomorphism, lift and reductions cited'
   version: 5
   source: maintainer pass 2026-12-04
+- name: Claude Fable 5.2
+  role: 'restatement at the maintainers decision: the counting clause added'
+  version: 6
+  source: 'maintainer pass 2026-12-28 (assumption audit)'
 amendments:
+- version: 6
+  kind: restatement
+  defect: 'no clause said whether the boson channels are independent of the fermion algebra; read literally they are not, so adding their emission to the fermions counts one system twice, and the burst prediction adds them'
 - version: 4
   kind: restatement
   defect: 'the text gave as the reason for keeping the even-parity clause as premise that the store shows one direction only, at sample points; the store now proves both directions on oscillating channels, so that reason no longer describes the store'
@@ -46,6 +53,10 @@ locators:
   number: within Asm 5.3
   label: ''
 extraction:
+  maintainer_pass:
+    by: maintainer-2026-12-28
+    date: '2026-12-28'
+    note: 'The formal level restated: Leon''s decision of 24 December 2026 (assumption audit), item 14: the boson channels are not counted in addition to the fermions under J3. Version 5 -> 6. The technical level restated: Leon''s decision of 24 December 2026 (assumption audit), item 14: the boson channels are not counted in addition to the fermions under J3. The one-liner level restated: Leon''s decision of 24 December 2026 (assumption audit), item 14: the boson channels are not counted in addition to the fermions under J3.'
   maintainer_pass_2026_12_04_ks:
     by: maintainer-2026-12-04
     date: '2026-12-04'
@@ -78,13 +89,17 @@ extraction:
 
 \emph{Scope of the realisation.} The isomorphism of (i) is on the neutral sector: the charged sectors, which a full bosonisation reaches with the compact zero mode, are not in its domain, and a vertex operator of the boson of a row $c$ lies in the fermion algebra of the cells exactly when its charge $q$ has $qc \in \mathbb{Z}^{N}$ (argued; on the octahedral cells the degree-one rows need $q = \sqrt2$ and the degree-zero row $q = \sqrt6$), so an identification of arrays with $(\ell, m)$ channels holds on the neutral current sector only. The currents of fermion channels in a basis other than the cells' are not combinations of the cell densities, so the realisation goes through the density partial waves and not through rotated fermion channels. For the spin-$2$ channels an isomorphism of this kind would need the form of their symplectic flux through the horizon, which is not stored; there the premise asserts the realisation without a proved isomorphism behind it. The identification of channels with density partial waves is not one array tower per helicity channel: it is not injective onto distinct array towers, and it is not to be read as requiring an array of its own for each helicity channel. Read injectively, with the bound of one helicity channel per array, it would give a capacity inequality on the content; that inequality is a reading, not a consequence of this premise, and it leaves the generation number free (Theorem \claimref{synthesis.capacity-and-sakharov-readings-leave-the-generation-number-free}). The state that the realisation attaches to the channels is the state of the boundary modes; under the hypotheses of Premise \claimref{synthesis.premise-boundary-state-regular-at-the-edge} (version 3) that is the null vacuum on each generator, so no separate state clause is assumed here (argued, not used as a premise).
 
+\emph{Counting (28 December 2026).} Under the premise as worded a bosonic channel is a subalgebra of the algebra of the boundary-mode fermions and not a second tensor factor: with $j$ the density and $\psi$ the mode field of a generator, $[j(f), \psi(g)] = -\psi(fg)$, which is not zero where the supports overlap, whereas an independent bosonic field commutes with the fermion field for all test functions. The density carries no degree of freedom beyond the fermion's, and its energy is the fermion's energy. So a result that rests on J3 may not add the emission of the bosonic channels to that of the fermions: under J3 they are one system counted once. The burst prediction (\texttt{pred.dimmed-evaporation-bursts}) counts the emission of each field separately, as standard physics does; it does not rest on J3, so the store holds no contradiction, but the two pictures are not to be combined, and no stored result may use both.
+
 ## technical
 This modelling premise once said that the current boson of the s-wave theory is each partial-wave channel of each massless field, that the lift from the boundary modes to the field is the standard partial-wave reconstruction, and that each channel reduces to a two-dimensional mode near the horizon. Most of that is now proved in the store. The density of the boundary modes along each horizon light ray carries the Schwinger term and a quasi-free state with the right boost weight, with nothing to choose; harmonic combinations of the densities of many rays are independent currents; and these are unitarily equivalent, with vacuum, translations, boosts and rotations, to the spherical-wave channels of a massless scalar on the Schwarzschild horizon, and of the Maxwell field given an argued form of its horizon flux. The completeness of the spherical harmonics and the split of tangent fields on the sphere that the lift needs are derived in geometric algebra. The reduction of each channel to a two-dimensional mode is derived for spins $0$, $\tfrac12$, $1$ and both parities of spin $2$; for spin $2$ the gauge step is proved channel by channel and the completeness of the tensor harmonics is cited from memory, as is that of the spinor harmonics.
 
 What remains assumed is one thing: that a field's channel is the corresponding combination of boundary-mode densities, one system rather than two systems with the same algebra, state and symmetries. The realisation holds on the neutral sector only; the charged sectors and the charge lattice are outside the proved isomorphism. For the graviton's channels the form of the horizon flux that an isomorphism would need is not stored. The identification is not one array tower per helicity channel, so it carries no capacity inequality and leaves the generation number free (\claimref{synthesis.capacity-and-sakharov-readings-leave-the-generation-number-free}).
 
+Under the premise a bosonic channel is a subalgebra of the fermions' algebra, not an independent system: the density does not commute with the fermion mode where their supports overlap, and it carries no degree of freedom or energy beyond the fermion's. A result that rests on J3 may therefore not add boson emission to fermion emission. The burst prediction counts fields separately, as standard physics does, and does not rest on J3; the two pictures are not to be combined.
+
 ## lay
 Near a black hole, a four-dimensional field can be broken into spherical-wave pieces; light has no piece with fewer than one lobe and gravity none with fewer than two. The framework's horizon modes, combined with the patterns of the spherical harmonics, give ripples that behave exactly like those pieces: the same rules, the same resting state, the same response to the hole's stretching. That match is now proved, for a massless scalar outright and for light given an argued form of its energy flow on the horizon, and the textbook facts it needs about patterns on a sphere are derived. That each piece reduces near the horizon to a simple wave in one space dimension is derived too, for every kind of field, up to two classical facts about patterns on a sphere that are still quoted. What is still assumed is only that the field's pieces are these ripples of the horizon modes, rather than something else that behaves identically. It is a modelling assumption, not a theorem.
 
 ## one-liner
-Premise (version 5): each partial-wave channel, $\ell \geq |s|$, of each massless bosonic field on the Schwarzschild horizon is realised by an orthonormal harmonic combination of the boundary-mode densities (one system, not two isomorphic ones, on the neutral sector); the isomorphism, the lift's completeness facts and the channel reductions of all spins are proved (Maxwell given (M); the tensor and spinor harmonic completeness (C1), (SH) cited), so the even-parity spin-$2$ clause is dropped; the identification is not one array tower per helicity channel.
+Premise (version 5): each partial-wave channel, $\ell \geq |s|$, of each massless bosonic field on the Schwarzschild horizon is realised by an orthonormal harmonic combination of the boundary-mode densities (one system, not two isomorphic ones, on the neutral sector); the isomorphism, the lift's completeness facts and the channel reductions of all spins are proved (Maxwell given (M); the tensor and spinor harmonic completeness (C1), (SH) cited), so the even-parity spin-$2$ clause is dropped; the identification is not one array tower per helicity channel. Under it the boson channels are a subalgebra of the fermions' algebra, so their emission is not counted in addition to the fermions'.

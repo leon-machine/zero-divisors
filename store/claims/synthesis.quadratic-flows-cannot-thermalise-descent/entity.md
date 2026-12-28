@@ -1,7 +1,7 @@
 ---
 id: synthesis.quadratic-flows-cannot-thermalise-descent
 kind: claim
-version: 3
+version: 4
 title: 'Quadratic dynamics cannot thermalise a descent state'
 status: proved
 region: synthesis
@@ -25,6 +25,14 @@ credit:
   role: 'maintainer pass on Leon''s decisions, the coherence phase in formal (ii) corrected to e^{-J(omega_i - omega_j)t} with C_ij defined (restatement)'
   version: 3
   source: maintainer pass 2026-11-07 (decisions)
+- name: Claude Fable 5.2
+  role: 'assumes edge to Premise (L_E) added at the maintainers decision'
+  version: 4
+  source: 'maintainer pass 2026-12-28 (assumption audit)'
+amendments:
+- version: 4
+  kind: correction
+  defect: 'hypothesis (T) is the class of dynamics that Premise (L_E) permits, and the lemmas conclusion that a descent state never relaxes is used for the primordial descent, but no assumes edge recorded the premise'
 review: draft
 about:
 - obj.hawking.boundary-mode-algebra-windows-boost-dynamics
@@ -36,6 +44,8 @@ derivations:
   - scrambling.clock-inventory-boundary-modes@6
   - synthesis.phase-flow-is-time-rotor-flow-kms-continuation@4
   - singularity.number-diagonal-dynamics-models-scrambling-derived@5
+  assumes:
+  - singularity.l-boundary-mode-locality@3
   proof: proof-main.tex
 checked_by:
 - kind: check
@@ -53,6 +63,10 @@ lineage:
   - synthesis.frozen-phase-spectrum-not-red
   - singularity.l-boundary-mode-locality
 extraction:
+  maintainer_pass:
+    by: maintainer-2026-12-28
+    date: '2026-12-28'
+    note: 'Correction: Assumes edge added to Premise (L_E) (singularity.l-boundary-mode-locality), at Leon''s decision of 24 December 2026 (assumption audit), item 15 (register, not withdraw): the lemma''s hypothesis (T) on the dynamics of a window is taken from that premise where the lemma is applied to the primordial descent. The statement is unchanged. Version 3 -> 4.'
   maintainer_pass_pin_review:
     by: maintainer-2026-11-07
     date: '2026-11-07'

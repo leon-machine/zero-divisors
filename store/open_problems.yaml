@@ -4698,6 +4698,24 @@
     reading for the cosmological horizon is adopted; (R$_{\Lambda}$) as a theorem given it; the positive-mass
     state as an import; fields other than the Dirac field; the Schwarzschild-de Sitter field. The success clause
     is not met, since no principle of the series is supplied; the status stays reformulated. Transport-absent.
+
+    (28 December 2026.) Two things recorded from the assumption audit, by the maintainer's decision of 24
+    December 2026 to record them now and derive later; no premise's statement is changed on their account. (1)
+    The two branches of the edge premise (\claimref{synthesis.premise-boundary-state-regular-at-the-edge})
+    constrain opposite sectors: on the eternal hole the carrier state of the future horizon, the infalling
+    sector, and for collapse the carrier on an ingoing sheet, the outgoing sector. The eternal branch then
+    describes an equilibrium hole; a state with the null vacuum on the future horizon and any stationary state
+    on the rest satisfies it, the time reverse of the Unruh state among them. With $\Lambda > 0$ and both the
+    hole's and the cosmological horizon's conditions posed on future horizons, the occupations are $n_{b} +
+    \Gamma(n_{c} - n_{b})$ and $n_{c} - \Gamma(n_{c} - n_{b})$ in the state regular on both past horizons, so
+    both conditions fail wherever the transmission $\Gamma$ is not zero; posed on the outgoing sectors they can
+    hold together (an unstored calculation of the audit). (2) Premise (I) now states its second clause, no late
+    ingoing quanta (\claimref{hawking.premise-i-interface-identification}, version 2). For the Dirac field in a
+    collapse both clauses are a published theorem: H\"afner 2009 (arXiv:math/0612501) proves, for the collapse
+    of a rotating charged star, that the late-time state at fixed position is thermal at the Hawking temperature
+    on the part from the horizon and the vacuum on the part from infinity. It was read in the run of 4 December
+    and set aside as a comparison for the edge premise; it is the candidate import for Premise (I), not yet
+    imported.
   attack:
     - >-
       The remaining target (6 November): derive field-level geometric
@@ -4779,6 +4797,20 @@
       zero, where the answer is known. Separately, decide whether the span of the two horizon maps' ranges is the
       whole wedge space, which would make the double-wedge state the only pure stationary state with these wedge
       restrictions that restricts to the null vacuum.
+    - >-
+      (Added 28 December 2026.) One premise on the outgoing sector. State the edge condition on the outgoing modes
+      on both branches, the past horizon for the eternal hole and the ingoing sheet for collapse, rerun the
+      null-vacuum and univalence arguments with the past horizon in place of the future one, and say which stored
+      results change; then check the pair of conditions on the hole's and the cosmological horizon for $\Lambda >
+      0$, which fail together on future horizons and can hold together on the outgoing sectors. Leave the incoming
+      modes to clause (b) of Premise (I).
+    - >-
+      (Added 28 December 2026.) Import H\"afner's theorem for Premise (I). Read the theorem itself
+      (arXiv:math/0612501, the memoir of 2009), set the rotation and charge to zero, and decide whether its
+      hypotheses (a star with a reflecting surface, one initial state, the Dirac field) match the stored collapse
+      model; if they do, store it as an imported Fact and derive the flux $\Gamma n$ from it, so that Premise (I)
+      becomes a theorem for the Dirac field in that model and stays a premise for the other fields and for a
+      general Hadamard state.
   success: >-
     A theorem deriving local normality at the edge, or a stationarity-free
     form of (N$_{+}$), from a principle of the series with no thermal input;
