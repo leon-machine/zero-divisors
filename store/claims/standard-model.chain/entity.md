@@ -1,7 +1,7 @@
 ---
 id: standard-model.chain
 kind: claim
-version: 8
+version: 9
 title: The chain
 status: proved
 region: standard-model
@@ -20,6 +20,14 @@ credit:
 - name: Claude Fable 5
   role: mathematics and drafting
   source: authorship disclosure of T12, deposited version
+- name: Claude Fable 5.2
+  role: 'wording at the maintainers decision: the second doublets mass is a lower bound'
+  version: 9
+  source: 'maintainer pass 2026-12-28 (assumption audit)'
+amendments:
+- version: 9
+  kind: restatement
+  defect: 'the note gave the second doublet a location of about 2.5 to 3.5 TeV, which is the stored conservative lower bound from B mixing and not a location; on standard inputs the bound is several times higher'
 review: typed
 derivations:
 - name: main
@@ -51,6 +59,10 @@ locators:
   label: prop:pschains
   line: 1980
 extraction:
+  maintainer_pass_2:
+    by: maintainer-2026-12-28
+    date: '2026-12-28'
+    note: 'The formal level restated: Leon''s decision of 24 December 2026 (assumption audit), item 21: the second doublets mass stated as a lower bound, not a location. Version 8 -> 9.'
   maintainer_pass_qft_full:
     by: maintainer-2026-11-02
     date: '2026-11-02'
@@ -236,7 +248,8 @@ real, $(\overline{10},3,1)$ light & $4.4 \times 10^{13}$ & $8.9 \times 10^{14}$ 
 The bound is Fact \claimref{standard-model.imported-proton-condition}'s; the last row keeps left-right parity down to $M_{I}$. With the $(15,2,2)$, $M_{I}$ moves between $1.8$ and $2.2 \times 10^{10}$ GeV across $\alpha_{s} = 0.1180 \pm 0.0009$. Keeping left-right parity down to $M_{I}$ fails the proton condition.
 \end{enumerate}
 
-\emph{Note (one doublet or two, 2 November 2026).} The chain runs with one Higgs doublet from $M_{Z}$ to $M_{I}$, while the rung field is recorded as the elementary linear field with two doublets of hypercharge $\tfrac12$ (\claimref{synthesis.linear-rung-field-has-a-neutral-normal-pair-in-the-scalon-sum}); above $M_{I}$ a complex bidoublet already carries two. On the branch with a level, now the working branch of the weak scale, the second doublet is heavy, about $2.5$ to $3.5$ TeV, so the content is one doublet up to those masses and two from there to $M_{I}$. The scales $M_{I}$, $M_{U}$ and the tables above are computed with one doublet below $M_{I}$ and are not recomputed with the second doublet between a few TeV and $M_{I}$; that recomputation is open. The two doublets are themselves a reading, following only from the exact null-lift constraint, the Higgs taken exactly as the rung unit and a linear field (\claimref{synthesis.one-doublet-field-is-pure-gauge-on-the-null-lift-locus-so-two-doublets-need-the-exact-constraint}). The content of this result is unchanged.
+\emph{Note (one doublet or two, 2 November 2026).} The chain runs with one Higgs doublet from $M_{Z}$ to $M_{I}$, while the rung field is recorded as the elementary linear field with two doublets of hypercharge $\tfrac12$ (\claimref{synthesis.linear-rung-field-has-a-neutral-normal-pair-in-the-scalon-sum}); above $M_{I}$ a complex bidoublet already carries two. On the branch with a level, now the working branch of the weak scale, the second doublet is heavy, at or above the $B$-mixing bound ($2.5$ TeV on the stored conservative inputs, which is a lower bound and not a location; about $10$ to $20$ TeV with the allowance a global fit leaves and the QCD factor of the literature, a rescaling of 24 December 2026 that is not stored), so the content is one doublet up to its mass and two from there to $M_{I}$. The scales $M_{I}$, $M_{U}$ and the tables above are computed with one doublet below $M_{I}$ and are not recomputed with the second doublet between a few TeV and $M_{I}$; that recomputation is open. The two doublets are themselves a reading, following only from the exact null-lift constraint, the Higgs taken exactly as the rung unit and a linear field (\claimref{synthesis.one-doublet-field-is-pure-gauge-on-the-null-lift-locus-so-two-doublets-need-the-exact-constraint}). The content of this result is unchanged.
+
 ## technical
 Under (S), take the derived content with one Higgs doublet from $M_{Z}$ to the intermediate scale $M_{I}$, and above $M_{I}$ Pati-Salam with three generations, the bidoublet, the complex $(10,1,3)$ whose vev breaks it at $M_{I}$ and, where named, the complex $(15,2,2)$, with left-right parity broken at $M_{U}$ and nothing else light. The index formula gives the one-loop coefficients $(b_{4}, b_{2L}, b_{2R})$, and with the trace matching at $M_{I}$ the three couplings meet, with $x = \ln(M_{I}/M_{Z})/2\pi$ and $y = \ln(M_{U}/M_{I})/2\pi$ exact rationals; with a real bidoublet, for instance, $M_{I} \approx 4.3 \times 10^{11}$ GeV and $M_{U} \approx 1.6 \times 10^{16}$ GeV.
 

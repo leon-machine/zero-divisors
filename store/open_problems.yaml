@@ -1714,7 +1714,7 @@
     inputs and no QCD running (about $3.5$ TeV with central inputs); with perturbative quartics,
     $|k_{10} \pm r| \le \pi$, the charged pair is heavy too (argued)
     (\claimref{synthesis.covariant-rung-coupling-gives-the-normal-pair-tree-level-b-meson-mixing-that-excludes-the-transmutation-branch}(iv)).
-    So the second doublet is heavy, about $2.5$ to $3.5$ TeV, and the low-energy content is one
+    So the second doublet is heavy, at or above the $B$-mixing bound ($2.5$ TeV on the stored conservative inputs, which is a lower bound and not a location; about $10$ to $20$ TeV with the allowance a global fit leaves and the QCD factor of the literature, a rescaling of 24 December 2026 that is not stored), and the low-energy content is one
     doublet; the chain's one doublet below $M_{I}$ is not recomputed with the second doublet above a
     few TeV (note on \claimref{standard-model.chain}). The curvature coupling $\xi_{R}$ of the
     doublets is an open datum: a renormalisation datum in the covariant scheme, which the store does
@@ -1797,7 +1797,7 @@
     - >-
       The branch with a level: the finite one-loop potential with the full ten quartics and both family couplings
       (with $W''$ or $k_{10}$ a forced counterterm, and $k_{4}, \dots, k_{7}$ and the bilinear kinetic term
-      generated when both couplings are nonzero), a second doublet near 2.5 to 3.5 TeV and perturbative quartics;
+      generated when both couplings are nonzero), a second doublet at or above the $B$-mixing bound ($2.5$ TeV on the stored conservative inputs, which is a lower bound and not a location; about $10$ to $20$ TeV with the allowance a global fit leaves and the QCD factor of the literature, a rescaling of 24 December 2026 that is not stored) and perturbative quartics;
       the charged pair's mass and the alignment of the light doublet; whether the D-term relation is imposed at a
       matching scale (a premise decision; then $m_{h}$ is a prediction, to be computed with the full running);
       the radiative stability of $Q(c) = -H^{2}$ at the vacuum, or a family texture that forbids the odd
@@ -1813,6 +1813,16 @@
       (Low priority.) Prove the spectrum of the pair sum of the two-species floor for every number of blocks
       (computed exactly for up to six), through the duality between block rotations and flavour rotations, so
       that the lowest doublet level of the band is a theorem at every size.
+    - >-
+      (Added 28 December 2026.) The $B$-mixing bound on the second doublet with standard inputs. The stored bound
+      of $2.5$ TeV allows a new contribution of $2.3$ times the measured $|M_{12}|$ and sets the QCD factor to
+      one; it was written as a conservative lower bound and has been quoted as a location. Put the QCD running of
+      the scalar operators and the allowance of a global fit into the check of
+      \claimref{synthesis.covariant-rung-coupling-gives-the-normal-pair-tree-level-b-meson-mixing-that-excludes-the-transmutation-branch},
+      and restate the bound; a rescaling of its own number gives $7$ TeV at an allowance of $0.3$, about $10$ TeV
+      with the stored central inputs, and $17$ to $20$ TeV with a QCD enhancement of $3$ to $4$ in the amplitude
+      (from memory), so that $2W'$ is of order $(20\ \mathrm{TeV})^{2}$ and the tuning against $v$ is worse. Then
+      recompute the chain with the second doublet at that mass.
   success: >-
     A quantised rung field on the branch with a level, with its one-loop effective potential
     computed in the formalism and a second doublet consistent with flavour and collider limits, or a
@@ -2419,7 +2429,7 @@
     (\claimref{synthesis.slot-module-makes-the-faces-separate-composites-and-leaves-the-generation-number-free}).
     Doublets: two doublets follow only from three readings taken exactly
     (\claimref{synthesis.one-doublet-field-is-pure-gauge-on-the-null-lift-locus-so-two-doublets-need-the-exact-constraint});
-    on the working branch with a level the second doublet is heavy, about $2.5$ to $3.5$ TeV, and the
+    on the working branch with a level the second doublet is heavy, at or above the $B$-mixing bound ($2.5$ TeV on the stored conservative inputs, which is a lower bound and not a location; about $10$ to $20$ TeV with the allowance a global fit leaves and the QCD factor of the literature, a rescaling of 24 December 2026 that is not stored), and the
     low-energy content is one doublet. (16 November 2026.) In particular, on the level branch one doublet is
     light at the freeze-out of the anomalous weak process, near $132$ GeV, so the equilibrium coefficient
     between baryon number and $B - L$ is the one-doublet one (argued, not proved;
@@ -6160,7 +6170,7 @@
     $4$ TeV at one loop
     (\claimref{synthesis.rung-field-quartics-run-to-strong-coupling-within-a-few-tev-on-the-transmutation-branch}).
     The branch with a level is the working branch: the D-term level $\xi$, an input, carries the
-    weak scale, and the second doublet is heavy, about $2.5$ to $3.5$ TeV
+    weak scale, and the second doublet is heavy, at or above the $B$-mixing bound ($2.5$ TeV on the stored conservative inputs, which is a lower bound and not a location; about $10$ to $20$ TeV with the allowance a global fit leaves and the QCD factor of the literature, a rescaling of 24 December 2026 that is not stored)
     (\claimref{synthesis.linear-rung-field-has-a-neutral-normal-pair-in-the-scalon-sum}). The
     rung-frame boost does not carry the Majorana scale: a Majorana vev of fixed size in Hubble units
     in one frame, read in the weak frame, is excluded by the record for order-one couplings, so the
@@ -6635,6 +6645,23 @@
     (\claimref{synthesis.exact-quarter-turn-texture-of-the-quark-stages}): on it $|V_{us}|^{2} = (x + y)/((1 +
     x)(1 + y))$ with no free phase, which the stored mass-ratio windows allow and do not yet test. The texture
     is at tree level and no symmetry protects it; its mass phase at one loop is not computed.
+
+    (28 December 2026.) Premise (H) as a choice of point; recorded by the maintainer's decision of 24 December
+    2026 to record this now and derive it later, with no change to the premise
+    (\claimref{neutrino.h-second-stage-hierarchical}). An unstored numerical search of 24 December over the real
+    texture with no $120$ (Dirac and charged-lepton matrices $J + a_{0}E + a_{1}O_{1} + a_{2}O_{2}$, $M_{R} =
+    \alpha\Pi + M_{3}J/3$ with either sign of $M_{3}/\alpha$, fitted to both charged-lepton mass ratios, the
+    ratio of the splittings and the three mixing angles) gives, for normal ordering, the smallest neutrino
+    breaking size at which the lightest mass reaches $0.1$ meV, the boundary of (H): about $0.25$ with
+    $M_{3}/\alpha$ negative and near $-7$; $1.03$, $0.37$ and $0.038$ with $M_{3}/\alpha$ positive and at most
+    $10^{3}$, $10^{4}$ and $10^{6}$. At the stored instance's scale (breaking size $0.286$, positive
+    $M_{3}/\alpha$ up to $10^{3}$) the smallest lightest mass found is about $1$ meV. An inverted-ordering
+    solution exists (masses $52.8$, $53.5$, $19.4$ meV, $M_{3}/\alpha = -32$, breaking size $0.384$). Every
+    solution meeting (H) has $\delta^{2}|M_{3}/\alpha|$ far from small, outside the order of the breaking lemma,
+    so the stored statement that (H) needs a $120$ stands at that order and does not extend beyond it. The
+    search is local and was not checked by a second model: each figure is a solution that exists, so an upper
+    bound on the true minimum. Reading: the texture fixes neither the lightest mass nor the ordering; (H)
+    selects a point in it, and without (H) the mass sum is at or above the floor.
   attack:
     - >-
       Go beyond the breaking lemma's order: the root past the peak of $m_{2}/m_{3}$, where the lemma's
@@ -6670,6 +6697,13 @@
       neutron bound (\claimref{synthesis.imported-neutron-dipole-bound-and-its-conversion-to-the-colour-angle},
       about $2 \times 10^{-10}$) refutes the conjecture as a texture that keeps the determinant real; that
       the correction is not to be presumed small is argued, not computed.
+    - >-
+      (Added 28 December 2026.) Premise (H) as a choice of point. Diagonalise the real texture with no $120$
+      exactly, with a global and certified search in place of the local one of 24 December, and store as a result
+      with a check: the region of breaking size and $M_{3}/\alpha$ in which the lightest mass is at most $0.1$
+      meV, on each sign of $M_{3}/\alpha$; whether an inverted-ordering solution exists within the stored ranges;
+      and what the mass-sum prediction reads without (H). Then decide whether (H) is restated as the choice of
+      that region or kept as a premise.
   success: >-
     All three PMNS angles and the CKM numbers from one breaking without refitting; a breaking that cannot
     place $|U_{\tau 3}|^2$ in the measured window on an admissible root refutes the structure at that
@@ -8902,6 +8936,13 @@
     (\claimref{synthesis.every-array-has-the-matsubara-frequencies-and-the-weight-clause-is-their-real-time-copy}).
     Whether the de Sitter count inherits that choice is to be decided when the helicity-lift entity is re-read
     against version 5 of (J3); until then the mode-space side of the six claims rests on a superseded version.
+
+    (28 December 2026.) The cancellation is registered. By the maintainer's decision of 24 December 2026 the
+    condition that Premise (N) has assumed, that the vacuum value of the rung potential vanishes so that $N_{I}
+    = N_{\mathrm{dS}}$, is a registered premise
+    (\claimref{synthesis.premise-vacuum-value-of-the-rung-potential-cancels}), and Premise (N) cites it. The
+    decisions D1 and D2 of 30 November (which number (N) registers; whether the constant is a free input or a
+    condition) are still pending, and the registration does not make them.
   attack:
     - >-
       The counting rule: find a stored structure that selects one of the two rules (or a third), or prove
