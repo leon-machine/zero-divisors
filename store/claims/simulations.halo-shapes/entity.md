@@ -1,7 +1,7 @@
 ---
 id: simulations.halo-shapes
 kind: claim
-version: 2
+version: 3
 title: Halo shapes
 status: conjectured
 region: simulations
@@ -18,6 +18,14 @@ credit:
 - name: Claude Fable 5
   role: mathematics and drafting
   source: authorship disclosure of T14b, deposited version
+- name: Claude Fable 5.2
+  role: 'note at the maintainers decision: reading (W) closed'
+  version: 3
+  source: 'maintainer pass 2026-12-28 (assumption audit)'
+amendments:
+- version: 3
+  kind: restatement
+  defect: 'the result reported readings (W) and (C) side by side without saying that the first is excluded by the stores own results'
 review: typed
 lineage:
   motivated_by:
@@ -29,6 +37,10 @@ locators:
   label: obs:halo
   line: 486
 extraction:
+  maintainer_pass:
+    by: maintainer-2026-12-28
+    date: '2026-12-28'
+    note: 'The formal level restated: Leon''s decision of 24 December 2026 (assumption audit), item 26: note that reading (W) is closed at observation level. Version 2 -> 3.'
   maintainer_pass_2026_11_10:
     by: maintainer-2026-11-10
     date: '2026-11-10'
@@ -82,6 +94,8 @@ derivations:
 
 ## formal
 Isolated assembly from eight progenitors makes rounder halos than infall along filaments, so the measure is the ratio to the CDM run (Table \ref{tab:halo}), and with two seeds the criterion is whether both seeds of a composition lie below both of CDM's. In reading (W) they do: the ellipticity is $0.43$ of CDM's (seed ratios $0.56$ and $0.35$), and the sheet fluid, supported by its pressure, is cored (its density is flat within the noise inside about $75$ kpc) and rounder than the collisionless dark matter (inside $300$ kpc, $c/a$ of $0.78$ and $0.85$ against $0.59$ and $0.44$ in the two seeds). It is also less concentrated: $38$ percent of the mass within $300$ kpc, near its measured share of $0.41$ within $r_{200}$, but only $10$ to $12$ percent inside $50$ kpc, where settled mirror matter is $39$ to $43$ percent. In reading (C) the ratio is $0.77$ ($0.63$ and $0.85$), and the second seed overlaps CDM's range: rounder, not excluded. Inside $300$ kpc in seed $11$ its $c/a$ matches CDM's ($0.62$ against $0.64$) and its $b/a$ is larger ($0.93$ against $0.71$), so the halo is closer to oblate symmetry than CDM's. In reading (C), $39$ and $29$ percent of the mass inside $50$ kpc (seeds $11$ and $23$) is settled mirror matter: the over-cooling of a dissipative gas simulated without feedback (Premise S3), which also makes the inner profiles unreliable. The compositions with the mirror settled from the start sit at $0.75$ to $0.78$ of CDM; at equal sheet fluid, the mixed count with its mirror gas gives $0.49$ and without it $0.75$, and the mirror gas without sheet fluid, reading (C), gives $0.77$: the mirror gas and the sheet fluid together round the halo more than either alone. Computed; observation level.
+
+\emph{Note (28 December 2026).} Reading (W) is marked closed at observation level (\claimref{simulations.s2-sheet-fluid}): this result is part of the evidence against it, with the single-realisation caveat kept. The figures for reading (W) above stand as the record of what was tested; the open question is the size of the in-sheet interaction between zero and its bound, not a choice between the two readings.
 
 ## technical
 In simulations of a cluster assembled in isolation from eight progenitors, with two seeds, the projected ellipticity is compared with the cold dark matter (CDM) run of the same seed, since isolated assembly makes even CDM halos rounder than real clusters. In reading (W) both seeds lie below both of CDM's: the ellipticity is $0.43$ of CDM's, and the sheet fluid is cored inside about $75$ kpc, rounder than the collisionless dark matter and less centrally concentrated.
