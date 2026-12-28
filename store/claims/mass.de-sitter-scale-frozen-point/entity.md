@@ -1,7 +1,7 @@
 ---
 id: mass.de-sitter-scale-frozen-point
 kind: claim
-version: 6
+version: 7
 title: The de Sitter scale and its frozen point
 status: proved
 region: mass
@@ -17,6 +17,14 @@ credit:
 - name: Claude Fable 5
   role: mathematics and drafting
   source: authorship disclosure of T11, deposited version
+- name: Claude Fable 5.2
+  role: 'assumes edge to Premise (T-glob) added at the maintainers decision'
+  version: 7
+  source: 'maintainer pass 2026-12-28 (assumption audit)'
+amendments:
+- version: 7
+  kind: correction
+  defect: 'the derivation listed no premise for using the completed algebra and its parallel point at regular points of spacetime, where the transport principle forces nothing'
 review: typed
 about:
 - obj.synthesis.gtg-flat-spacetime-gauge-fields
@@ -26,6 +34,8 @@ derivations:
   - mass.imported-flat-model-twistor-chart-infinity@7
   - mass.imported-frozen-point-tractor-connection@6
   - mass.imported-thomas-operator@3
+  assumes:
+  - synthesis.premise-completed-algebra-is-carried-at-every-point@1
   proof: proof-main.tex
 checked_by:
 - kind: legacy
@@ -46,6 +56,10 @@ locators:
   label: lem:dsscale
   line: 575
 extraction:
+  maintainer_pass_2:
+    by: maintainer-2026-12-28
+    date: '2026-12-28'
+    note: 'Correction: Assumes edge added to Premise (T-glob) (synthesis.premise-completed-algebra-is-carried-at-every-point), at Leon''s decision of 24 December 2026 (assumption audit), item 1: reading the parallel point of the completed algebra as the cosmological constant at regular points is that premise. The statement is unchanged. Version 6 -> 7.'
   maintainer_pass_pin_review:
     by: maintainer-2026-11-07
     date: '2026-11-07'

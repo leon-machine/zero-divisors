@@ -1,7 +1,7 @@
 ---
 id: standard-model.gauge-algebra-minimal-massive-composite
 kind: claim
-version: 4
+version: 5
 title: The gauge algebra of the minimal massive composite
 status: proved
 region: standard-model
@@ -17,11 +17,21 @@ credit:
 - name: Claude Fable 5
   role: mathematics and drafting
   source: authorship disclosure of T12, deposited version
+- name: Claude Fable 5.2
+  role: 'assumes edge to Premise H2 added at the maintainers decision'
+  version: 5
+  source: 'maintainer pass 2026-12-28 (assumption audit)'
+amendments:
+- version: 5
+  kind: correction
+  defect: 'the derivation listed no premise for reading the automorphism algebra of the minimal massive hierarchy as the gauge algebra, although every dependant uses it so; the reading is Premise H2, now an assumes edge'
 review: typed
 derivations:
 - name: main
   uses:
   - mass.mass-symplectic-area-two-twistor-formula@3
+  assumes:
+  - dark-tower-matter.h2-identification@2
   proof: proof-main.tex
 checked_by:
 - kind: legacy
@@ -40,6 +50,10 @@ locators:
   label: thm:algebra
   line: 973
 extraction:
+  maintainer_pass:
+    by: maintainer-2026-12-28
+    date: '2026-12-28'
+    note: 'Correction: Assumes edge added to Premise H2 (dark-tower-matter.h2-identification), at Leons decision of 24 December 2026 (assumption audit, item 2): the theorem computes an automorphism algebra, and its use downstream as the gauge algebra is that premise. The statement is unchanged. Version 4 -> 5.'
   maintainer_pass_tests:
     by: maintainer-2026-10-23-tests
     date: '2026-10-23'

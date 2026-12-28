@@ -1,7 +1,7 @@
 ---
 id: hawking.i-state
 kind: claim
-version: 4
+version: 5
 title: The I-state
 status: proved
 region: hawking
@@ -21,6 +21,14 @@ credit:
   role: 'unit resolution pass, the KMS continuation written with the transverse unit J'
   version: 4
   source: maintainer pass 2026-11-07 (resolve units)
+- name: Claude Fable 5.2
+  role: 'assumes edge to Premise (T-sing) added at the maintainers decision'
+  version: 5
+  source: 'maintainer pass 2026-12-28 (assumption audit)'
+amendments:
+- version: 5
+  kind: correction
+  defect: 'the derivation listed no premise for reading the ladder pairs of the singular boundary as physical modes carrying a state; that reading entered through the definition of the boundary-mode algebra, which no premise list shows'
 review: typed
 about:
 - obj.hawking.boundary-mode-algebra-windows-boost-dynamics
@@ -30,6 +38,8 @@ derivations:
   - hawking.gibbs-states-are-kms-conversely-finite@4
   - hawking.imported-kms-passes-inductive-limits@1
   - hawking.imported-quasi-free-states-car-algebra@2
+  assumes:
+  - synthesis.premise-completed-pair-at-a-singularity-is-a-physical-mode@1
   proof: proof-main.tex
 checked_by:
 - kind: legacy
@@ -48,6 +58,10 @@ locators:
   label: thm:istate
   line: 485
 extraction:
+  maintainer_pass:
+    by: maintainer-2026-12-28
+    date: '2026-12-28'
+    note: 'Correction: Assumes edge added to Premise (T-sing) (synthesis.premise-completed-pair-at-a-singularity-is-a-physical-mode), at Leon''s decision of 24 December 2026 (assumption audit), item 1: the I-state is the first result that puts a state on the boundary-mode algebra, and that the boundary modes are physical degrees of freedom is that premise. The statement is unchanged. Version 4 -> 5.'
   maintainer_pass_resolve_units:
     by: maintainer-2026-11-07
     date: '2026-11-07'
