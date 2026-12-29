@@ -1,7 +1,7 @@
 ---
 id: synthesis.de-sitter-rate-and-frozen-point-norm-differ-by-the-vacuum-value-of-the-rung-potential
 kind: claim
-version: 1
+version: 2
 title: 'De Sitter rate and frozen-point norm differ by the vacuum value of the rung potential'
 status: proved
 region: synthesis
@@ -17,6 +17,14 @@ credit:
 - name: Claude Fable 5.2
   role: proposal, proof and drafting
   source: run 2026-11-30-three-biggest
+- name: Claude Fable 5.2
+  role: 'note at the maintainers decisions D1 and D2'
+  version: 2
+  source: 'maintainer pass 2026-12-28 (assumption audit)'
+amendments:
+- version: 2
+  kind: restatement
+  defect: 'clause (ii) described Premise (N) as it stood before decisions D1 and D2, which have now been made'
 review: draft
 about:
 - obj.synthesis.gtg-flat-spacetime-gauge-fields
@@ -57,6 +65,10 @@ lineage:
   - synthesis.number-n-free-at-fixed-d-term-level-on-the-stored-relations
   - synthesis.einstein-route-makes-n-initial-data
 extraction:
+  maintainer_pass:
+    by: maintainer-2026-12-30
+    date: '2026-12-30'
+    note: 'The formal level restated: Leon''s decision of 30 December 2026: decisions D1 and D2 recorded on the result that posed them. Version 1 -> 2.'
   open_problem: op.the-number-n
   note: >-
     Filed against op.the-number-n, from an attempt to refute Premise (N)
@@ -154,6 +166,8 @@ zero exactly when $V^{*} = 0$ ($\tfrac{3910110183}{5564196383}$ and $\tfrac{1969
 \emph{Reading (argued).} The store reads dark energy as the norm of the frozen point and registers one number for it. With the stored rung potential and the stored frame equation these are two numbers, joined by clause (ii) through the vacuum value, which the stored texts leave free through the constant of $W$. Three positions are open and the store has not chosen: (a) the registered input is $N_{\mathrm{dS}}$, the norm $Q(I)$ is a further datum that enters observables only through $H_{I}^{4}/\mathsf{N}^{*2}$, below $10^{-176}$ at the record's sizes if $H_{I}$ is of the order of $H_{\mathrm{dS}}$, and the reading of dark energy as the norm is dropped as an exact statement; (b) the reading is kept exactly, and then $V^{*} = 0$ is a relation among the level, the couplings, the added invariant and the norm, which under the promotion holds at isolated norms whenever the vacuum value depends on the norm ($W'(\mathsf{N}^{*}) \neq 0$; for $W = w_{0} + \kappa\mathsf{N}^{2}$, $\kappa \neq 0$), and at every norm only in the pure D-term branch with a tuned constant, which the record excludes; on that position $N$ would be a function of the constants of the action, $w_{0}$ among them, itself a free constant, the opposite of what the premise registers (no value follows: the relation needs the constants of $W$, which are not stored, and at the record's sizes it is a cancellation to one part in $10^{55}$ in the vacuum value); (c) the constant of the potential is registered as a third continuous input beside $N$ and $\xi G$. On none of them is $N$ derived, and the freedom of the premise stands for $N_{\mathrm{dS}}$ given a free constant. The prediction $w = -1$ is not touched: the vacuum value is constant.
 
 \emph{Scope.} Tree level, constant fields, the matter in the stored vacuum of the rung field. The zero-point sums of the content, the other scalars of the chain, a curvature coupling of the rung field and the epochs before the rung field settled are not treated. Transport-absent in mechanism: that a potential's value at its minimum gravitates as a cosmological term is standard; the series' own part is the lift locus, which puts the norm into the matter sector and makes the two numbers separately defined.
+
+\emph{Note (decisions, 30 December 2026).} The sentence of (ii) that Premise (N) defines $N$ as $N_{I}$ and takes its value from the record describes that premise before 30 December 2026. By Leon Butler's decisions of that date, Premise \claimref{synthesis.number-n-registered-free-input} registers $N_{\mathrm{dS}}$, and the constant of the rung potential is a registered free input (stored neighbour synthesis.rung-potential-constant-registered-free-input; mentioned, not used), so that the cancellation $V^{*} = 0$ is not asserted and the statements of (vi) are conditional on it.
 
 ## technical
 The store defines the large number $N$ from the norm of the frozen point, $H^{2} = \Lambda/3 = Q(I)$, and takes its value, about $10^{61}$, from the measured expansion. The same norm fixes the locus on which the rung field lives. This result asks what rate the stored equations give when the rung field sits in its stored vacuum and its stress is put into the stored frame equation.

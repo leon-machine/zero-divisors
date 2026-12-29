@@ -8936,12 +8936,17 @@
     Whether the de Sitter count inherits that choice is to be decided when the helicity-lift entity is re-read
     against version 5 of (J3); until then the mode-space side of the six claims rests on a superseded version.
 
-    (28 December 2026.) The cancellation is registered. By the maintainer's decision of 24 December 2026 the
-    condition that Premise (N) has assumed, that the vacuum value of the rung potential vanishes so that $N_{I}
-    = N_{\mathrm{dS}}$, is a registered premise
-    (\claimref{synthesis.premise-vacuum-value-of-the-rung-potential-cancels}), and Premise (N) cites it. The
-    decisions D1 and D2 of 30 November (which number (N) registers; whether the constant is a free input or a
-    condition) are still pending, and the registration does not make them.
+    (30 December 2026.) Decisions D1 and D2 of the run of 30 November are made (Leon Butler). (D1) Premise (N)
+    registers the de Sitter number $N_{\mathrm{dS}} = M_{P}/H_{\mathrm{dS}}$, which the record reads
+    (\claimref{synthesis.number-n-registered-free-input}, version 3). (D2) The constant of the rung potential is
+    a registered free input (\claimref{synthesis.rung-potential-constant-registered-free-input}), not a stated
+    condition, so the series does not assert $V^{*} = 0$. The frozen point's number is then $N_{I} = N/\sqrt{1 -
+    V^{*}/\rho_{\Lambda}}$ with $\rho_{\Lambda} = 3M_{P}^{4}/(8\pi N^{2})$, and the record does not value it.
+    Three consequences are recorded and no stored statement is edited for them: statements that use the record's
+    $10^{61}$ for a quantity carrying the frozen point's norm hold only for $|V^{*}|$ of order $\rho_{\Lambda}$
+    or less; the two statements about the gravitational functional that hold only at $V^{*} = 0$ (the conjugate
+    time standing still on the de Sitter field, the four-sphere of weight one) are conditional on it; and at
+    fixed constants of the action the two rates agree at one norm at most.
   attack:
     - >-
       The counting rule: find a stored structure that selects one of the two rules (or a third), or prove
@@ -8993,6 +8998,14 @@
       \claimref{synthesis.audited-scale-relations-under-the-rescaling-that-moves-n-at-fixed-g} covers
       the audited formulas. Left are relations stated in words alone, proofs, and joint consequences of
       two stored statements, of which one is known (the vacuum value above).
+    - >-
+      (Added 30 December 2026.) Sort the stored statements by which number they carry. With $N_{\mathrm{dS}}$
+      registered and the constant of the rung potential free, go through the results that use a value of $N$ or of
+      $\Lambda$ and mark each as carrying the de Sitter number (the horizon, its entropy, the expansion rate) or
+      the frozen point's (the lift locus, the Stelle-West constraint, the promotion's multiplier, the Euler
+      coefficient); restate those of the second kind that quote the record's value so that they say they hold for
+      $|V^{*}|$ of order $\rho_{\Lambda}$ or less, and make the two statements that hold only at $V^{*} = 0$ carry
+      that condition.
   success: >-
     A derivation of $N$ or of a relation tying it to another registered number, which refutes the premise as
     registered; or a proof on a stated scope that the stored structure selects no counting rule and fixes no

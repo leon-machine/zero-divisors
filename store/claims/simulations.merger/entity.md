@@ -78,7 +78,7 @@ derivations:
 - name: simulation
   uses:
   - simulations.imported-unit-ball-rule-family@4
-  - simulations.imported-mirror@8
+  - simulations.imported-mirror@9
   assumes:
   - simulations.s1-one-species-per-tower@3
   - simulations.s2-sheet-fluid@4
