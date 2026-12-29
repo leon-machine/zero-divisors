@@ -21,7 +21,7 @@ review: typed
 derivations:
 - name: main
   uses:
-  - standard-model.chain@8
+  - standard-model.chain@9
   - standard-model.imported-clebsch-structure-seesaw@1
   - standard-model.matching-traces@4
   - standard-model.hyp-s-slot-statistics@10

@@ -42,7 +42,7 @@ derivations:
   - synthesis.self-adjoint-brst-charge-needs-a-krein-form-and-the-tower-supplies-the-ghosts@5
   - field-theory.imported-statistics-no-go-palatial-algebra@2
   - field-theory.imported-tower-limit@3
-  - standard-model.gauge-algebra-minimal-massive-composite@4
+  - standard-model.gauge-algebra-minimal-massive-composite@5
   - synthesis.linear-rung-field-has-a-neutral-normal-pair-in-the-scalon-sum@5
   - synthesis.imported-brst-kugo-ojima-strocchi-and-gribov@1
   - synthesis.free-krein-form-and-ghost-pair-forced-by-covariance-gauge-exactness-and-photon-energy@1

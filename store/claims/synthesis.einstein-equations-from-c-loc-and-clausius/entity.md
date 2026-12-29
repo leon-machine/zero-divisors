@@ -1,7 +1,7 @@
 ---
 id: synthesis.einstein-equations-from-c-loc-and-clausius
 kind: claim
-version: 8
+version: 9
 title: 'Einstein''s equations from (C$_{\mathrm{loc}}$) and Clausius'
 status: proved
 region: synthesis
@@ -21,6 +21,14 @@ credit:
   role: 'consistency pass, the temperature clause cited by its current name'
   version: 8
   source: maintainer pass 2026-11-07 (consistency)
+- name: Claude Fable 5.2
+  role: 'assumes edge to Premise (Cl) added at the maintainers decision'
+  version: 9
+  source: 'maintainer pass 2026-12-28 (assumption audit)'
+amendments:
+- version: 9
+  kind: correction
+  defect: 'hypothesis (H1), the Clausius balance with the whole stress as source, was stated inside the theorem and listed among no results premises, although it carries as much of the derivation as the local-horizon premise'
 review: draft
 about:
 - obj.synthesis.gtg-flat-spacetime-gauge-fields
@@ -32,6 +40,7 @@ derivations:
   - synthesis.imported-raychaudhuri-null-congruence@2
   assumes:
   - synthesis.c-loc-local-horizon-premise@6
+  - synthesis.premise-clausius-balance-on-local-horizons@1
   proof: proof-main.tex
 checked_by:
 - kind: check
@@ -58,6 +67,10 @@ lineage:
   - synthesis.black-hole-data-do-not-fix-field-equations
   - synthesis.boundary-mode-first-law-of-entanglement
 extraction:
+  maintainer_pass_3:
+    by: maintainer-2026-12-28
+    date: '2026-12-28'
+    note: 'Correction: Assumes edge added to Premise (Cl) (synthesis.premise-clausius-balance-on-local-horizons), at Leon''s decision of 24 December 2026 (assumption audit), item 4: hypothesis (H1) of the statement is that premise. The statement is unchanged. Version 8 -> 9.'
   maintainer_pass_consistency:
     by: maintainer-2026-11-07
     date: '2026-11-07'

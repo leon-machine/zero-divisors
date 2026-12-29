@@ -28,7 +28,7 @@ derivations:
   - scrambling.slice-volume-exactly-per-unit-killing@5
   - interior.imported-schwarzschild-curvature-spectrum@7
   - singularity.stretched-singularity-count@9
-  - singularity.area-law-test@5
+  - singularity.area-law-test@6
   - singularity.modular-descent@9
   proof: proof-main.tex
 checked_by:

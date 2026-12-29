@@ -31,7 +31,7 @@ derivations:
 - name: main
   uses:
   - standard-model.fits-record-level@6
-  - standard-model.chain@8
+  - standard-model.chain@9
   - dark-matter.imported-massless-graviton-production-rate@5
   - synthesis.gravitational-pair-production-from-the-operator-source-at-first-order@2
   assumes:

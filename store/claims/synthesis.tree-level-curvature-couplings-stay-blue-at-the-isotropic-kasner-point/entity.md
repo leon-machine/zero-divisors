@@ -1,7 +1,7 @@
 ---
 id: synthesis.tree-level-curvature-couplings-stay-blue-at-the-isotropic-kasner-point
 kind: claim
-version: 4
+version: 5
 title: 'Tree-level curvature couplings stay blue at the isotropic Kasner point'
 status: proved
 region: synthesis
@@ -25,6 +25,14 @@ credit:
   role: GA rewrite (Kasner field strength in the store sign)
   version: 4
   source: maintainer pass 2026-11-07 (consistency)
+- name: Claude Fable 5.2
+  role: 'note at the maintainers decision: the two Kasner premises retired'
+  version: 5
+  source: 'maintainer pass 2026-12-28 (assumption audit)'
+amendments:
+- version: 5
+  kind: restatement
+  defect: 'the note said hypothesis (P1) and its companion are registered premises; they are retired'
 review: draft
 derivations:
 - name: main
@@ -61,6 +69,10 @@ lineage:
   - synthesis.kasner-approach-coupled-modes-reach-measured-tilt-only-by-a-fitted-curvature-coupling
   - standard-model.dating-descent
 extraction:
+  maintainer_pass_2:
+    by: maintainer-2026-12-28
+    date: '2026-12-28'
+    note: 'The formal level restated: Leon''s decision of 24 December 2026 (assumption audit), item 23: the two Kasner premises are retired; they remain hypotheses of the Kasner-exit results. Version 4 -> 5.'
   maintainer_pass_pin_review:
     by: maintainer-2026-11-07
     date: '2026-11-07'
@@ -123,7 +135,7 @@ Assume hypothesis (P1): before the descent a gravitational field on flat spaceti
 \end{enumerate}
 So, at tree level and on a metric Kasner approach before the descent, no scalar whose coupling a stored action or a reading of the dictionary with the frozen point in its stored form fixes reaches the measured tilt at the Kasner points the store fixes; a coupling in the window would be a new premise (a loop-level or unfixed coupling, a field outside these, or the own-scale reading with the field-space premise dropped and a scalar of that mass). Not covered: loop-level couplings, fields the store does not hold, the five-dimensional stiff segment's interior, the anisotropic disk points, and the conversion into the curvature perturbation.
 
-\emph{Note (premises, 2026-11-01).} Hypothesis (P1) is now registered as Premise \claimref{synthesis.pre-descent-contracting-kasner-stage-premise}, with its companion (P2), the rule carrying the stage's state into the descended phase, as Premise \claimref{synthesis.pre-descent-state-carried-into-descended-phase-premise}. This result states (P1) as its hypothesis and has no assumes edge to it; granting both premises, the conclusion above stands, so they do not supply the tilt.
+\emph{Note (premises, 2026-11-01; retired 2026-12-28).} Hypothesis (P1) was registered as a premise of the series on 1 November 2026, with its companion (P2), the rule carrying the stage's state into the descended phase; both were retired on 28 December 2026, the series keeping no stage before the radiation field (decision of 20 December 2026). This result states (P1) as its hypothesis and never had an assumes edge to it; granting both hypotheses, the conclusion above stands, so they do not supply the tilt.
 
 ## technical
 A stored result found that on a Kasner approach a scalar coupled to curvature matches the measured tilt only for a coupling near $1.53$ fitted to it, and left open whether the series fixes that coupling. Such an approach would have to precede the descent, a stage the series now takes as hypothesis (P1). The series' rule for how a scalar feels the geometry is its mass-weight dictionary, a pairing of the field's Thomas tractor with the frozen point, proved on vacuum Einstein regions. Away from them the pairing splits into a curvature coupling and a constant mass, and the split depends on the connection that builds the Thomas operator, which the store does not record. With the transport's operator and the frozen point in its stored form the coupling is $-w/6$; with the field-space connection it is zero; pairing with the metric's own scale tractor instead, which is not the frozen point there, gives $-w(w+3)/12$. For the real weights of the unitary range these lie between $0$ and $\tfrac12$; the heavy fields of the series, the rung field's modes among them, sit on the principal series, where the first reading is complex and the second enormous, so for them the exclusion rests on the stored actions, which have no curvature term at tree level, and on the field-space reading. At the Kasner points the store fixes, the curvature vanishes on the vacuum circle, at the five-dimensional vacuum ends and in their induced four-metrics, so a coupling acts only at the isotropic point reached by a massless scalar. There these couplings give an index of at least $3 - \sqrt{3}$, or $3 - \sqrt{7}$ once the stored hidden-scale weights are included: blue in both cases. Read back, the fitted coupling needs a weight below $-9$, a tachyon in the de Sitter stage, outside the unitary fields the dictionary uses; only the reading that drops the field-space premise reaches it, and then with a scalar heavier than four times the Hubble rate of $\Lambda$ and lighter than five, which no stored field is. Loop corrections are not treated.

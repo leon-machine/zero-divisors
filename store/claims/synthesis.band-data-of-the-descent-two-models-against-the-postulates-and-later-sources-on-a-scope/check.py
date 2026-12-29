@@ -362,6 +362,19 @@ def store_postulates():
     return out
 
 
+def store_tombstones():
+    """ids listed in store/tombstones.yaml (retired ids), read line by line"""
+    path = os.path.join(tp_premise._STORE or "", "tombstones.yaml")
+    out = set()
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as fh:
+            for line in fh:
+                m = re.match(r"^- (?:id:\s*)?(\S+)\s*$", line)
+                if m:
+                    out.add(m.group(1))
+    return out
+
+
 def check_table_of_the_postulates_is_sorted_into_seven_classes():
     in_store = store_postulates()
     # one-sided on purpose: a postulate added to the store later, or a later version of a listed one, is
@@ -369,11 +382,15 @@ def check_table_of_the_postulates_is_sorted_into_seven_classes():
     GA.check("the store holds at least the 74 postulates of the table", len(in_store) >= 74)
     # a postulate of the table later proved or re-kinded as a definition (at a newer version) is also a change after the table's date
     allv = store_versions_and_status()
+    # a postulate of the table retired later (listed in store/tombstones.yaml) is likewise a change after the table's date
+    retired = store_tombstones()
     GA.check("every postulate of the table is in the store at a version not below the listed one, still a "
-             "postulate there or proved, or re-kinded as a definition, at a newer version",
-             all(pid in allv and allv[pid][0] >= ver
-                 and (allv[pid][1] == "postulate" or (allv[pid][1] in ("proved", "defined") and allv[pid][0] > ver))
+             "postulate there or proved, or re-kinded as a definition, at a newer version, or retired by tombstone",
+             all(pid in retired or (pid in allv and allv[pid][0] >= ver
+                 and (allv[pid][1] == "postulate" or (allv[pid][1] in ("proved", "defined") and allv[pid][0] > ver)))
                  for pid, (ver, _) in POSTULATES.items()))
+    GA.check("no retired postulate of the table is still an entity of the store",
+             all(pid not in allv for pid in POSTULATES if pid in retired))
     count = {}
     for pid, (ver, cls) in POSTULATES.items():
         count[cls] = count.get(cls, 0) + 1

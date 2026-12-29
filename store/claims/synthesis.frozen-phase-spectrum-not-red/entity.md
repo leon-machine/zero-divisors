@@ -29,7 +29,7 @@ review: draft
 derivations:
 - name: main
   uses:
-  - mass.de-sitter-scale-frozen-point@6
+  - mass.de-sitter-scale-frozen-point@7
   - dark-matter.imported-frozen-point-de-sitter-radius@6
   - standard-model.imported-frozen-point-dictionary@9
   - mass.weight-polynomial-two-series@6

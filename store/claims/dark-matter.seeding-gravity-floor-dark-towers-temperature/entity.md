@@ -38,9 +38,9 @@ review: typed
 derivations:
 - name: main
   uses:
-  - dark-matter.ceiling-valued-inherited-success@5
+  - dark-matter.ceiling-valued-inherited-success@6
   - dark-matter.imported-massless-graviton-production-rate@5
-  - dark-matter.superselected-hence-dark-exactly-stable@5
+  - dark-matter.superselected-hence-dark-exactly-stable@6
   - synthesis.gravitational-pair-production-from-the-operator-source-at-first-order@2
   proof: proof-main.tex
 checked_by:

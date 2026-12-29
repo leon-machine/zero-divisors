@@ -21,7 +21,7 @@ review: typed
 derivations:
 - name: main
   uses:
-  - families.alignment-computed-thirteenth-refutation-democracy-one@4
+  - families.alignment-computed-thirteenth-refutation-democracy-one@5
   - families.imported-face-valued-bracket-quantum-numbers@5
   - families.three-identical-families-mixing-shared-slots@8
   proof: proof-main.tex

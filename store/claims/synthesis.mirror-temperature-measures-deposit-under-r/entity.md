@@ -1,7 +1,7 @@
 ---
 id: synthesis.mirror-temperature-measures-deposit-under-r
 kind: claim
-version: 3
+version: 4
 title: 'Under (R) the mirror temperature measures the deposit'
 status: proved
 region: synthesis
@@ -25,7 +25,14 @@ credit:
   role: 'restatement of the bounds on the floor under (R) and of the accuracy with and without (R), from the floors at the mean energy per creation event; the convention qualifier removed; the deposit law and its window unchanged'
   version: 3
   source: 'maintainer pass of 2026-11-18 (run 2026-11-18-leads)'
+- name: Claude Fable 5.2
+  role: 'scope note after the re-pinning: equal baryon number holds only on the scope of the thermal-deposit premise'
+  version: 4
+  source: 'maintainer pass 2026-12-28 (assumption audit)'
 amendments:
+- version: 4
+  kind: restatement
+  defect: 'the statement used equal baryon number in the two towers at mirror temperatures below the scope on which the series now asserts it, or without naming the condition'
 - version: 3
   kind: restatement
   defect: 'clause (i) and the closing sentence scaled the floors 5.2e-4 (mirror) and 6.4e-4 (nine vectors), computed at the convention of energy 3T per creation event, and carried a qualifier quoting a review''s values at the mean energy; with the mean energy now stored the floors are 6.62e-4 and 8.12e-4, so under (R) the mirror''s floor is below 3.1e-5 and not 2.5e-5, 97 and not 120 times below the helium edge, the nine vectors'' below 3.8e-5, without (R) the law holds to 2.4e-3 and not 9.1e-4 of xi^4 at that edge, and under (R) the floor changes xi^4 there by less than 2e-8, no longer by less than 1e-8'
@@ -39,11 +46,11 @@ derivations:
 - name: main
   uses:
   - dark-matter.seeding-gravity-floor-dark-towers-temperature@6
-  - dark-matter.coefficients-floors-they-give-what-gravity@6
-  - dark-matter.stored-asymmetry-charge-not-number@13
-  - dark-tower-matter.mirrors-composition@5
+  - dark-matter.coefficients-floors-they-give-what-gravity@7
+  - dark-matter.stored-asymmetry-charge-not-number@14
+  - dark-tower-matter.mirrors-composition@6
   - dark-matter.open-channels-their-costs@7
-  - dark-matter.mirror-tower-copy-one@11
+  - dark-matter.mirror-tower-copy-one@12
   assumes:
   - neutrino.r-descent-reheats-below-lower-heavy@1
   proof: proof-main.tex
@@ -53,6 +60,10 @@ checked_by:
 - kind: proof
   derivation: main
 extraction:
+  maintainer_pass:
+    by: maintainer-2026-12-29
+    date: '2026-12-29'
+    note: 'The formal level restated: read of the mirror-share dependants after the re-pinning, at Leon''s decision of 29 December 2026: the scope of equal baryon number named. Version 3 -> 4.'
   maintainer_pass_2026_11_18_energy:
     by: maintainer-2026-11-18
     date: '2026-11-18'
@@ -91,6 +102,8 @@ with no other dependence on $T_{\mathrm{desc}}$. This tower holds $\tfrac{3}{4}T
 \item[(iii)] \emph{(The window.)} The $\Neff$ cap $\xi < 0.448$ gives $\varepsilon < 3.5 \times 10^{8}$; T14's hot deposit, $\varepsilon = 3$, gives $\xi = 4.3 \times 10^{-3}$; and the mirror is helium, $3 \times 10^{-3} \leq \xi \leq 2 \times 10^{-2}$, exactly when $0.70 \leq \varepsilon \leq 1.4 \times 10^{3}$. Below $\varepsilon \approx 0.7$ the mirror is colder than the helium interval, down to the floor of (i).
 \end{enumerate}
 So under (R) the mirror's temperature fixes the deposit per unit charge in units of the reheating temperature and says nothing about the reheating temperature itself. (R) only removes the floor: at the ceiling $T_{\mathrm{desc}} = 6 \times 10^{14}$ GeV the mirror's floor changes $\xi^{4}$ at the helium edge by less than $2.4 \times 10^{-3}$ of its value, so (ii) and (iii) hold to that accuracy without (R); under (R) the change is less than $2 \times 10^{-8}$ of it.
+
+\emph{Note (29 December 2026).} The deposit law (ii) counts the mirror's charge by $Y_{B}$, that is, it takes the mirror's baryon number equal to this tower's. Since 28 December 2026 equal baryon number in the two towers is asserted only for a mirror temperature ratio $\xi$ above about $2 \times 10^{-3}$ (the scope of the thermal-deposit premise, stored neighbour dark-matter.premise-mirror-deposit-thermal-in-conserved-charges; mentioned, not used), which is $\varepsilon$ above about $0.14$. The window of (iii), the hot deposit and the helium interval, lies inside it. For smaller $\varepsilon$ the law stands per unit of $B - L$ times this tower's conversion coefficient, and the mirror's baryon number is not asserted.
 
 ## technical
 Under Premise (R), which keeps the descent's reheating temperature below about $10^{13}$ GeV, the gravitational heating of the dark towers is negligible: it leaves the mirror below $3.1 \times 10^{-5}$ of the visible temperature, more than ninety-seven times colder than the interval $3 \times 10^{-3} \leq \xi \leq 2 \times 10^{-2}$ in which the mirror burns to helium. The mirror's temperature is then set by the energy the descent deposited per unit of its charge. Writing that energy as $\varepsilon T_{\mathrm{desc}}$, and assuming the deposit thermalises at once with the mirror's copied light content and no later entropy injection, the reheating temperature cancels: $\xi^{4} = \tfrac43 Y_{B}\varepsilon$ with $Y_{B} = 8.7 \times 10^{-11}$. The dark-radiation cap allows $\varepsilon$ up to $3.5 \times 10^{8}$; a helium mirror needs $\varepsilon$ between $0.70$ and $1.4 \times 10^{3}$, which contains T14's hot deposit $\varepsilon = 3$. Without (R) the same law holds to within a quarter of a percent in $\xi^{4}$ at the helium edge.

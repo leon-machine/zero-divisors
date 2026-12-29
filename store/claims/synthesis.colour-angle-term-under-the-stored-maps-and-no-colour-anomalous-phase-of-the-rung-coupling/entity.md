@@ -23,7 +23,7 @@ derivations:
   uses:
   - synthesis.triangle-anomaly-in-the-spacetime-algebra-is-the-pseudoscalar-part-of-the-field-square-and-cancels-per-generation@4
   - synthesis.cpt-conjugation-pseudoscalar-rotor-times-complex-conjugation@5
-  - dark-matter.mirror-tower-copy-one@11
+  - dark-matter.mirror-tower-copy-one@12
   - synthesis.imported-chern-weil-and-chern-simons-forms@1
   - synthesis.rung-field-coupling-to-its-conjugate-is-the-second-family-matrix@4
   - synthesis.abelian-charges-of-the-sixteen-and-the-terms-that-break-them@2

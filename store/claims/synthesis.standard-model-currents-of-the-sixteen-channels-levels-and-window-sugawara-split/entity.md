@@ -28,7 +28,7 @@ derivations:
   - synthesis.exact-window-sugawara-identity-and-luttinger-normal-modes-of-tower-density-waves@1
   - synthesis.slot-module-light-ray-arrays-are-weyl-components@3
   - synthesis.cpt-closure-forces-slot-module-and-chirality@1
-  - standard-model.gauge-algebra-minimal-massive-composite@4
+  - standard-model.gauge-algebra-minimal-massive-composite@5
   - synthesis.light-ray-good-part-of-a-spinor-is-two-chirality-arrays@5
   - synthesis.fluctuation-forms-of-the-tower-and-density-wave-bosons-of-the-null-vacuum@1
   - synthesis.null-vacuum-on-a-horizon-generator@1

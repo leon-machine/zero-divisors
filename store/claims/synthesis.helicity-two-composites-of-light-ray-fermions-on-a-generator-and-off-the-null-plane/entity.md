@@ -31,7 +31,7 @@ derivations:
   - synthesis.light-ray-good-part-of-a-spinor-is-two-chirality-arrays@5
   - synthesis.helicity-one-pair-modes-on-a-null-generator-are-quasi-spins@1
   - synthesis.fluctuation-forms-of-the-tower-and-density-wave-bosons-of-the-null-vacuum@1
-  - synthesis.field-slaved-to-an-operator-source-does-not-commute-at-spacelike-separation@1
+  - synthesis.field-slaved-to-an-operator-source-does-not-commute-at-spacelike-separation@2
   - synthesis.set-and-clear-of-a-bit-generate-the-hyperbolic-plane@1
   proof: proof-main.tex
 checked_by:

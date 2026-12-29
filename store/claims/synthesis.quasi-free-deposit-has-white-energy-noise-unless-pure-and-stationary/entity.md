@@ -27,7 +27,7 @@ derivations:
   - synthesis.imported-string-gas-thermal-spectrum-and-conversion@1
   - synthesis.imported-large-scale-potential-and-sachs-wolfe-relations@2
   - synthesis.imported-planck-2018-lcdm-parameters@3
-  - synthesis.quadratic-flows-cannot-thermalise-descent@3
+  - synthesis.quadratic-flows-cannot-thermalise-descent@4
   - synthesis.finite-range-descent-deposit-cannot-seed-cmb@6
   proof: proof-main.tex
 checked_by:

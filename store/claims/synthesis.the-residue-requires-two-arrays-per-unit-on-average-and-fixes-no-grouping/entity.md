@@ -27,9 +27,9 @@ derivations:
   - synthesis.capacity-per-mode-independent-of-helicity@2
   - synthesis.slot-module-light-ray-arrays-are-weyl-components@3
   - synthesis.de-sitter-entropy-pi-n-squared@6
-  - dark-matter.stored-asymmetry-charge-not-number@13
+  - dark-matter.stored-asymmetry-charge-not-number@14
   assumes:
-  - singularity.q-joint-quasi-freeness-s-wave@5
+  - singularity.q-joint-quasi-freeness-s-wave@6
   - singularity.c2-cell-density@4
   - synthesis.window-reading-array-killing-energy@3
   proof: proof-main.tex

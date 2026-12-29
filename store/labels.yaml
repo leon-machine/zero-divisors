@@ -3198,10 +3198,6 @@ T05:ax:cutoff:
   entity: singularity.c1-curvature-cutoff
   kind: theorem
   number: '10.1'
-T05:ax:epoch:
-  entity: singularity.c3-counted-epoch
-  kind: theorem
-  number: '10.3'
 T05:cor:correlations:
   entity: singularity.deficit-carried-quanta-correlations
   kind: theorem

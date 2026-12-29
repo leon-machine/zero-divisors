@@ -24,9 +24,9 @@ outside_ga:
 derivations:
 - name: main
   uses:
-  - synthesis.field-slaved-to-an-operator-source-does-not-commute-at-spacelike-separation@1
+  - synthesis.field-slaved-to-an-operator-source-does-not-commute-at-spacelike-separation@2
   - synthesis.set-and-clear-of-a-bit-generate-the-hyperbolic-plane@1
-  - field-theory.operator-newtonian-coupling@4
+  - field-theory.operator-newtonian-coupling@5
   - synthesis.locality-of-the-attached-free-fields-fixes-their-statistics@5
   - synthesis.imported-dimock-dirac-car-algebra-on-a-gravitational-field@4
   - synthesis.interacting-fields-of-causal-perturbation-theory-keep-the-spin-statistics-connection-at-even-ghost-number@5

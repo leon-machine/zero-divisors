@@ -31,11 +31,11 @@ about:
 derivations:
 - name: main
   uses:
-  - hawking.i-state@4
+  - hawking.i-state@5
   - hawking.gibbs-states-are-kms-conversely-finite@4
   - hawking.imported-kms-passes-inductive-limits@1
   - hawking.imported-quasi-free-states-car-algebra@2
-  - dark-matter.superselected-hence-dark-exactly-stable@5
+  - dark-matter.superselected-hence-dark-exactly-stable@6
   - dark-tower-matter.mirrors-temperature-p2@7
   - dark-matter.open-channels-their-costs@7
   proof: proof-main.tex

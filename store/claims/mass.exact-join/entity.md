@@ -29,7 +29,7 @@ derivations:
   uses:
   - correspondence.incidence-relation-chart@7
   - mass.chart-form-spin-isomorphism@6
-  - mass.de-sitter-scale-frozen-point@6
+  - mass.de-sitter-scale-frozen-point@7
   - mass.imported-flat-model-twistor-chart-infinity@7
   - mass.mass-symplectic-area-two-twistor-formula@3
   proof: proof-main.tex

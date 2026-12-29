@@ -38,7 +38,7 @@ derivations:
   uses:
   - synthesis.quasi-free-deposit-is-vacuum-plus-shot-noise@5
   - synthesis.imported-microlocal-hadamard-condition@2
-  - hawking.i-state@4
+  - hawking.i-state@5
   - field-theory.second-quantisation@6
   - synthesis.imported-gtg-dictionary@2
   - synthesis.weyl-flat-fields-need-no-scaling-limit-premise-and-robertson-walker-generators-see-the-schwarzian@6

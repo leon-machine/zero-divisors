@@ -121,3 +121,30 @@
     void (they carry no flag bit); on the fork r = 0 it was a premise, used by no stored result, and that clause is
     not carried by any entity (it is recorded as a remark in clause (v) of the replacement and in clause (iii) of
     the fifteenth-refutation proposition)'
+- id: synthesis.pre-descent-contracting-kasner-stage-premise
+  date: '2026-12-28'
+  reason: 'retired, no replacement (Leon''s decision of 24 December 2026, assumption audit, item 23): by the decision of
+    20 December 2026 the series keeps no stage before the radiation field and the dating conjecture stands, which this
+    premise''s own text recorded as denying it. No result carried an assumes edge to it (by the decision of 1 November
+    2026 the Kasner-exit results state (P1) as a hypothesis in their own statements, which they still do)'
+- id: synthesis.pre-descent-state-carried-into-descended-phase-premise
+  date: '2026-12-28'
+  reason: 'retired with (P1), no replacement (Leon''s decision of 24 December 2026, assumption audit, item 23): it asserted
+    that a rule carries the state of a contracting pre-descent stage into the descended phase without giving the rule,
+    and it presupposed (P1). No result carried an assumes edge to it; it remains hypothesis (P2) of the Kasner-exit
+    result'
+- id: singularity.c3-counted-epoch
+  replaced_by: scrambling.intrinsic-clock-ic-flagged-premise
+  date: '2026-12-28'
+  reason: 'postulate retired, superseded (Leon''s decision of 24 December 2026, assumption audit, item 24): the causal
+    epoch it counted carries a free horizon regulator and equals the modular period of the intrinsic-clock premise
+    (IC) only at one value of it, so the two premises gave different epochs for one quantity. Its one assumes edge,
+    from singularity.area-law-test, is repointed to (IC), under which the counted epoch is the modular period; the
+    calibration identity of that result does not depend on which supplies the epoch'
+- id: pred.no-gravitational-settling
+  replaced_by: pred.no-objective-collapse
+  date: '2026-12-28'
+  reason: 'prediction withdrawn as a separate id (Leon''s decision of 24 December 2026, assumption audit, item 27): it
+    had no derivation in the store and restated the unitarity clause (P-ii) of the entanglement registration; the
+    replacement already predicts no gravitationally induced collapse, and from version 3 carries this stance''s
+    observable and its observation row. The registration note of 12 October 2026 (stance S1) is unchanged'

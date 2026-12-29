@@ -23,10 +23,10 @@ about:
 derivations:
 - name: main
   uses:
-  - dark-matter.mirror-tower-copy-one@11
-  - dark-matter.superselected-hence-dark-exactly-stable@5
+  - dark-matter.mirror-tower-copy-one@12
+  - dark-matter.superselected-hence-dark-exactly-stable@6
   - dark-matter.open-channels-their-costs@7
-  - synthesis.mirror-temperature-measures-deposit-under-r@3
+  - synthesis.mirror-temperature-measures-deposit-under-r@4
   - synthesis.trace-anomaly-leaves-no-exact-radiation-field-at-a-tame-wall@1
   proof: proof-main.tex
 quantities:

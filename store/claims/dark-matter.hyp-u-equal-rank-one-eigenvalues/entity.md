@@ -1,8 +1,8 @@
 ---
 id: dark-matter.hyp-u-equal-rank-one-eigenvalues
 kind: claim
-version: 3
-title: 'Hypothesis (U): equal rank-one eigenvalues at the ceiling'
+version: 4
+title: 'Hypothesis (U): equal rank-one eigenvalues at the ceiling (retired as a valuation)'
 status: postulate
 region: dark-matter
 subject: neutrinos
@@ -19,6 +19,14 @@ credit:
 - name: Claude Fable 5
   role: mathematics and drafting
   source: authorship disclosure of T14, deposited version
+- name: Claude Fable 5.2
+  role: 'restatement at the maintainers decision: retired as a valuation of the heavy scale'
+  version: 4
+  source: 'maintainer pass 2026-12-28 (assumption audit)'
+amendments:
+- version: 4
+  kind: restatement
+  defect: 'the hypothesis valued the heavy-neutrino scale and identified the ceiling with it; it fails in both readings on the stored fits, and the Majorana scale is a registered free input, so the valuation is retired and the identification of the ceiling is left unvalued'
 review: typed
 locators:
   paper: T14
@@ -26,6 +34,10 @@ locators:
   label: ''
   line: 596
 extraction:
+  maintainer_pass_2:
+    by: maintainer-2026-12-28
+    date: '2026-12-28'
+    note: 'The formal level restated: Leon''s decision of 24 December 2026 (assumption audit), item 25: Hypothesis (U) retired as a valuation of the heavy scale, in favour of the Majorana-scale premise. Version 3 -> 4. The technical level restated: Leon''s decision of 24 December 2026 (assumption audit), item 25: Hypothesis (U) retired as a valuation of the heavy scale, in favour of the Majorana-scale premise. The lay level restated: Leon''s decision of 24 December 2026 (assumption audit), item 25: Hypothesis (U) retired as a valuation of the heavy scale, in favour of the Majorana-scale premise. The one-liner level restated: Leon''s decision of 24 December 2026 (assumption audit), item 25: Hypothesis (U) retired as a valuation of the heavy scale, in favour of the Majorana-scale premise. Title restated: Leon''s decision of 24 December 2026 (assumption audit), item 25: Hypothesis (U) retired as a valuation of the heavy scale, in favour of the Majorana-scale premise.'
   env: hypothesis
   typing:
     by: ai-typing-pass
@@ -58,13 +70,17 @@ contradicts:
 ## formal
 \emph{Hypothesis (U)}, that the rank-one eigenvalues of the different sectors coincide at the ceiling, so that the neutrino's Dirac eigenvalue $m_{D}$ there is the common leading-order value, which the top retains and the second-order breaking splits for the down-type and charged-lepton sectors.
 
+\emph{Retired as a valuation (28 December 2026).} By the maintainer's decision of 24 December 2026 this hypothesis is no longer the series' valuation of the heavy scale. It did two jobs. (1) It valued the heavy-neutrino scale, $M_{\mathrm{rung}} = M_{R}$ between $3.5 \times 10^{11}$ and $6 \times 10^{14}$ GeV (Proposition \claimref{dark-matter.ceiling-valued-inherited-success}). That job passes to Premise \claimref{synthesis.majorana-scale-free-input}: the Majorana scale is a registered free input, fixed by the observed $m_{3}$. On the four stored Pati-Salam fits, which satisfy Premise (EW) and in which this hypothesis fails in both readings (Theorem \claimref{synthesis.stored-fits-are-models-of-not-u}), the heaviest Majorana mass is $10^{10}$ to $1.5 \times 10^{11}$ GeV, between $0.03$ and $0.42$ of this hypothesis's lower end (a calculation of 24 December 2026, checked by a second model, not stored as a result). (2) It identified the ceiling, the scale at which this tower and the mirror share a coupling, with the heavy-neutrino scale. That identification is not replaced, and no postulate is registered in its place: the one result that needed a value of the ceiling, the fragility clause of Proposition \claimref{dark-matter.mirror-share-one-how-fragile}(ii), is restated for a ceiling that is not valued. \emph{What is kept.} The entry is kept, as a hypothesis the series no longer uses to value anything, because three stored results are stated under it (\claimref{dark-matter.ceiling-valued-inherited-success}, \claimref{neutrino.imported-ceiling-under-hypothesis-u-arrow}, \claimref{neutrino.leptogenesis-suppressed-alignment-reheating-premise-new}); they stand as conditional statements, and their values are not the series' values of the heavy scale. An entry that quotes the ceiling range of Hypothesis (U) quotes a retired valuation. The gravitational floor of the mirror's temperature at the top of that range, $6.6 \times 10^{-4}$, is likewise not a bound the series asserts (\claimref{synthesis.mirror-temperature-measures-deposit-under-r}).
+
 ## technical
 Hypothesis (U) states that the rank-one eigenvalues of the different fermion sectors coincide at the ceiling, so that the neutrino's Dirac eigenvalue $m_{D}$ there is the common leading-order value, which the top retains and the second-order breaking splits for the down-type and charged-lepton sectors.
 
 The alignment of the families paper gives one rank-one Dirac mass per sector but never equates magnitudes across sectors; (U) supplies that equality as a hypothesis, not a theorem. Its two readings, the neutrino's Dirac mass retained like the top's or split like the bottom's, are the ends of the range in which the scales that depend on it are valued.
 
+Since 28 December 2026 the hypothesis is retired as a valuation. The heavy-neutrino scale is valued by the registered Majorana-scale premise and the stored fits (heaviest Majorana mass $10^{10}$ to $1.5 \times 10^{11}$ GeV), in which this hypothesis fails in both readings. Its second job, identifying the ceiling with the heavy-neutrino scale, is not replaced; the fragility clause that needed the ceiling is restated for a ceiling that is not valued. The entry is kept because three stored results are stated under it; they stand as conditional statements.
+
 ## lay
-This is an assumption, not a result: at the highest energy the framework describes, the basic mass of each kind of matter particle is taken to be one common number. The top quark keeps that value, while smaller later effects pull the others apart. Because the assumption can be read in two ways, the quantities that rest on it come as ranges rather than single values.
+This is an assumption, not a result: at the highest energy the framework describes, the basic mass of each kind of matter particle is taken to be one common number. The top quark keeps that value, while smaller later effects pull the others apart. Because the assumption can be read in two ways, the quantities that rest on it come as ranges rather than single values. Since 28 December 2026 the series no longer uses this assumption to assign a value to its highest mass scale: the fits the series itself stores do not satisfy it, and the scale is now treated as an input fixed by the measured neutrino mass. The assumption is kept on file only because three earlier results are stated in terms of it.
 
 ## one-liner
-Premise (U): the rank-one eigenvalues of the fermion sectors coincide at the ceiling, so the neutrino's Dirac eigenvalue there is the common leading-order value.
+Premise (U): the rank-one eigenvalues of the fermion sectors coincide at the ceiling, so the neutrino's Dirac eigenvalue there is the common leading-order value. Retired as a valuation since 28 December 2026: the heavy scale is the registered Majorana-scale input, and the ceiling is not valued.

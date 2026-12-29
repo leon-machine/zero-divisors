@@ -23,10 +23,10 @@ derivations:
   uses:
   - synthesis.gravitational-pair-production-from-the-operator-source-at-first-order@2
   - synthesis.no-single-curvature-coupling-serves-the-sakharov-zero-and-the-kasner-tilt@1
-  - synthesis.tree-level-curvature-couplings-stay-blue-at-the-isotropic-kasner-point@4
+  - synthesis.tree-level-curvature-couplings-stay-blue-at-the-isotropic-kasner-point@5
   - synthesis.seeding-remainder-excludes-perturbative-pati-salam@3
   - synthesis.series-content-induces-a-newton-coupling-only-through-an-unfixed-cut-off@2
-  - standard-model.chain@8
+  - standard-model.chain@9
   proof: proof-main.tex
 checked_by:
 - kind: proof

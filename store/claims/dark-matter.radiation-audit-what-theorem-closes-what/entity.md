@@ -43,13 +43,13 @@ derivations:
 - name: main
   uses:
   - dark-matter.imported-eight-towers-mod-8-clock@4
-  - dark-matter.mirror-tower-copy-one@11
+  - dark-matter.mirror-tower-copy-one@12
   - dark-matter.open-channels-their-costs@7
   - dark-matter.projection-every-towers-content-dilutes-ones@3
   - dark-matter.seeding-gravity-floor-dark-towers-temperature@6
-  - dark-matter.stored-asymmetry-charge-not-number@13
+  - dark-matter.stored-asymmetry-charge-not-number@14
   - dark-matter.type-residue-what-each-tower-can@5
-  - dark-matter.ceiling-valued-inherited-success@5
+  - dark-matter.ceiling-valued-inherited-success@6
   proof: proof-main.tex
 checked_by:
 - kind: legacy

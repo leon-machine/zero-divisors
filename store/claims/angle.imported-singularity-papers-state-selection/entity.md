@@ -45,8 +45,8 @@ derivations:
   - singularity.computed@5
   - singularity.r-regularity-fixed-locus@6
   assumes:
-  - singularity.l-boundary-mode-locality@2
-  - singularity.q-joint-quasi-freeness-s-wave@5
+  - singularity.l-boundary-mode-locality@3
+  - singularity.q-joint-quasi-freeness-s-wave@6
   proof: proof-main.tex
 checked_by:
 - kind: proof

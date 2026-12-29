@@ -1,7 +1,7 @@
 ---
 id: dark-tower-matter.mirrors-composition
 kind: claim
-version: 5
+version: 6
 title: The mirror's composition across its temperature range
 status: proved
 region: dark-tower-matter
@@ -25,7 +25,14 @@ credit:
   role: 'restatement of the quoted present floor (5.2e-4 -> 6.6e-4) and of the quoted baryon-to-photon ratio at the floor (4.4 -> 2.1), after the floor was defined with the mean energy per creation event; no number of clauses (i) to (iii) changed; then clause (i) restated at the present floor from a second run of the supplementary scripts (still neutron-rich for L <= 0, 83 to 96 percent neutrons, only moderately degenerate)'
   version: 5
   source: 'maintainer pass of 2026-11-18 (run 2026-11-18-leads)'
+- name: Claude Fable 5.2
+  role: 'scope note after the re-pinning: equal baryon number holds only on the scope of the thermal-deposit premise'
+  version: 6
+  source: 'maintainer pass 2026-12-28 (assumption audit)'
 amendments:
+- version: 6
+  kind: restatement
+  defect: 'the statement used equal baryon number in the two towers at mirror temperatures below the scope on which the series now asserts it, or without naming the condition'
 - version: 5
   kind: restatement
   defect: 'the statement quoted the present gravitational floor as 5.2e-4 and the mirror''s baryon-to-photon ratio there as 4.4, values at the convention of energy 3T per creation event; at the mean energy per event the floor is 6.6e-4 and the ratio 2.1. Clause (i) stays stated at xi = 2.8 to 3.2e-4, where it was computed, and is still not recomputed at the present floor. Follow-up of the same day: the supplementary scripts were run again with 6.6e-4 added to their grids, and clause (i) no longer says that it is not recomputed there; at the present floor the mirror is still neutron-rich for L <= 0 (96 percent neutrons at L/B = -51/28, 83 percent at L = 0) but the Fermi energy exceeds the thermal deposit by 2.7 and not by 49 to 84, and the quark chemical potential is 3.5 to 3.7 times the temperature and not 18 to 23, so charge-dominated and degenerate from seeding holds there only in a weaker form'
@@ -36,9 +43,9 @@ review: typed
 derivations:
 - name: main
   uses:
-  - dark-matter.stored-asymmetry-charge-not-number@13
+  - dark-matter.stored-asymmetry-charge-not-number@14
   - dark-matter.seeding-gravity-floor-dark-towers-temperature@6
-  - dark-matter.mirror-tower-copy-one@11
+  - dark-matter.mirror-tower-copy-one@12
   proof: proof-main.tex
 checked_by:
 - kind: proof
@@ -56,6 +63,10 @@ locators:
   label: comp:mirror
   line: 735
 extraction:
+  maintainer_pass:
+    by: maintainer-2026-12-29
+    date: '2026-12-29'
+    note: 'The formal level restated: read of the mirror-share dependants after the re-pinning, at Leon''s decision of 29 December 2026: the scope of equal baryon number named. Version 5 -> 6. The technical level restated: read of the mirror-share dependants after the re-pinning, at Leon''s decision of 29 December 2026: the scope of equal baryon number named.'
   maintainer_pass_2026_11_18_energy:
     by: maintainer-2026-11-18
     date: '2026-11-18'
@@ -111,10 +122,14 @@ Decimal. Supplementary scripts: the mirror's (folder \file{MIR}, checks D1, D2 a
 \end{enumerate}
 T14 does not print a mirror $\eta'$ at freeze-out; its floor value ($19$ to $26$ as printed, $2.1$ with the derived coefficients and the mean energy per creation event) is the late-time ratio, and the thermal up-down ratio T14 assumes there is inconsistent with its own $\eta' > 1$.
 
+\emph{Note (29 December 2026).} Every clause takes the mirror's baryon number equal to this tower's, $\eta' = \eta/\xi^{3}$. Since 28 December 2026 equal baryon number in the two towers is asserted only for a mirror temperature ratio $\xi$ above about $2 \times 10^{-3}$ (the scope of the thermal-deposit premise, stored neighbour dark-matter.premise-mirror-deposit-thermal-in-conserved-charges; mentioned, not used). Clauses (ii) and (iii), the helium interval and the hydrogen-rich mirror towards the cap, lie inside that scope. Clause (i), the neutron-rich mirror at $\xi = 2.8$ to $3.2 \times 10^{-4}$ and at $6.6 \times 10^{-4}$, lies below it: it is the composition that equal baryon number would give there, and the series does not assert equal baryon number in that range, where an unstored estimate finds that the mirror's anomalous weak process never acts and its baryon number is the deposit's.
+
 ## technical
 A decimal computation across the dark-matter paper's range of the mirror temperature ratio $\xi = T'/T$, from the gravitational floor to the $\Neff$ cap ($0.448$), with a hot-deposit estimate near $4 \times 10^{-3}$; the floor at the top of the ceiling range was $2.8$ to $3.2 \times 10^{-4}$ when this was computed and is $6.6 \times 10^{-4}$ with the production coefficients and the energy per creation event since derived. (i) At $\xi = 2.8$ to $3.2 \times 10^{-4}$ the mirror is charge-dominated and degenerate from the moment it is seeded: the Fermi energy its baryon number must carry exceeds the thermal deposit there by $49$ to $84$, the quark chemical potential at weak freeze-out is $18$ to $23$ times the temperature, and for a copied lepton number $L \leq 0$ it ends $96$ to $100$ percent neutrons, cold, dense and neutron-rich. At the present floor, $6.6 \times 10^{-4}$ (the scripts rerun on 18 November 2026 with that value added), it is still neutron-rich for $L \leq 0$, $83$ to $96$ percent neutrons, but only moderately degenerate: the Fermi energy exceeds the thermal deposit by $2.7$ and the quark chemical potential is $3.5$ to $3.7$ times the temperature. The composition after decay and capture is not computed at either value. (ii) For $\xi$ between about $3 \times 10^{-3}$ and $2 \times 10^{-2}$ the mirror is helium, $Y' = 0.94$ to $1.00$. (iii) Above that the helium fraction falls, to $Y' = 0.85$ at $\xi = 0.1$ and $0.58$ at $\xi = 0.448$.
 
 The dark-matter paper's floor value of $\eta'$ ($19$ to $26$ as printed, $2.1$ with the derived coefficients and the mean energy per creation event) is a late-time ratio, and the thermal up-down ratio it assumes there is inconsistent with its own $\eta' > 1$.
+
+Since 28 December 2026 the cold-end figures are conditional: equal baryon number in the two towers is asserted only for a mirror temperature ratio above about $2 \times 10^{-3}$, so the neutron-rich compositions at the floors are what equal baryon number would give there, not statements the series holds.
 
 ## lay
 The mirror tower copies our physics, so what its matter becomes depends mainly on how hot it was compared with our world. These decimal estimates show that if it was as cold as gravity alone was first estimated to allow, it ends as dense neutron-rich matter, and at the somewhat warmer minimum that the revised estimate gives it still ends mostly as neutrons (between about five in six and nearly all, depending on its leptons), though it is then squeezed far less tightly; if it was moderately warm, it is almost pure helium; and if it was near the radiation limit, it is mostly hydrogen. The coldest case is not followed to its final composition.

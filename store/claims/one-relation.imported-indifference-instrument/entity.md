@@ -25,7 +25,7 @@ derivations:
   - standard-model.trichotomy-what-kind-number@12
   assumes:
   - dark-matter.p2-indifference@2
-  - scrambling.indifference-structural-premise-series@2
+  - scrambling.indifference-structural-premise-series@3
   proof: proof-main.tex
 checked_by:
 - kind: proof

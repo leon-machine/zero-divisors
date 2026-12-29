@@ -23,7 +23,7 @@ review: typed
 derivations:
 - name: main
   uses:
-  - neutrino.imported-ceiling-under-hypothesis-u-arrow@6
+  - neutrino.imported-ceiling-under-hypothesis-u-arrow@7
   - neutrino.imported-derived-content-singlets@8
   proof: proof-main.tex
 checked_by:

@@ -1,7 +1,7 @@
 ---
 id: standard-model.connection-forced
 kind: claim
-version: 5
+version: 6
 title: The connection is forced
 status: proved
 region: standard-model
@@ -25,13 +25,23 @@ credit:
   role: GA rewrite (connection forms as gauge fields in the proof)
   version: 5
   source: maintainer pass 2026-11-07 (consistency)
+- name: Claude Fable 5.2
+  role: 'assumes edge to the label-copy premise added at the maintainers decision'
+  version: 6
+  source: 'maintainer pass 2026-12-28 (assumption audit)'
+amendments:
+- version: 6
+  kind: correction
+  defect: 'the statement begins from matter fields as sections of the conformal spinor bundle tensored with a hierarchy bundle carrying a copy of the pair space, an assumption that no premise stated and no results premises showed'
 review: typed
 derivations:
 - name: main
   uses:
-  - standard-model.gauge-algebra-minimal-massive-composite@4
+  - standard-model.gauge-algebra-minimal-massive-composite@5
   - standard-model.imported-tractor-bundle-spinor-bundle-their@6
   - standard-model.segre-lemma-automorphisms-preserving-decomposable-tensors@2
+  assumes:
+  - standard-model.premise-hierarchy-bundle-is-a-label-copy@1
   proof: proof-main.tex
 checked_by:
 - kind: proof
@@ -46,6 +56,10 @@ locators:
   label: prop:connection
   line: 1150
 extraction:
+  maintainer_pass_2:
+    by: maintainer-2026-12-28
+    date: '2026-12-28'
+    note: 'Correction: Assumes edge added to the label-copy premise (standard-model.premise-hierarchy-bundle-is-a-label-copy), at Leon''s decision of 24 December 2026 (assumption audit), item 6: the statement begins from matter fields as sections of the conformal spinor bundle tensored with the hierarchy bundle, which is that premise. The statement is unchanged. Version 5 -> 6. The one-liner level restated: Leon''s decision of 24 December 2026 (assumption audit), item 6: the plain levels name the premise the result now assumes.'
   maintainer_pass_ga_rewrite:
     by: maintainer-2026-11-07
     date: '2026-11-07'
@@ -84,4 +98,4 @@ Then $\nabla$ has its gauge field valued in $\so(2,4)$, the bivectors of $\Cl(2,
 Suppose matter fields carry both the spinor structure of the conformal algebra and the two-by-three internal structure, and that moving them from point to point must respect both. Then the only freedom left is a connection of a very particular kind, whose internal part takes values in exactly the Lie algebra of the Standard Model's forces. Under these assumptions the gauge fields are what the preserved structure allows, rather than an extra ingredient.
 
 ## one-liner
-A connection on $\mathcal{S} \otimes \mathcal{H}$ induced from a $\mathrm{Spin}(2,4)$-connection and a connection preserving the hierarchy's factorisation and Hermitian structure is exactly an $\so(2,4)$ part plus an $\su(2) \oplus \su(3) \oplus \uu(1)$ gauge field.
+A connection on $\mathcal{S} \otimes \mathcal{H}$ induced from a $\mathrm{Spin}(2,4)$-connection and a connection preserving the hierarchy's factorisation and Hermitian structure is exactly an $\so(2,4)$ part plus an $\su(2) \oplus \su(3) \oplus \uu(1)$ gauge field. It holds under the premise that matter fields carry the hierarchy bundle, a label copy of the slot and pair spaces.

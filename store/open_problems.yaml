@@ -1714,7 +1714,7 @@
     inputs and no QCD running (about $3.5$ TeV with central inputs); with perturbative quartics,
     $|k_{10} \pm r| \le \pi$, the charged pair is heavy too (argued)
     (\claimref{synthesis.covariant-rung-coupling-gives-the-normal-pair-tree-level-b-meson-mixing-that-excludes-the-transmutation-branch}(iv)).
-    So the second doublet is heavy, about $2.5$ to $3.5$ TeV, and the low-energy content is one
+    So the second doublet is heavy, at or above the $B$-mixing bound ($2.5$ TeV on the stored conservative inputs, which is a lower bound and not a location; about $10$ to $20$ TeV with the allowance a global fit leaves and the QCD factor of the literature, a rescaling of 24 December 2026 that is not stored), and the low-energy content is one
     doublet; the chain's one doublet below $M_{I}$ is not recomputed with the second doublet above a
     few TeV (note on \claimref{standard-model.chain}). The curvature coupling $\xi_{R}$ of the
     doublets is an open datum: a renormalisation datum in the covariant scheme, which the store does
@@ -1797,7 +1797,7 @@
     - >-
       The branch with a level: the finite one-loop potential with the full ten quartics and both family couplings
       (with $W''$ or $k_{10}$ a forced counterterm, and $k_{4}, \dots, k_{7}$ and the bilinear kinetic term
-      generated when both couplings are nonzero), a second doublet near 2.5 to 3.5 TeV and perturbative quartics;
+      generated when both couplings are nonzero), a second doublet at or above the $B$-mixing bound ($2.5$ TeV on the stored conservative inputs, which is a lower bound and not a location; about $10$ to $20$ TeV with the allowance a global fit leaves and the QCD factor of the literature, a rescaling of 24 December 2026 that is not stored) and perturbative quartics;
       the charged pair's mass and the alignment of the light doublet; whether the D-term relation is imposed at a
       matching scale (a premise decision; then $m_{h}$ is a prediction, to be computed with the full running);
       the radiative stability of $Q(c) = -H^{2}$ at the vacuum, or a family texture that forbids the odd
@@ -1813,6 +1813,16 @@
       (Low priority.) Prove the spectrum of the pair sum of the two-species floor for every number of blocks
       (computed exactly for up to six), through the duality between block rotations and flavour rotations, so
       that the lowest doublet level of the band is a theorem at every size.
+    - >-
+      (Added 28 December 2026.) The $B$-mixing bound on the second doublet with standard inputs. The stored bound
+      of $2.5$ TeV allows a new contribution of $2.3$ times the measured $|M_{12}|$ and sets the QCD factor to
+      one; it was written as a conservative lower bound and has been quoted as a location. Put the QCD running of
+      the scalar operators and the allowance of a global fit into the check of
+      \claimref{synthesis.covariant-rung-coupling-gives-the-normal-pair-tree-level-b-meson-mixing-that-excludes-the-transmutation-branch},
+      and restate the bound; a rescaling of its own number gives $7$ TeV at an allowance of $0.3$, about $10$ TeV
+      with the stored central inputs, and $17$ to $20$ TeV with a QCD enhancement of $3$ to $4$ in the amplitude
+      (from memory), so that $2W'$ is of order $(20\ \mathrm{TeV})^{2}$ and the tuning against $v$ is worse. Then
+      recompute the chain with the second doublet at that mass.
   success: >-
     A quantised rung field on the branch with a level, with its one-loop effective potential
     computed in the formalism and a second doublet consistent with flavour and collider limits, or a
@@ -2419,7 +2429,7 @@
     (\claimref{synthesis.slot-module-makes-the-faces-separate-composites-and-leaves-the-generation-number-free}).
     Doublets: two doublets follow only from three readings taken exactly
     (\claimref{synthesis.one-doublet-field-is-pure-gauge-on-the-null-lift-locus-so-two-doublets-need-the-exact-constraint});
-    on the working branch with a level the second doublet is heavy, about $2.5$ to $3.5$ TeV, and the
+    on the working branch with a level the second doublet is heavy, at or above the $B$-mixing bound ($2.5$ TeV on the stored conservative inputs, which is a lower bound and not a location; about $10$ to $20$ TeV with the allowance a global fit leaves and the QCD factor of the literature, a rescaling of 24 December 2026 that is not stored), and the
     low-energy content is one doublet. (16 November 2026.) In particular, on the level branch one doublet is
     light at the freeze-out of the anomalous weak process, near $132$ GeV, so the equilibrium coefficient
     between baryon number and $B - L$ is the one-doublet one (argued, not proved;
@@ -4698,6 +4708,24 @@
     reading for the cosmological horizon is adopted; (R$_{\Lambda}$) as a theorem given it; the positive-mass
     state as an import; fields other than the Dirac field; the Schwarzschild-de Sitter field. The success clause
     is not met, since no principle of the series is supplied; the status stays reformulated. Transport-absent.
+
+    (28 December 2026.) Two things recorded from the assumption audit, by the maintainer's decision of 24
+    December 2026 to record them now and derive later; no premise's statement is changed on their account. (1)
+    The two branches of the edge premise (\claimref{synthesis.premise-boundary-state-regular-at-the-edge})
+    constrain opposite sectors: on the eternal hole the carrier state of the future horizon, the infalling
+    sector, and for collapse the carrier on an ingoing sheet, the outgoing sector. The eternal branch then
+    describes an equilibrium hole; a state with the null vacuum on the future horizon and any stationary state
+    on the rest satisfies it, the time reverse of the Unruh state among them. With $\Lambda > 0$ and both the
+    hole's and the cosmological horizon's conditions posed on future horizons, the occupations are $n_{b} +
+    \Gamma(n_{c} - n_{b})$ and $n_{c} - \Gamma(n_{c} - n_{b})$ in the state regular on both past horizons, so
+    both conditions fail wherever the transmission $\Gamma$ is not zero; posed on the outgoing sectors they can
+    hold together (an unstored calculation of the audit). (2) Premise (I) now states its second clause, no late
+    ingoing quanta (\claimref{hawking.premise-i-interface-identification}, version 2). For the Dirac field in a
+    collapse both clauses are a published theorem: H\"afner 2009 (arXiv:math/0612501) proves, for the collapse
+    of a rotating charged star, that the late-time state at fixed position is thermal at the Hawking temperature
+    on the part from the horizon and the vacuum on the part from infinity. It was read in the run of 4 December
+    and set aside as a comparison for the edge premise; it is the candidate import for Premise (I), not yet
+    imported.
   attack:
     - >-
       The remaining target (6 November): derive field-level geometric
@@ -4779,6 +4807,20 @@
       zero, where the answer is known. Separately, decide whether the span of the two horizon maps' ranges is the
       whole wedge space, which would make the double-wedge state the only pure stationary state with these wedge
       restrictions that restricts to the null vacuum.
+    - >-
+      (Added 28 December 2026.) One premise on the outgoing sector. State the edge condition on the outgoing modes
+      on both branches, the past horizon for the eternal hole and the ingoing sheet for collapse, rerun the
+      null-vacuum and univalence arguments with the past horizon in place of the future one, and say which stored
+      results change; then check the pair of conditions on the hole's and the cosmological horizon for $\Lambda >
+      0$, which fail together on future horizons and can hold together on the outgoing sectors. Leave the incoming
+      modes to clause (b) of Premise (I).
+    - >-
+      (Added 28 December 2026.) Import H\"afner's theorem for Premise (I). Read the theorem itself
+      (arXiv:math/0612501, the memoir of 2009), set the rotation and charge to zero, and decide whether its
+      hypotheses (a star with a reflecting surface, one initial state, the Dirac field) match the stored collapse
+      model; if they do, store it as an imported Fact and derive the flux $\Gamma n$ from it, so that Premise (I)
+      becomes a theorem for the Dirac field in that model and stays a premise for the other fields and for a
+      general Hadamard state.
   success: >-
     A theorem deriving local normality at the edge, or a stationarity-free
     form of (N$_{+}$), from a principle of the series with no thermal input;
@@ -6128,7 +6170,7 @@
     $4$ TeV at one loop
     (\claimref{synthesis.rung-field-quartics-run-to-strong-coupling-within-a-few-tev-on-the-transmutation-branch}).
     The branch with a level is the working branch: the D-term level $\xi$, an input, carries the
-    weak scale, and the second doublet is heavy, about $2.5$ to $3.5$ TeV
+    weak scale, and the second doublet is heavy, at or above the $B$-mixing bound ($2.5$ TeV on the stored conservative inputs, which is a lower bound and not a location; about $10$ to $20$ TeV with the allowance a global fit leaves and the QCD factor of the literature, a rescaling of 24 December 2026 that is not stored)
     (\claimref{synthesis.linear-rung-field-has-a-neutral-normal-pair-in-the-scalon-sum}). The
     rung-frame boost does not carry the Majorana scale: a Majorana vev of fixed size in Hubble units
     in one frame, read in the weak frame, is excluded by the record for order-one couplings, so the
@@ -6603,6 +6645,23 @@
     (\claimref{synthesis.exact-quarter-turn-texture-of-the-quark-stages}): on it $|V_{us}|^{2} = (x + y)/((1 +
     x)(1 + y))$ with no free phase, which the stored mass-ratio windows allow and do not yet test. The texture
     is at tree level and no symmetry protects it; its mass phase at one loop is not computed.
+
+    (28 December 2026.) Premise (H) as a choice of point; recorded by the maintainer's decision of 24 December
+    2026 to record this now and derive it later, with no change to the premise
+    (\claimref{neutrino.h-second-stage-hierarchical}). An unstored numerical search of 24 December over the real
+    texture with no $120$ (Dirac and charged-lepton matrices $J + a_{0}E + a_{1}O_{1} + a_{2}O_{2}$, $M_{R} =
+    \alpha\Pi + M_{3}J/3$ with either sign of $M_{3}/\alpha$, fitted to both charged-lepton mass ratios, the
+    ratio of the splittings and the three mixing angles) gives, for normal ordering, the smallest neutrino
+    breaking size at which the lightest mass reaches $0.1$ meV, the boundary of (H): about $0.25$ with
+    $M_{3}/\alpha$ negative and near $-7$; $1.03$, $0.37$ and $0.038$ with $M_{3}/\alpha$ positive and at most
+    $10^{3}$, $10^{4}$ and $10^{6}$. At the stored instance's scale (breaking size $0.286$, positive
+    $M_{3}/\alpha$ up to $10^{3}$) the smallest lightest mass found is about $1$ meV. An inverted-ordering
+    solution exists (masses $52.8$, $53.5$, $19.4$ meV, $M_{3}/\alpha = -32$, breaking size $0.384$). Every
+    solution meeting (H) has $\delta^{2}|M_{3}/\alpha|$ far from small, outside the order of the breaking lemma,
+    so the stored statement that (H) needs a $120$ stands at that order and does not extend beyond it. The
+    search is local and was not checked by a second model: each figure is a solution that exists, so an upper
+    bound on the true minimum. Reading: the texture fixes neither the lightest mass nor the ordering; (H)
+    selects a point in it, and without (H) the mass sum is at or above the floor.
   attack:
     - >-
       Go beyond the breaking lemma's order: the root past the peak of $m_{2}/m_{3}$, where the lemma's
@@ -6638,6 +6697,13 @@
       neutron bound (\claimref{synthesis.imported-neutron-dipole-bound-and-its-conversion-to-the-colour-angle},
       about $2 \times 10^{-10}$) refutes the conjecture as a texture that keeps the determinant real; that
       the correction is not to be presumed small is argued, not computed.
+    - >-
+      (Added 28 December 2026.) Premise (H) as a choice of point. Diagonalise the real texture with no $120$
+      exactly, with a global and certified search in place of the local one of 24 December, and store as a result
+      with a check: the region of breaking size and $M_{3}/\alpha$ in which the lightest mass is at most $0.1$
+      meV, on each sign of $M_{3}/\alpha$; whether an inverted-ordering solution exists within the stored ranges;
+      and what the mass-sum prediction reads without (H). Then decide whether (H) is restated as the choice of
+      that region or kept as a premise.
   success: >-
     All three PMNS angles and the CKM numbers from one breaking without refitting; a breaking that cannot
     place $|U_{\tau 3}|^2$ in the measured window on an admissible root refutes the structure at that
@@ -7644,6 +7710,20 @@
     (argued in the run of that day: Premise (R) with equality allowed does not keep the degenerate pair out of the
     plasma), quantum statistics, non-thermal injection, hypotheses (T) and (Gr). Hypothesis (W) of the stored
     theorem is unchanged. The success clause is not met and the status is unchanged.
+
+    (28 December 2026.) The mirror's ratio. Equal conversion, the mirror's ratio of baryon number to $B - L$
+    equalling this tower's, is no longer a hypothesis inside three results: it is carried by a registered
+    premise on the state of the mirror's deposit
+    (\claimref{dark-matter.premise-mirror-deposit-thermal-in-conserved-charges}), with a scope in the mirror
+    temperature ratio, $\xi$ above about $2 \times 10^{-3}$. What is behind the scope is a calculation of 24
+    December 2026 that is not stored: at fixed $B - L$ the charge itself favours the broken phase, by a term
+    $-\tfrac{48}{6241}\tfrac{N^{2}}{6}(v/T)^{2}T^{4}$ in the free energy ($N$ the $B - L$ in units of
+    $T^{3}/6$), and with a mean-field thermal mass the mirror has no phase of unbroken weak symmetry below $\xi$
+    of about $1.8$ to $1.9 \times 10^{-3}$ and no anomalous weak process below about $1.7 \times 10^{-3}$. There
+    the mirror's baryon number is whatever the descent deposited, and the share $f_{2}$ can lie anywhere between
+    zero (all of $B - L$ in leptons) and about $2.9$ (all in baryons). Recorded by the maintainer's decision of
+    24 December 2026 to record this now and derive it later; the mirror-share results are not asserted below the
+    scope, and no statement about that region is stored.
   attack:
     - >-
       First computation: the split and widths of the degenerate heavy pair after the breaking, and from them the
@@ -7755,6 +7835,16 @@
       completeness over the stored fields is argued, not proved, and the physical colour angle is a registered
       free input (\claimref{synthesis.colour-angle-registered-free-input}). The item reopens only if a field
       outside those examined is stored.
+    - >-
+      (l) The mirror's conversion at low mirror temperature (added 28 December 2026). Compute the effective
+      potential of the rung doublet in the mirror at fixed $B - L$ and temperature ratio $\xi$, beyond mean field,
+      and from it the lowest $\xi$ at which the mirror has a phase of unbroken weak symmetry and the anomalous
+      weak process is active; the unstored estimate is $1.7$ to $1.9 \times 10^{-3}$. Then store, as a result with
+      a check, the stationarity of the full-equilibrium state and the sensitivity of the mirror share to a deposit
+      that is not thermal in its conserved charges ($1 + \tfrac{7821}{6734}y_{e}$ and $1 + \tfrac{1221}{922}y_{e}$
+      in the two phases, unstored), and decide what the series says about a mirror below the scope of
+      \claimref{dark-matter.premise-mirror-deposit-thermal-in-conserved-charges}: a premise on the deposit's split
+      between baryons and leptons, or no claim.
   success: >-
     Either a stored calculation in which a dynamics of the series produces the asymmetry, with a value to set
     against the measured baryon density (this refutes the premise as registered and replaces it), or a proof,
@@ -7915,11 +8005,10 @@
     so, with the descent at the origin and the descended phase expanding from it (argued), a Kasner source
     needs a contracting metric stage before the descent and a rule carrying its state into the descended phase
     (\claimref{synthesis.kasner-exit-needs-a-contracting-metric-stage-and-a-wall-matching}). By Leon's
-    decision of 1 November both are postulated, (P1)
-    (\claimref{synthesis.pre-descent-contracting-kasner-stage-premise}) and (P2)
-    (\claimref{synthesis.pre-descent-state-carried-into-descended-phase-premise}), with their tension with the
-    dating's pre-metric reading (\claimref{standard-model.dating-descent}, a conjecture) recorded and not
-    resolved. They fix no Kasner exponents, and they still do not supply the tilt: granting both, the
+    decision of 1 November both were postulated, (P1) and (P2), with their tension with the
+    dating's pre-metric reading (\claimref{standard-model.dating-descent}, a conjecture) recorded. By his
+    decision of 20 December the series keeps no stage before the radiation field, and both premises were
+    retired on 28 December 2026; they remain hypotheses of the Kasner-exit result. They fix no Kasner exponents, and they still do not supply the tilt: granting both, the
     tree-level couplings above stay blue. They were not adopted in order to obtain a spectrum, and the series
     records no mechanism for the measured spectrum, no mechanism for its amplitude or its index. The spectrum
     as the deposit's infrared datum (results and Leon's decision of 1 November). Relative to any homogeneous
@@ -8846,6 +8935,18 @@
     (\claimref{synthesis.every-array-has-the-matsubara-frequencies-and-the-weight-clause-is-their-real-time-copy}).
     Whether the de Sitter count inherits that choice is to be decided when the helicity-lift entity is re-read
     against version 5 of (J3); until then the mode-space side of the six claims rests on a superseded version.
+
+    (29 December 2026.) Decisions D1 and D2 of the run of 30 November are made (Leon Butler). (D1) Premise (N)
+    registers the de Sitter number $N_{\mathrm{dS}} = M_{P}/H_{\mathrm{dS}}$, which the record reads
+    (\claimref{synthesis.number-n-registered-free-input}, version 3). (D2) The constant of the rung potential is
+    a registered free input (\claimref{synthesis.rung-potential-constant-registered-free-input}), not a stated
+    condition, so the series does not assert $V^{*} = 0$. The frozen point's number is then $N_{I} = N/\sqrt{1 -
+    V^{*}/\rho_{\Lambda}}$ with $\rho_{\Lambda} = 3M_{P}^{4}/(8\pi N^{2})$, and the record does not value it.
+    Three consequences are recorded and no stored statement is edited for them: statements that use the record's
+    $10^{61}$ for a quantity carrying the frozen point's norm hold only for $|V^{*}|$ of order $\rho_{\Lambda}$
+    or less; the two statements about the gravitational functional that hold only at $V^{*} = 0$ (the conjugate
+    time standing still on the de Sitter field, the four-sphere of weight one) are conditional on it; and at
+    fixed constants of the action the two rates agree at one norm at most.
   attack:
     - >-
       The counting rule: find a stored structure that selects one of the two rules (or a third), or prove
@@ -8897,6 +8998,14 @@
       \claimref{synthesis.audited-scale-relations-under-the-rescaling-that-moves-n-at-fixed-g} covers
       the audited formulas. Left are relations stated in words alone, proofs, and joint consequences of
       two stored statements, of which one is known (the vacuum value above).
+    - >-
+      (Added 29 December 2026.) Sort the stored statements by which number they carry. With $N_{\mathrm{dS}}$
+      registered and the constant of the rung potential free, go through the results that use a value of $N$ or of
+      $\Lambda$ and mark each as carrying the de Sitter number (the horizon, its entropy, the expansion rate) or
+      the frozen point's (the lift locus, the Stelle-West constraint, the promotion's multiplier, the Euler
+      coefficient); restate those of the second kind that quote the record's value so that they say they hold for
+      $|V^{*}|$ of order $\rho_{\Lambda}$ or less, and make the two statements that hold only at $V^{*} = 0$ carry
+      that condition.
   success: >-
     A derivation of $N$ or of a relation tying it to another registered number, which refutes the premise as
     registered; or a proof on a stated scope that the stored structure selects no counting rule and fixes no

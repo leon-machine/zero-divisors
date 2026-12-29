@@ -33,9 +33,9 @@ outside_ga:
 derivations:
 - name: main
   uses:
-  - synthesis.field-slaved-to-an-operator-source-does-not-commute-at-spacelike-separation@1
+  - synthesis.field-slaved-to-an-operator-source-does-not-commute-at-spacelike-separation@2
   - synthesis.set-and-clear-of-a-bit-generate-the-hyperbolic-plane@1
-  - field-theory.operator-newtonian-coupling@4
+  - field-theory.operator-newtonian-coupling@5
   - field-theory.no-canonical-commutation-relations-tower@3
   proof: proof-main.tex
 checked_by:

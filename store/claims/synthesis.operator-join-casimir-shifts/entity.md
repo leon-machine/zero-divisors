@@ -32,7 +32,7 @@ derivations:
   - mass.mass-weight-dictionary@4
   - mass.weight-polynomial-two-series@6
   - field-theory.imported-standard-field-theory@5
-  - mass.de-sitter-scale-frozen-point@6
+  - mass.de-sitter-scale-frozen-point@7
   - mass.chart-form-spin-isomorphism@6
   proof: proof-main.tex
 checked_by:

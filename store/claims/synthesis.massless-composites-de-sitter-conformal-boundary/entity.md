@@ -22,7 +22,7 @@ derivations:
 - name: main
   uses:
   - mass.exact-join@8
-  - mass.de-sitter-scale-frozen-point@6
+  - mass.de-sitter-scale-frozen-point@7
   - families.source-term-linear-tilt-mass-functional@4
   - synthesis.many-twistor-join@3
   proof: proof-main.tex

@@ -43,7 +43,7 @@ derivations:
   - hawking.imported-quasi-free-states-car-algebra@2
   - singularity.bosonisation-bridge-s-wave-sector@8
   - scrambling.boundary-mode-space-matrix@4
-  - scrambling.principality-indifference-sphere@4
+  - scrambling.principality-indifference-sphere@5
   - synthesis.residue-common-weight-particle-hole@5
   - synthesis.residue-from-mode-entropy@6
   proof: proof-main.tex

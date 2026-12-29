@@ -29,8 +29,8 @@ review: typed
 derivations:
 - name: main
   uses:
-  - dark-matter.mirror-tower-copy-one@11
-  - dark-matter.stored-asymmetry-charge-not-number@13
+  - dark-matter.mirror-tower-copy-one@12
+  - dark-matter.stored-asymmetry-charge-not-number@14
   - dark-matter.seeding-gravity-floor-dark-towers-temperature@6
   proof: proof-main.tex
 checked_by:

@@ -1,7 +1,7 @@
 ---
 id: mass.de-sitter-scale-frozen-point
 kind: claim
-version: 6
+version: 7
 title: The de Sitter scale and its frozen point
 status: proved
 region: mass
@@ -17,6 +17,14 @@ credit:
 - name: Claude Fable 5
   role: mathematics and drafting
   source: authorship disclosure of T11, deposited version
+- name: Claude Fable 5.2
+  role: 'assumes edge to Premise (T-glob) added at the maintainers decision'
+  version: 7
+  source: 'maintainer pass 2026-12-28 (assumption audit)'
+amendments:
+- version: 7
+  kind: correction
+  defect: 'the derivation listed no premise for using the completed algebra and its parallel point at regular points of spacetime, where the transport principle forces nothing'
 review: typed
 about:
 - obj.synthesis.gtg-flat-spacetime-gauge-fields
@@ -26,6 +34,8 @@ derivations:
   - mass.imported-flat-model-twistor-chart-infinity@7
   - mass.imported-frozen-point-tractor-connection@6
   - mass.imported-thomas-operator@3
+  assumes:
+  - synthesis.premise-completed-algebra-is-carried-at-every-point@1
   proof: proof-main.tex
 checked_by:
 - kind: legacy
@@ -46,6 +56,10 @@ locators:
   label: lem:dsscale
   line: 575
 extraction:
+  maintainer_pass_2:
+    by: maintainer-2026-12-28
+    date: '2026-12-28'
+    note: 'Correction: Assumes edge added to Premise (T-glob) (synthesis.premise-completed-algebra-is-carried-at-every-point), at Leon''s decision of 24 December 2026 (assumption audit), item 1: reading the parallel point of the completed algebra as the cosmological constant at regular points is that premise. The statement is unchanged. Version 6 -> 7. The technical level restated: Leon''s decision of 24 December 2026 (assumption audit), item 1: the plain levels name the premise the result now assumes. The lay level restated: Leon''s decision of 24 December 2026 (assumption audit), item 1: the plain levels name the premise the result now assumes. The one-liner level restated: Leon''s decision of 24 December 2026 (assumption audit), item 1: the plain levels name the premise the result now assumes.'
   maintainer_pass_pin_review:
     by: maintainer-2026-11-07
     date: '2026-11-07'
@@ -107,8 +121,10 @@ On flat spacetime with its fixed product $\eta$ and $Q(x) = \eta(x,x)$ set $\sig
 
 The unique constant ambient vector whose scale function is $\sigma$ is $I_\Lambda = n_\infty + (\Lambda/6)\,n_0$, since $\langle X(x), n_\infty + \lambda n_0\rangle = 1 - \lambda Q(x)/2$ and the points $X(x)$ span the ambient space; its squared norm is $\Lambda/3$. At $\Lambda = 0$ it is the point at infinity $n_\infty$ of the conformal model, and, read as a bivector through the Klein correspondence, it is non-simple exactly when $\Lambda\neq 0$.
 
+Reading the parallel point of the completed algebra as the cosmological constant at regular points is under Premise (T$_{\mathrm{glob}}$), assumed since 28 December 2026: the completed algebra is carried at every point of spacetime.
+
 ## lay
-De Sitter space, the universe with only a positive cosmological constant, needs no curved background: on ordinary flat spacetime it is a gravitational field that rescales every length by one simple function of position. This lemma finds the frozen point of that field and shows that it is a single fixed vector of the larger conformal space. When the cosmological constant is switched off, that vector becomes the familiar point at infinity of flat space's conformal model.
+De Sitter space, the universe with only a positive cosmological constant, needs no curved background: on ordinary flat spacetime it is a gravitational field that rescales every length by one simple function of position. This lemma finds the frozen point of that field and shows that it is a single fixed vector of the larger conformal space. When the cosmological constant is switched off, that vector becomes the familiar point at infinity of flat space's conformal model. This assumes that the enlarged algebra, which the framework is forced to adopt only at special places, is used everywhere; that is a registered assumption.
 
 ## one-liner
-On flat spacetime de Sitter space is the gravitational field $\hb = \sigma$, $\sigma = 1 - \Lambda Q(x)/12$, with derived metric $\sigma^{-2}\eta$, and its frozen point is the unique constant vector $I_\Lambda = n_\infty + (\Lambda/6)n_0$, of squared norm $\Lambda/3$, which is the point at infinity $n_\infty$ at $\Lambda = 0$.
+On flat spacetime de Sitter space is the gravitational field $\hb = \sigma$, $\sigma = 1 - \Lambda Q(x)/12$, with derived metric $\sigma^{-2}\eta$, and its frozen point is the unique constant vector $I_\Lambda = n_\infty + (\Lambda/6)n_0$, of squared norm $\Lambda/3$, which is the point at infinity $n_\infty$ at $\Lambda = 0$. It holds under the premise that the completed algebra is carried at every point.

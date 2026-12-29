@@ -1,7 +1,7 @@
 ---
 id: simulations.imported-mirror
 kind: claim
-version: 8
+version: 9
 title: 'Imported: the mirror'
 status: proved
 region: simulations
@@ -29,7 +29,14 @@ credit:
   role: 'restatement of the quoted gravitational floor (5.2e-4 -> 6.6e-4) after the floor was defined with the mean energy per creation event; share, hot deposit, helium interval and cross-sections unchanged; then the composition at the present floor stated from the rerun recorded in the composition Computation (still neutron-rich for L <= 0, 83 to 96 percent neutrons)'
   version: 8
   source: 'maintainer pass of 2026-11-18 (run 2026-11-18-leads)'
+- name: Claude Fable 5.2
+  role: 'scope note after the re-pinning: equal baryon number holds only on the scope of the thermal-deposit premise'
+  version: 9
+  source: 'maintainer pass 2026-12-28 (assumption audit)'
 amendments:
+- version: 9
+  kind: restatement
+  defect: 'the statement used equal baryon number in the two towers at mirror temperatures below the scope on which the series now asserts it, or without naming the condition'
 - version: 8
   kind: restatement
   defect: 'the formal and technical levels and the proof text quoted the gravitational floor as 5.2e-4, its value at the convention of energy 3T per creation event; with the mean energy per event of the rate integral, about 7.9 T, the floor is 6.6e-4 and the mirror''s baryon-to-photon ratio at the floor is 2.1 where the check had 4.36. Follow-up of the same day: the statement said the neutron-rich composition was not recomputed at the present floor; it is now, and at 6.6e-4 the mirror ends 83 to 96 percent neutrons for L <= 0 and is only moderately degenerate, where 96 to 100 percent and a degenerate plasma hold at the printed floor'
@@ -42,10 +49,10 @@ review: typed
 derivations:
 - name: main
   uses:
-  - dark-matter.mirror-share-one-how-fragile@10
-  - dark-matter.mirror-tower-copy-one@11
+  - dark-matter.mirror-share-one-how-fragile@11
+  - dark-matter.mirror-tower-copy-one@12
   - dark-matter.radiation-audit-what-theorem-closes-what@10
-  - dark-matter.stored-asymmetry-charge-not-number@13
+  - dark-matter.stored-asymmetry-charge-not-number@14
   proof: proof-main.tex
 checked_by:
 - kind: proof
@@ -64,6 +71,10 @@ locators:
   label: fact:mirror
   line: 100
 extraction:
+  maintainer_pass:
+    by: maintainer-2026-12-29
+    date: '2026-12-29'
+    note: 'The formal level restated: read of the mirror-share dependants after the re-pinning, at Leon''s decision of 29 December 2026: the scope of equal baryon number named. Version 8 -> 9.'
   maintainer_pass_2026_11_18_energy:
     by: maintainer-2026-11-18
     date: '2026-11-18'
@@ -123,6 +134,8 @@ extraction:
 
 ## formal
 The mirror tower is a copy of ours, populated at $\Omega_{b'} = 0.995$ to $1$ times $\Omega_{b}$ where its matter is helium or protons. Its temperature ratio $\xi = T'/T$ lies between the gravitational floor, $6.6 \times 10^{-4}$ (at the production coefficients and the mean energy per creation event since derived in the store; T14 printed $2.8$ to $3.2 \times 10^{-4}$), and the hot-deposit estimate, about $4 \times 10^{-3}$, a free datum of the descent that is an exception to P2 at its version-1 reach (Proposition \claimref{dark-tower-matter.mirrors-temperature-p2}; P2 as scoped leaves $\xi$ free, Theorem \claimref{synthesis.tower-charge-sector-label-temperature-not}, and the cold mirror then needs a non-equilibrium descent, Proposition \claimref{synthesis.cold-mirror-needs-non-equilibrium-descent}); its baryon-to-photon ratio is $\eta' = \eta/\xi^{3}$. T14 takes it to be helium on the expected (burning) branch and protons on the alternative; T14c finds it helium for $\xi$ between about $3 \times 10^{-3}$ and $2 \times 10^{-2}$, an interval containing the hot-deposit estimate, and at $\xi = 2.8$ to $3.2 \times 10^{-4}$, T14's printed floor, degenerate and, for a copied lepton number $L \leq 0$, $96$ to $100$ percent neutrons; at the present floor, $6.6 \times 10^{-4}$, it is still neutron-rich for $L \leq 0$, $83$ to $96$ percent neutrons, and only moderately degenerate (Computation \claimref{dark-tower-matter.mirrors-composition}). As neutral atoms its elastic cross-section per mass is of order $2 \times 10^{8}$ (hydrogen) or $5 \times 10^{7}$ (helium) $\cmg$, and inside a halo it is a plasma, collisional and dissipative like our gas. \emph{Provenance:} \cite[Thm.~4.3, Props.~4.6 and 4.7, Prop.~6.2]{ButlerT14}.
+
+\emph{Note (29 December 2026).} The relation $\eta' = \eta/\xi^{3}$ and the weight $\Omega_{b'} = 0.995$ to $1$ times $\Omega_{b}$ take equal baryon number in the two towers. Since 28 December 2026 equal baryon number in the two towers is asserted only for a mirror temperature ratio $\xi$ above about $2 \times 10^{-3}$ (the scope of the thermal-deposit premise, stored neighbour dark-matter.premise-mirror-deposit-thermal-in-conserved-charges; mentioned, not used); the hot-deposit estimate and the helium interval lie inside that scope, and the range from the floor to it does not. Inside the scope an unstored calculation puts the mirror's baryon number $0.2$ to $1.8$ percent above this tower's, an effect of the two towers freezing out at different points of the crossover, which is of the size of the half percent quoted here and of the other sign.
 
 ## technical
 The mirror tower carries a copy of our matter content, populated at $\Omega_{b'} = 0.995$ to $1$ times $\Omega_{b}$ where its matter is helium or protons. Its temperature ratio $\xi = T'/T$ lies between a gravitational floor of $6.6 \times 10^{-4}$ (the dark-matter paper printed $2.8$ to $3.2 \times 10^{-4}$, from production coefficients and an energy per creation event since corrected) and a hot-deposit estimate of about $4 \times 10^{-3}$, a free datum that the T14c note shows to be an exception to indifference (P2) at its version-1 reach (as scoped, indifference leaves it free and the cold mirror then needs a non-equilibrium descent), and its baryon-to-photon ratio is $\eta' = \eta/\xi^{3}$. The dark-matter paper takes it to be helium on the expected (burning) branch and protons on the alternative; T14c finds it helium for $\xi$ between about $3 \times 10^{-3}$ and $2 \times 10^{-2}$, which contains the hot-deposit estimate, but degenerate and neutron-rich at the printed floor, $2.8$ to $3.2 \times 10^{-4}$, and still neutron-rich ($83$ to $96$ percent neutrons for a copied lepton number $L \leq 0$), though only moderately degenerate, at the present one, $6.6 \times 10^{-4}$.

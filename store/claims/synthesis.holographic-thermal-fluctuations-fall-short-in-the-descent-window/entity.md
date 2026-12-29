@@ -21,7 +21,7 @@ review: draft
 derivations:
 - name: main
   uses:
-  - singularity.area-law-test@5
+  - singularity.area-law-test@6
   - synthesis.untuned-fit-caps-lightest-heavy-neutrino@2
   - synthesis.frozen-point-geometry-reads-descent-as-vacuum@3
   - synthesis.imported-planck-2018-lcdm-parameters@3

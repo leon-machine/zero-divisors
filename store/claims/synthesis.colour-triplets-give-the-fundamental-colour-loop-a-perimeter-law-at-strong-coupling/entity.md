@@ -23,7 +23,7 @@ about:
 derivations:
 - name: main
   uses:
-  - standard-model.gauge-algebra-minimal-massive-composite@4
+  - standard-model.gauge-algebra-minimal-massive-composite@5
   - synthesis.imported-wilson-lattice-gauge-theory-and-strong-coupling-confinement@1
   - synthesis.non-abelian-gauge-fixing-has-gribov-copies-and-the-weak-rotor-lattice-with-doublets-has-a-perimeter-law@2
   proof: proof-main.tex

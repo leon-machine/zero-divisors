@@ -1,7 +1,7 @@
 ---
 id: families.alignment-computed-thirteenth-refutation-democracy-one
 kind: claim
-version: 4
+version: 5
 title: 'The alignment computed: the thirteenth refutation, democracy, and one heavy family'
 status: proved
 region: families
@@ -17,12 +17,23 @@ credit:
 - name: Claude Fable 5
   role: mathematics and drafting
   source: authorship disclosure of T13, deposited version
+- name: Claude Fable 5.2
+  role: 'assumes edges to the face identification and to slot covariance added at the maintainers decision'
+  version: 5
+  source: 'maintainer pass 2026-12-28 (assumption audit)'
+amendments:
+- version: 5
+  kind: correction
+  defect: 'the derivation left out the face identification as setting and listed no premise for the Gram-square reading, so results descending from the democratic mass matrix did not show the family premises they rest on'
 review: typed
 derivations:
 - name: main
   uses:
   - families.imported-indifference-instrument@2
   - families.source-term-linear-tilt-mass-functional@4
+  assumes:
+  - families.hyp-face-identification@3
+  - families.slot-covariance-of-mass-law@2
   proof: proof-main.tex
 checked_by:
 - kind: legacy
@@ -39,6 +50,10 @@ locators:
   label: prop:alignment
   line: 659
 extraction:
+  maintainer_pass:
+    by: maintainer-2026-12-28
+    date: '2026-12-28'
+    note: 'Correction: Assumes edges added to Hypothesis families.hyp-face-identification and to Premise families.slot-covariance-of-mass-law, at Leon''s decision of 24 December 2026 (assumption audit), items 3 and 8: clauses (2) to (4) work in the face space of the face identification and under the Gram-square reading, which the typing pass had left out as setting. The statement is unchanged. Version 4 -> 5.'
   maintainer_pass_tests:
     by: maintainer-2026-10-23-tests
     date: '2026-10-23'

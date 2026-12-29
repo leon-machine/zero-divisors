@@ -47,7 +47,7 @@ derivations:
   - synthesis.hypothesis-u-under-ew-is-a-charged-fermion-condition@1
   - standard-model.fits-record-level@6
   - standard-model.what-angle-asks-neutrino-sector@4
-  - standard-model.chain@8
+  - standard-model.chain@9
   - neutrino.rank-one-seesaw-ordering-sum-double@9
   proof: proof-main.tex
 checked_by:

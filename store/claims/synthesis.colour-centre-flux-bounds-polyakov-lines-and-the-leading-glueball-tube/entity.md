@@ -21,7 +21,7 @@ review: draft
 derivations:
 - name: main
   uses:
-  - standard-model.gauge-algebra-minimal-massive-composite@4
+  - standard-model.gauge-algebra-minimal-massive-composite@5
   - synthesis.field-level-brst-differential-of-the-derived-gauge-fields-is-nilpotent@3
   - synthesis.imported-wilson-lattice-gauge-theory-and-strong-coupling-confinement@1
   proof: proof-main.tex

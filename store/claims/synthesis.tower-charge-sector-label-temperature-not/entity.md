@@ -36,12 +36,12 @@ derivations:
 - name: main
   uses:
   - hawking.imported-quasi-free-states-car-algebra@2
-  - hawking.i-state@4
-  - dark-matter.superselected-hence-dark-exactly-stable@5
-  - dark-matter.stored-asymmetry-charge-not-number@13
+  - hawking.i-state@5
+  - dark-matter.superselected-hence-dark-exactly-stable@6
+  - dark-matter.stored-asymmetry-charge-not-number@14
   - synthesis.cold-mirror-needs-non-equilibrium-descent@3
   - synthesis.mirror-asymmetry-route-one@4
-  - dark-matter.mirror-tower-copy-one@11
+  - dark-matter.mirror-tower-copy-one@12
   - synthesis.imported-powers-stormer-takesaki-disjointness@3
   proof: proof-main.tex
 checked_by:

@@ -25,7 +25,7 @@ derivations:
   uses:
   - synthesis.weyl-flat-variations-carry-only-the-stress-trace-and-the-whole-stress-clause-is-the-trace-free-channel@1
   - synthesis.first-order-gravitational-field-has-two-free-directions-at-null-momentum-and-four-constraints@2
-  - field-theory.operator-newtonian-coupling@4
+  - field-theory.operator-newtonian-coupling@5
   - field-theory.fock-space-maxwell-modes@5
   proof: proof-main.tex
 checked_by:

@@ -27,7 +27,7 @@ about:
 derivations:
 - name: main
   uses:
-  - standard-model.gauge-algebra-minimal-massive-composite@4
+  - standard-model.gauge-algebra-minimal-massive-composite@5
   - synthesis.imported-brst-kugo-ojima-strocchi-and-gribov@1
   proof: proof-main.tex
 checked_by:

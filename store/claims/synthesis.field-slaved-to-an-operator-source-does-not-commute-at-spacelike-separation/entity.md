@@ -1,7 +1,7 @@
 ---
 id: synthesis.field-slaved-to-an-operator-source-does-not-commute-at-spacelike-separation
 kind: claim
-version: 1
+version: 2
 title: 'Lattice model: a field slaved to an operator source, and the free part'
 status: proved
 region: synthesis
@@ -17,6 +17,14 @@ credit:
 - name: Claude Fable 5.2
   role: proposal and drafting
   source: run 2026-11-18-navigate
+- name: Claude Fable 5.2
+  role: 'lineage entry removed at the maintainers decision'
+  version: 2
+  source: 'maintainer pass 2026-12-28 (assumption audit)'
+amendments:
+- version: 2
+  kind: correction
+  defect: 'the lineage named a prediction that is withdrawn'
 review: draft
 outside_ga:
   kind: other
@@ -25,7 +33,7 @@ derivations:
 - name: main
   uses:
   - synthesis.set-and-clear-of-a-bit-generate-the-hyperbolic-plane@1
-  - field-theory.operator-newtonian-coupling@4
+  - field-theory.operator-newtonian-coupling@5
   - synthesis.locality-of-the-attached-free-fields-fixes-their-statistics@5
   - field-theory.no-canonical-commutation-relations-tower@3
   - synthesis.weyl-flat-variations-carry-only-the-stress-trace-and-the-whole-stress-clause-is-the-trace-free-channel@1
@@ -46,9 +54,12 @@ checked_by:
 lineage:
   motivated_by:
   - pred.gravity-entangles-standard-phase
-  - pred.no-gravitational-settling
   - dark-matter.imported-massless-graviton-production-rate
 extraction:
+  maintainer_pass:
+    by: maintainer-2026-12-28
+    date: '2026-12-28'
+    note: 'Correction: Leon''s decision of 24 December 2026 (assumption audit), item 27: pred.no-gravitational-settling withdrawn in favour of pred.no-objective-collapse. The lineage entry for the withdrawn prediction is removed. The statement is unchanged. Version 1 -> 2.'
   open_problem: op.graviton-rate-as-classical-field-process
   note: >-
     Carries into the store, as a model result, two steps of the working notes of 12 October 2026 behind the

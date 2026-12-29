@@ -21,7 +21,7 @@ review: draft
 derivations:
 - name: main
   uses:
-  - mass.de-sitter-scale-frozen-point@6
+  - mass.de-sitter-scale-frozen-point@7
   - synthesis.de-sitter-static-boost-frozen-point@6
   - synthesis.cosmological-horizon-completed-pair@4
   - synthesis.positive-conformal-energy-gives-positive-null-translations@7

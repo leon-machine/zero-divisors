@@ -1,7 +1,7 @@
 ---
 id: dark-matter.ceiling-valued-inherited-success
 kind: claim
-version: 5
+version: 6
 title: The ceiling valued, and an inherited success
 status: proved
 region: dark-matter
@@ -17,13 +17,21 @@ credit:
 - name: Claude Fable 5
   role: mathematics and drafting
   source: authorship disclosure of T14, deposited version
+- name: Claude Fable 5.2
+  role: 'note at the maintainers decision: Hypothesis (U) retired as a valuation'
+  version: 6
+  source: 'maintainer pass 2026-12-28 (assumption audit)'
+amendments:
+- version: 6
+  kind: restatement
+  defect: 'the result quoted the scales of Hypothesis (U) as the series values of the heavy scale; that hypothesis is retired as a valuation'
 review: typed
 derivations:
 - name: main
   uses:
-  - families.alignment-computed-thirteenth-refutation-democracy-one@4
+  - families.alignment-computed-thirteenth-refutation-democracy-one@5
   assumes:
-  - dark-matter.hyp-u-equal-rank-one-eigenvalues@3
+  - dark-matter.hyp-u-equal-rank-one-eigenvalues@4
   proof: proof-main.tex
 checked_by:
 - kind: legacy
@@ -42,6 +50,10 @@ locators:
   label: prop:ceiling
   line: 595
 extraction:
+  maintainer_pass:
+    by: maintainer-2026-12-28
+    date: '2026-12-28'
+    note: 'The formal level restated: Leon''s decision of 24 December 2026 (assumption audit), item 25: note that Hypothesis (U) is retired as a valuation; this result stands as a statement under (U). Version 5 -> 6. The one-liner level restated: Leon''s decision of 24 December 2026 (assumption audit), item 25: note that Hypothesis (U) is retired as a valuation; this result stands as a statement under (U).'
   env: proposition
   context_refs:
   - dark-matter.mirror-share-one-how-fragile
@@ -80,6 +92,8 @@ The families paper's alignment gives, within each sector, one vacuum direction a
 \]
 the upper end if the neutrino's Dirac mass is retained unbroken like the top's, the lower if it is split like the bottom's, with (U) read at a common low scale (read at the ceiling, the running of $m_{t}$ and $m_{b}$ lowers both ends by about an order of magnitude, a systematic the range does not include); the ends differ by $(m_{t}/m_{b})^{2} \approx 1.7 \times 10^{3}$, and which applies is a condensate-component question the families paper leaves open. Conditional on (U) and flagged so; (U) is used in two results, the $M$ of Proposition \claimref{dark-matter.mirror-share-one-how-fragile}(ii) and the rung scale of Proposition \claimref{dark-matter.radiation-audit-what-theorem-closes-what}(4). The same hypothesis puts the bottom and tau masses equal at the ceiling; whether their running reproduces the observed ratio near three is imported from the Standard-Model paper's run \cite{ButlerT12} at assembly level, a check to be passed, not one passed here.
 
+\emph{Note (28 December 2026).} Hypothesis (U) is retired as the series' valuation of the heavy scale (\claimref{dark-matter.hyp-u-equal-rank-one-eigenvalues}). This result stands as a statement under (U); its values are not the series' values of the heavy scale, which is the registered Majorana-scale input (stored neighbour synthesis.majorana-scale-free-input; mentioned, not used) read on the stored fits, with heaviest Majorana mass $10^{10}$ to $1.5 \times 10^{11}$ GeV (a calculation of 24 December 2026, not stored).
+
 ## technical
 Within each sector the families alignment gives one vacuum direction and hence a single rank-one Dirac eigenvalue at leading order, but it never relates magnitudes across sectors. Hypothesis (U) adds that these rank-one eigenvalues coincide at the ceiling, so the neutrino's Dirac eigenvalue $m_{D}$ is the common value, which the top retains and second-order breaking splits for the down-type and charged-lepton sectors. With $m_{3}$ the heaviest light neutrino mass, the seesaw $m_{3} = m_{D}^{2}/M_{R}$ then values the rung scale, $\frac{m_{b}^{2}}{m_{3}} \approx 3.5 \times 10^{11}\ \mathrm{GeV} \lesssim M_{\mathrm{rung}} = M_{R} \lesssim \frac{m_{t}^{2}}{m_{3}} \approx 6 \times 10^{14}\ \mathrm{GeV}$.
 
@@ -89,4 +103,4 @@ The upper end is the reading in which the neutrino's Dirac mass is retained like
 If one assumes that the leading mass of every kind of matter particle (up-type quarks, down-type quarks, charged leptons and neutrinos) is the same at the highest energy the framework uses (Hypothesis (U)), the mass of the heaviest light neutrino fixes how heavy its hidden partner must be. The answer depends on whether the neutrino behaves like the top quark or like the bottom quark, so it comes as a range spanning about three orders of magnitude, far above any collider energy. Everything rests on that equal-mass assumption, which the paper states as a hypothesis and then attacks.
 
 ## one-liner
-Under Hypothesis (U), read at a common low scale, the seesaw values the rung scale between $m_{b}^{2}/m_{3} \approx 3.5 \times 10^{11}$ GeV and $m_{t}^{2}/m_{3} \approx 6 \times 10^{14}$ GeV.
+Under Hypothesis (U), read at a common low scale, the seesaw values the rung scale between $m_{b}^{2}/m_{3} \approx 3.5 \times 10^{11}$ GeV and $m_{t}^{2}/m_{3} \approx 6 \times 10^{14}$ GeV. Hypothesis (U) is retired as a valuation since 28 December 2026; this stands as a statement under it.

@@ -25,7 +25,7 @@ derivations:
   uses:
   - synthesis.many-twistor-join@3
   - mass.exact-join@8
-  - mass.de-sitter-scale-frozen-point@6
+  - mass.de-sitter-scale-frozen-point@7
   proof: proof-main.tex
 checked_by:
 - kind: check

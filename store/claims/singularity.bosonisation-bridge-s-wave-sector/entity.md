@@ -27,7 +27,7 @@ derivations:
   uses:
   - singularity.modular-structure-completed-pair@5
   assumes:
-  - singularity.q-joint-quasi-freeness-s-wave@5
+  - singularity.q-joint-quasi-freeness-s-wave@6
   proof: proof-main.tex
 checked_by:
 - kind: legacy

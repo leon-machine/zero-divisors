@@ -1,7 +1,7 @@
 ---
 id: singularity.q-joint-quasi-freeness-s-wave
 kind: claim
-version: 5
+version: 6
 title: '(Q): the counted array is the self-dual array (joint quasi-freeness derived)'
 status: postulate
 region: singularity
@@ -29,7 +29,14 @@ credit:
   role: 'maintainer pass, version 5: the weight clause worded as the identification of the counted array with the self-dual array, citing the equivalence proved for it; no change of content'
   version: 5
   source: maintainer pass 2026-12-04
+- name: Claude Fable 5.2
+  role: 'restatement at the maintainers decision: the weight clause labelled a calibration'
+  version: 6
+  source: 'maintainer pass 2026-12-28 (assumption audit)'
 amendments:
+- version: 6
+  kind: restatement
+  defect: 'the statement did not say that the weight clause was adopted after a stored count with the other offset had missed the registered residue, so the residue read as a prediction of the boundary modes'
 - version: 4
   kind: restatement
   defect: 'the state clause was premised although it is a theorem given the edge premise and the window reading; and the formal level said the half-integer offset is adopted as a consequence of the boost-weight reading, whereas that reading fixes the numbers as relaxation rates of the exterior state and matches one value only (the sign at one period), the carrying of the numbers as real weights of a thermal array being an independent choice'
@@ -51,6 +58,10 @@ locators:
   label: prem:quasifree
   line: 2008
 extraction:
+  maintainer_pass_2:
+    by: maintainer-2026-12-28
+    date: '2026-12-28'
+    note: 'The formal level restated: Leon''s decision of 24 December 2026 (assumption audit), item 13: the weight clause labelled a calibration. Version 5 -> 6. The technical level restated: Leon''s decision of 24 December 2026 (assumption audit), item 13: the weight clause labelled a calibration. The lay level restated: Leon''s decision of 24 December 2026 (assumption audit), item 13: the weight clause labelled a calibration. The one-liner level restated: Leon''s decision of 24 December 2026 (assumption audit), item 13: the weight clause labelled a calibration.'
   maintainer_pass_2026_12_04_ks:
     by: maintainer-2026-12-04
     date: '2026-12-04'
@@ -118,6 +129,8 @@ so that no mode has zero weight and the weights are symmetric under the particle
 
 \emph{Versions 2 and 3.} The source states the weight clause as $\omega_k = \kappa k$ with the sea level at $k = 0$, one mode of zero weight at which the gluing equation fixes $n_0 = \tfrac12$ but not $\beta$: the pair $(2\pi/\kappa, +1)$. Results computed under that offset refer to version 2. Version 3 (23 October 2026) adopted the half-integer offset and stated both clauses as premise content; results that say ``(Q) version 3'' mean the weights $\kappa(k + \tfrac12)$ with the quasi-free state, which is this statement with its state clause read as assumed.
 
+\emph{Standing of the weight clause: a calibration (28 December 2026).} The clause was adopted after its value had been computed. With the weights $\kappa k$ the stored count gave a residue $1/(4(\ln 2 + \epsilon))$ in $(0.3469, 0.3471)$ against the registered $1/(4\ln 2) = 0.3607$, a miss of four percent (\claimref{synthesis.residue-from-mode-entropy}(vi), 22 October 2026); the half offset gives $\tfrac12\ln 2$ for each array exactly (\claimref{synthesis.half-integer-weight-array-carries-half-ln2}), and the clause was set to it by the decision of 23 October, with the count unit by the decision of 26 October. The choice was not a continuous tuning: the stored classification leaves two offset classes, and an integer count unit. It was made with the answer in view, and no stored result derives it. So the residue $1/(4\ln 2)$ is fixed by this clause as an input and is not a prediction of the boundary modes: the clause is a calibration, and the prediction that quotes the residue (\texttt{pred.boundary-mode-density}) is a calibration until the weights are derived.
+
 ## technical
 Premise (Q) has two parts. The first says that, in the stationary idealisation, the joint state of the mode array is the gauge-invariant quasi-free state with the marginals fixed by (P) and (R): $\langle \psi_k^\dagger \psi_l \rangle = \delta_{kl}\, n_k$, every higher correlation function factorising by Wick's theorem, the joint state KMS at $\beta = 2\pi/\kappa$. Since version 4 this part is marked derived: given the edge premise on the state of the horizon's light-ray modes and the window reading of the ladders, it is a stored theorem, an assembly of stored clauses. It is kept in the statement for the results that cite it, and it holds given those two premises.
 
@@ -127,8 +140,10 @@ Version 3 said the half-integer offset was adopted as a consequence of reading t
 
 With these weights one array carries exactly half of $\ln 2$ at the Hawking temperature, so two arrays carry one registered boundary mode's $\ln 2$, with no zero-weight mode, and since one array is one helicity channel, one registered mode then carries two. The source paper's weights $\kappa k$, with one zero-weight mode, are the premise's version 2.
 
+The weight clause is a calibration. It was adopted after a stored count with the other offset class had missed the registered residue by four percent; the choice was between two offset classes with an integer count unit, it was made with the answer in view, and no stored result derives it. The residue $1/(4\ln 2)$ is therefore an input fixed by the clause, not a prediction of the boundary modes.
+
 ## lay
-This entry used to be one assumption with two parts. The first part said that, in an idealised steady state, the boundary modes are uncorrelated beyond what their individual thermal occupations already require. That part is no longer assumed: it follows from the series' assumption about the smoothness of the state on the horizon together with its reading of the 'atom' as modes on the horizon. The second part is what remains assumed, and it is a choice of which set of modes the horizon's counted modes are, which the standard theory does not force. It fixes how much energy each mode carries: equally spaced energies, set half a step away from zero so that no mode has zero energy, which is the same as saying that after one thermal period every mode comes back as its own negative. The numbers themselves do appear in the horizon's state, as the rates at which its correlations fade; treating them as the energies of a set of thermally filled modes is a choice the series makes, and nothing else it assumes forces that choice. With it, two such arrays of modes hold exactly one bit of information between them.
+This entry used to be one assumption with two parts. The first part said that, in an idealised steady state, the boundary modes are uncorrelated beyond what their individual thermal occupations already require. That part is no longer assumed: it follows from the series' assumption about the smoothness of the state on the horizon together with its reading of the 'atom' as modes on the horizon. The second part is what remains assumed, and it is a choice of which set of modes the horizon's counted modes are, which the standard theory does not force. It fixes how much energy each mode carries: equally spaced energies, set half a step away from zero so that no mode has zero energy, which is the same as saying that after one thermal period every mode comes back as its own negative. The numbers themselves do appear in the horizon's state, as the rates at which its correlations fade; treating them as the energies of a set of thermally filled modes is a choice the series makes, and nothing else it assumes forces that choice. With it, two such arrays of modes hold exactly one bit of information between them. This remaining assumption is a calibration: it was chosen, from two possibilities, after a first calculation with the other one had missed the known answer by four percent. The series does not derive it, so the one-bit result is built in by the choice and is not a prediction.
 
 ## one-liner
-Premise (Q), version 5: its content is the weight clause alone, the identification of the horizon's counted modes with the self-dual array (every real weight a Matsubara frequency of its own KMS state at $2\pi/\kappa$; equivalently, the phase flow of the s-wave array at Killing time $2\pi/\kappa$ acts as the grading), which the KMS condition does not give and which within the stored affine law gives the weights $\omega_k = \kappa(k + \tfrac12)$; the state clause (the joint state is the quasi-free state with the marginals fixed by (P) and (R), KMS at $2\pi/\kappa$) is marked derived, a theorem given the edge premise and the window reading; the numbers are the exterior state's relaxation rates, carrying them as real weights of a thermal array is a choice independent of the other hypotheses, and the one-period reading of version 3 is a decision compatible with the Gibbs state that cannot be extended to all times.
+Premise (Q), version 5: its content is the weight clause alone, the identification of the horizon's counted modes with the self-dual array (every real weight a Matsubara frequency of its own KMS state at $2\pi/\kappa$; equivalently, the phase flow of the s-wave array at Killing time $2\pi/\kappa$ acts as the grading), which the KMS condition does not give and which within the stored affine law gives the weights $\omega_k = \kappa(k + \tfrac12)$; the state clause (the joint state is the quasi-free state with the marginals fixed by (P) and (R), KMS at $2\pi/\kappa$) is marked derived, a theorem given the edge premise and the window reading; the numbers are the exterior state's relaxation rates, carrying them as real weights of a thermal array is a choice independent of the other hypotheses, and the one-period reading of version 3 is a decision compatible with the Gibbs state that cannot be extended to all times. The weight clause is a calibration, adopted after its value was computed, and not a prediction.

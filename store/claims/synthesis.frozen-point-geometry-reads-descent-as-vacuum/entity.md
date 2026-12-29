@@ -29,13 +29,13 @@ review: draft
 derivations:
 - name: main
   uses:
-  - mass.de-sitter-scale-frozen-point@6
+  - mass.de-sitter-scale-frozen-point@7
   - dark-matter.imported-frozen-point-de-sitter-radius@6
   - standard-model.imported-frozen-point-dictionary@9
   - synthesis.frozen-phase-spectrum-not-red@4
   - synthesis.sudden-descent-feature-not-tilt@4
   - synthesis.finite-range-descent-deposit-cannot-seed-cmb@6
-  - synthesis.quadratic-flows-cannot-thermalise-descent@3
+  - synthesis.quadratic-flows-cannot-thermalise-descent@4
   - synthesis.imported-planck-2018-lcdm-parameters@3
   - synthesis.imported-bbn-reheating-temperature-floor@1
   - mass.imported-unitary-representations-de-sitter-group@5

@@ -73,6 +73,10 @@ lineage:
   - synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share
   - synthesis.imported-hartle-hawking-israel-state-of-the-klein-gordon-field-is-hadamard
 extraction:
+  maintainer_pass_2:
+    by: maintainer-2026-12-28
+    date: '2026-12-28'
+    note: 'Recorded at Leon''s decision of 24 December 2026 (assumption audit), item 12 (record now, derive later); the statement is unchanged. On the eternal hole, branch (1) poses the edge condition on the carrier state of the future horizon, the infalling sector, while the collapse branch (2) reads the carrier on an ingoing sheet, the outgoing sector: the two branches give the boundary modes opposite sectors. Branch (1) describes an equilibrium hole and not an evaporating one, and Premise (I)''s carriage clause cannot act on its modes, since exterior propagation carries nothing from the future horizon to infinity. The proposed restatement, one premise on the outgoing sector (the past horizon for the eternal hole, the ingoing sheet for collapse) with the incoming modes left to clause (b) of Premise (I), needs the null-vacuum argument rerun on the past horizon and is an attack item of op.r-premises-external; it is not adopted here. Version kept at 4.'
   eternal_branch_2026_12_09:
     by: run 2026-12-09-promising
     date: '2026-12-09'

@@ -29,7 +29,7 @@ derivations:
 - name: main
   uses:
   - synthesis.boundary-mode-first-law-of-entanglement@7
-  - hawking.i-state@4
+  - hawking.i-state@5
   - field-theory.second-quantisation@6
   - hawking.i-state-continuum@5
   - synthesis.boundary-mode-thermal-entropy@4

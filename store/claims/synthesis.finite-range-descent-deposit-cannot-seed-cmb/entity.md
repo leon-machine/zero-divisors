@@ -34,7 +34,7 @@ derivations:
 - name: main
   uses:
   - synthesis.frozen-phase-spectrum-not-red@4
-  - synthesis.quadratic-flows-cannot-thermalise-descent@3
+  - synthesis.quadratic-flows-cannot-thermalise-descent@4
   - synthesis.de-sitter-temperature-frozen-point-norm@8
   - synthesis.imported-planck-2018-lcdm-parameters@3
   - synthesis.imported-bbn-reheating-temperature-floor@1

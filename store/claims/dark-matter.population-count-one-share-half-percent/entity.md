@@ -1,7 +1,7 @@
 ---
 id: dark-matter.population-count-one-share-half-percent
 kind: claim
-version: 8
+version: 9
 title: 'The population count: one share to half a percent, and a symmetric remainder'
 status: proved
 region: dark-matter
@@ -33,7 +33,14 @@ credit:
   role: 'restatement of the quoted gravitational floor for a nine-vector content (about three and a half -> about eight parts in ten thousand), a quote left at its first value when the production coefficients were corrected and now also behind the mean energy per creation event'
   version: 8
   source: 'maintainer pass of 2026-11-18 (run 2026-11-18-leads)'
+- name: Claude Fable 5.2
+  role: 'scope note after the re-pinning: equal baryon number holds only on the scope of the thermal-deposit premise'
+  version: 9
+  source: 'maintainer pass 2026-12-28 (assumption audit)'
 amendments:
+- version: 9
+  kind: restatement
+  defect: 'the statement used equal baryon number in the two towers at mirror temperatures below the scope on which the series now asserts it, or without naming the condition'
 - version: 8
   kind: restatement
   defect: 'clause (iii) quoted the odd towers'' gravitational floor for a nine-vector content as about three and a half parts in ten thousand of our temperature, the value 3.5e-4 of the coefficients proposition with the production coefficients first imported and energy 3T per creation event; with the derived coefficients and the mean energy per event it is 8.1e-4'
@@ -41,11 +48,11 @@ review: typed
 derivations:
 - name: main
   uses:
-  - dark-matter.mirror-share-one-how-fragile@10
-  - dark-matter.mirror-tower-copy-one@11
+  - dark-matter.mirror-share-one-how-fragile@11
+  - dark-matter.mirror-tower-copy-one@12
   - dark-matter.no-coupling-rule-odd-towers-follows@6
   - dark-matter.projection-every-towers-content-dilutes-ones@3
-  - dark-matter.superselected-hence-dark-exactly-stable@5
+  - dark-matter.superselected-hence-dark-exactly-stable@6
   - dark-matter.which-towers-can-carry-arrow@6
   assumes:
   - dark-matter.p1-single-frozen-point@3
@@ -72,6 +79,10 @@ locators:
   label: prop:count
   line: 377
 extraction:
+  maintainer_pass:
+    by: maintainer-2026-12-29
+    date: '2026-12-29'
+    note: 'The formal level restated: read of the mirror-share dependants after the re-pinning, at Leon''s decision of 29 December 2026: the scope of equal baryon number named. Version 8 -> 9. The technical level restated: read of the mirror-share dependants after the re-pinning, at Leon''s decision of 29 December 2026: the scope of equal baryon number named. The one-liner level restated: read of the mirror-share dependants after the re-pinning, at Leon''s decision of 29 December 2026.'
   maintainer_pass_2026_11_18_energy:
     by: maintainer-2026-11-18
     date: '2026-11-18'
@@ -145,13 +156,17 @@ the one holding to half a percent on the burning branch (Proposition \claimref{d
 \end{enumerate}
 The profile: the mirror's dark matter is mirror baryons at the proton mass, cold and dissipative within its own sector; the odd towers' is symmetric, of undetermined mass; both couple to this tower by gravity alone. Two conditional stances are registered at the premises' level: permanent null results in direct detection, and no indirect-detection signal from dark decays or visible annihilation products. Observation level on the flagged premises; the observed ratio is the survey record's \cite{Planck2018}.
 
+\emph{Note (29 December 2026).} The share of one is the mirror share of Theorem \claimref{dark-matter.mirror-share-assembled}, which needs equal conversion of $B - L$ to baryon number in the two towers. This statement did not name that condition. Since 28 December 2026 it is carried by the registered thermal-deposit premise (stored neighbour dark-matter.premise-mirror-deposit-thermal-in-conserved-charges; mentioned, not used), for a mirror temperature ratio above about $2 \times 10^{-3}$, and this result holds given it. The half percent is the mass factor alone: inside the scope an unstored calculation of 24 December 2026 puts the effect of the two towers freezing out at different points of the crossover at $+0.2$ to $+1.8$ percent on the mirror's baryon number, of the size of the half percent and of the other sign, so the precision claimed here is the mass factor's and not the share's.
+
 ## technical
 For an oriented residue write $f_{r} = \epsilon_{r}n_{r}m_{r}/(\epsilon_{6}n_{6}m_{6})$ for the tower factor. Under Premises P1 to P3 and the common ceiling coupling (the paper's P4 being used only on the mirror, where it is a clause of the copy theorem), with every tower's matter diluting as this one's, (i) the asymmetric dark matter is the mirror tower's alone, the odd towers carrying none and residues $0$ and $4$ being sterile, with $\Omega^{\mathrm{asym}}_{\mathrm{dark}}/\Omega_{b} = f_{2} = 1$ against the observed $\Omega_{c}/\Omega_{b} \approx 5.364 \pm 0.065$, the one holding to half a percent on the burning branch. (ii) The remainder, $4.364\,\Omega_{b}$ or $\Omega h^{2} = 0.0976 \pm 0.0012$, is not asymmetric relic: an odd tower's matter, if any, is a symmetric relic deposited by the descent and heated afterwards only through gravity, its density set by the sector's own dynamics.
 
 (iii) The remainder is not derived: the series derives no rule relating an odd tower's dimensionful coupling to this tower's dimensionless one, and no premise that equates across towers reaches the odd towers. The profile is mirror baryons at the proton mass, cold and dissipative within their sector, together with symmetric odd-tower matter of undetermined mass, both coupling to us by gravity alone; null results in direct and indirect detection are registered as conditional stances, at observation level on the flagged premises.
 
+The share of one also needs equal conversion of $B - L$ to baryon number in the two towers, which since 28 December 2026 is carried by a registered premise on the mirror's deposit and holds for a mirror temperature ratio above about $2 \times 10^{-3}$; the half percent is the precision of the mass factor, not of the share.
+
 ## lay
 Astronomers find about 5.4 times as much dark matter as ordinary matter. Assuming the three premises P1 to P3 (a single frozen point, indifference and nearest-dimension representatives; a fourth, a matter excess shared evenly across the oriented towers, is needed only for the mirror, where it follows from the mirror being a copy) and that the mirror world starts with the same force strengths as ours (the common ceiling coupling), and that every hidden sector's matter thins out with cosmic expansion as ours does, this result accounts for one of those units: a mirror copy of ordinary matter holding the same amount as ours to within half a percent. The other 4.4 units are not explained here; they would have to be a different, symmetric kind of matter in the other hidden sectors, felt by us only through gravity. The account is held at observation level on those premises.
 
 ## one-liner
-Under P1 to P3 and the common ceiling coupling (with the equal asymmetry of the mirror from the copy theorem), with every tower's matter diluting as ours, the mirror tower supplies an asymmetric dark share of one $\Omega_{b}$ to half a percent, leaving a symmetric remainder of $4.364\,\Omega_{b}$ that is not derived.
+Under P1 to P3 and the common ceiling coupling (with the equal asymmetry of the mirror from the copy theorem), with every tower's matter diluting as ours, the mirror tower supplies an asymmetric dark share of one $\Omega_{b}$ to half a percent, leaving a symmetric remainder of $4.364\,\Omega_{b}$ that is not derived. The share of one holds given equal conversion in the two towers, carried by the thermal-deposit premise for a mirror temperature ratio above about $2 \times 10^{-3}$.

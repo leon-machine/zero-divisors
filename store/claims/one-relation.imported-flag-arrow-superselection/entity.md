@@ -25,7 +25,7 @@ derivations:
   uses:
   - dark-matter.asymmetry-arrow-counted-fifteenth-refutation@8
   - dark-matter.orientation-arrow-seventeenth-refutation@10
-  - dark-matter.superselected-hence-dark-exactly-stable@5
+  - dark-matter.superselected-hence-dark-exactly-stable@6
   - standard-model.hyp-s-slot-statistics@10
   assumes:
   - dark-matter.premise-cpt-covariance@4

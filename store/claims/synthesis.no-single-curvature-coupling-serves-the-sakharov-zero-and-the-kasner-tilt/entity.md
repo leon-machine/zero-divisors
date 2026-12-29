@@ -25,7 +25,7 @@ derivations:
   - synthesis.krein-quartet-drops-from-the-induced-einstein-hilbert-coefficient-only-under-a-regulator-that-treats-it-alike@3
   - synthesis.series-content-induces-a-newton-coupling-only-through-an-unfixed-cut-off@2
   - synthesis.kasner-approach-coupled-modes-reach-measured-tilt-only-by-a-fitted-curvature-coupling@4
-  - synthesis.tree-level-curvature-couplings-stay-blue-at-the-isotropic-kasner-point@4
+  - synthesis.tree-level-curvature-couplings-stay-blue-at-the-isotropic-kasner-point@5
   - synthesis.linear-rung-field-has-a-neutral-normal-pair-in-the-scalon-sum@5
   - synthesis.capacity-and-sakharov-readings-leave-the-generation-number-free@2
   assumes:

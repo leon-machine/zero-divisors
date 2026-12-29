@@ -40,7 +40,7 @@ derivations:
   - synthesis.series-wald-entropy-changes-without-flux-on-local-horizons@3
   - synthesis.euler-entropy-first-order-rate-on-local-patches@3
   - synthesis.sds-clausius-fixes-area-constant@5
-  - synthesis.einstein-equations-from-c-loc-and-clausius@8
+  - synthesis.einstein-equations-from-c-loc-and-clausius@9
   - dark-energy.wall-counterterm@6
   - synthesis.imported-gtg-dictionary@2
   - synthesis.imported-gauss-bonnet-with-corners-poincare-hopf-and-edge-term@2

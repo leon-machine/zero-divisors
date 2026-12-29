@@ -31,7 +31,7 @@ derivations:
   uses:
   - synthesis.weyl-flat-variations-carry-only-the-stress-trace-and-the-whole-stress-clause-is-the-trace-free-channel@1
   - synthesis.imported-einstein-cartan-matter-coupling@1
-  - field-theory.operator-newtonian-coupling@4
+  - field-theory.operator-newtonian-coupling@5
   - synthesis.imported-maxwell-stress-spacetime-algebra@2
   - synthesis.electron-positron-to-muon-pairs-in-the-spacetime-algebra-lsz-tree-cross-section-and-one-loop-unitarity@4
   - synthesis.imported-conformal-covariance-of-massless-fields-and-local-conformal-flatness@1

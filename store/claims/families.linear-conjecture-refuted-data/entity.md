@@ -21,7 +21,7 @@ review: typed
 derivations:
 - name: main
   uses:
-  - families.alignment-computed-thirteenth-refutation-democracy-one@4
+  - families.alignment-computed-thirteenth-refutation-democracy-one@5
   proof: proof-main.tex
 checked_by:
 - kind: legacy

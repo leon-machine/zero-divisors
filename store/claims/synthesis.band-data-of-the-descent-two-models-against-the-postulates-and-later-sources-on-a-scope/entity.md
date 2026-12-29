@@ -1,7 +1,7 @@
 ---
 id: synthesis.band-data-of-the-descent-two-models-against-the-postulates-and-later-sources-on-a-scope
 kind: claim
-version: 3
+version: 4
 title: 'Band data of the descent: two models against the 74 postulates; later sources on a scope'
 status: proved
 region: synthesis
@@ -25,6 +25,14 @@ credit:
   role: maintainer pass, postulate-table check reads definitions and accepts a listed postulate re-kinded at a newer version
   version: 3
   source: maintainer pass 2026-12-04
+- name: Claude Fable 5.2
+  role: 'check updated at the maintainers decision: later retirements of tabled postulates accepted'
+  version: 4
+  source: 'maintainer pass 2026-12-28 (assumption audit)'
+amendments:
+- version: 4
+  kind: correction
+  defect: 'the check of the dated table required every tabled postulate to be in the store, so it would fail on a later retirement, which is a change after the tables date like a later version'
 review: draft
 about:
 - obj.synthesis.gtg-flat-spacetime-gauge-fields
@@ -61,6 +69,10 @@ lineage:
   - synthesis.pati-salam-chain-defects-cannot-source-spectrum
   - synthesis.quasi-free-deposit-is-vacuum-plus-shot-noise
 extraction:
+  maintainer_pass:
+    by: maintainer-2026-12-28
+    date: '2026-12-28'
+    note: 'Correction: Leon''s decision of 24 December 2026 (assumption audit), item 23: the two Kasner premises are retired; they remain hypotheses of the Kasner-exit results. The check of the dated table of postulates now accepts a postulate of the table that was retired by tombstone after the tables date (the two Kasner premises and C3, retired 28 December 2026), as it already accepted later versions and later proofs. The statement and the table are unchanged. Version 3 -> 4.'
   maintainer_pass_2026_12_04_version_3:
     by: maintainer-2026-12-04
     date: '2026-12-04'

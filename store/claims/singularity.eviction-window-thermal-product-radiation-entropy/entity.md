@@ -24,7 +24,7 @@ derivations:
   - singularity.no-attic-derived-model@6
   assumes:
   - singularity.rate-models-kinematic-inputs-l-u@2
-  - singularity.l-boundary-mode-locality@2
+  - singularity.l-boundary-mode-locality@3
   proof: proof-main.tex
 checked_by:
 - kind: legacy

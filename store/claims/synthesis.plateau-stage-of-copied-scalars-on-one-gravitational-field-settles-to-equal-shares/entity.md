@@ -23,7 +23,7 @@ about:
 derivations:
 - name: main
   uses:
-  - dark-matter.mirror-tower-copy-one@11
+  - dark-matter.mirror-tower-copy-one@12
   - synthesis.decay-through-the-shared-metric-heats-a-mirror-copy-equally-and-the-stage-dilutes-earlier-deposits@1
   - synthesis.imported-planck-2018-lcdm-parameters@3
   proof: proof-main.tex

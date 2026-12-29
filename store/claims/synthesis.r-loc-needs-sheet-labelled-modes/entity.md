@@ -25,7 +25,7 @@ review: draft
 derivations:
 - name: main
   uses:
-  - synthesis.einstein-equations-from-c-loc-and-clausius@8
+  - synthesis.einstein-equations-from-c-loc-and-clausius@9
   - synthesis.c-loc-is-a-second-placement-of-the-count@3
   - hawking.kms-restricts-invariant-subalgebras@3
   - singularity.kms-uniqueness-factor@6
