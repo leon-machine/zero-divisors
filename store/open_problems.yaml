@@ -8936,7 +8936,7 @@
     Whether the de Sitter count inherits that choice is to be decided when the helicity-lift entity is re-read
     against version 5 of (J3); until then the mode-space side of the six claims rests on a superseded version.
 
-    (30 December 2026.) Decisions D1 and D2 of the run of 30 November are made (Leon Butler). (D1) Premise (N)
+    (29 December 2026.) Decisions D1 and D2 of the run of 30 November are made (Leon Butler). (D1) Premise (N)
     registers the de Sitter number $N_{\mathrm{dS}} = M_{P}/H_{\mathrm{dS}}$, which the record reads
     (\claimref{synthesis.number-n-registered-free-input}, version 3). (D2) The constant of the rung potential is
     a registered free input (\claimref{synthesis.rung-potential-constant-registered-free-input}), not a stated
@@ -8999,7 +8999,7 @@
       the audited formulas. Left are relations stated in words alone, proofs, and joint consequences of
       two stored statements, of which one is known (the vacuum value above).
     - >-
-      (Added 30 December 2026.) Sort the stored statements by which number they carry. With $N_{\mathrm{dS}}$
+      (Added 29 December 2026.) Sort the stored statements by which number they carry. With $N_{\mathrm{dS}}$
       registered and the constant of the rung potential free, go through the results that use a value of $N$ or of
       $\Lambda$ and mark each as carrying the de Sitter number (the horizon, its entropy, the expansion rate) or
       the frozen point's (the lift locus, the Stelle-West constraint, the promotion's multiplier, the Euler

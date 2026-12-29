@@ -71,9 +71,9 @@ locators:
   line: 1503
 extraction:
   maintainer_pass:
-    by: maintainer-2026-12-30
-    date: '2026-12-30'
-    note: 'The formal level restated: read of the mirror-share dependants after the re-pinning, at Leon''s decision of 30 December 2026: the scope of equal baryon number named. Version 6 -> 7.'
+    by: maintainer-2026-12-29
+    date: '2026-12-29'
+    note: 'The formal level restated: read of the mirror-share dependants after the re-pinning, at Leon''s decision of 29 December 2026: the scope of equal baryon number named. Version 6 -> 7.'
   maintainer_pass_2026_11_18_energy:
     by: maintainer-2026-11-18
     date: '2026-11-18'
@@ -138,7 +138,7 @@ The production coefficients are those of Theorem \claimref{synthesis.gravitation
 
 (iv) The mirror's contribution to $\Neff$, $7.447\,\xi^{4}$, is $1.4 \times 10^{-12}$ at the floor, below $2 \times 10^{-12}$, and below $10^{-8}$ at the hot deposit of Proposition \claimref{dark-matter.stored-asymmetry-charge-not-number}; a nine-vector tower's, $2.202 \times 18\,\xi^{4}$ for eighteen light polarisations, the coefficient being half the two-polarisation $\Delta\Neff$ bracketed in Proposition \claimref{dark-matter.radiation-audit-what-theorem-closes-what}, is $1.7 \times 10^{-11}$ at its floor, below $2 \times 10^{-11}$. Both are far below any measurement.
 
-\emph{Note (30 December 2026).} The value $\eta' = 2.1$ at the mirror's floor takes equal baryon number in the two towers at $\xi = 6.6 \times 10^{-4}$. Since 28 December 2026 equal baryon number in the two towers is asserted only for a mirror temperature ratio $\xi$ above about $2 \times 10^{-3}$ (the scope of the thermal-deposit premise, stored neighbour dark-matter.premise-mirror-deposit-thermal-in-conserved-charges; mentioned, not used), so that value is what equal baryon number would give at the floor and is not asserted. The floors themselves, the shortfall against the mirror's charge and the values of $\Delta\Neff$ do not depend on it.
+\emph{Note (29 December 2026).} The value $\eta' = 2.1$ at the mirror's floor takes equal baryon number in the two towers at $\xi = 6.6 \times 10^{-4}$. Since 28 December 2026 equal baryon number in the two towers is asserted only for a mirror temperature ratio $\xi$ above about $2 \times 10^{-3}$ (the scope of the thermal-deposit premise, stored neighbour dark-matter.premise-mirror-deposit-thermal-in-conserved-charges; mentioned, not used), so that value is what equal baryon number would give at the floor and is not asserted. The floors themselves, the shortfall against the mirror's charge and the values of $\Delta\Neff$ do not depend on it.
 
 ## technical
 The gravitational seeding floor, evaluated with the pair-production coefficients derived in the store (per creation event of two quanta: $2.164 \times 10^{-3}$ for a real scalar, $6.014 \times 10^{-3}$ for a chiral fermion, $2.4055 \times 10^{-2}$ for a real massless vector; under that derivation's hypothesis (OS), or on the standard account of the imported rate) and with the mean energy per creation event computed from the same rate integral (about $7.9\,T$), gives concrete floors. For a five-dimensional tower whose light content is the nine vectors of its $\mathfrak{u}(3)$, $c = 0.2165$, $g_{d} = 18$ and $\xi_{\mathrm{floor}} = 8.1 \times 10^{-4}$ at the ceiling reheating, a floor for that content and not for the tower. For the mirror, whose content is the Standard Model's, $c = 0.568$ with each of the forty-five chiral fermions weighted once (the earlier bracket between Dirac and Weyl counting is closed), $g_{d} = 106.75$, $\xi_{\mathrm{floor}} = 6.6 \times 10^{-4}$, and with the charge reading of the stored asymmetry $\eta' = 2.1$ at the floor, above one; it would fall below one only for a coefficient $2.7$ times the mirror's.

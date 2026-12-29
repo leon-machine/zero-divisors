@@ -66,9 +66,9 @@ lineage:
   - synthesis.einstein-route-makes-n-initial-data
 extraction:
   maintainer_pass:
-    by: maintainer-2026-12-30
-    date: '2026-12-30'
-    note: 'The formal level restated: Leon''s decision of 30 December 2026: decisions D1 and D2 recorded on the result that posed them. Version 1 -> 2.'
+    by: maintainer-2026-12-29
+    date: '2026-12-29'
+    note: 'The formal level restated: Leon''s decision of 29 December 2026: decisions D1 and D2 recorded on the result that posed them. Version 1 -> 2.'
   open_problem: op.the-number-n
   note: >-
     Filed against op.the-number-n, from an attempt to refute Premise (N)
@@ -167,7 +167,7 @@ zero exactly when $V^{*} = 0$ ($\tfrac{3910110183}{5564196383}$ and $\tfrac{1969
 
 \emph{Scope.} Tree level, constant fields, the matter in the stored vacuum of the rung field. The zero-point sums of the content, the other scalars of the chain, a curvature coupling of the rung field and the epochs before the rung field settled are not treated. Transport-absent in mechanism: that a potential's value at its minimum gravitates as a cosmological term is standard; the series' own part is the lift locus, which puts the norm into the matter sector and makes the two numbers separately defined.
 
-\emph{Note (decisions, 30 December 2026).} The sentence of (ii) that Premise (N) defines $N$ as $N_{I}$ and takes its value from the record describes that premise before 30 December 2026. By Leon Butler's decisions of that date, Premise \claimref{synthesis.number-n-registered-free-input} registers $N_{\mathrm{dS}}$, and the constant of the rung potential is a registered free input (stored neighbour synthesis.rung-potential-constant-registered-free-input; mentioned, not used), so that the cancellation $V^{*} = 0$ is not asserted and the statements of (vi) are conditional on it.
+\emph{Note (decisions, 29 December 2026).} The sentence of (ii) that Premise (N) defines $N$ as $N_{I}$ and takes its value from the record describes that premise before 29 December 2026. By Leon Butler's decisions of that date, Premise \claimref{synthesis.number-n-registered-free-input} registers $N_{\mathrm{dS}}$, and the constant of the rung potential is a registered free input (stored neighbour synthesis.rung-potential-constant-registered-free-input; mentioned, not used), so that the cancellation $V^{*} = 0$ is not asserted and the statements of (vi) are conditional on it.
 
 ## technical
 The store defines the large number $N$ from the norm of the frozen point, $H^{2} = \Lambda/3 = Q(I)$, and takes its value, about $10^{61}$, from the measured expansion. The same norm fixes the locus on which the rung field lives. This result asks what rate the stored equations give when the rung field sits in its stored vacuum and its stress is put into the stored frame equation.

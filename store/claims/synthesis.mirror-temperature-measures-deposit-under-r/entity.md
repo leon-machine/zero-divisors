@@ -61,9 +61,9 @@ checked_by:
   derivation: main
 extraction:
   maintainer_pass:
-    by: maintainer-2026-12-30
-    date: '2026-12-30'
-    note: 'The formal level restated: read of the mirror-share dependants after the re-pinning, at Leon''s decision of 30 December 2026: the scope of equal baryon number named. Version 3 -> 4.'
+    by: maintainer-2026-12-29
+    date: '2026-12-29'
+    note: 'The formal level restated: read of the mirror-share dependants after the re-pinning, at Leon''s decision of 29 December 2026: the scope of equal baryon number named. Version 3 -> 4.'
   maintainer_pass_2026_11_18_energy:
     by: maintainer-2026-11-18
     date: '2026-11-18'
@@ -103,7 +103,7 @@ with no other dependence on $T_{\mathrm{desc}}$. This tower holds $\tfrac{3}{4}T
 \end{enumerate}
 So under (R) the mirror's temperature fixes the deposit per unit charge in units of the reheating temperature and says nothing about the reheating temperature itself. (R) only removes the floor: at the ceiling $T_{\mathrm{desc}} = 6 \times 10^{14}$ GeV the mirror's floor changes $\xi^{4}$ at the helium edge by less than $2.4 \times 10^{-3}$ of its value, so (ii) and (iii) hold to that accuracy without (R); under (R) the change is less than $2 \times 10^{-8}$ of it.
 
-\emph{Note (30 December 2026).} The deposit law (ii) counts the mirror's charge by $Y_{B}$, that is, it takes the mirror's baryon number equal to this tower's. Since 28 December 2026 equal baryon number in the two towers is asserted only for a mirror temperature ratio $\xi$ above about $2 \times 10^{-3}$ (the scope of the thermal-deposit premise, stored neighbour dark-matter.premise-mirror-deposit-thermal-in-conserved-charges; mentioned, not used), which is $\varepsilon$ above about $0.14$. The window of (iii), the hot deposit and the helium interval, lies inside it. For smaller $\varepsilon$ the law stands per unit of $B - L$ times this tower's conversion coefficient, and the mirror's baryon number is not asserted.
+\emph{Note (29 December 2026).} The deposit law (ii) counts the mirror's charge by $Y_{B}$, that is, it takes the mirror's baryon number equal to this tower's. Since 28 December 2026 equal baryon number in the two towers is asserted only for a mirror temperature ratio $\xi$ above about $2 \times 10^{-3}$ (the scope of the thermal-deposit premise, stored neighbour dark-matter.premise-mirror-deposit-thermal-in-conserved-charges; mentioned, not used), which is $\varepsilon$ above about $0.14$. The window of (iii), the hot deposit and the helium interval, lies inside it. For smaller $\varepsilon$ the law stands per unit of $B - L$ times this tower's conversion coefficient, and the mirror's baryon number is not asserted.
 
 ## technical
 Under Premise (R), which keeps the descent's reheating temperature below about $10^{13}$ GeV, the gravitational heating of the dark towers is negligible: it leaves the mirror below $3.1 \times 10^{-5}$ of the visible temperature, more than ninety-seven times colder than the interval $3 \times 10^{-3} \leq \xi \leq 2 \times 10^{-2}$ in which the mirror burns to helium. The mirror's temperature is then set by the energy the descent deposited per unit of its charge. Writing that energy as $\varepsilon T_{\mathrm{desc}}$, and assuming the deposit thermalises at once with the mirror's copied light content and no later entropy injection, the reheating temperature cancels: $\xi^{4} = \tfrac43 Y_{B}\varepsilon$ with $Y_{B} = 8.7 \times 10^{-11}$. The dark-radiation cap allows $\varepsilon$ up to $3.5 \times 10^{8}$; a helium mirror needs $\varepsilon$ between $0.70$ and $1.4 \times 10^{3}$, which contains T14's hot deposit $\varepsilon = 3$. Without (R) the same law holds to within a quarter of a percent in $\xi^{4}$ at the helium edge.
