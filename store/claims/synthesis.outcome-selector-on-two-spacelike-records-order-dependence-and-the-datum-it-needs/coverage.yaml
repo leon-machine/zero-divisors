@@ -1,0 +1,37 @@
+functions:
+  check_weights_of_the_two_records_in_the_stored_state:
+    kind: complete
+    clauses:
+    - (i)
+    omits: 'Every number of (i) is recomputed in Cl_Q(2,2) from the stored state at u = -1/2, at all four pairs of settings and all four pairs of outcomes; nothing is omitted'
+  check_sequential_rule_gives_the_weights_in_both_orders:
+    kind: sampled
+    clauses:
+    - (ii)(a)
+    omits: 'On the unit square the weights are exact areas of rectangles with rational corners, at the four stored pairs of settings, both orders and both assignments. On n rungs the bound 1/(2N) and the frequency 1/2 + 1/(2N) are enumerated for n = 1 to 5 only; for every n they are the proof. No other state is checked'
+  check_declared_pair_depends_on_the_order:
+    kind: sampled
+    clauses:
+    - (ii)(b)
+    - (ii)(c)
+    omits: 'The two closed forms are checked at the four stored correlators only (exact areas); as functions of E they are the proof. The counts on n rungs are enumerated for n = 1 to 5 at E = 3/5 and -3/5; the closed forms for every n are the proof'
+  check_local_rules_and_dependence_on_the_distant_setting:
+    kind: sampled
+    clauses:
+    - (iii)
+    omits: 'The sixteen local assignments are enumerated (complete for the value +-2). The inequality for an arbitrary set with a weight is the proof. The weight 7/10 and the distribution 3/5, 3/10, 1/10 are for the sequential rule in the order A then B on own rungs only'
+  check_no_order_from_the_lorentz_group_or_from_each_events_frame:
+    kind: sampled
+    clauses:
+    - (iv)
+    omits: 'Four rational spacelike vectors and three values of the path parameter; the statement for every spacelike vector, and the limit of the path, are the proof. One pair of frames. The count of solutions (weights 1 - E^2 and E^2) is exact at the four stored settings, on own rungs'
+  check_exchange_of_the_parties_and_rules_covariant_under_it:
+    kind: sampled
+    clauses:
+    - (v)
+    omits: 'Invariance of rho_u under the exchange at four values of u; for every u it is the proof. That a covariant rule on one shared reading declares equal outcomes is the proof and is not computed: the check computes the weights of unequal outcomes it contradicts. The labelled one-reading rule is exact at the four settings. The rule on a reading per event is enumerated on grids of 20 and 40 values, not on the unit square and not on grids of 2^n values, where its weights hold only up to the readings with x = y'
+  check_a_record_of_an_events_own_reading_makes_its_weight_depend_on_the_distant_setting:
+    kind: complete
+    clauses:
+    - (vi)
+    omits: 'Exact on the unit square at both settings of the second event, order A then B, own rungs; the other order and the shared sequence are not computed'

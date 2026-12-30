@@ -25,7 +25,7 @@ derivations:
   uses:
   - synthesis.trace-anomaly-leaves-no-exact-radiation-field-at-a-tame-wall@1
   - synthesis.imported-sakharov-induced-gravity-coefficients@2
-  - synthesis.attachment-modules-give-sakharov-weights-cancelling-at-three-separate-generations@4
+  - synthesis.attachment-modules-give-sakharov-weights-cancelling-at-three-separate-generations@5
   - mass.imported-thomas-operator@3
   - synthesis.descent-slice-constraints-and-the-three-readings-of-a-white-deposit@1
   - synthesis.imported-planck-2018-lcdm-parameters@3

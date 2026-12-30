@@ -41,6 +41,10 @@ locators:
   number: T17 stance 10
   label: tab:stances
 extraction:
+  maintainer_pass_2026_12_30:
+    by: maintainer-2026-12-30
+    date: '2026-12-30'
+    note: 'A dated note added to the technical level after Leon Butler''s decision of 30 December 2026 to restate Premise (H) as a region of the real texture with no 120. No clause, window or kill condition changed; version kept at 2. The note records that the restated premise includes real breaking, so the hull describes a case outside it, and that the two ranges are quoted for mixing angles narrower than the windows that define the region: a floating-point evaluation at the six certified points of the region (computed in the maintainer pass, not certified, not stored as a result) gives 3.39 to 3.52 meV at five of them and 1.24 to 1.26 meV at one. Whether the ranges are to be recomputed over the windows of the region is left to Leon.'
   small_findings_pass:
     by: ai-small-findings-pass
     date: 2026-10-22
@@ -61,7 +65,7 @@ derivations:
   uses:
   - neutrino.rank-one-seesaw-ordering-sum-double@9
   assumes:
-  - neutrino.h-second-stage-hierarchical@1
+  - neutrino.h-second-stage-hierarchical@2
 ---
 
 ## formal
@@ -69,6 +73,8 @@ No neutrinoless double-beta signal at next-generation sensitivity: $m_{\beta\bet
 
 ## technical
 Under Premise (H) and the real-breaking assumption the effective double-beta mass is $1.3$ to $1.7$ meV or $3.5$ to $3.9$ meV (relative Majorana phase $\pi$ or $0$, the ranges spanning the measured mixing angles), and without the real-breaking assumption it lies in the hull $1.3$ to $3.9$ meV. Both lie below the next generation's projected sensitivity band near $10$ to $20$ meV, so no signal is predicted there; a confirmed signal above the predicted window would count against it.
+
+\emph{Note (30 December 2026).} Premise (H) is now stored as the choice of a region of the real texture with no $120$ (\claimref{neutrino.h-second-stage-hierarchical}, version 2), with its threshold, a lightest mass of at most $0.1$ meV, unchanged. The statement, its window and its kill condition are unchanged; two things are to be read with them. First, the restated premise is made on a real texture, so under it the real-breaking assumption holds and the value lies in one of the two ranges; the hull describes a case outside the premise as now stated. Second, the two ranges are those of the mixing angles they were computed for, $\sin^{2}\theta_{12} \in (0.295, 0.319)$ and $\sin^{2}\theta_{13} \in (0.0216, 0.0227)$ (Proposition \claimref{neutrino.rank-one-seesaw-ordering-sum-double}(3)), which are narrower than the windows that define the region. At the six certified points of the region (\claimref{synthesis.lightest-neutrino-mass-on-the-real-texture-with-no-120}, clause (iv)), where $\sin^{2}\theta_{12}$ lies between $0.276$ and $0.284$, a floating-point evaluation (computed, not certified) gives $3.39$ to $3.52$ meV at five points and $1.24$ to $1.26$ meV at one: at or just below the lower ends of the two ranges, and in one case just below the hull. The ranges over the windows of the region have not been computed. All of these values lie below the next generation's reach, so the prediction of no signal there is not affected.
 
 ## lay
 Neutrinoless double-beta decay is a rare nuclear process that would show neutrinos are their own antiparticles. Assuming the framework's premise (H), that the lightest neutrino is nearly massless, the effective mass that sets the rate comes out at a few thousandths of an electronvolt, between about $1.3$ and $3.9$ meV, with the sharper windows $1.3$ to $1.7$ or $3.5$ to $3.9$ meV if the breaking is also assumed real. That is too small for the next generation of experiments to detect, so a clear signal there would count against the framework. The absence is conditional: it rests on premise (H).

@@ -192,6 +192,9 @@ def check_sakharov_coefficient_has_zeros_at_every_generation_number():
     GA.check("at gauge parameter one and the tree-level coupling zero: 16 n_g - 40, never zero, 8 at three",
              all(quadratic(g, N_RUNG_COMPONENTS, 0, 1) == 16 * g - 40 != 0 for g in range(1, 200))
              and quadratic(3, N_RUNG_COMPONENTS, 0, 1) == 8)
+    GA.check("at gauge parameter one and the conformal coupling 1/6 (the adopted reading): 16 (n_g - 3), zero at three only",
+             all(quadratic(g, N_RUNG_COMPONENTS, sixth, 1) == 16 * (g - 3) for g in range(1, 200))
+             and [g for g in range(1, 200) if quadratic(g, N_RUNG_COMPONENTS, sixth, 1) == 0] == [3])
     GA.check("with fifteen components per generation the conformal Feynman-gauge coefficient never vanishes",
              all(quadratic(g, 8, sixth, 1, per_gen=15) != 0 for g in range(1, 200)))
     GA.check("with fifteen components the coefficient at three generations is -3 minimal-scalar units", quadratic(3, 8, sixth, 1, per_gen=15) == -3)

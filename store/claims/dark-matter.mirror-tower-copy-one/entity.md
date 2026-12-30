@@ -54,7 +54,7 @@ derivations:
   - dark-matter.p1-single-frozen-point@3
   - dark-matter.p2-indifference@2
   - synthesis.common-ceiling-coupling-premise@1
-  - dark-matter.premise-mirror-deposit-thermal-in-conserved-charges@1
+  - dark-matter.premise-mirror-deposit-thermal-in-conserved-charges@2
   proof: proof-main.tex
 checked_by:
 - kind: legacy

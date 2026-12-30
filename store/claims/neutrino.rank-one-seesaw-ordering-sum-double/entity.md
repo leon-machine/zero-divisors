@@ -29,7 +29,7 @@ derivations:
   - neutrino.invariant-symmetric-matrices@2
   - neutrino.seesaw-what-gauge-invariance-proves-what@4
   assumes:
-  - neutrino.h-second-stage-hierarchical@1
+  - neutrino.h-second-stage-hierarchical@2
   - neutrino.m-framework-realises-majorana-term-scale@1
   proof: proof-main.tex
 checked_by:
@@ -51,6 +51,10 @@ locators:
   label: prop:rankone
   line: 630
 extraction:
+  maintainer_pass_2026_12_30:
+    by: maintainer-2026-12-30
+    date: '2026-12-30'
+    note: 'A dated note added at the end of the technical level after Leon Butler''s decision of 30 December 2026 to restate Premise (H) as a region of the real texture with no 120. The premise printed inside the statement is the paper''s wording and is left as it stands; no clause, proof or check changed, and the version is kept at 9. Clauses (2) and (3) use only the threshold of (H), which the restatement keeps. The note says where clause (1) and the premise''s last sentence are to be read with the restated premise.'
   maintainer_pass_ga_units:
     by: maintainer-2026-11-07
     date: '2026-11-07'
@@ -146,6 +150,8 @@ The breaking $S_{3} \to S_{2} \to 1$ lifts $m_{1}$ by a factor small compared wi
 The Dirac brackets inherit the democratic alignment, extended here to the bracket of $L$ with $N$, so $\mD = d\J$ with single Dirac eigenvalue $m_{D} = 3d$ on $u'$; the indifference instrument, applied at structural level, makes the Majorana matrix $S_{3}$-invariant at leading order, $M_{R} = \alpha\mathbf{1} + \beta\J$ with $M_{3} = \alpha + 3\beta \neq 0$ (Premise (M)). The system splits into the democratic block $\begin{psmallmatrix} 0 & m_{D} \\ m_{D} & M_{3}\end{psmallmatrix}$ and two states $N_{\perp}$ of Majorana mass $\alpha$ with no Dirac coupling, so the light matrix is exactly rank one with $m_{3} = m_{D}^{2}/M_{3}$ at leading order, whatever $\alpha$ is.
 
 Consequences: the ordering is normal, since inverted ordering needs two states degenerate to two percent, which a rank-one matrix with small corrections cannot give; at leading order $m_{1} = m_{2} = 0$, and the sum obeys $\mnu \ge \sqrt{\Delta m^{2}_{21}} + \sqrt{\Delta m^{2}_{31}}$, a floor of $0.0580$ to $0.0593$ eV, which under Premise (H) it meets to within about $0.1$ meV. Under (H) and the real-breaking assumption $m_{\beta\beta}$ is $3.5$ to $3.9$ meV or $1.3$ to $1.7$ meV, and otherwise lies in the hull $1.3$ to $3.9$ meV; under (M) the decay exists but lies below next-generation reach.
+
+\emph{Note (Premise (H) restated, 30 December 2026).} The premise printed in the formal level is the paper's wording. In the store Premise (H) now reads as the choice of a region of the real texture with no $120$ (\claimref{neutrino.h-second-stage-hierarchical}, version 2). Its threshold, $m_{1} \lesssim 0.1$ meV, is unchanged, and clauses (2) and (3) use nothing else of it, so they stand as stated. Two sentences are to be read with the restated premise. The premise's last sentence, that without (H) $m_{1}$ is free up to order $m_{2}$ and the sum would reach roughly $0.07$ eV, understates what the texture allows: certified fitting points have lightest mass between $25.8$ and $26.0$ meV and above $47.5$ meV, with sums above $109.0$ and above $165.0$ meV (\claimref{synthesis.lightest-neutrino-mass-on-the-real-texture-with-no-120}, clause (v)). And clause (1) excludes inverted ordering by rank and the smallness of the breaking; at the certified points of the region the second stage is not small ($\|B\|^{2}|M_{3}/\alpha| > 4$), so that argument does not reach them. There normal ordering is part of the region's definition, and inverted ordering is excluded on the texture by the stored three-sigma range of $\delta_{CP}$ (the same result, clause (vi)); with that range set aside a certified inverted-ordering point exists.
 
 ## lay
 Assuming the framework supplies the heavy neutrino's Majorana mass at a scale far above the electroweak one (Premise (M)), and because the framework's neutrino couplings treat the three families identically at first approximation (a structural-level reading), only one light neutrino gets a mass, through the seesaw. Provided the corrections that break that symmetry are small, that fixes the mass ordering as normal; if the second stage of those corrections is also hierarchical (Premise (H)), the total mass sits at the smallest value oscillation experiments allow, about 0.059 eV, and otherwise that value is only a lower bound. Under the same premises neutrinoless double-beta decay occurs, at rates too small for the next generation of experiments to see: a conditional absence.

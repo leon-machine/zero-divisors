@@ -18,6 +18,10 @@ credit:
 comments_on:
 - synthesis.trace-anomaly-leaves-no-exact-radiation-field-at-a-tame-wall
 extraction:
+  maintainer_pass_2026_12_30:
+    by: maintainer-2026-12-30
+    date: '2026-12-30'
+    note: 'Wording only, version kept: a dated paragraph at the technical level; the formal level is untouched. Remark (2) recorded, by Leon Butler''s decision of 20 December 2026, a tension between hypothesis (A) of the trace-anomaly theorem (doublets at curvature coupling 1/6) and the stored tree-level reading 0, with neither reading changed. His decision of 30 December 2026 adopts the conformal point as the stored reading (the four-couplings result, version 2), which ends the tension in favour of the value (A) uses. The formal level of this note describes the store between those two dates.'
   note: >-
     Recorded at Leon's decisions of 20 December 2026: add the scope sentence on the count, and note the
     tension on the doublets' curvature coupling without changing either reading. A remark on the stored
@@ -36,6 +40,8 @@ Two remarks of scope on Theorem \claimref{synthesis.trace-anomaly-leaves-no-exac
 
 ## technical
 The stored trace-anomaly result counts the fields of this tower when it computes the size of the anomaly, and it assumes that the whole averaged stress of the quantum fields shapes the gravitational field. If the mirror tower's fields act on the same gravitational field, their anomaly adds to ours, and for an exact copy the total is twice the stored figure; the result's numbers for the hottest radiation branch would then shift, and they are not recomputed here. Separately, the result treats the two scalar doublets as conformally coupled, while the store's own reading of their coupling to the field strength is the tree-level value zero. The result already notes that at that value the doublets fall outside its hypothesis. The two results on the curvature-squared stage depend on which value holds, so the tension is recorded here; it is not resolved.
+
+(30 December 2026.) Remark (2) is overtaken. By Leon Butler's decision of 30 December 2026 the stored reading of the rung doublets' curvature couplings is the conformal point, the coupling to the Hermitian norm equal to $\tfrac16$ and the three other invariant couplings zero (\claimref{synthesis.curvature-couplings-of-the-linear-rung-field-and-the-normal-pair-mixed-with-the-first-order-field}, clause (vii) and its paragraph on the stored reading; a reading adopted by decision, not a derivation). It replaces the tree-level reading and with it the decision of 20 December 2026 to record the tension and change neither reading: hypothesis (A) of the theorem now takes the doublets as the store reads them. Of the two results that turned on the choice, the first now has the doublets inside (A), so that the exit to a radiation field rests on interactions and masses alone, and the second has its clause (vi) at the stored reading: the radiation field begins between $2.0$ and $4.5 \times 10^{8}$ GeV, below the cap of Premise (R), on a rate bracket that is not derived. Remark (1), on the count being one tower's, is not touched.
 
 ## lay
 Two footnotes to an earlier result about the hot early universe. First, it counted only the particles of our own world; if the mirror world pulls on the same gravity, its particles count too, and the effect doubles. Second, it assumed that two particular fields respond to gravity in one way, while the rest of the framework says they respond in another. Later results depend on which is right. Neither footnote changes the earlier result; both say where its edges are.

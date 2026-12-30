@@ -2235,4 +2235,950 @@
   - synthesis.two-units-on-the-range-of-a-null-projector-and-the-null-vacuum-they-share
   added: '2026-12-04'
 # ---------------------------------------------------------------- walls
+- id: op.wall-class-invariant
+  title: The torsion-sensitive invariant of tame walls of dimension four and more
+  area: walls
+  kind: research
+  difficulty: substantial
+  status: settled
+  source: "T04, Conj 7.2 (the wall class); T01, Conj 7.9; seed/SYNTHESIS_GAPS.md, examined and not pursued; the wall results of 26 and 31 October; the lens-space test case settled 31 October; the 9 November results and Leon's decisions; the lens-space cohomology result, the imported Atiyah-Hirzebruch filtration and Leon's decisions of 9 November (second pass); the lens-wall rung-count results accepted 10 November (three rungs, the definite side of the L^5(4) walls, the cup-one computation), the imported Steenrod Fact and the tameness edges, by Leon's decisions of 9 November; the eigenbundle-class result on corank-one walls accepted 18 November and Leon's decision of that day (the wall-class conjecture restated, clauses (a) and (c)); settled 30 December 2026 by Leon's decision, on the pair of walls with the same ring data and different rung counts"
+  statement: >-
+    The invariant of tame walls is $W(\Sigma) = (w(\Sigma), w_{1}(\mathcal
+    L))$, and the number $k(\Sigma)$ of adjoined hyperbolic planes (rungs) a
+    completion needs satisfies $\mathrm{ht}(w_{1}\mathcal L) \le k(\Sigma) \le
+    e(\mathcal L)$. The test case is settled: on the lens space $L(4,1)$ two
+    rungs suffice when the physical side is indefinite and three are needed
+    when it is definite. Decide the rung count for tame walls of dimension at
+    least four: whether $k(\Sigma) = \mathrm{ht}(w_{1}\mathcal L)$ when the
+    physical side is indefinite, and which integral datum decides it when the
+    side is definite, now that the stable-range step of the lens-space proof no longer applies. Settled 30 December 2026, by the second exit of
+    the success clause: two tame walls with the same ring data and the same side have rung counts $2$ and $3$,
+    so no function of the ring data and the signature gives the count
+    (\claimref{synthesis.rung-count-depends-on-the-negative-eigenbundle-of-the-wall-form}).
+  why: >-
+    It would turn "a completion never removes degeneracy, it relocates it"
+    from a pattern seen in the tame corank-one case into a theorem with a
+    measuring class and an exact price in rungs, the cohomological form of the
+    series' founding claim.
+  known: >-
+    The coarse half is proved: on a connected manifold with a tame
+    signature-change wall and two nonempty sides, every completion standard
+    outside a neighbourhood of the wall degenerates somewhere
+    (\claimref{sheaf.conservation-degeneracy-absolute-form}); the one-sided
+    completion and shadow wall prove the pattern for tame corank-one
+    degenerations (\claimref{sheaf.one-sided-completion}). Clause (a) of
+    \claimref{sheaf.wall-class} cannot characterise a torsion-sensitive class
+    in either reading: under the strict reading the clock mismatch $2 \in
+    \mathbb{Z}_{8}$ obstructs every tame two-sided wall whatever the torsion,
+    and if the exterior model may change signature nothing obstructs. With one
+    rung, a completion restricting to $G$ along the wall exists if and only if
+    $w_{1}(\mathcal L) = 0$
+    (\claimref{synthesis.wall-class-one-rung-obstruction}); if the dying line
+    extends over the physical side, the twisted wall induction transfers
+    $w_{1}$ unchanged to every shadow wall
+    (\claimref{synthesis.twisted-wall-induction-conserves-dying-line-class}).
+    With $k$ rungs (proved, under the tameness hypotheses): a completion needs
+    $w_{1}(\mathcal L)^{j} = 0$ for every $j \ge k$, so $k(\Sigma) \ge
+    \mathrm{ht}(w_{1}\mathcal L)$, the least $j$ with $w_{1}(\mathcal L)^{j} =
+    0$; if $\mathcal L$ is a subbundle of a trivial bundle of rank $k$ over
+    the wall, $k$ rungs suffice with the twist confined to the collar, so
+    $k(\Sigma) \le e(\mathcal L) \le \dim\Sigma + 1$; the store's torus wall
+    needs exactly two, and a projective wall with tautological dying line
+    needs $n + 1$
+    (\claimref{synthesis.wall-rung-count-is-height-of-dying-line-class}, with
+    the classical inputs
+    \claimref{synthesis.imported-whitney-product-formula-and-projective-space}
+    and
+    \claimref{synthesis.imported-line-bundles-classified-and-cellular-approximation}).
+    Clause (c) is answered in the sense proved there: the jump of the Clifford
+    sheaf across the wall depends on $\mathcal L$ only through $\mathcal L
+    \oplus \mathcal L$, which is trivial on the torus wall, so the sheaf-level
+    Clifford class does not see the dying line that obstructs one rung there
+    and $W(\Sigma)$ strictly refines it; that the class sees exactly
+    $w_{1}(\mathcal L)^{2}$ in general is the Donovan-Karoubi remark, cited
+    from memory and not proved beyond the torus wall. Clauses (a) to (c) are
+    thus answered in these senses. Read against the founding pattern (argued):
+    the class is carried to every shadow wall, but its obstructive force is
+    absorbed by $\mathrm{ht}(w_{1}\mathcal L)$ to $e(\mathcal L)$ rungs, while
+    the clock part $2 \in \mathbb{Z}_{8}$ is never absorbed. The test case is
+    settled (proved, 31 October, given the Stiefel connectivity and
+    Grassmannian classification imported as
+    \claimref{synthesis.imported-stiefel-connectivity-and-grassmannian-classification}):
+    on a tame wall with cross-section $L(4,1)$ and twisted dying line in four
+    dimensions, where $\mathrm{ht}(x) = 2$ and $\mathcal L \oplus \mathcal L$
+    is not trivial, two rungs suffice when the physical side is indefinite
+    (the mod-2 lower bound is attained; the completion borrows one physical
+    negative direction into the rungs through the adjoint frame of the
+    half-turn rotor) and three are needed when it is definite; a three-torus
+    wall with the same mod-2 data and a definite side needs two, so with a
+    definite side the rung count is not a function of the mod-2 data and is
+    decided by whether $\mathcal L \oplus \mathcal L$ is trivial, classically
+    by the integral Bockstein $\beta x$ (cited from memory)
+    (\claimref{synthesis.lens-space-wall-rung-count-sees-the-integral-twist}).
+    Argued, not filed: for every tame wall with $\dim\Sigma \le 3$ (bundles of
+    rank at least three over three-complexes classified by $(w_{1}, w_{2})$,
+    from memory) $k(\Sigma) = \mathrm{ht}(x)$ except on a definite side with
+    $x^{2} = 0 \neq \beta x$, where $k(\Sigma) = 3$; and the Clifford jump
+    $\Cl(\mathcal L \otimes \R^{0,2})$ is read at the level of isomorphism
+    classes on definite sides and of graded Morita classes on indefinite ones
+    (Donovan and Karoubi, from memory). On walls of dimension at least four
+    the stable-range step needs $\max(P, Q) \ge \dim\Sigma + 1$ and can fail,
+    which leaves room for $\mathrm{ht}(x) < k(\Sigma) < e(\mathcal L)$ on
+    indefinite sides. The rungs are hyperbolic planes
+    (\claimref{obj.std-algebra.hyperbolic-plane}), and the mod 8 entry of the
+    graded Brauer class is the index $p - q \bmod 8$ of the real Clifford
+    classification (\claimref{std-algebra.periodicity}).
 
+    (9 November.) Attack item 1 is answered in the negative on lens-space walls, given classical facts on lens
+    spaces that are cited from memory and are not in the store (the integral and mod-2 cohomology rings of
+    $L^{2n+1}(4)$ and its tangent bundle, the spin class $q_{1}$ with $2q_{1} = p_{1}$, the complex K-ring
+    with its lambda-operations, and $Sq^{1}$ on classes that lift to $\mathbb{Z}_{4}$), which both results
+    state as explicit hypotheses. Two rungs force $\mathcal L \oplus \mathcal L$ to be stably trivial on every
+    side, and a definite side needs exactly $e(\mathcal L)$ rungs; on $L^{2m+1}(4)$, $m \ge 2$, the spin class
+    $q_{1} = 2y^{2}$ of $\mathcal L \oplus \mathcal L$ is nonzero, so these walls need at least three rungs
+    with any physical signature, the store's physical type $(1, 2m+1)$ included, although $\mathrm{ht}(x) =
+    2$: on indefinite sides $k(\Sigma) > \mathrm{ht}(w_{1}\mathcal L)$ from dimension five, where complex
+    K-theory is still blind; only the necessity of stable triviality is proved
+    (\claimref{synthesis.two-rungs-need-the-doubled-dying-line-stably-trivial}). A $k$-rung completion forces
+    $2^{k-1}(1 - \xi) = 0$ in the K-theory of the wall, $\xi$ the complexified dying line, on every side; on
+    $L^{2n+1}(4)$ this gives $k(\Sigma) \ge 1 + \lfloor n/2 \rfloor$, so the excess of the rung count over the
+    mod-2 height is unbounded (\claimref{synthesis.lens-space-walls-need-more-rungs-than-the-mod-two-height}).
+    Neither result gives the exact rung count of these walls, which lies between these lower bounds and
+    $e(\mathcal L)$, nor shows that $W(\Sigma)$, $\beta x$ and the signature leave it undetermined. By Leon's
+    decision of 9 November the lens-space inputs are to be derived in the store, not imported; until then both
+    results keep them as hypotheses, flagged at every level.
+
+    (9 November, second pass.) Most of the lens-space inputs are now derived in the store, on a stated
+    background of cellular cohomology and obstruction theory: from the equivariant cell structure of the sphere
+    under the quarter turn and an explicit diagonal approximation, the integral and mod-2 cohomology rings of
+    $L^{2n+1}(4)$ with $x^{2} = 0$ computed directly, the integral Bockstein $\beta x = 2y$, the vanishing of the
+    Bockstein of $\mathbb{Z}_{2} \to \mathbb{Z}_{4} \to \mathbb{Z}_{2}$, the Euler classes $\pm y$ and $\pm 2y$
+    of the quarter-turn and half-turn plane bundles and the stable tangent class $T\Sigma \oplus \R \cong
+    (n+1)\eta$; and, given the Atiyah-Hirzebruch filtration of complex K-theory, which by Leon's decision is
+    imported as one general Fact (\claimref{synthesis.imported-atiyah-hirzebruch-filtration-of-complex-k-theory}, cited from
+    memory), the K-ring $\Z[\chi]/(\chi^{4} - 1, (\chi - 1)^{n+1})$, with the order of $1 - \chi^{2}$ equal to
+    $2^{\lfloor (n+1)/2 \rfloor}$ for $n \le 14$ (computed)
+    (\claimref{synthesis.cohomology-of-the-quarter-turn-lens-spaces-from-the-equivariant-cell-structure}).
+    Not derived: the spin class $q_{1}$ (by decision not imported) and the lambda-operations of K-theory. Both
+    lens-space wall results now cite that theorem (version 2 of each): the two-rung result is conditional on
+    $q_{1}$ alone among the classical inputs, and the K-theory result on the lambda-operations, its use of
+    $Sq^{1}$ being replaced by the direct $x^{2} = 0$. A search for a wall on which the rung count is not
+    determined found none (argued, not filed): among lens spaces, their products with tori and projectivised
+    flat bundles, every pair with the same $x$, $\beta x$, $(\beta x)^{2}$ and $q_{1}$ and different bounds on
+    $k$ is separated by a cup power of a class $a$ with $2a = \beta x$; for instance $L^{31}(4)$ against
+    $L^{7}(4) \times T^{24}$, with $k \ge 8$ against $k \le 6$ by the stored bounds, is separated by $a^{4}$,
+    since classes pulled back from the smaller lens space keep $y^{4} = 0$. Conjectured on the lens family
+    only: $k$ depends on $(\Sigma, x)$ through the height of $a$ (there the order of $1 - \chi^{2}$ is a
+    function of $\mathrm{ht}(y) = n + 1$). So as numerical data ($\mathrm{ht}(x)$, the order of $\beta x$,
+    $(\beta x)^{2}$) the stored results already show that $k$ is not determined, while no counterexample to
+    determination by the integral ring data is in sight; the success clause is sharpened accordingly (Leon's
+    decision). On a definite side the exact count is an equivariant index (argued from the stored clauses
+    $k = e(\mathcal L)$ and the subbundle criterion): a line subbundle of the trivial bundle of rank $k$ is a
+    $\mathbb{Z}_{2}$-equivariant map from the double cover of the wall defined by $x$ to $S^{k-1}$ with the
+    antipodal action, so $k$ is one plus the least $j$ for which such a map to $S^{j}$ exists.
+
+    (10 November.) Three rungs fail on every side of the quarter-turn lens walls from dimension five. A
+    three-rung completion gives a plane bundle $N$ with $w_{1}(N) = x$, and where $H^{2}(\Sigma; \Z^{x}) = 0$ it
+    forces $\mathcal L \oplus \mathcal L$ to be stably trivial, as two rungs do; on $L^{2n+1}(4)$ the twisted
+    group vanishes (computed in the stored cell model, on the stored cellular background extended by local
+    coefficients, an extension stated there and not stored) and the doubled line is not stably trivial, by the
+    stored K-ring for $n \ge 3$ and, in dimension five, given the spin class $q_{1}$. So $k(\Sigma) \ge 4$ for
+    $n \ge 2$ with any physical signature, the physical types $(1, 2n+1)$ included
+    (\claimref{synthesis.three-rungs-do-not-complete-the-quarter-turn-lens-walls-on-any-side}). On the
+    $L^{5}(4)$ walls an explicit map into five components that is odd under the quarter turn, written in
+    $\Cl(6,0)$, gives $e(\mathcal L) \le 5$, so $4 \le k \le 5$ on every side (the lower bound given $q_{1}$);
+    blocks of such maps give $e(\mathcal L) \le \lceil 3(n+1)/2 \rceil$ on $L^{2n+1}(4)$
+    (\claimref{synthesis.definite-side-rung-count-on-the-quarter-turn-lens-wall-of-dimension-five}). On the
+    definite side of the $L^{5}(4)$ walls $k = 5$: there is no four-component map odd under the quarter turn, by
+    an exact cup-one computation in the stored cell model (on the sphere bundle whose sections are the odd maps,
+    the cup-one square of the fibre class is the pull-back of the top class $xu^{2}$, which no section allows),
+    given Steenrod's theorem that the cup-one square is a natural operation, imported as one Fact by Leon's
+    decision of 9 November
+    (\claimref{synthesis.imported-steenrod-cup-one-square-is-a-natural-cohomology-operation}, cited from memory,
+    primary texts not read), and the stated cellular backgrounds
+    (\claimref{synthesis.no-quarter-turn-odd-map-from-the-five-sphere-to-four-components}). The definite-side
+    result keeps a second route to the same lower bound, through Steenrod squares, Chern classes and Thom
+    spaces, conditional on those and not stored; nothing rests on it. On $L^{7}(4)$: $4 \le k \le 6$ on every
+    side and $5 \le k \le 6$ on the definite side; the value $6$ there is prior art (Stolz 1989, the level of
+    real projective spaces), known here from secondary sources only, not derived and not imported. The
+    equivariant-index attack item is done as a reduction (proved): on a definite side $k$ is the least number of
+    components of a map of the sphere that changes sign under the quarter turn. The same computation for the
+    group of order eight finds no obstruction, and from the orders four and eight only it is conjectured that
+    the secondary obstruction to four rungs on general walls is $x \cup \rho(a)^{2}$ for a class $a$ with $2a =
+    \beta x$, $\rho$ the reduction modulo $2$. These bounds replace the stored window $3 \le k \le 6$ on
+    $L^{5}(4)$ and $L^{7}(4)$. Both new rung-count results carry the tameness premise as an assumes edge (Leon's
+    decision of 9 November).
+    (18 November.) Conjecture 7.9 of the first paper is decided
+    (\claimref{synthesis.strict-completions-exist-exactly-when-the-signature-does-not-jump}) and, by Leon's
+    decision of that day, recorded as refuted as stated. For any continuous family, tame or not: a signature
+    jump obstructs every completion of one exterior signature (where it degenerates is not fixed by the
+    family); without a jump the doubling is such a completion; every completion that is nondegenerate
+    everywhere carries on its complement the opposite of the class of the family's eigenbundles relative to
+    the base (transfer); with one fixed exterior form there are further obstructions, of which the twisted
+    eigenline of $\begin{psmallmatrix} x & y \\ y & -x\end{psmallmatrix}$ around the origin is the first;
+    $x^{2}$, $\operatorname{diag}(x,-x)$ and $x^{2}+y^{2}$ complete with a fixed exterior form. The coarse
+    part of the wall class is therefore the integer signature jump, which for tame walls is the clock mismatch
+    $2$, and clause (c) of Conjecture \claimref{sheaf.wall-class} now refers to a refuted conjecture: its
+    rewording around the transfer clause is left with op.eigenbundle-class-of-degenerations. Nothing in that
+    result bears on the rung counts of tame walls asked for here.
+
+    (18 November, second pass.) The comparison left with op.eigenbundle-class-of-degenerations is made
+    (\claimref{synthesis.eigenbundle-class-of-a-corank-one-wall-is-the-dying-line}, proved). What it says of
+    tame walls: for a compact wall with a product collar under the hypotheses of the one-rung theorem, the class
+    of the cometric's eigenbundles relative across the collar is the dying line, with rank the signature jump
+    and isomorphism class $w_{1}(\mathcal L)$, exactly the information of $W(\Sigma)$ with $w(\Sigma)$ read as
+    the clock mismatch; every two-sided completion that is nondegenerate everywhere, with no condition along the
+    wall, carries the opposite on its exterior forms; and with $k$ rungs on the physical side that gives lower
+    bounds on the two-sided number of rungs of the same form as the stored ones ($w_{1}(\mathcal L)^{j} = 0$ for
+    $j \ge k$; for two rungs, $\mathcal L \oplus \mathcal L$ trivial after adding the negative eigenbundle of
+    the form induced on the wall). What it does not say: anything about the one-sided count $k(\Sigma)$ asked
+    for here (the one-sided necessity clause, the sufficiency clauses, the twisted-rung clause and the
+    lens-space counts do not follow from it, and no new rung count is obtained); whether the two-sided count
+    equals $k(\Sigma)$; the class relative to the whole base; naturality and conservation under wall induction,
+    clauses (b) and (c) of the conjecture. By Leon's decision of 18 November Conjecture
+    \claimref{sheaf.wall-class} is restated: in clause (a) the coarse part is the signature jump $(1,-1)$, whose
+    residue is the clock mismatch $2$, and clause (c) refers to the eigenbundle class of the transfer clause in
+    place of the refuted conjecture of the first paper. It stays conjectured; the comparison across the collar
+    is its proved part.
+
+    (24 November.) The order of $1 - \chi^{2}$ in the stored K-ring of $L^{2n+1}(4)$ is $2^{\lceil n/2 \rceil}$
+    for every $n$ (\claimref{synthesis.order-of-the-doubled-dying-line-on-quarter-turn-lens-walls-is-a-valuation-in-the-ring-of-the-quarter-turn}; proved): the question reduces to the divisibility of a power of
+    $2$ by a power of $J - 1$ in the ring $\Z[J]$ of the quarter turn, where $2 = J(J - 1)^{2}$. So the K-theory
+    bound is $k(\Sigma) \ge 1 + \lceil n/2 \rceil$ on every side for every $n$, in place of $1 + \lfloor n/2
+    \rfloor$ for all $n$ and the larger value computed for small $n$; it stays conditional on the lambda-
+    operations. For the $2^{a}$-th turn the same algebra gives the order $2^{\lceil 2n/2^{a} \rceil}$, the
+    consequence for rungs being conditional on the classical K-ring, which is not stored. A route examined and
+    closed: the spectral asymmetries of the lens spaces twisted by characters (classical formula, from memory;
+    an exact computation for $n \le 8$, not filed) give the same order and nothing beyond complex K-theory, and
+    a real refinement needs a spin structure, which $L^{5}(4)$ lacks; the spin class $q_{1}$ stays the input of
+    the two-rung and three-rung results in dimension five. The definite side on this family: the theorem of
+    Stolz (1989) on the level of real projective spaces under the quarter turn is imported as a Fact by Leon's
+    decision of 24 November (\claimref{synthesis.imported-stolz-level-of-real-projective-spaces-under-the-quarter-turn}; taken from its review and two later quotations,
+    the paper not read), and with the stored reduction it gives the rung count on a definite side of every
+    $L^{2n+1}(4)$ wall: $n + 2$ for $n \equiv 1, 7$, $n + 4$ for $n \equiv 5$ and $n + 3$ otherwise modulo $8$,
+    that is $3, 5, 6, 7, 9, 9, 9, 11$ for $n = 1, \dots, 8$ (\claimref{synthesis.definite-side-rung-count-on-every-quarter-turn-lens-wall-is-the-level}; proved given the import). It agrees
+    with the stored $3$ and $5$ and closes the stored window on $L^{7}(4)$ at $6$; that one new value lies in the
+    residue $n + 1 \equiv 4$ modulo $8$, where by the review the paper's general bounds differ, so it should be
+    read against the paper before anything is built on it. The stored explicit maps are optimal exactly for
+    $n = 1, 2, 3, 5$. What this does not settle: indefinite sides, where it is an upper bound only and the
+    windows on $L^{5}(4)$ and $L^{7}(4)$ stay $4 \le k \le 5$ and $4 \le k \le 6$; walls outside this family;
+    and the datum. On this family the count is decided by the residue of $n + 1$ modulo $8$, and no class of
+    the wall's cohomology or K-theory is identified that carries that residue, so the question of which
+    integral datum decides the definite side stays open in the form: name the invariant of $(\Sigma, \mathcal
+    L)$ whose value on the quarter-turn lens walls is the level.
+    (4 December 2026.) Tameness is no longer a premise: by Leon's decision of that day sheaf.tameness is a
+    definition (\claimref{sheaf.tameness}, version 2), so the rung-count and wall-class results that carried
+    it as an assumes edge now name it under about, and those of them with no other postulate hold given the
+    foundation only. The definition now fixes the counting convention: first order is counted in a named
+    defining function, and the determinant criterion needs the Gram entries smooth in that function
+    (\claimref{synthesis.kerr-ring-in-the-corank-one-profile-two-tame-annuli-joined-at-corank-two-faces} gives
+    a corank-two zero with a simple determinant zero when the entries are smooth only in its square root).
+
+    (9 December 2026.) The construction of the indefinite side of the $L(4,1)$ result is general: with $s(\mathcal
+    L)$ the least $k$ such that $\mathcal L \oplus B$ is stably trivial for some bundle $B$ of rank $k - 1$,
+    $s(\mathcal L) \le k(\Sigma) \le \max(s(\mathcal L), p, \lfloor\dim\Sigma/2\rfloor + 1)$ on a side with $p$
+    positive directions, so $k(\Sigma) = s(\mathcal L)$ when $p \le s(\mathcal L)$ and $\dim\Sigma < 2s(\mathcal
+    L)$, given the imported connectivity of Stiefel manifolds; the dividing datum is $p$ against $k$, not definite
+    against indefinite. On $L^{5}(4)$ and $L^{7}(4)$ four copies of the dying line are stably trivial, by an
+    explicit isomorphism (Clifford multiplication by the position vector between the even and odd halves of a left
+    ideal of $\Cl(2N,0)$, the quarter turn's rotor twisted by a right phase; $\underline\R^{6} \oplus 2\mathcal L
+    \cong \underline\R^{2} \oplus 6\mathcal L$ on $L^{5}(4)$, $\underline\R^{12} \oplus 4\mathcal L \cong
+    \underline\R^{8} \oplus 8\mathcal L$ on $L^{7}(4)$), so $k(\Sigma) = 4$ on every side with $p \le 4$: the
+    types $(1,5)$, $(2,4)$, $(3,3)$, $(4,2)$ and $(1,7)$, $(2,6)$, $(3,5)$, $(4,4)$, for tame walls with
+    cross-section exactly these lens spaces, the dying line the sign line, in the stored orientation and on the
+    stored background (G+); the lower bound is as stored, on $L^{5}(4)$ given the spin class (hypothesis (L2)) and
+    on $L^{7}(4)$ given the stored K-ring; on $L^{7}(4)$ with $p = 5$ the new upper bound gives $4 \le k \le 5$.
+    Against five, and six given the imported theorem of Stolz (the flagged residue), on the definite sides
+    (\claimref{synthesis.rung-count-on-sides-with-few-positive-directions-is-a-stable-invariant-of-the-dying-line}).
+    On these walls the count on sides with few positive directions is a function of the stable class of $\mathcal
+    L$ ($2(\mathcal L - 1) \neq 0$, stored; $4(\mathcal L - 1) = 0$, new), not of the cohomology ring data as
+    such. Open: the type $(5,1)$ on $L^{5}(4)$ (4 or 5), $p = 5$ on $L^{7}(4)$ (4 or 5), $p = 6, 7$ on $L^{7}(4)$
+    (4 to 6); the value 6 on the definite side of $L^{7}(4)$ is neither confirmed nor refuted (the paper again not
+    read). Argued, not filed: on $L^{7}(4)$ the Steenrod-square obstruction to a five-component odd map vanishes,
+    so the value 6 rests on the top-cell obstruction in $H^{7}(L^{7}(4); \pi_{6}(S^{4}))$ alone and a cup-two
+    computation in the cell model cannot decide it. The conjectured secondary obstruction $x \cup \rho(a)^{2}$ is
+    a statement about definite sides only: on $L^{5}(4)$ that class is not zero, yet four rungs complete every
+    side with $p \le 4$.
+
+    (22 December 2026.) How the count behaves when walls are combined was tested. The store has no product of tame
+    walls (the product of two degenerations has corank two where the walls cross), so the result is stated for the
+    product of wall data, the product of the cross-sections with the external tensor product of the dying lines,
+    and for any tame wall that carries such data, without asserting that one exists
+    (\claimref{synthesis.external-tensor-powers-of-a-dying-line-need-boundedly-many-rungs}). On definite sides the
+    count of a product is at least the larger of the two counts and at most their sum minus one; on the $N$-fold
+    powers of any wall datum it is bounded, on every side, by the dimension of a left ideal of $\Cl(0, e - 1)$, $e
+    = e(\mathcal L)$, whatever $N$ (proved). On powers of $\mathbb{RP}^{n}$, $n \le 8$, it is the next power of
+    two at or above $n + 1$ from two factors on, on every side, given the mod-2 Künneth formula, imported as a
+    Fact (\claimref{synthesis.imported-mod-two-kunneth-formula}, cited from memory, primary text not read). So the
+    limit of the normalised count $k(\Sigma^{N})/N$ is zero for every wall datum, and it is not a new invariant of
+    the kind this problem asks for. Not decided: subadditivity on sides that are not
+    definite, and the stable count on powers of the lens walls ($3$ or $4$ for $L(4,1)$ on definite sides). The
+    mathematics is classical bundle theory and transport-absent; no new rung count of a single wall is obtained,
+    and the problem is unchanged.
+
+    (30 December 2026.) The second exit of the success clause is met as written: a pair of walls with identical
+    ring data and different rung counts
+    (\claimref{synthesis.rung-count-depends-on-the-negative-eigenbundle-of-the-wall-form}). On $\Sigma = L(4,1)
+    \times S^{2}$, a wall of dimension five, two tame walls have the same cross-section, the same dying line
+    (the sign line of the lens space, $x \ne 0 = x^{2}$) and the same physical side, of signature $(4,2)$, hence
+    the same integral cohomology ring with $x$, the same classes $a$ with $2a = \beta x$ and the same side; one
+    has $k(\Sigma) = 2$ and the other $k(\Sigma) = 3$. That both are tame with the same data is proved. The
+    counts are proved given the imported connectivity of Stiefel manifolds and, for the second wall, the
+    imported Euler class (\claimref{synthesis.imported-euler-class-of-oriented-vector-bundles}), the stated
+    cellular background (G) and the K\"unneth formula, which is stated there and not stored. The walls differ in
+    the negative eigenbundle $N(\overline G)$ of the form induced on the wall: trivial on the first, and on the
+    second the eigenbundle of the position vector in codimension three. With two rungs, and $N(\overline G)$
+    orientable, a completion needs $e(N(\overline G)) \cup e(\mathcal L \oplus \mathcal L) = 0$; on the second
+    wall this class is the element of order two of $H^{4}(\Sigma; \Z) \cong \Z_{4}$.
+
+    What it means. The first exit cannot be met as posed: no function of the ring data and the signature gives
+    the rung count of every tame wall, and a datum of $N(\overline G)$ has to be added. The obstruction depends
+    on $N(\overline G)$ only through its top Stiefel-Whitney class (a reading that rests on two classical
+    identities cited from memory; on the pair it is computed), although the two bundles that two rungs compare
+    there become isomorphic once a trivial line is added. Whether the ring data together with $N(\overline G)$
+    determine $k(\Sigma)$ is open: the condition is necessary and is not shown to suffice. Not touched: walls of
+    dimension four, and definite sides, where $N(\overline G) = 0$. On sides with one positive direction, the
+    types $(1,d)$ of the stored physical examples, the class lies in a group that is zero. The two-sided and the
+    one-sided count agree on every tame wall of dimension at most five
+    (\claimref{synthesis.two-sided-rung-count-equals-the-one-sided-count-above-half-the-wall-dimension}). The
+    mathematics is classical bundle theory and transport-absent.
+
+    (30 December 2026.) Settled by Leon's decision of that day: the second exit of the success clause is met as
+    written, by the pair of walls on $L(4,1) \times S^{2}$ with rung counts $2$ and $3$
+    (\claimref{synthesis.rung-count-depends-on-the-negative-eigenbundle-of-the-wall-form}). What it rests on:
+    the count $2$ on the imported connectivity of Stiefel manifolds; the count $3$ on the imported Euler class
+    (\claimref{synthesis.imported-euler-class-of-oriented-vector-bundles}, whose statements were compared on 31
+    December 2026 with the pages of the book in a scanned copy, and agree), the stated cellular background (G)
+    and the K\"unneth formula, which is
+    stated in the result, is not stored and was read through a machine summary only. What follows: the first exit, a
+    function of the ring data and the signature, cannot be met as posed. What is not settled, and is not part of
+    the clause: whether the ring data together with the negative eigenbundle of the form induced on the wall
+    determine $k(\Sigma)$; walls of dimension four; which datum decides definite sides, where that eigenbundle
+    is zero; and the open windows on the lens walls. They are kept as follow-ups under attack.
+  attack:
+    - >-
+      Answered in the negative (9 November) on lens-space walls, given the
+      spin class $q_{1}$ or the lambda-operations of K-theory, the
+      cohomology rings and the K-ring being now stored
+      (\claimref{synthesis.cohomology-of-the-quarter-turn-lens-spaces-from-the-equivariant-cell-structure}):
+      $k(\Sigma) > \mathrm{ht}(w_{1}\mathcal L)$ on indefinite sides from
+      dimension five
+      (\claimref{synthesis.two-rungs-need-the-doubled-dying-line-stably-trivial}),
+      with unbounded excess
+      (\claimref{synthesis.lens-space-walls-need-more-rungs-than-the-mod-two-height}).
+      What remains of the item is the exact rung count on such walls,
+      between those lower bounds and $e(\mathcal L)$, and the ring datum
+      that decides it: $k$ as a function of the ring data of a class $a$
+      with $2a = \beta x$
+      (conjectured on the lens family: through the height of $a$), or a pair of walls with isomorphic data and
+      different $k$. (30 December 2026: such a pair is found, on $L(4,1) \times S^{2}$,
+      \claimref{synthesis.rung-count-depends-on-the-negative-eigenbundle-of-the-wall-form}; so on general walls
+      the ring data do not decide $k$. The exact count on the lens walls is not affected.)
+      (10 November: on the quarter-turn lens walls the lower bound is
+      four from dimension five, in dimension five given $q_{1}$,
+      \claimref{synthesis.three-rungs-do-not-complete-the-quarter-turn-lens-walls-on-any-side}.)
+    - >-
+      File the table for $\dim\Sigma \le 3$: import the classification of
+      bundles of rank at least three over three-complexes by $(w_{1}, w_{2})$
+      as a Fact and prove $k(\Sigma) = \mathrm{ht}(x)$ except on definite
+      sides with $x^{2} = 0 \neq \beta x$, where $k(\Sigma) = 3$. The
+      item needs that classification as a Fact; Leon decided on 9 November
+      that the lens-space inputs are derived in the store rather than
+      imported, and an import here would need a decision of the same kind.
+    - >-
+      Prove the general form of clause (c): that the graded Brauer class of
+      the Clifford sheaf's jump is $(-2 \bmod 8, 0, w_{1}(\mathcal L)^{2})$,
+      importing Donovan and Karoubi's description as a Fact.
+    - >-
+      Derive what remains of the lens-space inputs (restated 9 November,
+      second pass): the spin class $q_{1}$ generating
+      $H^{4}(B\mathrm{Spin}; \mathbb{Z})$, natural and stable, with
+      $2q_{1} = p_{1}$ and $p_{1} = e^{2}$ for oriented plane bundles (not
+      imported, by Leon's decision; the two-rung result is conditional on
+      it), and the lambda-operations of complex K-theory (the K-theory
+      result is conditional on them). The cohomology rings, the Bockstein,
+      the stable tangent class and, given the imported Atiyah-Hirzebruch
+      filtration, the K-ring are derived
+      (\claimref{synthesis.cohomology-of-the-quarter-turn-lens-spaces-from-the-equivariant-cell-structure});
+      the cellular background of that derivation (cellular cohomology, the
+      comparison theorem, obstruction classes) stays a stated hypothesis.
+    - >-
+      Done as a reduction (10 November): on a definite side the exact rung count is the least number of components
+      of a map of the sphere that changes sign under the quarter turn (proved,
+      \claimref{synthesis.definite-side-rung-count-on-the-quarter-turn-lens-wall-of-dimension-five}, clause (1)),
+      and on the $L^{5}(4)$ walls it is $5$ (the explicit five-component map; no four-component map, given the
+      imported Steenrod Fact,
+      \claimref{synthesis.no-quarter-turn-odd-map-from-the-five-sphere-to-four-components}). What remains (9
+      December 2026): the sides with five or more positive directions that are not definite (type $(5,1)$ on
+      $L^{5}(4)$, $4$ or $5$; $p = 5$ on $L^{7}(4)$, $4$ or $5$; $p = 6, 7$ on $L^{7}(4)$, $4$ to $6$), an
+      unstable comparison; the definite side of $L^{7}(4)$, $5$ or $6$ ($6$ given Stolz, imported, the paper not
+      read), which no Steenrod-square computation decides (argued); the conjectured secondary obstruction $x \cup
+      \rho(a)^{2}$ for $2a = \beta x$ on general walls (definite sides);
+      and the rung count as a function of the ring data in general (30 December 2026: there is no such function
+      on general walls, \claimref{synthesis.rung-count-depends-on-the-negative-eigenbundle-of-the-wall-form};
+      what is left is a function of the ring data with a datum of the negative eigenbundle of the induced form).
+    - >-
+      (30 December 2026.) Decided: the success clause is not restated with an added datum; it is met by its
+      second exit and the problem is settled. The items of this list that are not marked as answered are
+      follow-ups after that decision and not part of the clause.
+    - >-
+      (Added 30 December 2026.) Whether the ring data together with $N(\overline G)$ determine $k(\Sigma)$:
+      decide first whether the condition of
+      \claimref{synthesis.rung-count-depends-on-the-negative-eigenbundle-of-the-wall-form}, clause (2), is
+      sufficient for two rungs. Two test cases: walls of dimension four, which that result does not reach, and
+      the candidate walls on $L(4,1) \times S^{4}$ built from the eigenbundle of the position vector in
+      codimension five
+      (\claimref{synthesis.position-vector-eigenbundle-class-by-codimension-clock-and-pseudoscalar-trace}),
+      which are not decided.
+  success: >-
+    The exact rung count $k(\Sigma)$ of every tame wall of dimension at least
+    four as a function of the ring data of the wall: the integral cohomology
+    ring with $x = w_{1}(\mathcal L)$ and, where $x^{2} = 0$, a class $a$
+    with $2a = \beta x$ (defined up to 2-torsion), together with the
+    physical side's signature; or a pair of walls with isomorphic data and
+    different $k$.
+  entities:
+    - sheaf.wall-class
+    - transport.obstructions-are-moved-never-destroyed
+    - sheaf.conservation-degeneracy-absolute-form
+    - sheaf.one-sided-completion
+    - synthesis.wall-class-one-rung-obstruction
+    - synthesis.wall-rung-count-is-height-of-dying-line-class
+    - synthesis.lens-space-wall-rung-count-sees-the-integral-twist
+    - synthesis.imported-stiefel-connectivity-and-grassmannian-classification
+    - synthesis.two-rungs-need-the-doubled-dying-line-stably-trivial
+    - synthesis.lens-space-walls-need-more-rungs-than-the-mod-two-height
+    - synthesis.cohomology-of-the-quarter-turn-lens-spaces-from-the-equivariant-cell-structure
+    - synthesis.imported-atiyah-hirzebruch-filtration-of-complex-k-theory
+    - synthesis.three-rungs-do-not-complete-the-quarter-turn-lens-walls-on-any-side
+    - synthesis.definite-side-rung-count-on-the-quarter-turn-lens-wall-of-dimension-five
+    - synthesis.no-quarter-turn-odd-map-from-the-five-sphere-to-four-components
+    - synthesis.imported-steenrod-cup-one-square-is-a-natural-cohomology-operation
+    - synthesis.strict-completions-exist-exactly-when-the-signature-does-not-jump
+    - synthesis.eigenbundle-class-of-a-corank-one-wall-is-the-dying-line
+    - synthesis.order-of-the-doubled-dying-line-on-quarter-turn-lens-walls-is-a-valuation-in-the-ring-of-the-quarter-turn
+    - synthesis.definite-side-rung-count-on-every-quarter-turn-lens-wall-is-the-level
+    - synthesis.imported-stolz-level-of-real-projective-spaces-under-the-quarter-turn
+    - synthesis.rung-count-on-sides-with-few-positive-directions-is-a-stable-invariant-of-the-dying-line
+    - synthesis.rung-count-depends-on-the-negative-eigenbundle-of-the-wall-form
+    - synthesis.imported-euler-class-of-oriented-vector-bundles
+  added: "2026-10-22"
+# ---------------------------------------------------------------- one relation
+- id: op.outcome-selector-premises
+  title: "A selector of measurement outcomes on the tower: derive its premises, refute them, or show them independent"
+  area: one-relation
+  kind: research
+  difficulty: frontier
+  status: settled
+  source: "The review of the no-collapse result and the search for a mechanism, 12 November (four results, three independent reviews); Leon's direction of 13 November: the stance is that the stored content holds no mechanism, that one exists given premises, and that the premises are to be an open problem; settled 30 December 2026 by Leon's decision on the wording of the indifference premise"
+  statement: >-
+    The stored content holds no mechanism that selects one outcome of a measurement: of the candidates examined
+    none selects, and the examination is a survey, not a proof that none can exist. A selector can nevertheless be
+    written in the framework's own terms: read fresh rungs of the tower as the binary digits of a number and
+    declare the first outcome when that number is below the outcome's weight; for a typical string of rung values
+    this gives the weights of Premise (P) (\claimref{synthesis.infinite-strings-tail-classes-and-reading-rules-linear-and-not},
+    clauses (v) and (vi)). It rests on three premises that the store does not hold: (A) the occupation context is
+    the level of facts and one string of rung values is actual, typical for the uniform weight, read on fresh rungs
+    for each event, and independent of the system measured; (B) the rule is a law: the outcome is declared by the sign of a value in which the
+    system's own state enters; (C) rungs are read in an order ((A) is the Reading's premise of actuality; (B) and (C) together are its law).
+    Decide each premise: derive it from stored content,
+    refute it from stored content, or show it independent of the stored premises by two models. Settled 30
+    December 2026: the string, the allocation of rungs to events and the order of events are excluded by the
+    indifference premise, on the reading of its wording decided that day; an exclusion by a postulate, not by a
+    proof.
+  why: >-
+    The no-collapse result (\claimref{one-relation.record-chain-votes-measurement-without-collapse}) argues that a
+    selector would need unboundedly many fresh bits the framework does not have. The tower supplies unboundedly
+    many two-state systems, and whether their values are data is exactly what premise (A) asserts and what the
+    stored content leaves undecided. If the premises can be derived, the framework has a selector of outcomes with
+    the weights of (P) (the end of interference still resting on the recorded-sectors premise or the record
+    limit), and the conclusions of the no-collapse result (all branches occupied; no selector within the
+    framework) must be withdrawn; if they can be refuted, the no-collapse result gains an argument that
+    does not depend on its counting; if they are independent, the choice between the two accounts is a premise
+    and should be registered as one.
+  known: >-
+    On finite towers the completion forces no value on a new rung, strings of values are one orbit of sign changes,
+    and the one extension invariant under both sign changes of a new rung has weight $\tfrac12$
+    (\claimref{synthesis.state-of-a-new-rung-unique-symmetric-extension-is-the-half-weight}); integer states and
+    parity sectors are not selectors, nor is a deterministic law mapping strings of a fixed finite set of rungs to
+    strings with the string the only hidden datum, and the stored multi-mode descent ends
+    interference between records and selects nothing
+    (\claimref{synthesis.selector-candidates-on-the-tower-integer-states-parity-deterministic-laws}). On the
+    infinite tower, whether a string is a datum depends on the group: tail classes under changes on finitely many
+    rungs, three classes if rungs may be permuted, one orbit under sign changes of arbitrary sets of generators;
+    no single rung's value is constant on a class; a rule whose outcome is the value of an element cannot select
+    with odds that depend on the state, and a rule declaring the outcome by the sign of a value can
+    (\claimref{synthesis.infinite-strings-tail-classes-and-reading-rules-linear-and-not}). For a model coupling,
+    records of unbounded length give a limit state that is the mixture of the two branch states on every element
+    (proved), states that are disjoint in the completed algebra (argued from the imported Powers and Stormer
+    criterion), with the full interference present at every finite stage for an element reaching every record; in that limit the single premise that one outcome obtains with
+    probability its weight agrees with the value of every element, and is not a mechanism
+    (\claimref{synthesis.records-of-unbounded-length-on-the-tower-interference-factor-and-limit}). Bearing on premise
+    (A): the symmetric state of the infinite tower is disjoint from every string state (argued from an import),
+    and the store takes the occupation-diagonal algebra as the level of records only on a stated choice between
+    two assemblies. Against premise (A): the indifference premise in its stored wording forbids distinctions
+    nothing in the framework determines (\claimref{one-relation.imported-indifference-instrument}), and by
+    \claimref{synthesis.state-of-a-new-rung-unique-symmetric-extension-is-the-half-weight}(i) the completion
+    determines no rung value, so an actual string is on its face such a distinction; whether the moduli clause of
+    the same Fact admits a tail class as a datum is open. Against premise (C): the stored account has no clock on the tower and places the rungs beyond
+    the first away from the physical region (\claimref{tower.answers-iteration-question}). Against premise (B):
+    nothing stored beyond the indifference premise, whose clause on uncaused selections does not obviously apply
+    to a selection fixed by an actual string and the state; the question moves to (A). (B) is a law of the
+    pilot-wave kind.
+
+    (9 December 2026.) Bearing on premise (A)
+    (\claimref{synthesis.sharpness-on-an-atom-is-purity-stationary-resonances-the-symmetric-rung-and-records}): a
+    state sharp on an occupation atom gives one string of test values the value $1$, formally the condition that
+    premise (A) states for an actual string; but (A) asserts the string as a datum beside a state typical for the
+    uniform weight, not a state sharp on it, so the result does not decide (A). By the same result no state
+    invariant under both sign changes of a rung is sharp on an atom of a finite level containing it, while a rung
+    of weight $\tfrac12$ correlated with the rest can belong to a sharp state. Every state of (P) is a mixture of
+    atom functionals, not uniquely
+    (\claimref{synthesis.mixtures-of-sharp-states-and-what-conditioning-on-a-record-leaves-sharp}), and by Leon's
+    decision of 9 December the stored Born account gives the weights of every state as mixtures of squared norms,
+    so the weights of (P) that the selector reproduces do not presuppose a sharp state; conditioning on a record
+    leaves a state sharp if it was sharp or if the record is an atom, and a record held on part of the modes is
+    never an atom. Nothing here derives, refutes or shows independent (A), (B) or (C); the status is unchanged.
+
+    (30 December 2026.) Each premise was tested by models and against the stored requirements. Everything below
+    is under Premise (P), which is a hypothesis; none of the three premises is derived, and none is refuted as
+    worded.
+
+    Premise (A), an actual string
+    (\claimref{synthesis.outcome-selector-as-data-beside-the-state-two-models-and-the-state-of-later-rungs}). A
+    string, the rule, an allocation of rungs and the orders can be added beside any state whose later rungs are
+    in the symmetric extension, without changing the state or any value (proved). This is a conservative
+    extension and shows no more than that: premises that are conditions on the state and its dynamics, taken
+    together with the symmetric state of the later rungs where they allow it, neither prove nor refute that a
+    string is given. It is not conservative over those premises alone. The indifference premise, the one stored
+    premise that bears on these data and is not a condition on the state, lies outside the pair of models;
+    relative to it the question is undecided, and on its face its wording goes against a string. Nor does the
+    pair agree on every stored result: it differs on the vote's clause that all branches are occupied. On the
+    parts of (A): a condition on a floor fixes the weight of no later rung; the symmetric extension is the one
+    extension invariant under the later sign changes and gives every string the same weight, independently of
+    the system; and the stored rule has the frequencies of (P), to within $2^{-n}$ on $n$ rungs, exactly when
+    the strings read have the uniform weight, which other extensions also give (all proved). No stored
+    postulate, as read, fixes the state of the later rungs (argued, a survey). So (A) does not have its clause
+    met in full.
+
+    Premise (B), the sign rule
+    (\claimref{synthesis.reading-rules-with-the-sign-rules-weights-signed-permutations-and-rules-outside-them}).
+    Over one state and one string there is a second rule with the same frequencies and other outcomes, which
+    reads as its digits the class bits of the floors; so the stored rule is forced neither by those premises on
+    the state nor by an actual string with the weights of (P) (proved). Among rules linear in the rung tests
+    with those frequencies it is unique up to the order of the rungs and the exchange of on with off (proved).
+    Read event by event on an entangled pair, each party's record declared by its own weight, the rule gives $S
+    \le 2$ against the stored $\tfrac{14}{5}$, so that reading is excluded under (P) by Bell's theorem, which is
+    prior art
+    (\claimref{synthesis.outcome-selector-on-two-spacelike-records-order-dependence-and-the-datum-it-needs},
+    clause (iii)). (B) as worded is not refuted: the system can be the pair. Its clause is met relative to the
+    premises that are conditions on the state, and not relative to the indifference premise.
+
+    Premise (C), an order. As worded it is an order of reading rungs, and the pair of models covers it in the
+    same restricted sense: over one state and one string another order declares other outcomes. It belongs to
+    the stored rule and not to selection as such, since a rule that counts the rungs that are on needs no order
+    and has the weights in the limit (proved,
+    \claimref{synthesis.reading-rules-with-the-sign-rules-weights-signed-permutations-and-rules-outside-them}).
+    For several events on one state there is a further datum, the order of the events, since the thresholds must
+    be conditional on the records already declared if a repeated test is to repeat (proved,
+    \claimref{synthesis.outcome-selector-as-data-beside-the-state-two-models-and-the-state-of-later-rungs}). For
+    two commuting records on one entangled state
+    (\claimref{synthesis.outcome-selector-on-two-spacelike-records-order-dependence-and-the-datum-it-needs};
+    computed at the stored settings) every weight is the same in both orders on readings of unbounded length, to
+    within $2^{-n-1}$ on $n$ rungs, while the declared pair depends on the order on a set of strings of weight
+    $\tfrac{21}{50}$ or $\tfrac{12}{25}$ if each event has its own rungs, and between $\tfrac{1}{10}$ and
+    $\tfrac45$ on a shared sequence. No order of spacelike events is invariant under the restricted Lorentz
+    group, and ordering each event by its own frame fails (proved); one frame for all events would order them,
+    up to ties, and is a datum the store does not supply (a survey, argued). A rule covariant under the exchange
+    of the parties cannot read one shared sequence, and with distinct rungs for each event a covariant one
+    exists with no order of events (proved). The requirement that no signal pass outside the light cone is met
+    only if no record of the rungs an event reads is available to its party, before the event or after it.
+    Records that do not commute are not treated.
+
+    So the problem was narrowed to one question: does the indifference premise admit an actual string,
+    with its rule, its allocation of rungs and its orders, as data? That is a question about what the premise is
+    meant to say, and a decision, not a theorem. Transport-absent.
+
+    (30 December 2026, the decision.) Settled, by Leon's decision on what the indifference premise says
+    (\claimref{scrambling.indifference-structural-premise-series}): its parenthesis "(partitions, assignments,
+    orderings)" covers the data of a solution and not only constructions. An actual string of rung values, an
+    allocation of rungs to events and an order of events, which nothing in the framework determines, are
+    therefore excluded by it. Premise (A) falls, and with it the selector: the rule of (B) has no string to read
+    and the orders of (C) have nothing to order. The no-collapse stance of
+    \claimref{one-relation.record-chain-votes-measurement-without-collapse} is kept.
+
+    What was shown and what was not. The exclusion rests on a postulate and on a decision about its wording; it
+    is not a proof that no selector can exist, and a different reading of the postulate would leave (A) and the
+    orders as premises to be registered with their cost. Shown: relative to premises that are conditions on the
+    state and its dynamics, with the later rungs in the symmetric extension, the string, the rule and the orders
+    are a conservative extension, neither provable nor refutable, and they change no value
+    (\claimref{synthesis.outcome-selector-as-data-beside-the-state-two-models-and-the-state-of-later-rungs});
+    the sign rule is not forced by a string and the weights of (P)
+    (\claimref{synthesis.reading-rules-with-the-sign-rules-weights-signed-permutations-and-rules-outside-them});
+    and for two commuting records on one state the declared pair depends on the order of the events while the
+    weights do not, the event-by-event reading being excluded under (P) by Bell's theorem, which is prior art
+    (\claimref{synthesis.outcome-selector-on-two-spacelike-records-order-dependence-and-the-datum-it-needs}).
+    Not shown: a refutation of (B) or of an order of reading as worded; anything on three or more records, on
+    records that do not commute, or on the consistency of all stored postulates with the symmetric state of the
+    later rungs. Nothing observed bears on the choice, since the selector changes no weight. By the success clause a refutation of one premise closes the route; here (A) is refuted relative to the
+    indifference premise so read. The question decided was about these data; what the reading means for data the
+    store holds by premises of their own, such as the flag (\claimref{dark-matter.premise-flag-as-datum}), was
+    not asked.
+  attack:
+    - >-
+      Premise (A), the group. Decide which automorphisms of the infinite tower are symmetries of the construction:
+      those acting on finitely many rungs, those permuting rungs, or the product over all rungs of the step's sign
+      changes. State the criterion before computing. Under the last a string is a label and premise (A) cannot
+      hold as a statement with invariant meaning; under the first its tail class is a datum.
+    - >-
+      Premise (A), the context. Decide between the two assemblies of the pointwise levels (the choice left open in
+      \claimref{singularity.p-reduced-metric-level-reading-many}); if the sheaf assembly is forced, the
+      metric level is the joint-diagonal algebra by theorem, and the first half of (A) reduces to identifying the
+      metric level with the level of facts.
+    - >-
+      Premise (A), typicality and independence. Find a stored state-selection premise that fixes the state of the
+      rungs beyond the first, or prove none does; a string state is disjoint from the symmetric state,
+      so (A) is not a reading of the symmetric state and needs its own source. Answered in part (30 December
+      2026;
+      \claimref{synthesis.outcome-selector-as-data-beside-the-state-two-models-and-the-state-of-later-rungs}): a
+      premise that is a condition on a floor fixes the weight of no later rung, and a condition covariant under
+      the later sign changes that holds for exactly one extension holds for the symmetric one (proved); no
+      stored postulate, as read, fixes the state of the later rungs (argued). On the symmetric extension the
+      strings have the uniform weight and are independent of the system, and other extensions give the uniform
+      weight too. What was left, that a string is given at all, is excluded by the decision of 30 December 2026.
+    - >-
+      Premises (A) and (B) against indifference. Decide whether the indifference premise forbids an actual string
+      as a distinction nothing in the framework determines, or admits it as a datum under its moduli clause; and
+      whether it forbids a selection that is determined by an actual string and the system's state. Then either derive the sign rule from a stored structure (the natural
+      candidate is a guidance law on the occupation context)
+      or exhibit a second rule with the same weights, which would show the rule is not forced. Answered in part
+      (30 December 2026). The second rule is exhibited: a rule reading the class bits of the floors has the
+      frequencies of the stored rule and declares other outcomes, so the sign rule is not forced by an actual
+      string and the weights of (P)
+      (\claimref{synthesis.reading-rules-with-the-sign-rules-weights-signed-permutations-and-rules-outside-them},
+      clause (iii); proved). What remains is the question the problem is now narrowed to: whether the
+      indifference premise admits the string, with its rule, allocation and orders, as data. Its wording names
+      assignments and orderings among the distinctions a construction may not carry unless the framework
+      determines them; whether a registered datum is an exception, as the sign of the flag is, was the maintainer's decision.
+      Decided (30 December 2026): the wording covers the data of a solution and excludes the string, the
+      allocation and the order of events.
+    - >-
+      Premise (C). Decide whether any stored structure orders the rungs in a way an event could use (the wall
+      sequence of the stored account is one ordering);
+      if none does, (C) is independent and must be a premise. Answered in part (30 December 2026). An order of
+      reading is not needed for selection as such: a counting rule has the weights in the limit without one
+      (\claimref{synthesis.reading-rules-with-the-sign-rules-weights-signed-permutations-and-rules-outside-them});
+      it belongs to the stored rule, and premises that are conditions on the state do not imply it
+      (\claimref{synthesis.outcome-selector-as-data-beside-the-state-two-models-and-the-state-of-later-rungs}).
+      The order of events is a different datum, treated for two commuting records on one state at spacelike
+      separation: the declared pair depends on it and the weights do not, and the survey finds no stored
+      structure that supplies it for all events
+      (\claimref{synthesis.outcome-selector-on-two-spacelike-records-order-dependence-and-the-datum-it-needs}).
+      What remains: an order of reading, or of events, relative to the indifference premise; and three or more
+      events with mixed causal relations, where an order extending the causal one is needed.
+    - >-
+      Independence, if no premise is derived or refuted: two models of the stored premises,
+      one in which a string is actual and the rule holds and one with no actual string, agreeing on every stored
+      result. Done on a stated scope (30 December 2026;
+      \claimref{synthesis.outcome-selector-as-data-beside-the-state-two-models-and-the-state-of-later-rungs}):
+      the two models have the same state and dynamics, so they agree on every stored result that is a function
+      of these, the later rungs being in the symmetric extension. They do not agree on every stored result: the
+      vote's clause that all branches are occupied separates them, and the indifference premise lies outside the
+      pair. That the stored postulates taken together allow the symmetric state of the later rungs is argued,
+      not shown. What remains: that consistency, and the indifference premise.
+    - >-
+      Consequences either way for \claimref{one-relation.record-chain-votes-measurement-without-collapse}: its
+      counting argument speaks of two numbers and one bit, which no longer matches the registered free inputs, and
+      it counts data items, not information; restate it once the premises are decided. Follow-up after the decision of 30 December 2026: its text still
+      says that the indifference premise's clause on moduli may admit the string and that deciding the premises
+      is an open problem.
+  success: >-
+    For each of (A), (B), (C): a derivation from stored content with its premises named, or a refutation from
+    stored content, or a pair of models showing independence. A derivation of all three gives the framework a
+    selector and refutes the vote's conclusion that all branches are occupied; whether it touches the registered
+    stance on objective-collapse signatures depends on whether the rule has a signature, which is not examined. A refutation of any one closes this route and
+    leaves the no-collapse stance with the candidates examined as its support. Independence of all three makes
+    the choice a premise of the series, to be registered with its cost.
+  entities:
+    - one-relation.record-chain-votes-measurement-without-collapse
+    - one-relation.imported-indifference-instrument
+    - scrambling.indifference-structural-premise-series
+    - synthesis.state-of-a-new-rung-unique-symmetric-extension-is-the-half-weight
+    - synthesis.selector-candidates-on-the-tower-integer-states-parity-deterministic-laws
+    - synthesis.records-of-unbounded-length-on-the-tower-interference-factor-and-limit
+    - synthesis.infinite-strings-tail-classes-and-reading-rules-linear-and-not
+    - tower.answers-iteration-question
+    - singularity.p-reduced-metric-level-reading-many
+    - synthesis.mixtures-of-sharp-states-and-what-conditioning-on-a-record-leaves-sharp
+    - synthesis.sharpness-on-an-atom-is-purity-stationary-resonances-the-symmetric-rung-and-records
+    - synthesis.outcome-selector-as-data-beside-the-state-two-models-and-the-state-of-later-rungs
+    - synthesis.reading-rules-with-the-sign-rules-weights-signed-permutations-and-rules-outside-them
+    - synthesis.outcome-selector-on-two-spacelike-records-order-dependence-and-the-datum-it-needs
+  added: '2026-11-13'
+# ---------------------------------------------------------------- quantum fields
+- id: op.curvature-coupling-across-subjects
+  title: "The scalars' curvature coupling: one datum under three results, or three fields"
+  area: quantum-fields
+  kind: research
+  difficulty: substantial
+  status: settled
+  source: "The capacity and induced-gravity result and the cross-subject review of 9 November; Leon's decision of 9 November to register the question; the curvature-coupling result accepted 10 November and Leon's decisions of 9 November (the gauge parameter fixed at one by clause K1 of the Krein premise; the tree-level value 0 as the stored reading for the rung doublets); the heating-coefficients result accepted 18 November; the one-loop running result of 30 December 2026 and Leon's decisions of 30 December 2026 (the problem settled by the last exit of its success clause; the conformal point as the stored reading of the doublets' four curvature couplings, in place of the tree reading)"
+  statement: >-
+    The curvature coupling $\xi_{R}$ of a scalar field enters three stored results in three subjects: the
+    induced quadratic (Sakharov) coefficient, $B = 16n_{g} - 48 + N_{S}(1 - 6\xi_{R})$ minimal-scalar units for
+    twelve vectors at gauge parameter one, $N_{S}$ real scalar components and $n_{g}$ generations; the fit of
+    the primordial tilt on a Kasner approach, which needs $\xi_{R}$ in a narrow window near $1.5$; and the
+    doublets of the rung field. Restated 10 November: these are three objects and not one datum. Settled 30
+    December 2026 by the last exit of the success clause. The attachment's helicity-zero module has $\xi_{R} =
+    \tfrac16$, forced by its spectrum. The rung field's doublets have four invariant couplings; their departure
+    from the conformal point runs at one loop by a linear system that keeps the conformal point whatever the couplings are, and no other
+    point with that property (derived, under three named hypotheses), and by Leon's decision of 30 December 2026 the stored reading of
+    the four is the conformal point, in place of the tree-level value $0$. The scalar of the tilt fit is no
+    stored field. Not claimed: the doublets' couplings beyond one loop, a derivation of the adopted reading, and
+    which field, if any, is the scalar of the tilt fit.
+  why: >-
+    Each use, read alone, treats $\xi_{R}$ as free. If it is one datum, the
+    uses constrain each other and at least one of the stored readings (the
+    cancellation at three generations, the fitted tilt, a positive induced
+    Newton coupling) has to give way; if they are different fields, the
+    store should say which scalar each result is about.
+  known: >-
+    Stored weights: one per Weyl field, $1 - 6\xi_{R}$ per real scalar and
+    $\alpha - 5$ per gauge vector under the heat-kernel cut-off, $-4$ at the
+    Gupta-Bleuler value $\alpha = 1$
+    (\claimref{synthesis.series-content-induces-a-newton-coupling-only-through-an-unfixed-cut-off},
+    \claimref{synthesis.krein-quartet-drops-from-the-induced-einstein-hilbert-coefficient-only-under-a-regulator-that-treats-it-alike}).
+    With the eight real components of the two doublets
+    (\claimref{synthesis.linear-rung-field-has-a-neutral-normal-pair-in-the-scalon-sum})
+    the coefficient vanishes at $\xi_{R} = \tfrac16 + \tfrac{n_{g} - 3}{3}$:
+    at three generations exactly at conformal coupling, at two for
+    $\xi_{R} = -\tfrac16$, at four for $\xi_{R} = \tfrac12$
+    (\claimref{synthesis.capacity-and-sakharov-readings-leave-the-generation-number-free}).
+    The stored cancellation at three generations is stated for conformal
+    scalars, a property of the attachment modules and not of the rung
+    field's action
+    (\claimref{synthesis.attachment-modules-give-sakharov-weights-cancelling-at-three-separate-generations}),
+    and the stored matching of the induced coupling to Newton's constant
+    needs $B > 0$. The red tilt on a Kasner approach is reached by a
+    curvature-coupled scalar only for $\xi_{R} \in [1.5225, 1.5481]$, a
+    fitted value
+    (\claimref{synthesis.kasner-approach-coupled-modes-reach-measured-tilt-only-by-a-fitted-curvature-coupling});
+    at tree level the stored actions give $\xi_{R} = 0$, or $-w/6$ from the
+    mass-weight dictionary, and do not reach the window
+    (\claimref{synthesis.tree-level-curvature-couplings-stay-blue-at-the-isotropic-kasner-point}).
+    Arithmetic on the stored formulas, not a stored result: if the tilt's
+    scalar were the doublets at the fitted coupling, $B$ at three generations
+    would be about $-65$ to $-66$, and the zero of $B$ would sit between
+    seven and eight generations, at no integer. No stored result identifies
+    the scalar of the tilt fit with the rung field, and none derives
+    $\xi_{R}$ for the rung field.
+
+    (10 November.) The three appearances are three objects
+    (\claimref{synthesis.no-single-curvature-coupling-serves-the-sakharov-zero-and-the-kasner-tilt}). The
+    attachment's helicity-zero module has $\xi_{R} = \tfrac16$ forced by its spectrum on the three-sphere
+    (classical; proved given the two stored spectra), so the cancellation at three generations is a property of
+    the attachment modules and not of the content. The rung field's doublets have $\xi_{R} = 0$ at tree level,
+    and by Leon's decision of 9 November that is the stored reading of their coupling, so on the content $B = 8$
+    at gauge parameter one (now stated in
+    \claimref{synthesis.attachment-modules-give-sakharov-weights-cancelling-at-three-separate-generations},
+    version 4). The scalar of the tilt fit is no stored field. The gauge parameter is one: by Leon's decision it
+    is fixed by clause (K1) of the Krein premise for every statement about $B$
+    (\claimref{synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields}), and the zeros of $B$ in
+    the gauge parameter are not admissible
+    (\claimref{synthesis.capacity-and-sakharov-readings-leave-the-generation-number-free}, version 2). At gauge
+    parameter one no single coupling of the doublets gives the Sakharov zero and the measured tilt: a vanishing
+    coefficient with $n_{h}$ doublets gives the index $3 - \sqrt{1 + 4(n_{g} - 3)/n_{h}}$, which meets the
+    three-sigma window at no integer $n_{g}$ for $n_{h} \le 13$, and over the tilt window the coefficient is
+    negative, which excludes the matching to Newton's constant. Outside the premise, with the gauge parameter
+    free under the heat-kernel cut-off, the zero and the tilt are met together at $\alpha = \tfrac13 +
+    4\xi_{R}$, between $6.42$ and $6.53$; this is recorded as the counter-statement. The two figures given above
+    as arithmetic not yet stored are confirmed on review: at three generations $B$ lies between $-66.31$ and
+    $-65.08$ over the tilt window, and the zero of $B$ sits at $7.07$ to $7.14$ generations, at no integer. That
+    the three stored statements are about different fields is a reading of their texts (argued).
+
+    (18 November.) The heating of the dark towers
+    (\claimref{synthesis.heating-coefficients-across-curvature-couplings-and-on-the-chains-bath}). The scalar
+    channels of the stored production rate carry $\tau = (1 - 6\xi_{R})^{2}$, and the couplings enter a summed
+    coefficient only through the product of the trace sums of the bath and of the produced content (proved);
+    vectors and fermions are blind to them. The heating does not constrain the open datum (computed). For the
+    Standard Model's bath and a copy of its content the two stored readings, $0$ and $\tfrac16$, differ by
+    $0.11$ percent in the coefficient and move no stated figure. The tilt window's coupling on every doublet
+    would raise the coefficient about sixfold and leave the four-content clause of the stored Pati-Salam
+    exclusion (\claimref{synthesis.seeding-remainder-excludes-perturbative-pati-salam}) undecided, the crossing
+    of its threshold lying inside the window while at central inputs the threshold is not reached; that case is
+    the one-field reading, which the result of 10 November excludes on other grounds. On the bath of the stored
+    chain between the intermediate and unification scales ($188$ real scalars, $48$ Weyl fields and $21$ vectors
+    under Hypothesis (S)) the bath enters twice, in the coefficient and in the threshold through the expansion
+    rate and the entropy, and the margins of the stored exclusion rise, from above $2.2$ and $1.5$ to about
+    $2.83$ and $1.96$. So the stored exclusion, computed with the Standard Model's bath, is conservative on its
+    own chain, and the curvature couplings of the chain's scalars do not decide it at either stored assignment,
+    $0$ or $\tfrac16$, even for four copies of the chain's own content, a case constructed in that result. Not
+    treated: the tilt window's coupling on the chain's scalars. The chain's scalars above the intermediate scale
+    have no stored coupling.
+    (4 December 2026, on the gauge parameter.) The statements above that the gauge parameter is fixed at one by
+    clause (K1) of the Krein premise are to be read as a convention. With the split of the premise (version 4)
+    clause (K1) is the free one-quantum form, which covariance and the photon's energy force only up to a shear
+    along the momentum; the parameter of that shear is not identified with the gauge parameter of the covariant
+    gauges, and neither covariance nor positivity of the physical space fixes the gauge parameter
+    (\claimref{synthesis.free-krein-form-and-ghost-pair-forced-by-covariance-gauge-exactness-and-photon-energy},
+    \claimref{synthesis.positive-physical-space-is-a-rank-condition-kept-by-formal-deformations-and-lost-at-rank-drops}).
+    Gauge parameter one is kept as a stated convention of the description, and the weight $-4$ per gauge vector
+    is the value at that convention. The zeros of $B$ in the gauge parameter stay inadmissible, for the reason
+    that they depend on a convention, not because clause (K1) forces the parameter. No number in this record
+    changes.
+
+    (9 December 2026.) The rung field's coupling is not one number. For the linear rung field the quadratic forms
+    invariant under the stored weak and hypercharge rotations of the two doublets are four, $\mathsf{N}$, $m$,
+    $\operatorname{Re}Q$ and $\operatorname{Im}Q$, so the field has four invariant curvature couplings, $F =
+    2(\xi_{N}\mathsf{N} + \xi_{m}m + \xi_{8}\operatorname{Re}Q + \xi_{9}\operatorname{Im}Q)$ (proved,
+    \claimref{synthesis.curvature-couplings-of-the-linear-rung-field-and-the-normal-pair-mixed-with-the-first-order-field},
+    clause (i)); the stored $\xi_{R}$, a multiple of $\mathsf{N}$, is the restriction $\xi_{m} = \xi_{8} = \xi_{9}
+    = 0$, which no stored premise imposes, and the tree-level reading $\xi_{R} = 0$ of 9 November is to be read as
+    all four zero. The couplings to $\operatorname{Re}Q$ and $\operatorname{Im}Q$ mix the normal pair with the
+    first-order gravitational field (bearing on op.einstein-from-the-field-theory, where the clause on the stored
+    content is now that the curvature-coupling vector lies in the range of the mass matrix). The forms $m$,
+    $\operatorname{Re}Q$ and $\operatorname{Im}Q$ have trace zero on the eight components, so the stored trace
+    weights of the induced coefficient and of the heating, which are sums over components, see the coupling to
+    $\mathsf{N}$ alone (argued, not computed in a stored result); no number in this record changes.
+
+    (30 December 2026.) The doublets' coupling beyond tree level, at one loop, as a running
+    (\claimref{synthesis.one-loop-running-of-the-four-curvature-couplings-of-the-linear-rung-field-about-the-conformal-point}).
+    It is conditional on three named hypotheses: (L) the stored one-loop formula on the flat field; (A) the
+    action whose loops are computed, gauge-fixed at gauge parameter one with its ghosts; (Z) the one-loop
+    logarithm is a local covariant term, read on the Einstein static field. Given these, the departure $X =
+    (\xi_{N} - \tfrac16, \xi_{m}, \xi_{8}, \xi_{9})$ of the four couplings of the linear rung field from the
+    conformal point obeys $16\pi^{2}\,dX/d\ln\mu = \mathbf{L}X$, with $\mathbf{L}$ symmetric and linear in the
+    quartics, $g^{2}$, $g'^{2}$ and the family couplings (proved given (L), (A), (Z)). So the conformal point is
+    fixed at one loop, for the scalar, Weyl and gauge loops together; for the gauge and the Weyl loop only when
+    the logarithm of the kinetic term is taken with the static one. The tree reading, all four couplings zero, which was the stored reading until the decision recorded below,
+    is not kept by the flow: it can hold at one scale only. From it $\xi_{8} +
+    I_{4}\xi_{9}$ runs, on the stored branch $k_{4} = \dots = k_{7} = 0$, with slope $-4\bar{y}\tilde{y}$ in the
+    same units, so the couplings to $\operatorname{Re}Q$ and $\operatorname{Im}Q$ are generated when both family
+    couplings are present; there the plane $\xi_{8} = \xi_{9} = 0$ is kept by the flow only if one family
+    coupling vanishes (proved given the system). The running determines no value of the couplings at any scale; the stored reading is adopted by decision
+    (below).
+
+    The tilt window. A criterion under which the departure of $\xi_{N}$ keeps its sign is proved. That its
+    hypothesis holds along the flow is computed only, by a numerical integration that is not certified, and only
+    on the branch with the quartics at the D-term point at $m_{t}$: there, with the tree reading imposed at
+    $m_{t}$ or at $6 \times 10^{14}$ GeV, $\xi_{N}$ stays within $0.035$ of zero over the whole range between
+    them, and the window near $1.5$ is not reached (computed). On the stored transmutation branch the quartics
+    become strong within a few TeV and nothing is concluded above that. The range lies below the descent, while
+    the stage of the tilt fit lies before it and rests on a hypothesis retired as a premise on 28 December 2026,
+    so this is no statement about that stage. The last exit of the success clause is met at one loop,
+    conditionally and as a running, not as a value; the first two exits, about the scalar of the tilt fit, are
+    not met. The status was not changed in the first pass of 30 December; it is settled by the decision recorded below. The argument is transport-absent: it is standard renormalisation, and
+    the one-doublet limit agrees with the published form.
+
+    (30 December 2026, settled.) By Leon's decision of 30 December 2026 the problem is settled by the last exit
+    of its success clause, a derivation of the curvature coupling of the rung field's doublets beyond tree
+    level. What that derivation is: at one loop, and under three named hypotheses, (L) the stored one-loop
+    formula on the flat field, (A) the gauge-fixed action at gauge parameter one, (Z) the one-loop logarithm
+    read as a local term on the Einstein static field, the departure $X$ of the four couplings from the
+    conformal point obeys $16\pi^{2}\,dX/d\ln\mu = \mathbf{L}X$
+    (\claimref{synthesis.one-loop-running-of-the-four-curvature-couplings-of-the-linear-rung-field-about-the-conformal-point}).
+    It is a running and not a value: it keeps the conformal point whatever the quartics, the gauge couplings and
+    the family couplings are, and determines no coupling at any scale. The
+    reading adopted. By a second decision of the same day the stored reading of the four couplings is the
+    conformal point, $\xi_{N} = \tfrac16$, $\xi_{m} = \xi_{8} = \xi_{9} = 0$, in place of the tree reading
+    (decision of 9 November; all four zero, 9 December), on the ground that it is the one point the one-loop
+    flow keeps whatever the quartics, the gauge couplings and the family couplings are
+    (\claimref{synthesis.curvature-couplings-of-the-linear-rung-field-and-the-normal-pair-mixed-with-the-first-order-field},
+    version 2, clause (vii) and its paragraph on the stored reading). It is a reading adopted by decision, not a
+    derivation: the stored actions have no curvature term. What follows on the stored content at the adopted
+    reading, each stated in the result named. The induced coefficient is $B = 16(n_{g} - 3)$ at gauge parameter
+    one, zero at three generations, where it was $8$: the cancellation at three generations holds for the
+    content as for the attachment modules
+    (\claimref{synthesis.attachment-modules-give-sakharov-weights-cancelling-at-three-separate-generations},
+    version 5; \claimref{synthesis.capacity-and-sakharov-readings-leave-the-generation-number-free}, version 3;
+    a sum of $1 - 6\xi$ over the eight components is $8(1 - 6\xi_{N})$, proved in clause (vii) of the
+    four-couplings result). No cut-off matches Newton's constant on the weak-scale content, whose induced $1/G$
+    is negative at that order and below $10^{-31}M_{P}^{2}$
+    (\claimref{synthesis.series-content-induces-a-newton-coupling-only-through-an-unfixed-cut-off}, clause
+    (iii)(a)). Two stored results that used the matching are restated for it: the cut-off of the
+    bound-on-derivatives result is no longer supplied by the content, and at the conformal point its naturalness
+    hypothesis leaves no curvature-squared constant, so its bound on that constant is $0$ and not $0.1$
+    (\claimref{synthesis.bound-on-derivatives-as-a-low-energy-statement-first-order-family-and-its-logarithms},
+    version 2); and the item of the result on the D-term level that the induced coupling matches $G$ now holds
+    where the induced coefficient is positive only (\claimref{synthesis.d-term-level-free-at-fixed-n}, version
+    2). The couplings to $\operatorname{Re}Q$ and $\operatorname{Im}Q$ are zero and are not generated, so
+    the linear rung field's model of op.einstein-from-the-field-theory is absent at the stored reading. The
+    doublets' Kasner index is $2$ and the tilt window is not reached, at every scale at which the one-loop flow
+    is defined. The doublets lie inside hypothesis (A) of the trace-anomaly theorem, and on the
+    curvature-squared stage the radiation field begins between $2.0$ and $4.5 \times 10^{8}$ GeV, below the cap
+    of Premise (R), on a rate bracket that is not derived
+    (\claimref{synthesis.end-of-the-curvature-squared-stage-for-the-stored-content-and-premise-r}, version 2).
+    The stored heating coefficient $0.5679$, computed at zero couplings, is high by $0.11$ percent, and the
+    stored mean energies per event read $7.890\,T$ for a produced scalar and for a copy of the bath's content,
+    in place of $7.873\,T$ and $7.889\,T$
+    (\claimref{synthesis.heating-coefficients-across-curvature-couplings-and-on-the-chains-bath}, version 2).
+    What is not claimed: the value of the couplings beyond one loop, where the conformal point is not known to
+    stay fixed; a derivation of the adopted reading from the series' structure; and the scalar of the tilt fit,
+    which is no stored field (the first two exits of the success clause are not met; the question of a coupling
+    in the window stays with op.descent-state-and-spectrum). The decisions of 9 November (the tree-level value
+    as the stored reading; $B = 8$ on the content) and of 20 December 2026 (the tension with hypothesis (A)
+    recorded, neither reading changed) are replaced by the decision of 30 December.
+  attack:
+    - >-
+      Answered in part (10 November;
+      \claimref{synthesis.no-single-curvature-coupling-serves-the-sakharov-zero-and-the-kasner-tilt}): the three
+      uses are three objects, and at gauge parameter one the reading of them as one coupling of the doublets is
+      excluded. What remains of the item: identify the curvature-coupled scalar of the Kasner tilt fit (its
+      weights and its place before the descent) among the series' fields, or show that no stored field can be
+      it.
+    - >-
+      Done (10 November): the induced coefficient over the tilt window on the stored content is between $-66.31$
+      and $-65.08$ at gauge parameter one; with the gauge parameter free under the heat-kernel cut-off the zero
+      and the tilt are met together at a gauge parameter between $6.42$ and $6.53$, a case outside the Krein
+      premise. The stored readings that survive: the cancellation at three generations as a property of the
+      attachment modules, and $B = 8$ on the content.
+      (30 December 2026.) The second of these readings is replaced: by Leon's decision of that date the stored
+      reading is the conformal point, at which $B = 0$ on the content, and the cancellation at three generations
+      holds for the content as for the attachment modules.
+    - >-
+      Answered in part (10 November): the conformal coupling is forced on the attachment's module only; the
+      tree-level value $0$ is the stored reading for the rung field's doublets; the gauge is fixed at parameter
+      one by clause (K1).
+      What remained, the doublets' coupling beyond tree level and its running, is answered at one loop (30
+      December 2026;
+      \claimref{synthesis.one-loop-running-of-the-four-curvature-couplings-of-the-linear-rung-field-about-the-conformal-point}),
+      conditional on its hypotheses (L), (A), (Z): the one-loop form, linear in the departure from the conformal
+      value, is derived as a system for the four couplings. Decided 30 December 2026: the tree reading is not given a scale; it is replaced as the stored reading by
+      the conformal point, the one point the flow keeps. Not claimed: anything beyond one loop.
+      (9
+      December 2026.) For the linear rung field the coupling is four numbers;
+      the running of $\xi_{8} + I_{4}\xi_{9}$ through the same family form that makes the odd quartics run was
+      argued there and is derived since 30 December 2026 (clause (vi) of the result just named, under the same
+      hypotheses).
+    - >-
+      (Added 30 December 2026.) A certified enclosure of the one-loop flow on the branch with the quartics at
+      the D-term point at $m_{t}$. The criterion of
+      \claimref{synthesis.one-loop-running-of-the-four-curvature-couplings-of-the-linear-rung-field-about-the-conformal-point},
+      clause (vii), is proved and the integral it needs is about $0.01$ against a bound of $1$, but that value
+      comes from a floating-point integration; an interval enclosure would turn the statement that the tilt
+      window is not reached on that branch into a theorem given (L), (A), (Z). On the transmutation branch no
+      one-loop flow reaches the ceiling, so nothing of the kind is available there.
+      (30 December 2026, after the decision.) At the adopted reading the departure is zero at every scale and
+      the window is not reached, with no integration. The enclosure would only sharpen what the flow does to the
+      tree reading, which the store no longer holds; closed as not needed.
+  success: >-
+    Settled 30 December 2026 by its third exit: the curvature coupling of the rung field's doublets beyond tree
+    level is derived at one loop, as a running about the conformal point, under the hypotheses (L), (A), (Z),
+    and the conformal point is the stored reading by decision. As posed: an identification, from stored
+    premises, of the scalar of the tilt fit, or a proof that no stored field can be it; or a derivation of the
+    curvature coupling of the rung field's doublets beyond tree level. The first two exits are not met.
+  entities:
+    - synthesis.series-content-induces-a-newton-coupling-only-through-an-unfixed-cut-off
+    - synthesis.krein-quartet-drops-from-the-induced-einstein-hilbert-coefficient-only-under-a-regulator-that-treats-it-alike
+    - synthesis.attachment-modules-give-sakharov-weights-cancelling-at-three-separate-generations
+    - synthesis.capacity-and-sakharov-readings-leave-the-generation-number-free
+    - synthesis.kasner-approach-coupled-modes-reach-measured-tilt-only-by-a-fitted-curvature-coupling
+    - synthesis.tree-level-curvature-couplings-stay-blue-at-the-isotropic-kasner-point
+    - synthesis.linear-rung-field-has-a-neutral-normal-pair-in-the-scalon-sum
+    - synthesis.no-single-curvature-coupling-serves-the-sakharov-zero-and-the-kasner-tilt
+    - synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields
+    - synthesis.heating-coefficients-across-curvature-couplings-and-on-the-chains-bath
+    - synthesis.curvature-couplings-of-the-linear-rung-field-and-the-normal-pair-mixed-with-the-first-order-field
+    - synthesis.one-loop-running-of-the-four-curvature-couplings-of-the-linear-rung-field-about-the-conformal-point
+    - synthesis.end-of-the-curvature-squared-stage-for-the-stored-content-and-premise-r
+  added: "2026-11-09"

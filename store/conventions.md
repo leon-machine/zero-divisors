@@ -15,6 +15,9 @@ conventions of notation and of the imaginary units that the texts assume.
   with `imported_from`), `conjectured`, `refuted` (with `refuted_by`),
   `postulate` (taken as given: the series' hypotheses and premises).
   Predictions: `live`, `confirmed`, `killed`. Objects: `defined`.
+- **Standard calculus in a proof.** A proved result may use a standard theorem of calculus that the store
+  does not hold as an entry, for example Stokes' theorem, when its formal statement names it (Leon's
+  decision, 30 December 2026). Anything beyond standard calculus needs a stored Fact or a named hypothesis.
 - **Logical links.** A derivation lists `uses` (results it relies on) and
   `assumes` (postulates it takes as given). `about` points at definitions.
   Pinned links (`equivalent_to`, `contradicts`, `supports`, `tests`, `kills`,

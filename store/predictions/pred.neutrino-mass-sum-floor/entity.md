@@ -1,7 +1,7 @@
 ---
 id: pred.neutrino-mass-sum-floor
 kind: prediction
-version: 4
+version: 5
 title: Neutrino mass sum at the oscillation floor
 status: live
 subject: neutrinos
@@ -27,7 +27,18 @@ credit:
   role: 'restatement at the maintainers decision: the kill condition names its prior and a statistic; one dated observation'
   version: 4
   source: 'maintainer pass 2026-12-28 (assumption audit)'
+- name: Leon Butler
+  role: 'direction and decision: Premise (H) restated as the choice of a region of the real texture with no 120'
+  version: 5
+  source: 'decision of 30 December 2026'
+- name: Claude Fable 5.2
+  role: 'drafting: what the prediction says under the restated premise, with the kill condition unchanged'
+  version: 5
+  source: 'maintainer pass 2026-12-30 (decisions of 30 December 2026)'
 amendments:
+- version: 5
+  kind: restatement
+  defect: 'the prediction was stated under Premise (H) as an inequality on the spectrum and described through the leading-order picture of a small second stage; by Leon Butler''s decision of 30 December 2026 the premise is the choice of a region of the real texture with no 120 (extent computed, six points certified), on whose certified points the second stage is not small. The predicted value and the registered kill condition are unchanged; restated are the premise named, the ground of normal ordering, and what a failure above the floor refutes'
 - version: 4
   kind: restatement
   defect: 'the significance of the restated kill condition had been copied from the rule for w = -1; the maintainer fixed it at three standard deviations in two independent combinations'
@@ -77,6 +88,10 @@ locators:
   number: T17 stance 4
   label: tab:stances
 extraction:
+  maintainer_pass_3:
+    by: maintainer-2026-12-30
+    date: '2026-12-30'
+    note: 'Version 4 -> 5, Leon Butler''s decision of 30 December 2026 (Premise (H) restated as a region, labelled computed). All four levels restated to name the premise in its new form; a note added to the formal level. Unchanged: the predicted value (the floor, about 0.059 eV, to within about 0.1 meV), the kill condition as registered on 29 December 2026 (two independent combinations at three standard deviations, w = -1 held; above, a sum determined meaningfully above the floor or m1 above a few meV; or confirmed inverted ordering), and the observation rows. The pin of the premise in the basis derivation is left for the repin.'
   maintainer_pass_2:
     by: maintainer-2026-12-29
     date: '2026-12-29'
@@ -100,24 +115,26 @@ derivations:
   uses:
   - neutrino.rank-one-seesaw-ordering-sum-double@9
   assumes:
-  - neutrino.h-second-stage-hierarchical@1
+  - neutrino.h-second-stage-hierarchical@2
 lineage:
   derived_from:
   - neutrino.double-prediction-sum-predicted-floor
 ---
 
 ## formal
-The neutrino mass sum lies at the oscillation floor, approximately $0.059$ eV, with normal ordering; the sum is a prediction under the hierarchy premise (H).
+Under Premise (H) (\claimref{neutrino.h-second-stage-hierarchical}: the lepton sector is a point of the region of the real texture with no $120$ that fits the stored windows in normal ordering with lightest mass at most $0.1$ meV) the neutrino mass sum lies at the oscillation floor, approximately $0.059$ eV, with normal ordering: $\mnu \ge \sqrt{\Delta m^{2}_{21}} + \sqrt{\Delta m^{2}_{31}}$, the floor of $0.0580$ to $0.0593$ eV over the stored splitting windows, and $\mnu$ exceeds it by at most about $0.1$ meV ($0.1007$ meV at $m_{1} = 0.1$ meV; Proposition \claimref{neutrino.rank-one-seesaw-ordering-sum-double}(2)). The sum is a prediction only under (H).
+
+\emph{Note (the premise as a region, 30 December 2026).} Premise (H) was restated on 30 December 2026 as the choice of a region; its threshold, a lightest mass of at most $0.1$ meV, is unchanged, and the predicted value with it. Three things change in what this prediction says. First, its premise is a region whose extent and boundary are computed by floating-point sampling and not certified; the prediction does not depend on the extent, only on the threshold, and that the region is not empty is certified at eight points, one of which has lightest mass exactly zero and sum between $58.0$ and $59.3$ meV (\claimref{synthesis.lightest-neutrino-mass-on-the-real-texture-with-no-120}, clauses (iv) and (vii)). Second, the ordering: normal ordering is part of the definition of the region, so it is assumed by (H) and no longer derived, and on that texture inverted ordering is excluded by the stored three-sigma range of $\delta_{CP}$ (the same result, clause (vi)), not by rank and the smallness of the breaking, because at the certified points of the region the second stage is not small ($\|B\|^{2}|M_{3}/\alpha| > 4$). Third, what a failure above the floor refutes: the choice of region, not the texture. The same texture has certified fitting points outside the region with sum between $61.3$ and $62.6$ meV, above $109.0$ meV and above $165.0$ meV, so without (H) the sum is a lower bound and not a value. The kill condition is unchanged, the rule of 29 December 2026 included.
 
 \emph{Note (the cosmological model of the bound).} The cosmological bound of the kill condition is read in the cosmological model with $w = -1$, the series' own (\claimref{pred.dark-energy-w-minus-one}): while that prediction stands by its registered rule, a bound obtained with $(w_{0}, w_{a})$ free does not count for or against the floor. The two predictions are exposed in opposite senses (argued): in the stored observations the same data give a bound below the floor with $w = -1$ held and bounds above it with $(w_{0}, w_{a})$ free, so if $w = -1$ falls by its rule the floor is relieved, not refuted, and while $w = -1$ stands the floor is the prediction under pressure.
 
 \emph{Note (the prior and the statistic, 28 December 2026).} The kill condition's lower clause read ``a physical-prior cosmological bound confirmed below the floor''. In the series' usage a physical prior is one with the floor imposed, and an upper bound computed with the floor imposed lies above the floor by construction, so that clause could not fire; with a prior from zero a bound below the floor has already been published and was set aside as an artefact of the prior. The clause is therefore restated with a statistic that can pass a threshold: with $w = -1$ held, two independent data combinations each disfavour the floor value at three standard deviations or more, by a statistic that does not impose the floor (the frequentist distance of the floor from the best fit with the sum unrestricted, or the equivalent tension measure). A $95$ percent upper bound alone does not count, whichever prior it uses. The significance and the number of combinations were fixed by Leon Butler on 29 December 2026; the rule is less conservative than the five standard deviations fixed for \claimref{pred.dark-energy-w-minus-one}, by decision.
 
 ## technical
-From the rank-one seesaw the ordering is normal, with $m_{1} = m_{2} = 0$ at leading order. The second-stage breaking lifts $m_{2}$ to $\sqrt{\Delta m^{2}_{21}}$ and, under Premise (H), lifts $m_{1}$ by far less ($m_{1} \lesssim 0.1$ meV), so the sum sits at the kinematic floor of normal ordering, $\mnu = \sqrt{\Delta m^{2}_{21}} + \sqrt{\Delta m^{2}_{31}} \approx 0.059$ eV, within about $0.1$ meV of it. The prediction fails below if, with $w = -1$ held, two independent data combinations each disfavour the floor value at three standard deviations or more by a statistic that does not impose the floor (an upper bound alone does not count, whichever prior it uses), or inverted ordering is confirmed, and above if the sum is determined meaningfully above the floor or $m_{1}$ is measured above a few meV. The cosmological bound is read in the model with $w = -1$, the series' own; bounds with the dark-energy parameters free do not count while that prediction stands, and the two predictions are exposed in opposite senses (argued).
+At leading order the rank-one seesaw gives normal ordering with $m_{1} = m_{2} = 0$. Premise (H), since 30 December 2026 the choice of a region of the real texture with no $120$, says that the lepton sector fits the data in normal ordering with $m_{1} \lesssim 0.1$ meV, so the sum sits at the kinematic floor of normal ordering, $\mnu = \sqrt{\Delta m^{2}_{21}} + \sqrt{\Delta m^{2}_{31}} \approx 0.059$ eV, within about $0.1$ meV of it. The picture of a second stage that lifts $m_{2}$ and, far less, $m_{1}$ as a small correction is the motivation only: at the certified points of the region the second stage is not small, the ordering is normal because the region is defined so, which makes normal ordering part of what (H) assumes, and inverted ordering is excluded on the texture by the stored range of $\delta_{CP}$ at three sigma. The extent of the region is computed and not certified; the predicted value does not depend on it. Without (H) the same texture has certified fitting points with sums between $61.3$ and $62.6$ meV, above $109.0$ meV and above $165.0$ meV, so the sum is then a lower bound only. The prediction fails below if, with $w = -1$ held, two independent data combinations each disfavour the floor value at three standard deviations or more by a statistic that does not impose the floor (an upper bound alone does not count, whichever prior it uses), or inverted ordering is confirmed, and above if the sum is determined meaningfully above the floor or $m_{1}$ is measured above a few meV. The cosmological bound is read in the model with $w = -1$, the series' own; bounds with the dark-energy parameters free do not count while that prediction stands, and the two predictions are exposed in opposite senses (argued).
 
 ## lay
-If the second stage of the framework's family symmetry breaking is hierarchical (Premise (H)), the framework predicts that the three neutrino masses add up to the smallest total that oscillation experiments allow, about 0.059 eV, with the normal ordering. Cosmological surveys are now close to this value, so it is a near-term test. The surveys' limit depends on what is assumed about dark energy; the limit that counts here is the one obtained with unchanging dark energy, which the framework itself predicts. Since 28 December 2026 the test is stated so that it can actually fail: the prediction falls if two independent data sets each rule out this smallest total at three standard deviations, measured without assuming in advance that the total cannot be smaller.
+If the lightest neutrino is nearly massless (Premise (H), stated since 30 December 2026 as a choice among the settings of one mass pattern that fit the measured data; how large that set of settings is has only been explored by computer search), the framework predicts that the three neutrino masses add up to the smallest total that oscillation experiments allow, about 0.059 eV, with the normal ordering (the ordering is part of what Premise (H) now assumes). Cosmological surveys are now close to this value, so it is a near-term test. The surveys' limit depends on what is assumed about dark energy; the limit that counts here is the one obtained with unchanging dark energy, which the framework itself predicts. Since 28 December 2026 the test is stated so that it can actually fail: the prediction falls if two independent data sets each rule out this smallest total at three standard deviations, measured without assuming in advance that the total cannot be smaller. Without Premise (H) the same mass pattern allows totals up to nearly three times larger, so a total found clearly above the smallest value would refute the premise and leave the pattern standing.
 
 ## one-liner
-Under Premise (H) the neutrino mass sum lies at the normal-ordering floor, $\mnu \approx 0.059$ eV; the cosmological bound that tests it is read in the model with $w = -1$.
+Under Premise (H), since 30 December 2026 the choice of a region of the real texture with no $120$ that fits the data in normal ordering, with lightest mass at most $0.1$ meV (eight points certified, extent computed and not certified), the neutrino mass sum lies at the normal-ordering floor, $\mnu \approx 0.059$ eV; the cosmological bound that tests it is read in the model with $w = -1$.

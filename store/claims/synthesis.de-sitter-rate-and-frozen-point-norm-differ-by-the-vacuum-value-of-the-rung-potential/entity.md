@@ -1,7 +1,7 @@
 ---
 id: synthesis.de-sitter-rate-and-frozen-point-norm-differ-by-the-vacuum-value-of-the-rung-potential
 kind: claim
-version: 2
+version: 3
 title: 'De Sitter rate and frozen-point norm differ by the vacuum value of the rung potential'
 status: proved
 region: synthesis
@@ -21,7 +21,17 @@ credit:
   role: 'note at the maintainers decisions D1 and D2'
   version: 2
   source: 'maintainer pass 2026-12-28 (assumption audit)'
+- name: Leon Butler
+  role: 'direction and decision: the conformal point is the stored reading of the rung doublets'' curvature couplings (30 December 2026)'
+  version: 3
+- name: Claude Fable 5.2
+  role: 'drafting of version 3: hypothesis (Min) is no longer the stored reading of the curvature coupling; a dated note says what stands and what is not computed'
+  version: 3
+  source: 'maintainer pass of 2026-12-30 (run 2026-12-30-decidable)'
 amendments:
+- version: 3
+  kind: restatement
+  defect: 'the statement introduced its two hypotheses as each the content of stored statements and called (Min), no term in the field strength, the stored tree-level reading of the rung field''s curvature coupling; by Leon Butler''s decision of 30 December 2026 the stored reading is the conformal point, so (Min) is a named hypothesis that departs from the stored reading and clauses (i) and (vi) are no longer statements at the stored reading'
 - version: 2
   kind: restatement
   defect: 'clause (ii) described Premise (N) as it stood before decisions D1 and D2, which have now been made'
@@ -33,7 +43,7 @@ derivations:
   uses:
   - synthesis.rung-field-on-the-lift-locus@5
   - synthesis.rung-field-d-term-action-and-tree-masses-on-the-lift-locus@6
-  - synthesis.d-term-level-free-at-fixed-n@1
+  - synthesis.d-term-level-free-at-fixed-n@2
   - synthesis.number-n-free-at-fixed-d-term-level-on-the-stored-relations@1
   - synthesis.imported-einstein-cartan-matter-coupling@1
   - dark-energy.vacuum-region-registration-condition@8
@@ -65,6 +75,10 @@ lineage:
   - synthesis.number-n-free-at-fixed-d-term-level-on-the-stored-relations
   - synthesis.einstein-route-makes-n-initial-data
 extraction:
+  maintainer_pass_2026_12_30:
+    by: maintainer-2026-12-30
+    date: '2026-12-30'
+    note: 'Version 2 -> 3, at Leon Butler''s decision of 30 December 2026: the stored reading of the rung doublets'' curvature couplings is the conformal point (the four-couplings result, version 2), not the tree-level value 0. Hypothesis (Min) is unchanged as a hypothesis; the sentences that called it the stored reading and both hypotheses the content of stored statements are restated, and a dated note at the end of the formal level says what stands (every clause, as proved given (F) and (Min)), what the adopted reading adds (a term in the field strength with F = v^2/6 at the vacuum, which rescales the gravitational coefficient by a relative amount of order 1e-33 at the record''s sizes and moves the vacuum by a relative order H^2/m_h^2; argued, not computed) and that no stated number moves at the precision given. Proof and checks unchanged. The sentence of the note below that calls (Min) the stored tree-level reading describes the store before 30 December 2026.'
   maintainer_pass:
     by: maintainer-2026-12-29
     date: '2026-12-29'
@@ -129,10 +143,10 @@ extraction:
 ---
 
 ## formal
-\emph{Setting.} Units $\hbar = c = 1$, $G = M_{P}^{-2}$, $\bar{M}_{P}^{-2} = 8\pi G$. Let $I$ be the frozen point, $Q(I) = \Lambda/3 > 0$, and write $H_{I}^{2} := Q(I)$ for its norm. Take the rung field of Theorem \claimref{synthesis.rung-field-on-the-lift-locus} on the null-lift locus $L = \{Q(c) = -H_{I}^{2}\}$, the rung components $c$ for which $I + c$ is null, with the potential $V = V_{D} + W(\mathsf{N})$ of Theorem \claimref{synthesis.rung-field-d-term-action-and-tree-masses-on-the-lift-locus}(4): $V_{D}$ the D-term potential with nonzero couplings $g, g'$ and level $\xi \neq 0$, and $W$ a real continuously differentiable function of the Hermitian norm $\mathsf{N}$ (the stored added invariant, on which that theorem puts no further condition). Let $c^{*}$ be a vacuum on the lift family in the sense of that clause, with $m^{*} = m(c^{*})$, $\mathsf{N}^{*} = \sqrt{m^{*2} + H_{I}^{4}}$, tree masses $M_{W}^{2} = \tfrac12 g^{2}\mathsf{N}^{*}$, $M_{Z}^{2} = \tfrac12(g^{2} + g'^{2})\mathsf{N}^{*}$, $m_{\pm}^{2} = M_{W}^{2} + 2W'(\mathsf{N}^{*})$ and $v^{2} = 2\mathsf{N}^{*}$. Gravity is a gravitational field $(\hb, \Omega)$ on flat spacetime (Definition \claimref{obj.synthesis.gtg-flat-spacetime-gauge-fields}). Two named hypotheses, each the content of stored statements pinned as premises of this result:
+\emph{Setting.} Units $\hbar = c = 1$, $G = M_{P}^{-2}$, $\bar{M}_{P}^{-2} = 8\pi G$. Let $I$ be the frozen point, $Q(I) = \Lambda/3 > 0$, and write $H_{I}^{2} := Q(I)$ for its norm. Take the rung field of Theorem \claimref{synthesis.rung-field-on-the-lift-locus} on the null-lift locus $L = \{Q(c) = -H_{I}^{2}\}$, the rung components $c$ for which $I + c$ is null, with the potential $V = V_{D} + W(\mathsf{N})$ of Theorem \claimref{synthesis.rung-field-d-term-action-and-tree-masses-on-the-lift-locus}(4): $V_{D}$ the D-term potential with nonzero couplings $g, g'$ and level $\xi \neq 0$, and $W$ a real continuously differentiable function of the Hermitian norm $\mathsf{N}$ (the stored added invariant, on which that theorem puts no further condition). Let $c^{*}$ be a vacuum on the lift family in the sense of that clause, with $m^{*} = m(c^{*})$, $\mathsf{N}^{*} = \sqrt{m^{*2} + H_{I}^{4}}$, tree masses $M_{W}^{2} = \tfrac12 g^{2}\mathsf{N}^{*}$, $M_{Z}^{2} = \tfrac12(g^{2} + g'^{2})\mathsf{N}^{*}$, $m_{\pm}^{2} = M_{W}^{2} + 2W'(\mathsf{N}^{*})$ and $v^{2} = 2\mathsf{N}^{*}$. Gravity is a gravitational field $(\hb, \Omega)$ on flat spacetime (Definition \claimref{obj.synthesis.gtg-flat-spacetime-gauge-fields}). Two named hypotheses. (F) is the content of stored statements pinned as premises of this result; (Min) is the form of the stored actions and was the stored reading of the curvature coupling until 30 December 2026 (note at the end):
 \begin{itemize}
 \item[(F)] \emph{(The frame equation with matter.)} The frame equation is that of Fact \claimref{synthesis.imported-einstein-cartan-matter-coupling}(a), (c): $\mathcal{G}(a) + \Lambda a + 8\pi G\,T(a) = 0$, with $\Lambda = 3Q(I)$ the constant of the frozen-point functional and $T$ the energy-momentum map of the matter functional, in the normalisation in which the cosmological term is the stress $T^{\Lambda}(a) = (\Lambda/8\pi G)\,a$ of Proposition \claimref{dark-energy.vacuum-region-registration-condition}(i); in it the functional $-\rho_{0}\int\det(\hb)^{-1}d^{4}x$ of a constant $\rho_{0}$ has $T(a) = \rho_{0}\,a$.
-\item[(Min)] \emph{(Minimal coupling of the rung field.)} The rung field's functional is $\int\bigl[\operatorname{Re}((Dc)^{*}\cdot Dc) - V(c)\bigr]\det(\hb)^{-1}d^{4}x$, the derivative taken along $\hb$, with no term in the field strength of the gravitational field. This is the stored tree-level reading of its curvature coupling: the stored actions give $\xi_{R} = 0$ at tree level (Theorem \claimref{synthesis.tree-level-curvature-couplings-stay-blue-at-the-isotropic-kasner-point}(ii)).
+\item[(Min)] \emph{(Minimal coupling of the rung field.)} The rung field's functional is $\int\bigl[\operatorname{Re}((Dc)^{*}\cdot Dc) - V(c)\bigr]\det(\hb)^{-1}d^{4}x$, the derivative taken along $\hb$, with no term in the field strength of the gravitational field. The stored actions have this form: they give $\xi_{R} = 0$ at tree level (Theorem \claimref{synthesis.tree-level-curvature-couplings-stay-blue-at-the-isotropic-kasner-point}(ii)). It was the stored reading of the rung field's curvature coupling until 30 December 2026; since then it is a named hypothesis that departs from the stored reading (note at the end).
 \end{itemize}
 Write $V^{*} = V(c^{*})$ for the value of the potential at the vacuum.
 \begin{enumerate}
@@ -169,6 +183,8 @@ zero exactly when $V^{*} = 0$ ($\tfrac{3910110183}{5564196383}$ and $\tfrac{1969
 
 \emph{Note (decisions, 29 December 2026).} The sentence of (ii) that Premise (N) defines $N$ as $N_{I}$ and takes its value from the record describes that premise before 29 December 2026. By Leon Butler's decisions of that date, Premise \claimref{synthesis.number-n-registered-free-input} registers $N_{\mathrm{dS}}$, and the constant of the rung potential is a registered free input (stored neighbour synthesis.rung-potential-constant-registered-free-input; mentioned, not used), so that the cancellation $V^{*} = 0$ is not asserted and the statements of (vi) are conditional on it.
 
+\emph{Note (decision of 30 December 2026: hypothesis (Min)).} By Leon Butler's decision of 30 December 2026 the stored reading of the rung field's curvature couplings is the conformal point, the coupling to $\mathsf{N}$ equal to $\tfrac16$ and the three other invariant couplings zero (\claimref{synthesis.curvature-couplings-of-the-linear-rung-field-and-the-normal-pair-mixed-with-the-first-order-field}, clause (vii) and its paragraph on the stored reading; a reading adopted by decision, not a derivation). Hypothesis (Min) is therefore no longer the stored reading. It stays a named hypothesis of this result, and every clause stands as proved given (F) and (Min). What the adopted reading adds is not computed here. With it the functional has a term in the scalar of the field strength with coefficient function $F = \tfrac13\mathsf{N}$, equal to $v^{2}/6$ at the vacuum; in the first-order model of that result this multiplies the gravitational coefficient by $f_{0} = 1 - v^{2}/(6\bar{M}_{P}^{2})$, a relative change of order $10^{-33}$ at the record's sizes, and on a field of rate $H$ it moves the vacuum by a relative amount of order $H^{2}/m_{h}^{2}$ (both argued, not computed). So the exact statements of (i) and (vi), among them that the two rates agree exactly when $V^{*} = 0$, are statements under (Min), and at the stored reading they are expected to hold up to corrections of those orders (argued); no stated number of this result moves at the precision given. The sentence of the Scope that a curvature coupling of the rung field is not treated stands, and now it names the stored reading.
+
 ## technical
 The store defines the large number $N$ from the norm of the frozen point, $H^{2} = \Lambda/3 = Q(I)$, and takes its value, about $10^{61}$, from the measured expansion. The same norm fixes the locus on which the rung field lives. This result asks what rate the stored equations give when the rung field sits in its stored vacuum and its stress is put into the stored frame equation.
 
@@ -181,6 +197,8 @@ Two stored statements about the conjugate time and the instanton weight hold for
 Nothing here derives $N$. The result is that the premise registers one number where the stored structure has two and a free constant between them, and the Reading lists the three positions the store can take. The mechanism is the tree-level cosmological-constant problem and is not new; the statement in the series' variables, the closed form, the models and the two corrections are.
 
 Ledger: transport-absent in mechanism.
+
+(30 December 2026.) The result assumes that the rung field's action has no term in the gravitational field strength, which was the series' reading of that field's curvature coupling when the result was written. By Leon Butler's decision of 30 December 2026 the series reads the coupling at the conformal point instead. The assumption is kept here as a named hypothesis; with the adopted reading the gravitational coefficient is rescaled by about one part in $10^{33}$ and the vacuum shifts by a relative amount of order $H^{2}/m_{h}^{2}$ (argued, not computed), so the clauses are expected to hold up to corrections of that size and no stated number moves.
 
 ## lay
 The framework has one very large number, N, which says how small the cosmological constant is next to the Planck scale. It is defined from the length of a special vector, the frozen point, and its value is taken from the measured acceleration of the universe.

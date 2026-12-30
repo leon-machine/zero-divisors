@@ -62,7 +62,7 @@ derivations:
   - dark-matter.ceiling-valued-inherited-success@6
   assumes:
   - synthesis.common-ceiling-coupling-premise@1
-  - dark-matter.premise-mirror-deposit-thermal-in-conserved-charges@1
+  - dark-matter.premise-mirror-deposit-thermal-in-conserved-charges@2
   proof: proof-main.tex
 checked_by:
 - kind: legacy

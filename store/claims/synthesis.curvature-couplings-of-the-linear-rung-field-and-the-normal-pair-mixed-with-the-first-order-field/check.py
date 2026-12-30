@@ -22,7 +22,11 @@ G_p[h]. Units 8 pi G = 1. The system with scalars chi_i of masses mu_i (squared)
 (v)    the exchange between conserved sources is (B + beta_p tr T1 tr T)/(f0 Q(p)), beta_p = Q S/(f0 + 6 Q S),
        S = sum c_i^2/(Q - mu_i);
 (vi)   at null momentum beta_p tends to sigma0^2/(f0 + 6 sigma0^2), sigma0^2 the sum over the scalars without a mass: for the
-       pure D-term lam^2 (x8^2 + x9^2); with every mass nonzero it tends to 0.
+       pure D-term lam^2 (x8^2 + x9^2); with every mass nonzero it tends to 0;
+(vii)  the conformal point (xN, xm, x8, x9) = (1/6, 0, 0, 0): the coupling form is one sixth of the kinetic form on
+       each of the eight coordinates, the sum of 1 - 6 xi over the coordinates is 8 (1 - 6 xN) for every coupling
+       and 0 there, the only mixing is -lam/6 on the neutral unit, an eigenvector of the pure D-term's Hessian at
+       M_Z^2, f0 = 1 - lam^2/6 and beta0 = 0.
 """
 from fractions import Fraction as F
 
@@ -622,4 +626,65 @@ def check_null_momentum_residue_holds_the_massless_mixings_of_the_pure_d_term():
              "a massless mixing scalar (for the pure D-term sigma0^2 = lam^2 (x8^2 + x9^2)), 0 when every mixing "
              "scalar has a mass or x8 = x9 = 0; 0 <= beta0 < 1/6; on two conserved sources at a null momentum "
              "with traces -1 and -3 the residue is 38903/67078 against the stored 1/2", ok)
+    return ok
+
+
+CONFORMAL = (F(1, 6), F(0), F(0), F(0))
+# (g, g', lam) for the conformal point: every lam^2 < 6, so that f0 = 1 - lam^2/6 > 0 as hypothesis (V) asks
+CSAMPLES = [(F(2, 3), F(1, 2), F(2)), (F(13, 20), F(7, 20), F(3, 2)), (F(1, 2), F(1, 3), F(1))]
+
+
+def coupling_form(xs):
+    """the symmetric matrix xihat with F(c) = x.xihat.x on the eight real coordinates (half the Hessian of F)."""
+    Hm = form_matrix(coupling(*xs))
+    return [[Hm[a][b] / 2 for b in range(8)] for a in range(8)]
+
+
+def check_conformal_point_has_no_mixing_on_the_normal_pair_and_zero_weight_trace():
+    premise(LINEAR_ID)
+    premise(DTERM_ID)
+    ok = True
+    # the trace of the coupling form: the forms m, Re Q, Im Q are traceless, so the sum over the eight coordinates
+    # of 1 - 6 xi is 8 (1 - 6 xN) whatever xm, x8, x9
+    for xs in XSAMPLES + [CONFORMAL, (F(0), F(0), F(0), F(0))]:
+        xh = coupling_form(xs)
+        ok = ok and sum(1 - 6 * xh[a][a] for a in range(8)) == 8 * (1 - 6 * xs[0])
+    xh = coupling_form(CONFORMAL)
+    ok = ok and xh == [[F(1, 6) if a == b else F(0) for b in range(8)] for a in range(8)]
+    ok = ok and sum(1 - 6 * xh[a][a] for a in range(8)) == 0
+    ok = ok and sum(1 - 6 * coupling_form((F(0), F(0), F(0), F(0)))[a][a] for a in range(8)) == 8
+    betas = []
+    for g, gp, lam in CSAMPLES:
+        c0 = family_point(lam)
+        Fc = coupling(*CONFORMAL)
+        gr = grad(Fc, c0)
+        want = [F(0)] * 8
+        want[B1R] = -lam / 3
+        ok = ok and gr == want and Fc(c0) == lam * lam / 6
+        cs = [x / 2 for x in gr]
+        ok = ok and cs[A1R] == 0 and cs[A1I] == 0 and cs[B1R] == -lam / 6
+        # the mixing vector is an eigenvector of the pure D-term's Hessian with eigenvalue M_Z^2 = (g^2 + g'^2) lam^2/4,
+        # so it lies in the range of the mass matrix
+        H = hessian(V_D(g, gp, level_of_the_vacuum(g, gp, lam)), c0)
+        mz2 = (g * g + gp * gp) * lam * lam / 4
+        ok = ok and mz2 != 0 and [sum(H[a][b] * cs[b] for b in range(8)) for a in range(8)] == [mz2 * x for x in cs]
+        ok = ok and GA.mat_rank(H + [cs]) == GA.mat_rank(H) == 3
+        f0, mix, mus = rung_constants(lam, CONFORMAL, mz2, F(0), F(0))
+        ok = ok and f0 == 1 - lam * lam / 6 and mix == [F(0), F(0), -lam / 6]
+        sig0sq = sum(c * c for c, mu in zip(mix, mus) if mu == 0)
+        betas.append(sig0sq / (f0 + 6 * sig0sq))
+        # one step off the point along Re Q or Im Q brings the third state back
+        for off in ((F(1, 6), F(0), F(1, 5), F(0)), (F(1, 6), F(0), F(0), F(-2, 7))):
+            f1, mix1, mus1 = rung_constants(lam, off, mz2, F(0), F(0))
+            s1 = sum(c * c for c, mu in zip(mix1, mus1) if mu == 0)
+            ok = ok and f1 == f0 and s1 == lam * lam * (off[2] ** 2 + off[3] ** 2) != 0
+    ok = ok and betas == [F(0), F(0), F(0)]
+    # sample values of f0 = 1 - lam^2/6 at lam = 2, 3/2, 1, all positive: the samples lie inside hypothesis (V)
+    ok = ok and [1 - lam * lam / 6 for _, _, lam in CSAMPLES] == [F(1, 3), F(5, 8), F(5, 6)]
+    ok = ok and all(lam * lam < 6 for _, _, lam in CSAMPLES)
+    GA.check("(vii) at the conformal point (1/6, 0, 0, 0) the coupling form is (1/6) x identity on the eight real "
+             "coordinates; the sum of 1 - 6 xi over them is 8 (1 - 6 xN) for every coupling, 0 there and 8 at the "
+             "tree point; the gradient of F at the family point is -lam/3 on the neutral unit alone, the mixing "
+             "-lam/6 is an eigenvector of the pure D-term's Hessian at M_Z^2, f0 = 1 - lam^2/6, sigma0^2 = 0 and "
+             "beta0 = 0; with x8 or x9 switched on sigma0^2 = lam^2 (x8^2 + x9^2) again", ok)
     return ok
