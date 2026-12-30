@@ -1,0 +1,36 @@
+functions:
+  check_product_extensions_are_states_and_restrict_to_the_floor_state:
+    kind: sampled
+    clauses:
+    - (i)
+    omits: 'One floor state (one quantum on two rungs, amplitudes 3/5, 4/5), two later rungs, five pairs of weights; positivity is confirmed through the decomposition as a mixture of elements z z^dagger and on a sample of 52 blades; the statement for every floor state and every sequence of weights is the proof'
+  check_symmetric_extension_is_the_one_extension_invariant_under_the_later_sign_changes:
+    kind: sampled
+    clauses:
+    - (i)
+    omits: 'Uniqueness among all linear functionals is the count of blades fixed by the four later sign changes (16, the blades of the floor) and is complete for two later rungs; the consequence for covariant conditions is the proof'
+  check_string_models_agree_on_the_floor_and_average_to_the_symmetric_model:
+    kind: complete
+    clauses:
+    - (ii)
+    omits: 'Complete on Cl_Q(4,4) for one floor state (all 256 blades, all four strings); general floors are the proof. The statements about mixtures are consequences drawn in the proof'
+  check_sign_rule_without_a_string_declares_one_outcome_per_state:
+    kind: sampled
+    clauses:
+    - (ii)
+    omits: 'Two data rungs and the four stored weights in the algebra; the value (1 - 2^-n)/2 for n up to 8 is a sum of fractions'
+  check_string_and_allocation_are_not_functions_of_the_state:
+    kind: sampled
+    clauses:
+    - (iii)
+    omits: 'Clauses (iii)(a) to (c) are definitional and are the proof; the check covers (d): two automorphisms on Cl_Q(4,4) and the counts of changed outcomes on four data rungs at the four stored weights'
+  check_frequency_of_the_sign_rule_depends_on_the_weights_of_the_later_rungs:
+    kind: sampled
+    clauses:
+    - (i)
+    omits: 'Three weights (1/2, 1/3, 1/5) equal on four data rungs; three pairs of weights on two data rungs in the algebra; one pure and one even non-symmetric state with the uniform weight on the strings of two later rungs. That exact frequencies for every p are equivalent to the uniform weight on the strings read, and that among product extensions this forces t = 1/2, is the proof; the check tests instances and does not show any only'
+  check_thresholds_conditional_on_declared_records_make_a_repeated_test_repeat:
+    kind: sampled
+    clauses:
+    - (iii)
+    omits: 'Clause (iii)(e) for two events, four rungs each, one floor state: the same test twice and two tests that exclude one another; the induction for m events is the proof. Clause (iii)(f): the two frequencies 3/8 and 5/16 of one pair of records in the two orders and the bound m 2^-n for this example; the bound for general m and n is the proof'

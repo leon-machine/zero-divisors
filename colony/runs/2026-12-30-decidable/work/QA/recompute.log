@@ -1,0 +1,35 @@
+samples valid in a normal-ordering analysis: 615008 of 654807
+--- A/B: smallest |b0| and norm with m1 <= 0.1 meV
+sign -1 cap 1000 min |b0| = 0.0571 (IC19) rho=-5.319 ||B||=0.9461 light=0.0980
+sign -1 cap 1000 min ||B|| = 0.5263 (IC19) rho=-45.66 ||B||=0.5263 light=0.0980
+sign -1 cap 10000 min |b0| = 0.0571 (IC19) rho=-5.319 ||B||=0.9461 light=0.0980
+sign -1 cap 10000 min ||B|| = 0.3973 (IC19) rho=-1e+04 ||B||=0.3973 light=0.0980
+sign -1 cap 1e+06 min |b0| = 0.0212 (IC19) rho=-1e+06 ||B||=0.0409 light=0.0980
+sign -1 cap 1e+06 min ||B|| = 0.0409 (IC19) rho=-1e+06 ||B||=0.0409 light=0.0980
+sign +1 cap 1000 |b0|: none
+sign +1 cap 1000 ||B||: none
+sign +1 cap 10000 min |b0| = 0.2164 (IC19) rho=1e+04 ||B||=0.4074 light=0.0980
+sign +1 cap 10000 min ||B|| = 0.4074 (IC19) rho=1e+04 ||B||=0.4074 light=0.0980
+sign +1 cap 1e+06 min |b0| = 0.0221 (IC19) rho=1e+06 ||B||=0.0417 light=0.0980
+sign +1 cap 1e+06 min ||B|| = 0.0417 (IC19) rho=1e+06 ||B||=0.0417 light=0.0980
+--- continuation of the positive sign to cap 1e3 (norm above 1)
+IC19 cap 1e3: |b0|=0.6575 ||B||=1.2261 cmin=-4.9e-14 rho=1000
+IC24 cap 1e3: |b0|=0.6579 ||B||=1.2267 cmin=-1e-12 rho=1000
+--- C: smallest m1, rho > 0, norm <= 1
+cap 100: 0.15985 meV (IC19) at [-0.25351  0.05727  0.0186  -0.73394 -0.2702  -0.35116 95.03915]
+cap 1000: 0.15372 meV (IC19) at [  -0.14266   -0.36463   -0.25204   -0.53946   -0.23486   -0.46644 1000.     ]
+cap 10000: 0.01458 meV (IC24) at [   -0.14243     0.36505     0.25227    -0.52556     0.25146     0.4714  10000.     ]
+--- D: stored size, positive rho <= 1e3
+|b0|<=0.286 : 0.6134 meV (IC19) [ -0.24559   0.10518   0.07649  -0.286     0.11786   0.17684 445.69096]
+||B||<=0.286 : 0.7237 meV (IC19) [ -0.2515   -0.05704  -0.01087  -0.20265   0.06518   0.1063  778.20604]
+--- E: stored charged branch
+P samples: n=15396, with rho>0: 0; rho range -2236..-15.83; min light 0.7267
+min m1 on P, norm<=1: 0.6636 meV (IC24) [  0.28591   0.0214    0.02048  -0.75736  -0.42584  -0.31515 -25.3628 ] ||B||=1.000
+--- F: b0 > 0 with (H)
+n=230, min |rho| = 3.431e+04
+--- G: largest m1, norm <= 1
+max m1: 47.378 meV (IC19) [  0.28436  -0.00586  -0.0141    0.61158  -0.95032  -0.13718 -13.74402] sum 164.77
+--- H: rho ranges
+sign +1: smallest |rho| in the sample 12.56
+sign -1: smallest |rho| in the sample 4.641
+H region on negative sign, small |rho| component: |rho| range 4.6408893154571675 24.92066026411314

@@ -1,0 +1,13 @@
+synthesis.edge-condition-on-the-outgoing-sector-past-horizon-late-ingoing-sheets-and-two-horizons
+synthesis.imported-euler-class-of-oriented-vector-bundles
+synthesis.lightest-neutrino-mass-on-the-real-texture-with-no-120
+synthesis.mirror-conversion-stationarity-deposit-sensitivity-and-the-charge-term
+synthesis.one-loop-running-of-the-four-curvature-couplings-of-the-linear-rung-field-about-the-conformal-point
+synthesis.outcome-selector-as-data-beside-the-state-two-models-and-the-state-of-later-rungs
+synthesis.outcome-selector-on-two-spacelike-records-order-dependence-and-the-datum-it-needs
+synthesis.position-vector-eigenbundle-class-by-codimension-clock-and-pseudoscalar-trace
+synthesis.reading-rules-with-the-sign-rules-weights-signed-permutations-and-rules-outside-them
+synthesis.rung-count-depends-on-the-negative-eigenbundle-of-the-wall-form
+synthesis.spinor-harmonics-of-the-two-sphere-as-restricted-monogenics-derived-with-completeness
+synthesis.tensor-harmonics-of-the-two-sphere-derived-with-their-completeness
+synthesis.two-sided-rung-count-equals-the-one-sided-count-above-half-the-wall-dimension

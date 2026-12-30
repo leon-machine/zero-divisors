@@ -2260,6 +2260,12 @@
     smaller. With the tractor connection in place of the frozen-point one the condition is the vanishing
     of the Cotton term only. Not examined: matter in multiplets whose own current of helicity three
     halves varies into the stress. The success clause is not met and the status is unchanged.
+
+    (30 December 2026.) Of the couplings $\xi_{8}$, $\xi_{9}$ whose vanishing removes the stored model made from
+    the linear rung field: on the stored branch of the quartics the plane $\xi_{8} = \xi_{9} = 0$ is not kept by
+    the one-loop flow when both family couplings are present, except at the conformal point, which is fixed
+    (\claimref{synthesis.one-loop-running-of-the-four-curvature-couplings-of-the-linear-rung-field-about-the-conformal-point},
+    clauses (v), (vi); proved given its hypotheses (L), (A), (Z)).
   attack:
     - "The state on Weyl-curved fields: a Hadamard state where the Weyl curvature is nonzero, derived or imported, from which the renormalised stress, the source, can be built (shared with op.qft-on-gtg-fields)."
     - >-
@@ -2646,6 +2652,34 @@
     $\operatorname{Re}Q$ and $\operatorname{Im}Q$ have trace zero on the eight components, so the stored trace
     weights of the induced coefficient and of the heating, which are sums over components, see the coupling to
     $\mathsf{N}$ alone (argued, not computed in a stored result); no number in this record changes.
+
+    (30 December 2026.) The doublets' coupling beyond tree level, at one loop, as a running
+    (\claimref{synthesis.one-loop-running-of-the-four-curvature-couplings-of-the-linear-rung-field-about-the-conformal-point}).
+    It is conditional on three named hypotheses: (L) the stored one-loop formula on the flat field; (A) the
+    action whose loops are computed, gauge-fixed at gauge parameter one with its ghosts; (Z) the one-loop
+    logarithm is a local covariant term, read on the Einstein static field. Given these, the departure $X =
+    (\xi_{N} - \tfrac16, \xi_{m}, \xi_{8}, \xi_{9})$ of the four couplings of the linear rung field from the
+    conformal point obeys $16\pi^{2}\,dX/d\ln\mu = \mathbf{L}X$, with $\mathbf{L}$ symmetric and linear in the
+    quartics, $g^{2}$, $g'^{2}$ and the family couplings (proved given (L), (A), (Z)). So the conformal point is
+    fixed at one loop, for the scalar, Weyl and gauge loops together; for the gauge and the Weyl loop only when
+    the logarithm of the kinetic term is taken with the static one. The stored tree reading, all four couplings
+    zero, is not kept: it is a statement at one scale, which the store does not name. From it $\xi_{8} +
+    I_{4}\xi_{9}$ runs, on the stored branch $k_{4} = \dots = k_{7} = 0$, with slope $-4\bar{y}\tilde{y}$ in the
+    same units, so the couplings to $\operatorname{Re}Q$ and $\operatorname{Im}Q$ are generated when both family
+    couplings are present; there the plane $\xi_{8} = \xi_{9} = 0$ is kept by the flow only if one family
+    coupling vanishes (proved given the system). The value of the couplings at a reference scale stays an input.
+
+    The tilt window. A criterion under which the departure of $\xi_{N}$ keeps its sign is proved. That its
+    hypothesis holds along the flow is computed only, by a numerical integration that is not certified, and only
+    on the branch with the quartics at the D-term point at $m_{t}$: there, with the tree reading imposed at
+    $m_{t}$ or at $6 \times 10^{14}$ GeV, $\xi_{N}$ stays within $0.035$ of zero over the whole range between
+    them, and the window near $1.5$ is not reached (computed). On the stored transmutation branch the quartics
+    become strong within a few TeV and nothing is concluded above that. The range lies below the descent, while
+    the stage of the tilt fit lies before it and rests on a hypothesis retired as a premise on 28 December 2026,
+    so this is no statement about that stage. The last exit of the success clause is met at one loop,
+    conditionally and as a running, not as a value; the first two exits, about the scalar of the tilt fit, are
+    not met. The status is not changed. The argument is transport-absent: it is standard renormalisation, and
+    the one-doublet limit agrees with the published form.
   attack:
     - >-
       Answered in part (10 November;
@@ -2663,10 +2697,26 @@
     - >-
       Answered in part (10 November): the conformal coupling is forced on the attachment's module only; the
       tree-level value $0$ is the stored reading for the rung field's doublets; the gauge is fixed at parameter
-      one by clause (K1). What remains: the doublets' coupling beyond tree level and its running (the one-loop
-      form, a multiple of the departure from the conformal value, is cited from memory and not derived). (9
-      December 2026.) For the linear rung field the coupling is four numbers; the running of $\xi_{8} +
-      I_{4}\xi_{9}$ through the same family form that makes the odd quartics run is argued, not computed.
+      one by clause (K1).
+      What remained, the doublets' coupling beyond tree level and its running, is answered at one loop (30
+      December 2026;
+      \claimref{synthesis.one-loop-running-of-the-four-curvature-couplings-of-the-linear-rung-field-about-the-conformal-point}),
+      conditional on its hypotheses (L), (A), (Z): the one-loop form, linear in the departure from the conformal
+      value, is derived as a system for the four couplings. What remains: the scale at which the tree reading is
+      imposed, which is a decision; the next item; and anything beyond one loop.
+      (9
+      December 2026.) For the linear rung field the coupling is four numbers;
+      the running of $\xi_{8} + I_{4}\xi_{9}$ through the same family form that makes the odd quartics run was
+      argued there and is derived since 30 December 2026 (clause (vi) of the result just named, under the same
+      hypotheses).
+    - >-
+      (Added 30 December 2026.) A certified enclosure of the one-loop flow on the branch with the quartics at
+      the D-term point at $m_{t}$. The criterion of
+      \claimref{synthesis.one-loop-running-of-the-four-curvature-couplings-of-the-linear-rung-field-about-the-conformal-point},
+      clause (vii), is proved and the integral it needs is about $0.01$ against a bound of $1$, but that value
+      comes from a floating-point integration; an interval enclosure would turn the statement that the tilt
+      window is not reached on that branch into a theorem given (L), (A), (Z). On the transmutation branch no
+      one-loop flow reaches the ceiling, so nothing of the kind is available there.
   success: >-
     An identification, from stored premises, of the scalar of the tilt fit, or a proof that no stored field can
     be it; or a derivation of the curvature coupling of the rung field's doublets beyond tree level.
@@ -2682,6 +2732,7 @@
     - synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields
     - synthesis.heating-coefficients-across-curvature-couplings-and-on-the-chains-bath
     - synthesis.curvature-couplings-of-the-linear-rung-field-and-the-normal-pair-mixed-with-the-first-order-field
+    - synthesis.one-loop-running-of-the-four-curvature-couplings-of-the-linear-rung-field-about-the-conformal-point
   added: "2026-11-09"
 
 - id: op.deposit-state-is-hadamard
@@ -3264,6 +3315,34 @@
     definite, and the stable count on powers of the lens walls ($3$ or $4$ for $L(4,1)$ on definite sides). The
     mathematics is classical bundle theory and transport-absent; no new rung count of a single wall is obtained,
     and the problem is unchanged.
+
+    (30 December 2026.) The second exit of the success clause is met as written: a pair of walls with identical
+    ring data and different rung counts
+    (\claimref{synthesis.rung-count-depends-on-the-negative-eigenbundle-of-the-wall-form}). On $\Sigma = L(4,1)
+    \times S^{2}$, a wall of dimension five, two tame walls have the same cross-section, the same dying line
+    (the sign line of the lens space, $x \ne 0 = x^{2}$) and the same physical side, of signature $(4,2)$, hence
+    the same integral cohomology ring with $x$, the same classes $a$ with $2a = \beta x$ and the same side; one
+    has $k(\Sigma) = 2$ and the other $k(\Sigma) = 3$. That both are tame with the same data is proved. The
+    counts are proved given the imported connectivity of Stiefel manifolds and, for the second wall, the
+    imported Euler class (\claimref{synthesis.imported-euler-class-of-oriented-vector-bundles}), the stated
+    cellular background (G) and the K\"unneth formula, which is stated there and not stored. The walls differ in
+    the negative eigenbundle $N(\overline G)$ of the form induced on the wall: trivial on the first, and on the
+    second the eigenbundle of the position vector in codimension three. With two rungs, and $N(\overline G)$
+    orientable, a completion needs $e(N(\overline G)) \cup e(\mathcal L \oplus \mathcal L) = 0$; on the second
+    wall this class is the element of order two of $H^{4}(\Sigma; \Z) \cong \Z_{4}$.
+
+    What it means. The first exit cannot be met as posed: no function of the ring data and the signature gives
+    the rung count of every tame wall, and a datum of $N(\overline G)$ has to be added. The obstruction depends
+    on $N(\overline G)$ only through its top Stiefel-Whitney class (a reading that rests on two classical
+    identities cited from memory; on the pair it is computed), although the two bundles that two rungs compare
+    there become isomorphic once a trivial line is added. Whether the ring data together with $N(\overline G)$
+    determine $k(\Sigma)$ is open: the condition is necessary and is not shown to suffice. Not touched: walls of
+    dimension four, and definite sides, where $N(\overline G) = 0$. On sides with one positive direction, the
+    types $(1,d)$ of the stored physical examples, the class lies in a group that is zero. The two-sided and the
+    one-sided count agree on every tame wall of dimension at most five
+    (\claimref{synthesis.two-sided-rung-count-equals-the-one-sided-count-above-half-the-wall-dimension}). The
+    mathematics is classical bundle theory and transport-absent. The success clause and the status are left as
+    they are, their restatement being the maintainer's decision.
   attack:
     - >-
       Answered in the negative (9 November) on lens-space walls, given the
@@ -3278,9 +3357,12 @@
       What remains of the item is the exact rung count on such walls,
       between those lower bounds and $e(\mathcal L)$, and the ring datum
       that decides it: $k$ as a function of the ring data of a class $a$
-      with $2a = \beta x$ (conjectured on the lens family: through the
-      height of $a$), or a pair of walls with isomorphic data and different
-      $k$. (10 November: on the quarter-turn lens walls the lower bound is
+      with $2a = \beta x$
+      (conjectured on the lens family: through the height of $a$), or a pair of walls with isomorphic data and
+      different $k$. (30 December 2026: such a pair is found, on $L(4,1) \times S^{2}$,
+      \claimref{synthesis.rung-count-depends-on-the-negative-eigenbundle-of-the-wall-form}; so on general walls
+      the ring data do not decide $k$. The exact count on the lens walls is not affected.)
+      (10 November: on the quarter-turn lens walls the lower bound is
       four from dimension five, in dimension five given $q_{1}$,
       \claimref{synthesis.three-rungs-do-not-complete-the-quarter-turn-lens-walls-on-any-side}.)
     - >-
@@ -3319,8 +3401,27 @@
       $L^{5}(4)$, $4$ or $5$; $p = 5$ on $L^{7}(4)$, $4$ or $5$; $p = 6, 7$ on $L^{7}(4)$, $4$ to $6$), an
       unstable comparison; the definite side of $L^{7}(4)$, $5$ or $6$ ($6$ given Stolz, imported, the paper not
       read), which no Steenrod-square computation decides (argued); the conjectured secondary obstruction $x \cup
-      \rho(a)^{2}$ for $2a = \beta x$ on general walls (definite sides); and the rung count as a function of the
-      ring data in general.
+      \rho(a)^{2}$ for $2a = \beta x$ on general walls (definite sides);
+      and the rung count as a function of the ring data in general (30 December 2026: there is no such function
+      on general walls, \claimref{synthesis.rung-count-depends-on-the-negative-eigenbundle-of-the-wall-form};
+      what is left is a function of the ring data with a datum of the negative eigenbundle of the induced form).
+    - >-
+      (Added 30 December 2026; awaiting the maintainer's decision.) Restate the success clause with the added
+      datum. Its second exit is met as written
+      (\claimref{synthesis.rung-count-depends-on-the-negative-eigenbundle-of-the-wall-form}) and its first exit
+      cannot be met as posed. Proposed wording: the exact rung count of every tame wall of dimension at least
+      four as a function of the ring data, the signature of the physical side and the negative eigenbundle
+      $N(\overline G)$ of the form induced on the wall, up to isomorphism; or a pair of walls that agree in
+      these and differ in $k$. Until that is decided the status and the clause stand as they are.
+    - >-
+      (Added 30 December 2026.) Whether the ring data together with $N(\overline G)$ determine $k(\Sigma)$:
+      decide first whether the condition of
+      \claimref{synthesis.rung-count-depends-on-the-negative-eigenbundle-of-the-wall-form}, clause (2), is
+      sufficient for two rungs. Two test cases: walls of dimension four, which that result does not reach, and
+      the candidate walls on $L(4,1) \times S^{4}$ built from the eigenbundle of the position vector in
+      codimension five
+      (\claimref{synthesis.position-vector-eigenbundle-class-by-codimension-clock-and-pseudoscalar-trace}),
+      which are not decided.
   success: >-
     The exact rung count $k(\Sigma)$ of every tame wall of dimension at least
     four as a function of the ring data of the wall: the integral cohomology
@@ -3351,6 +3452,8 @@
     - synthesis.definite-side-rung-count-on-every-quarter-turn-lens-wall-is-the-level
     - synthesis.imported-stolz-level-of-real-projective-spaces-under-the-quarter-turn
     - synthesis.rung-count-on-sides-with-few-positive-directions-is-a-stable-invariant-of-the-dying-line
+    - synthesis.rung-count-depends-on-the-negative-eigenbundle-of-the-wall-form
+    - synthesis.imported-euler-class-of-oriented-vector-bundles
   added: "2026-10-22"
 
 # ---------------------------------------------------------------- conformal spacetime
@@ -4217,6 +4320,65 @@
     so the weights of (P) that the selector reproduces do not presuppose a sharp state; conditioning on a record
     leaves a state sharp if it was sharp or if the record is an atom, and a record held on part of the modes is
     never an atom. Nothing here derives, refutes or shows independent (A), (B) or (C); the status is unchanged.
+
+    (30 December 2026.) Each premise was tested by models and against the stored requirements. Everything below
+    is under Premise (P), which is a hypothesis; none of the three premises is derived, and none is refuted as
+    worded.
+
+    Premise (A), an actual string
+    (\claimref{synthesis.outcome-selector-as-data-beside-the-state-two-models-and-the-state-of-later-rungs}). A
+    string, the rule, an allocation of rungs and the orders can be added beside any state whose later rungs are
+    in the symmetric extension, without changing the state or any value (proved). This is a conservative
+    extension and shows no more than that: premises that are conditions on the state and its dynamics, taken
+    together with the symmetric state of the later rungs where they allow it, neither prove nor refute that a
+    string is given. It is not conservative over those premises alone. The indifference premise, the one stored
+    premise that bears on these data and is not a condition on the state, lies outside the pair of models;
+    relative to it the question is undecided, and on its face its wording goes against a string. Nor does the
+    pair agree on every stored result: it differs on the vote's clause that all branches are occupied. On the
+    parts of (A): a condition on a floor fixes the weight of no later rung; the symmetric extension is the one
+    extension invariant under the later sign changes and gives every string the same weight, independently of
+    the system; and the stored rule has the frequencies of (P), to within $2^{-n}$ on $n$ rungs, exactly when
+    the strings read have the uniform weight, which other extensions also give (all proved). No stored
+    postulate, as read, fixes the state of the later rungs (argued, a survey). So (A) does not have its clause
+    met in full.
+
+    Premise (B), the sign rule
+    (\claimref{synthesis.reading-rules-with-the-sign-rules-weights-signed-permutations-and-rules-outside-them}).
+    Over one state and one string there is a second rule with the same frequencies and other outcomes, which
+    reads as its digits the class bits of the floors; so the stored rule is forced neither by those premises on
+    the state nor by an actual string with the weights of (P) (proved). Among rules linear in the rung tests
+    with those frequencies it is unique up to the order of the rungs and the exchange of on with off (proved).
+    Read event by event on an entangled pair, each party's record declared by its own weight, the rule gives $S
+    \le 2$ against the stored $\tfrac{14}{5}$, so that reading is excluded under (P) by Bell's theorem, which is
+    prior art
+    (\claimref{synthesis.outcome-selector-on-two-spacelike-records-order-dependence-and-the-datum-it-needs},
+    clause (iii)). (B) as worded is not refuted: the system can be the pair. Its clause is met relative to the
+    premises that are conditions on the state, and not relative to the indifference premise.
+
+    Premise (C), an order. As worded it is an order of reading rungs, and the pair of models covers it in the
+    same restricted sense: over one state and one string another order declares other outcomes. It belongs to
+    the stored rule and not to selection as such, since a rule that counts the rungs that are on needs no order
+    and has the weights in the limit (proved,
+    \claimref{synthesis.reading-rules-with-the-sign-rules-weights-signed-permutations-and-rules-outside-them}).
+    For several events on one state there is a further datum, the order of the events, since the thresholds must
+    be conditional on the records already declared if a repeated test is to repeat (proved,
+    \claimref{synthesis.outcome-selector-as-data-beside-the-state-two-models-and-the-state-of-later-rungs}). For
+    two commuting records on one entangled state
+    (\claimref{synthesis.outcome-selector-on-two-spacelike-records-order-dependence-and-the-datum-it-needs};
+    computed at the stored settings) every weight is the same in both orders on readings of unbounded length, to
+    within $2^{-n-1}$ on $n$ rungs, while the declared pair depends on the order on a set of strings of weight
+    $\tfrac{21}{50}$ or $\tfrac{12}{25}$ if each event has its own rungs, and between $\tfrac{1}{10}$ and
+    $\tfrac45$ on a shared sequence. No order of spacelike events is invariant under the restricted Lorentz
+    group, and ordering each event by its own frame fails (proved); one frame for all events would order them,
+    up to ties, and is a datum the store does not supply (a survey, argued). A rule covariant under the exchange
+    of the parties cannot read one shared sequence, and with distinct rungs for each event a covariant one
+    exists with no order of events (proved). The requirement that no signal pass outside the light cone is met
+    only if no record of the rungs an event reads is available to its party, before the event or after it.
+    Records that do not commute are not treated.
+
+    So the problem stays open, narrowed to one question: does the indifference premise admit an actual string,
+    with its rule, its allocation of rungs and its orders, as data? That is a question about what the premise is
+    meant to say, and a decision, not a theorem. The status is unchanged. Transport-absent.
   attack:
     - >-
       Premise (A), the group. Decide which automorphisms of the infinite tower are symmetries of the construction:
@@ -4230,20 +4392,54 @@
       metric level with the level of facts.
     - >-
       Premise (A), typicality and independence. Find a stored state-selection premise that fixes the state of the
-      rungs beyond the first, or prove none does; a string state is disjoint from the symmetric state, so (A) is
-      not a reading of the symmetric state and needs its own source.
+      rungs beyond the first, or prove none does; a string state is disjoint from the symmetric state,
+      so (A) is not a reading of the symmetric state and needs its own source. Answered in part (30 December
+      2026;
+      \claimref{synthesis.outcome-selector-as-data-beside-the-state-two-models-and-the-state-of-later-rungs}): a
+      premise that is a condition on a floor fixes the weight of no later rung, and a condition covariant under
+      the later sign changes that holds for exactly one extension holds for the symmetric one (proved); no
+      stored postulate, as read, fixes the state of the later rungs (argued). On the symmetric extension the
+      strings have the uniform weight and are independent of the system, and other extensions give the uniform
+      weight too. What remains: a source for the symmetric state, and that a string is given at all.
     - >-
       Premises (A) and (B) against indifference. Decide whether the indifference premise forbids an actual string
       as a distinction nothing in the framework determines, or admits it as a datum under its moduli clause; and
       whether it forbids a selection that is determined by an actual string and the system's state. Then either derive the sign rule from a stored structure (the natural
-      candidate is a guidance law on the occupation context) or exhibit a second rule with the same weights, which
-      would show the rule is not forced.
+      candidate is a guidance law on the occupation context)
+      or exhibit a second rule with the same weights, which would show the rule is not forced. Answered in part
+      (30 December 2026). The second rule is exhibited: a rule reading the class bits of the floors has the
+      frequencies of the stored rule and declares other outcomes, so the sign rule is not forced by an actual
+      string and the weights of (P)
+      (\claimref{synthesis.reading-rules-with-the-sign-rules-weights-signed-permutations-and-rules-outside-them},
+      clause (iii); proved). What remains is the question the problem is now narrowed to: whether the
+      indifference premise admits the string, with its rule, allocation and orders, as data. Its wording names
+      assignments and orderings among the distinctions a construction may not carry unless the framework
+      determines them; whether a registered datum is an exception, as the sign of the flag is, is the
+      maintainer's decision.
     - >-
       Premise (C). Decide whether any stored structure orders the rungs in a way an event could use (the wall
-      sequence of the stored account is one ordering); if none does, (C) is independent and must be a premise.
+      sequence of the stored account is one ordering);
+      if none does, (C) is independent and must be a premise. Answered in part (30 December 2026). An order of
+      reading is not needed for selection as such: a counting rule has the weights in the limit without one
+      (\claimref{synthesis.reading-rules-with-the-sign-rules-weights-signed-permutations-and-rules-outside-them});
+      it belongs to the stored rule, and premises that are conditions on the state do not imply it
+      (\claimref{synthesis.outcome-selector-as-data-beside-the-state-two-models-and-the-state-of-later-rungs}).
+      The order of events is a different datum, treated for two commuting records on one state at spacelike
+      separation: the declared pair depends on it and the weights do not, and the survey finds no stored
+      structure that supplies it for all events
+      (\claimref{synthesis.outcome-selector-on-two-spacelike-records-order-dependence-and-the-datum-it-needs}).
+      What remains: an order of reading, or of events, relative to the indifference premise; and three or more
+      events with mixed causal relations, where an order extending the causal one is needed.
     - >-
-      Independence, if no premise is derived or refuted: two models of the stored premises, one in which a string
-      is actual and the rule holds and one with no actual string, agreeing on every stored result.
+      Independence, if no premise is derived or refuted: two models of the stored premises,
+      one in which a string is actual and the rule holds and one with no actual string, agreeing on every stored
+      result. Done on a stated scope (30 December 2026;
+      \claimref{synthesis.outcome-selector-as-data-beside-the-state-two-models-and-the-state-of-later-rungs}):
+      the two models have the same state and dynamics, so they agree on every stored result that is a function
+      of these, the later rungs being in the symmetric extension. They do not agree on every stored result: the
+      vote's clause that all branches are occupied separates them, and the indifference premise lies outside the
+      pair. That the stored postulates taken together allow the symmetric state of the later rungs is argued,
+      not shown. What remains: that consistency, and the indifference premise.
     - >-
       Consequences either way for \claimref{one-relation.record-chain-votes-measurement-without-collapse}: its
       counting argument speaks of two numbers and one bit, which no longer matches the registered free inputs, and
@@ -4266,6 +4462,9 @@
     - singularity.p-reduced-metric-level-reading-many
     - synthesis.mixtures-of-sharp-states-and-what-conditioning-on-a-record-leaves-sharp
     - synthesis.sharpness-on-an-atom-is-purity-stationary-resonances-the-symmetric-rung-and-records
+    - synthesis.outcome-selector-as-data-beside-the-state-two-models-and-the-state-of-later-rungs
+    - synthesis.reading-rules-with-the-sign-rules-weights-signed-permutations-and-rules-outside-them
+    - synthesis.outcome-selector-on-two-spacelike-records-order-dependence-and-the-datum-it-needs
   added: '2026-11-13'
 
 # ---------------------------------------------------------------- tower
@@ -4718,14 +4917,54 @@
     on the rest satisfies it, the time reverse of the Unruh state among them. With $\Lambda > 0$ and both the
     hole's and the cosmological horizon's conditions posed on future horizons, the occupations are $n_{b} +
     \Gamma(n_{c} - n_{b})$ and $n_{c} - \Gamma(n_{c} - n_{b})$ in the state regular on both past horizons, so
-    both conditions fail wherever the transmission $\Gamma$ is not zero; posed on the outgoing sectors they can
-    hold together (an unstored calculation of the audit). (2) Premise (I) now states its second clause, no late
+    both conditions fail wherever the transmission $\Gamma$ is not zero;
+    posed on the outgoing sectors they can hold together (an unstored calculation of the audit). (Corrected 30
+    December 2026: that both fail is a statement about this one state, and there it needs $n_{b} \ne n_{c}$ as
+    well; the two conditions on the future horizons are satisfiable by themselves. See below.)
+    (2) Premise (I) now states its second clause, no late
     ingoing quanta (\claimref{hawking.premise-i-interface-identification}, version 2). For the Dirac field in a
     collapse both clauses are a published theorem: H\"afner 2009 (arXiv:math/0612501) proves, for the collapse
     of a rotating charged star, that the late-time state at fixed position is thermal at the Hawking temperature
     on the part from the horizon and the vacuum on the part from infinity. It was read in the run of 4 December
     and set aside as a comparison for the edge premise; it is the candidate import for Premise (I), not yet
     imported.
+
+    (30 December 2026.) The two items of 28 December. (1) The outgoing sector
+    (\claimref{synthesis.edge-condition-on-the-outgoing-sector-past-horizon-late-ingoing-sheets-and-two-horizons}).
+    On the past horizon of the stored Kruskal field the Killing flow is the inverse of the carrier's boost, and
+    the null-vacuum and univalence arguments hold unchanged: a Killing-invariant state of the Dirac field with a
+    bounded remainder at the edge of the past horizon is the null vacuum there, and the outgoing modes of the
+    exterior are the continuum I-state at $8\pi M$, exactly (proved). The Schwarzschild field in the
+    Painlev\'e-Gullstrand gauge on all $r > 0$ is an instance of the stored collapse setting, so the stored
+    late-time theorem holds for the eternal hole too, and one hypothesis, a gauge-invariant quasi-free state of
+    Hadamard form near one Cauchy surface, gives the condition on the outgoing sector on both branches, in the
+    scaling form and with no stationarity (proved). For two modes mixed with transmission $\Gamma$, $0 < \Gamma
+    < 1$: thermal occupancy on the future horizon, no late ingoing quanta, and the flux $\Gamma n$ exclude one
+    another in pairs, so the eternal branch as stored does not give the flux formula together with clause (b) of
+    Premise (I), while the condition on the outgoing sector does (proved for the pair of modes). That the modes
+    of the field are such a pair is a named hypothesis, (Sc), which the store does not hold for any field. With
+    two horizons, given (Sc): the null vacuum on both past horizons gives the future-horizon occupancies $n_{b}
+    + \Gamma(n_{c} - n_{b})$ and $n_{c} - \Gamma(n_{c} - n_{b})$; the two conditions on the outgoing sectors are
+    satisfiable together, and so are the two on the infalling sectors; all four hold together only if
+    $\Gamma(n_{c} - n_{b}) = 0$ on every mode, a necessary condition on the occupancies whose sufficiency is not
+    claimed. Which stored results would change if the eternal branch were posed on the outgoing sector is argued
+    there and not recomputed. It is an input of the same strength as the stored branch and no principle of the
+    series is supplied; no premise's statement is changed.
+
+    (2) H\"afner's theorem was read for its statement and hypotheses (arXiv:math/0612501, Theorems 1.1 and 5.1,
+    Chapters 1 to 5, through a summarised copy; the proof was not read) and does not match the stored collapse
+    model (a comparison, argued). At zero rotation and charge the exterior, the field with its mass, the unit
+    and the limit at fixed position are the ones that Premise (I) needs. Two hypotheses fail. The star's
+    surface: in the source it is a timelike boundary of the field's domain that carries a reflecting condition,
+    the field living outside the star only, whereas the stored field propagates through the matter on a smooth
+    gravitational field with no boundary. The initial state: in the source it is one state, the vacuum of the
+    star at rest, whereas the stored model takes every gauge-invariant quasi-free state of Hadamard form before
+    the collapse. So the sentence above that both clauses are a published theorem is true of the reflecting-star
+    model only. The earlier import of the same theorem was dropped on 4 December for the same mismatch and two
+    more reasons: no derivation used it, it being a comparison only, and its stored wording left out the precise
+    assumptions on the surface. It is not imported now. Premise (I) stays a postulate, and its clause (b) cannot
+    be a theorem for the stored class of states, which contains states with late ingoing quanta (argued).
+    Transport-absent. The success clause is not met and the status stays reformulated.
   attack:
     - >-
       The remaining target (6 November): derive field-level geometric
@@ -4808,19 +5047,28 @@
       whole wedge space, which would make the double-wedge state the only pure stationary state with these wedge
       restrictions that restricts to the null vacuum.
     - >-
-      (Added 28 December 2026.) One premise on the outgoing sector. State the edge condition on the outgoing modes
-      on both branches, the past horizon for the eternal hole and the ingoing sheet for collapse, rerun the
-      null-vacuum and univalence arguments with the past horizon in place of the future one, and say which stored
-      results change; then check the pair of conditions on the hole's and the cosmological horizon for $\Lambda >
-      0$, which fail together on future horizons and can hold together on the outgoing sectors. Leave the incoming
-      modes to clause (b) of Premise (I).
+      Answered in part (30 December 2026;
+      \claimref{synthesis.edge-condition-on-the-outgoing-sector-past-horizon-late-ingoing-sheets-and-two-horizons}).
+      The item of 28 December asked for one premise on the outgoing sector: the edge condition on the past
+      horizon for the eternal hole and on the ingoing sheet for collapse, the null-vacuum and univalence
+      arguments rerun there, the stored results that change, and the pair of conditions on the hole's and the
+      cosmological horizon for $\Lambda > 0$. The first two are proved; the list of changes is argued; for two
+      horizons, in a two-mode model given (Sc), the two conditions on the outgoing sectors are satisfiable
+      together, so are the two on the future horizons, and all four only if $\Gamma(n_{c} - n_{b}) = 0$ (the
+      earlier wording, that the two on future horizons fail together, described one state). What remains:
+      whether the eternal branch of \claimref{synthesis.premise-boundary-state-regular-at-the-edge} is restated
+      on the outgoing sector, which is the maintainer's decision and would need the sufficient condition (Had-K)
+      proved on the past horizon if it is kept; the hypothesis (Sc) for the Dirac field on the Kruskal field,
+      derived or imported; and a stored Schwarzschild-de Sitter field.
     - >-
-      (Added 28 December 2026.) Import H\"afner's theorem for Premise (I). Read the theorem itself
-      (arXiv:math/0612501, the memoir of 2009), set the rotation and charge to zero, and decide whether its
-      hypotheses (a star with a reflecting surface, one initial state, the Dirac field) match the stored collapse
-      model; if they do, store it as an imported Fact and derive the flux $\Gamma n$ from it, so that Premise (I)
-      becomes a theorem for the Dirac field in that model and stays a premise for the other fields and for a
-      general Hadamard state.
+      Closed negatively as posed (30 December 2026; a comparison, argued, no stored result). The item asked to
+      import H\"afner's theorem (arXiv:math/0612501) for Premise (I) if its hypotheses match the stored collapse
+      model at zero rotation and charge. They do not: the star's surface (a boundary with a reflecting
+      condition) and the initial state (one state, the vacuum of the star at rest) are not those of the stored
+      model; see under known. What remains: a late-time theorem at fixed position for the stored smooth collapse
+      field, with the initial state narrowed to one without late ingoing quanta, since clause (b) fails on the
+      stored class; or a decision to adopt the reflecting star as a second collapse model and import the theorem
+      for it, with the assumptions on the surface stated exactly.
   success: >-
     A theorem deriving local normality at the edge, or a stationarity-free
     form of (N$_{+}$), from a principle of the series with no thermal input;
@@ -4866,6 +5114,7 @@
     - synthesis.double-wedge-state-of-the-dirac-field-on-the-kruskal-field-is-the-null-vacuum-on-both-horizons
     - synthesis.edge-premise-and-univalence-on-the-de-sitter-static-patch-from-a-stationary-hadamard-state
     - synthesis.imported-hartle-hawking-israel-state-of-the-klein-gordon-field-is-hadamard
+    - synthesis.edge-condition-on-the-outgoing-sector-past-horizon-late-ingoing-sheets-and-two-horizons
   added: '2026-10-22'
 
 - id: op.helicity-per-boundary-mode
@@ -5061,6 +5310,33 @@
     ones; the even-parity spin-$2$ channel-reduction clause is dropped. That realisation is what the standard
     solution does not supply; so J3 is not a theorem, the success clause is not met and the status stays
     partial. Transport-absent.
+
+    (30 December 2026.) The two harmonic-analysis facts still cited from memory are derived in geometric algebra
+    from the two stored harmonic results, with no import. Spinor harmonics
+    (\claimref{synthesis.spinor-harmonics-of-the-two-sphere-as-restricted-monogenics-derived-with-completeness};
+    proved): in the frame constant on flat space every multivector-valued harmonic of degree $k$ is $P + xQ$
+    with $P$, $Q$ monogenic, and the restricted monogenics and $x$ times them are the eigenfields of the sphere
+    operator, with eigenvalues $\pm(k + 1)$ and multiplicity $8(k + 1)$, orthogonal and complete. That is (SH),
+    for eigenfields regular in the constant frame, and with it the spinor half of (C1) of
+    \claimref{synthesis.horizon-channels-of-scalar-dirac-and-maxwell-fields-are-two-dimensional}, whose
+    harmonic-analysis inputs are now all derived. Tensor harmonics
+    (\claimref{synthesis.tensor-harmonics-of-the-two-sphere-derived-with-their-completeness}): a transverse
+    trace-free symmetric field on the two-sphere vanishes, and the fields $2\,\mathrm{Hess}_{S}Y -
+    (\Delta_{S}Y)P$ and their quarter turns, $\ell \ge 2$, are an orthogonal basis of the trace-free symmetric
+    tangential fields; so the harmonic part of (C1) of
+    \claimref{synthesis.horizon-channels-of-the-linearised-gravitational-field-are-two-dimensional} is proved,
+    with the fact that every harmonic of degree $\ell$ is a finite sum of rotated copies of the axisymmetric
+    one. What stays argued in (C1) is its covariance clause: that the first-order equations about the static
+    hole do not depend on $m$ and mix neither degrees nor parities (for the parities rotations do not suffice;
+    reflections or the stored closed forms are needed).
+
+    What J3 (\claimref{hawking.joint-j3-s-wave-reduction}) still assumes is unchanged, its one clause: that the
+    field channels are realised by harmonic combinations of the boundary-mode densities, one system and not two
+    isomorphic ones. What supports it without being a theorem: (M) for Maxwell (argued); the horizon flux of the
+    spin-$2$ channels, not stored; the convergence of the summed Regge-Wheeler displacement; the covariance
+    clause (argued). The words "cited from memory" for (SH) and for the completeness in (C1), in this record and
+    in the text of the premise, are superseded. Both results are classical and transport-absent. The harmonics
+    remove cited inputs only: the success clause is not met and the status stays partial.
   attack:
     - >-
       Spin $2$, what remains (restated 18 November; the even-parity reduction is proved in both directions,
@@ -5084,12 +5360,16 @@
       channel given (C1)
       (\claimref{synthesis.regge-wheeler-gauge-reached-uniquely-and-algebraically-for-l-at-least-two}); the
       current-boson identification and the partial-wave lift are proved as isomorphisms
-      (\claimref{synthesis.current-boson-identification-and-partial-wave-lift-on-a-horizon}). What remains of
-      this item: (C1) for tensor harmonics (with the scalar and tangent-field decompositions derived it
-      reduces, apart from the reduction to the axisymmetric form, to the absence of nonzero transverse
-      trace-free symmetric 2-tensors on the sphere; argued, cited from memory); (SH) for spinor harmonics (a
-      lead, argued and not attempted: the Clifford-analysis Fischer decomposition into monogenic polynomials,
-      with the scalar completeness already derived); (M) in Gauge Theory Gravity; the convergence of the
+      (\claimref{synthesis.current-boson-identification-and-partial-wave-lift-on-a-horizon}).
+      (30 December 2026.) Done: (SH), the completeness of the spinor harmonics
+      (\claimref{synthesis.spinor-harmonics-of-the-two-sphere-as-restricted-monogenics-derived-with-completeness}),
+      and the harmonic part of (C1), the completeness of the tensor harmonics
+      (\claimref{synthesis.tensor-harmonics-of-the-two-sphere-derived-with-their-completeness}). What remains of
+      this item: the covariance clause of (C1), that the first-order equations about the static hole do not
+      depend on $m$ and mix neither degrees nor parities (argued; a proof from the gauge covariance of
+      \claimref{obj.synthesis.gtg-flat-spacetime-gauge-fields} under rotations, with reflections or the stored
+      closed forms for the parities, is the concrete next step); (M) in Gauge Theory Gravity;
+      the convergence of the
       summed Regge-Wheeler displacement; and the form of the horizon flux of the spin-$2$ channels, which an
       isomorphism for them would need.
     - >-
@@ -5114,6 +5394,8 @@
     - synthesis.spherical-harmonics-of-the-two-sphere-derived-with-their-completeness
     - synthesis.hodge-split-of-tangent-fields-on-the-two-sphere-derived
     - synthesis.regge-wheeler-gauge-reached-uniquely-and-algebraically-for-l-at-least-two
+    - synthesis.spinor-harmonics-of-the-two-sphere-as-restricted-monogenics-derived-with-completeness
+    - synthesis.tensor-harmonics-of-the-two-sphere-derived-with-their-completeness
   added: "2026-10-22"
 
 - id: op.residue-killing-weights
@@ -6662,6 +6944,35 @@
     search is local and was not checked by a second model: each figure is a solution that exists, so an upper
     bound on the true minimum. Reading: the texture fixes neither the lightest mass nor the ordering; (H)
     selects a point in it, and without (H) the mass sum is at or above the floor.
+
+    (30 December 2026.) Premise (H) on the real texture with no $120$, exactly
+    (\claimref{synthesis.lightest-neutrino-mass-on-the-real-texture-with-no-120}). With the Dirac breaking $B =
+    b_{0}E + b_{1}O_{1} + b_{2}O_{2}$ and $D = b_{0}b_{1}^{2} + (b_{1} - 2b_{2})^{2}$, the product of the three
+    light masses is $d^{6}D^{2}/(\alpha^{2}|M_{3}|)$, so the lightest mass vanishes exactly when $D = 0$, which
+    with a second stage present needs $b_{0} \le 0$ (proved). For $M_{3}/\alpha > 0$ and $\|B\| < 3$ every point
+    that fits in normal ordering has $(M_{3}/\alpha)\|B\|^{2} > 0.169\,(3 - \|B\|)^{2}$ (proved, the one
+    analytic bound). The rest is certified at points with rational parameters, each inside the stored windows of
+    one single analysis for its ordering, and is existence at those points and nothing more. In normal ordering:
+    lightest mass exactly zero at $M_{3}/\alpha = -19.56$, with the mass sum at the floor; at most $0.1$ meV at
+    $|b_{0}| = 0.07$ with $M_{3}/\alpha = -4.69$, at $|b_{0}| = 0.25$ with $10^{4}$ and at $|b_{0}| = 0.72$ with
+    $10^{3}$, and with $b_{0} > 0$ at about $1.6 \times 10^{5}$; and lightest masses of about $2.8$ meV (on the
+    stored charged-lepton branch), $25.9$ meV ($\|B\| < 1$) and $47.6$ meV ($\|B\| = 1.30$), with sums of about
+    $62$ and above $109$ and $165$ meV. So (H) is neither forced nor excluded beyond the breaking lemma's order;
+    the stored statement that (H) needs a $120$ stands at that order, which every certified point meeting (H)
+    leaves ($\|B\|^{2}|M_{3}/\alpha| > 4$). Without (H) the mass sum is a lower bound and not a value; that
+    every value between the certified ones is taken is not proved. Inverted ordering is excluded at three sigma
+    (proved against the stored ranges): a real texture has $\sin\delta_{CP} = 0$, and the stored ranges of
+    $\delta_{CP}$ for that ordering contain neither $180^{\circ}$ nor $360^{\circ}$; with the phase set aside a
+    certified point fits the angles and splittings.
+
+    Corrections to the unstored figures of 24 December: they were upper bounds from a local search, and
+    certified points undercut three of them ($|b_{0}| = 0.07$ against $0.25$ on the negative sign, $0.72$
+    against $1.03$ at $10^{3}$, $0.25$ against $0.37$ at $10^{4}$), and the inverted-ordering solution quoted
+    there fits the angles and splittings only. Computed and not certified (a global floating-point sampling at
+    $\|B\| \le 1$ with local refinement, recorded with the result): the region in which the lightest mass is at
+    most $0.1$ meV, its boundary included, and that on the stored charged-lepton branch no lightest mass below
+    $0.66$ meV is found. (H) is not assumed in the argument; the premise is unchanged. Transport-absent. The
+    success clause is not met and the status is unchanged.
   attack:
     - >-
       Go beyond the breaking lemma's order: the root past the peak of $m_{2}/m_{3}$, where the lemma's
@@ -6698,12 +7009,18 @@
       about $2 \times 10^{-10}$) refutes the conjecture as a texture that keeps the determinant real; that
       the correction is not to be presumed small is argued, not computed.
     - >-
-      (Added 28 December 2026.) Premise (H) as a choice of point. Diagonalise the real texture with no $120$
-      exactly, with a global and certified search in place of the local one of 24 December, and store as a result
-      with a check: the region of breaking size and $M_{3}/\alpha$ in which the lightest mass is at most $0.1$
-      meV, on each sign of $M_{3}/\alpha$; whether an inverted-ordering solution exists within the stored ranges;
-      and what the mass-sum prediction reads without (H). Then decide whether (H) is restated as the choice of
-      that region or kept as a premise.
+      (Added 28 December 2026.) Premise (H) as a choice of point. Answered in part (30 December 2026;
+      \claimref{synthesis.lightest-neutrino-mass-on-the-real-texture-with-no-120}). The item asked, on the real
+      texture with no $120$ diagonalised exactly, for the region of breaking size and $M_{3}/\alpha$ in which
+      the lightest mass is at most $0.1$ meV on each sign of $M_{3}/\alpha$, certified by a global search; for
+      an inverted-ordering solution within the stored ranges; and for the mass-sum prediction without (H). Done:
+      points of the region certified on each sign, with the exact locus of a massless lightest state; no
+      inverted-ordering solution once the stored range of $\delta_{CP}$ is counted; without (H) the mass sum is
+      a lower bound. Open: the certified region. Its boundary, and the statement that the stored charged-lepton
+      branch has no fit with lightest mass below $0.66$ meV at breaking norm at most one, are floating-point
+      results; certify both, for example by interval branch and bound started from the massless locus. Then
+      decide whether (H) is restated as the choice of that region or kept as a premise (the maintainer's
+      decision).
   success: >-
     All three PMNS angles and the CKM numbers from one breaking without refitting; a breaking that cannot
     place $|U_{\tau 3}|^2$ in the measured window on an admissible root refutes the structure at that
@@ -6717,6 +7034,7 @@
     - synthesis.complex-neutrino-stages-keep-the-solar-sum-rule
     - synthesis.circulant-charged-leptons-excluded-with-real-neutrino-sectors
     - synthesis.cabibbo-from-one-type-quark-stages-selects-near-quarter-turn-phase
+    - synthesis.lightest-neutrino-mass-on-the-real-texture-with-no-120
   added: '2026-10-22'
 
 - id: op.gram-square-and-face-space
@@ -7724,6 +8042,39 @@
     zero (all of $B - L$ in leptons) and about $2.9$ (all in baryons). Recorded by the maintainer's decision of
     24 December 2026 to record this now and derive it later; the mirror-share results are not asserted below the
     scope, and no statement about that region is stored.
+
+    (30 December 2026.) The mirror's conversion, the exact part of what was behind the scope
+    (\claimref{synthesis.mirror-conversion-stationarity-deposit-sensitivity-and-the-charge-term}). Stationarity,
+    within linear response with the massless form (L): within one phase the full-equilibrium state is the
+    equilibrium state of every subset of the reactions at its own charges, so a deposit thermal in its conserved
+    charges converts with the stored coefficient whichever pairings have decoupled (proved); between the phases
+    it is not stationary, the two coefficients differing by $\tfrac{88}{2923}$. Baryon number, with the lepton
+    flavours conserved separately, $D_{f} = \tfrac13n_{B} - L_{f}$, and the right-handed electron number $n_{e}$
+    conserved as well (proved): $n_{B} = \tfrac{6}{13}D_{1} + \tfrac{12}{37}(D_{2} + D_{3}) +
+    \tfrac{198}{481}n_{e}$ in the unbroken phase and $n_{B} = \tfrac{206}{461}D_{1} + \tfrac{140}{461}(D_{2} +
+    D_{3}) + \tfrac{198}{461}n_{e}$ in the broken one. The mirror share is then $1 + \tfrac{7821}{6734}y_{e}$
+    and $1 + \tfrac{1221}{922}y_{e}$, the unstored values confirmed, for every distribution over the flavours
+    when $y_{e}$ is the departure of $n_{e}$, per unit $B - L$, from its full-equilibrium value at the deposit's
+    own flavour charges; measured from the equal-flavour values $-\tfrac{3}{79}$ and $-\tfrac{7}{111}$ the
+    slopes hold exactly for deposits with $D_{1} = \tfrac13n_{B-L}$. If the flavours equilibrate among
+    themselves the slopes are $\tfrac{869}{994}$ and $\tfrac{407}{406}$. Which convention applies to the mirror
+    is not decided.
+
+    The charge term, under the further hypothesis (C) that a condensate of the doublet's neutral component
+    carries charge $v^{2}\mu$: with $x = (v/T)^{2}$ and $N$ the $B - L$ in units of $T^{3}/6$, the charge
+    changes the doublet's potential by $-\tfrac{88}{79}N^{2}T^{4}x/(869 + 333x)$ (proved given (L) and (C)), of
+    which the term quoted on 28 December is the first order; mass corrections to the susceptibilities, of the
+    same order in $x$, are left out. With a mean-field potential for the doublet (M), the origin is a minimum at
+    some temperature only for $N < \tfrac{79}{4}\sqrt\gamma$, $\gamma$ the thermal mass coefficient (proved
+    given (L), (C), (M)). The thresholds in the temperature ratio stay estimates (argued): they need $\gamma$,
+    the quartic coupling and the entropy count, which the store does not hold, and lie where (L) fails. With
+    literature values from memory they are about $1.8 \times 10^{-3}$ for a phase of unbroken weak symmetry and
+    $1.3$ to $1.5 \times 10^{-3}$ for any conversion; the $1.7 \times 10^{-3}$ quoted on 28 December used the
+    first-order term outside its range. The stored floor of a dark tower's temperature ratio from gravitational
+    seeding (\claimref{dark-matter.seeding-gravity-floor-dark-towers-temperature}), about $1.2 \times 10^{-3}$
+    at its reference values, lies just below both; none of the three figures is certified. The scope of the
+    premise, $2 \times 10^{-3}$, is not changed. Transport-absent. The success clause is not met and the status
+    is unchanged.
   attack:
     - >-
       First computation: the split and widths of the degenerate heavy pair after the breaking, and from them the
@@ -7836,13 +8187,20 @@
       free input (\claimref{synthesis.colour-angle-registered-free-input}). The item reopens only if a field
       outside those examined is stored.
     - >-
-      (l) The mirror's conversion at low mirror temperature (added 28 December 2026). Compute the effective
-      potential of the rung doublet in the mirror at fixed $B - L$ and temperature ratio $\xi$, beyond mean field,
-      and from it the lowest $\xi$ at which the mirror has a phase of unbroken weak symmetry and the anomalous
-      weak process is active; the unstored estimate is $1.7$ to $1.9 \times 10^{-3}$. Then store, as a result with
-      a check, the stationarity of the full-equilibrium state and the sensitivity of the mirror share to a deposit
-      that is not thermal in its conserved charges ($1 + \tfrac{7821}{6734}y_{e}$ and $1 + \tfrac{1221}{922}y_{e}$
-      in the two phases, unstored), and decide what the series says about a mirror below the scope of
+      (l) The mirror's conversion at low mirror temperature (added 28 December 2026). Answered in part (30
+      December 2026;
+      \claimref{synthesis.mirror-conversion-stationarity-deposit-sensitivity-and-the-charge-term}): the
+      stationarity of the full-equilibrium state and the sensitivity of the mirror share to a deposit that is
+      not thermal in its conserved charges are stored ($1 + \tfrac{7821}{6734}y_{e}$ and $1 +
+      \tfrac{1221}{922}y_{e}$ for lepton flavours conserved separately, $1 + \tfrac{869}{994}y_{e}$ and $1 +
+      \tfrac{407}{406}y_{e}$ if they equilibrate), with the charge term of the doublet's potential under
+      hypothesis (C). What remains: the effective potential of the rung doublet in the mirror at fixed $B - L$
+      and temperature ratio $\xi$, beyond mean field and beyond linear response, with the thermal mass, the
+      quartic coupling and the entropy count stored or imported, and from it the lowest $\xi$ with a phase of
+      unbroken weak symmetry and the lowest $\xi$ at which the anomalous weak process is active (argued
+      estimates: about $1.8 \times 10^{-3}$, and $1.3$ to $1.5 \times 10^{-3}$); which flavour convention holds
+      in the mirror; and then decide
+      what the series says about a mirror below the scope of
       \claimref{dark-matter.premise-mirror-deposit-thermal-in-conserved-charges}: a premise on the deposit's split
       between baryons and leptons, or no claim.
   success: >-
@@ -7863,6 +8221,7 @@
     - synthesis.abelian-charges-of-the-sixteen-and-the-terms-that-break-them
     - synthesis.flag-conjugate-antilinear-on-one-chirality-and-conjugation-reverses-jarlskog
     - synthesis.conditional-inheritance-of-b-minus-l-and-the-conversion-coefficient-as-a-gram-ratio
+    - synthesis.mirror-conversion-stationarity-deposit-sensitivity-and-the-charge-term
   added: '2026-11-10'
 
 - id: op.descent-state-and-spectrum
@@ -8421,6 +8780,39 @@
     corank-one profile the exceptional set carries two boundary-tame annuli joined at corank-two faces,
     \claimref{synthesis.kerr-ring-in-the-corank-one-profile-two-tame-annuli-joined-at-corank-two-faces}. The
     negative answer on the winding number is not affected.)
+
+    (30 December 2026.) The class by codimension
+    (\claimref{synthesis.position-vector-eigenbundle-class-by-codimension-clock-and-pseudoscalar-trace}). For
+    multiplication by the position vector of $\R^{m}$ on a module $M$ of $\Cl(m,0)$, on every module: a module
+    that carries one more anticommuting generator $E_{m+1}$ has the explicit global frame $(1 +
+    g(x)E_{m+1})/\sqrt2$, so both eigenbundles are trivial and a completion with no added direction exists; this
+    is every module for $m \equiv 0, 4, 6, 7 \pmod 8$ and every even multiple of the least module for $m \equiv
+    2, 3 \pmod 8$, where twice the class of the least module is therefore zero (proved). For $m \equiv 1 \pmod
+    4$ the eigenbundle is stably trivial, and a completion with a fixed exterior form exists, exactly when the
+    trace of the pseudoscalar on $M$ vanishes; the two least modules carry opposite classes of infinite order
+    and no multiple of one of them is repaired, with any added directions (proved, with Stokes' theorem on a
+    sphere used for $m \ge 5$ as standard calculus that the store does not hold as a result). The invariant is
+    an integral of the trace of the top power of $\gamma^{-1}d\gamma$, $\gamma$ the clutching function,
+    unchanged by homotopies that are only continuous; it supplies the integer that codimension five was said to
+    need, with no import. In the cases decided the stored clock of period eight governs the class: on the least
+    modules it vanishes exactly where the least module of $\Cl(m,0)$ is already a module of $\Cl(m+1,0)$. Not
+    proved: that the class of the least module is not zero for $m \equiv 2, 3 \pmod 8$ with $m \ge 10$, which
+    the trace invariant cannot see. The mathematics is classical and the argument is transport-absent; what is
+    new is a proof inside the store.
+
+    Two-sided against one-sided rungs (30 December 2026;
+    \claimref{synthesis.two-sided-rung-count-equals-the-one-sided-count-above-half-the-wall-dimension}). Every
+    one-sided completion continues across the wall, so the two-sided count is at most the one-sided count
+    $k(\Sigma)$ (proved; not a matter of definition). The two agree in five cases: when the two-sided count is
+    at most $2$; when it is more than half the dimension of the wall (given the imported connectivity of Stiefel
+    manifolds); on sides with one positive direction; on definite sides; and whenever $k(\Sigma)$ is the least
+    number that the shared necessary isomorphism allows, for instance the height of $w_{1}(\mathcal L)$. So they
+    agree on every tame wall of dimension at most five, and on the stored walls listed in that result. From
+    dimension six it is undecided whether they can differ. The negative eigenbundle of the form induced on the
+    wall, which enters both necessary conditions, does change the one-sided count
+    (\claimref{synthesis.rung-count-depends-on-the-negative-eigenbundle-of-the-wall-form}; see
+    op.wall-class-invariant). The class relative to the whole base is untouched, so the success clause is not
+    met in full and the status is unchanged.
   attack:
     - >-
       Answered (18 November;
@@ -8429,10 +8821,13 @@
       the positive eigenbundle of the position vector over the two-sphere is not stably trivial (a class of
       degree two), or to import the statement as one Fact. It is proved in the store's own terms, by the rotor
       lift of the clutching function and with no import: the class has order two, and the family is repaired
-      exactly on the even multiples of the least module. What remains: codimension five and beyond ($m \equiv 1,
-      2, 3, 5 \pmod 8$, $m \ge 5$). In codimension five the class is of infinite order (classical, from memory),
-      and a proof in these terms needs an integer invariant of a three-sphere of rotations that the store does
-      not hold; the periodicity theorem is not imported.
+      exactly on the even multiples of the least module.
+      What was left, codimension five and beyond, is answered in part (30 December 2026;
+      \claimref{synthesis.position-vector-eigenbundle-class-by-codimension-clock-and-pseudoscalar-trace}): for
+      $m \equiv 1 \pmod 4$ the class of a least module has infinite order, by the trace of the pseudoscalar
+      (proved, Stokes' theorem on a sphere used as standard calculus), and for $m \equiv 0, 4, 6, 7 \pmod 8$ it
+      is zero on every module. What remains: the nonvanishing for $m \equiv 2, 3 \pmod 8$ with $m \ge 10$ (the
+      item added on that day); the periodicity theorem is not imported.
     - >-
       Answered (18 November; \claimref{synthesis.eigenbundle-class-of-a-corank-one-wall-is-the-dying-line}):
       agreement, for two-sided completions only. The item asked to compute the relative class of the
@@ -8443,9 +8838,12 @@
       conjecture is restated (Leon's decision of 18 November, clauses (a) and (c); it stays conjectured). The
       transfer gives a necessary condition on two-sided completions of the same form as the stored one-sided
       necessity clause, and lower bounds on the two-sided number of rungs of the same form as the stored ones;
-      the stored one-sided rung counts are not rederived and no new rung count is obtained. What remains:
-      whether the two-sided count equals the one-sided $k(\Sigma)$; the class relative to the whole base;
-      naturality and conservation under wall induction.
+      the stored one-sided rung counts are not rederived and no new rung count is obtained.
+      Answered in part (30 December 2026;
+      \claimref{synthesis.two-sided-rung-count-equals-the-one-sided-count-above-half-the-wall-dimension}): the
+      two-sided count is at most the one-sided $k(\Sigma)$, with equality in five cases and on every wall of
+      dimension at most five. What remains: whether the two differ on some wall of dimension six or more; the
+      class relative to the whole base; naturality and conservation under wall induction.
     - >-
       Closed negatively as posed (18 November; computed, not stored). The item asked whether the forced double
       cover of \claimref{synthesis.kerr-ring-double-cover-data} is the class of degree one found here, and
@@ -8469,6 +8867,28 @@
       and not in general for the given form on the given bundle (the family whose eigenline winds twice). What
       remains: bases other than $\R^{m}$, neighbourhoods that are not balls, completions that restrict to the
       family inside the ball, and the least number of added directions.
+    - >-
+      (Added 30 December 2026.) The remaining residues. Prove that the class of the least module is not zero for
+      $m \equiv 2, 3 \pmod 8$, $m \ge 10$, the first cases being $m = 10$ and $m = 11$. Twice the class is zero
+      there, so what is needed is an invariant with values modulo two; neither the rotor lift of codimension
+      three nor the trace invariant of
+      \claimref{synthesis.position-vector-eigenbundle-class-by-codimension-clock-and-pseudoscalar-trace}
+      supplies it. The alternative is to import the theorem of Atiyah, Bott and Shapiro on Clifford modules,
+      which is the maintainer's decision.
+    - >-
+      (Added 30 December 2026.) A wall on which the two counts differ, or a proof that none exists. By
+      \claimref{synthesis.two-sided-rung-count-equals-the-one-sided-count-above-half-the-wall-dimension} (clause
+      (5)) a difference needs dimension $d \ge 6$, a side with at least two positive directions and at least one
+      negative one, a two-sided count between $3$ and $d/2$, and a one-sided count above the least number that
+      the necessary isomorphism allows. Among the quarter-turn lens walls the first not covered is $L^{9}(4)$,
+      and there only if the two-sided count is $4$ and the one-sided count is larger.
+    - >-
+      (Added 30 December 2026.) An untested link. For $m \equiv 0 \pmod 4$ the pseudoscalar itself is the
+      further generator, so the zero divisor of the position vector is repaired on every module with no doubling
+      (\claimref{synthesis.position-vector-eigenbundle-class-by-codimension-clock-and-pseudoscalar-trace},
+      clause (3)). The premise that empties the towers at residues $0$ and $4$
+      (\claimref{dark-matter.single-ideal-at-residues-zero-and-four}) singles out the same two residues. Decide
+      whether the two statements have a common source or share only the residues; nothing is computed.
   success: >-
     The class identified and computed for isolated degenerations in every codimension, with the stored clock of
     period eight derived for it or shown not to govern it (done for codimension three; open from codimension
@@ -8486,6 +8906,8 @@
     - synthesis.position-vector-eigenbundle-in-codimension-three-has-a-class-of-order-two
     - synthesis.fixed-form-completion-over-a-ball-exists-iff-the-eigenbundle-is-stably-trivial
     - synthesis.eigenbundle-class-of-a-corank-one-wall-is-the-dying-line
+    - synthesis.position-vector-eigenbundle-class-by-codimension-clock-and-pseudoscalar-trace
+    - synthesis.two-sided-rung-count-equals-the-one-sided-count-above-half-the-wall-dimension
   added: 2026-11-18
 - id: op.gravitational-field-at-null-momentum
   title: "The gravitational gauge field at null momentum, and commutation with matter at spacelike separation"

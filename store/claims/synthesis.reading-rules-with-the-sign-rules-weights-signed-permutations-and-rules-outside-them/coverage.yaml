@@ -1,0 +1,32 @@
+functions:
+  check_exact_threshold_rules_are_the_bijections_onto_the_dyadic_fractions:
+    kind: sampled
+    clauses:
+    - (i)
+    omits: 'Two rungs, functions into a set of seven values (2401 functions), exactness tested at the multiples of 1/16 and the four stored weights; the statement for every n and every rational value is the proof. The correspondence with monotone rules is the proof and is not computed'
+  check_affine_exact_rules_are_one_orbit_of_the_signed_permutations:
+    kind: complete
+    clauses:
+    - (ii)
+    omits: 'Complete for n = 1, 2, 3 (all bijections onto the dyadic fractions enumerated); for general n the induction on the sorted coefficients is the proof'
+  check_signed_permutations_act_by_automorphisms_and_carry_the_rule_with_the_string:
+    kind: sampled
+    clauses:
+    - (ii)
+    - (iv)
+    omits: 'Two data rungs in Cl_Q(4,4), all eight signed permutations; the identity for every F and g is one line in the proof'
+  check_reflected_order_rule_is_exact_not_affine_and_declares_other_outcomes:
+    kind: sampled
+    clauses:
+    - (iii)
+    omits: 'Four rungs for the frequencies and the counts of differing strings, two data rungs for the element in the algebra; the count (2^n)! - 2^n n! is arithmetic in the proof'
+  check_exact_rules_need_not_be_monotone_nor_see_the_state_only_through_the_weight:
+    kind: sampled
+    clauses:
+    - (v)
+    omits: 'Four rungs, one pair of states; both rules are built from the stored rule and its image under the exchange of all values, so the check confirms the construction and pins the counts'
+  check_rules_symmetric_in_the_rungs_are_never_exact_from_four_rungs_and_still_select:
+    kind: sampled
+    clauses:
+    - (vi)
+    omits: 'Sizes of symmetric sets for n = 2 to 10; counting rule at the four stored weights for n = 4, 8, 16; the limit of the bound is the proof (the check confirms the recursion of the central binomial weight for eleven steps)'
