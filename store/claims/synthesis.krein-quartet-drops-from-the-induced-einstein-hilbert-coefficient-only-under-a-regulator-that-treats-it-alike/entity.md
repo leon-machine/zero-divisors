@@ -26,7 +26,7 @@ derivations:
 - name: main
   uses:
   - synthesis.imported-sakharov-induced-gravity-coefficients@2
-  - synthesis.attachment-modules-give-sakharov-weights-cancelling-at-three-separate-generations@4
+  - synthesis.attachment-modules-give-sakharov-weights-cancelling-at-three-separate-generations@5
   - standard-model.connection-forced@6
   - synthesis.slot-module-light-ray-arrays-are-weyl-components@3
   - synthesis.linear-rung-field-has-a-neutral-normal-pair-in-the-scalon-sum@5
@@ -56,6 +56,10 @@ lineage:
   - synthesis.krein-form-premise-indefinite-inner-product-for-gauge-fields
   - synthesis.self-adjoint-brst-charge-needs-a-krein-form-and-the-tower-supplies-the-ghosts
 extraction:
+  maintainer_pass_2026_12_30:
+    by: maintainer-2026-12-30
+    date: '2026-12-30'
+    note: 'Wording only, version kept: a dated paragraph at the technical level; the formal level, the proof and the checks are untouched. Leon Butler''s decision of 30 December 2026: the stored reading of the rung doublets'' curvature couplings is the conformal point (the four-couplings result, version 2), in place of the tree-level value 0. Clause (iv) gives the induced coefficient of the content as a function of the doublets'' coupling, 8 (1 - 6 xi_R): 8 at the tree-level value, 0 at the conformal value. At the adopted reading the content''s value is 0 at gauge parameter one (the three other invariant couplings are traceless and do not enter). No clause changes.'
   maintainer_pass_clause_split:
     by: maintainer-2026-11-07
     date: '2026-11-07'
@@ -111,6 +115,8 @@ Count each field's contribution to the induced Einstein-Hilbert coefficient in u
 Under the Krein premise, for a covariantly gauge-fixed vector the unphysical quartet (time or longitudinal component, its partner, ghost and antighost) has zero norm in the physical space, but whether it drops from a power-divergent coefficient depends on the regulator. On the Einstein static field with a cut-off on energy, in the Feynman gauge, all four members have the same frequencies $\sqrt{l(l+2)}$ and their signed multiplicities cancel at every level, leaving one zero-energy mode: the quartet drops and only the two helicities count. With a covariant heat-kernel cut-off on the gauge-fixed operator of gauge parameter $\alpha$ (computed in the Euclidean reading), the longitudinal eigenvalues are the scalar ones divided by $\alpha$ while the ghosts' are not, and the vector's weight becomes $\alpha - 5$: $-4$ only at $\alpha = 1$, $-5$ in the Landau gauge. On the unit four-sphere every term is computed exactly from the spectra.
 
 With the series' content (twelve vectors, forty-eight Weyl fields, two Higgs doublets of curvature coupling $\xi_{R}$) the induced coefficient is $8(1 - 6\xi_{R})$ under the energy cut-off and $12(\alpha - 1) + 8(1 - 6\xi_{R})$ under the covariant one. The stored cancellation needs conformal coupling and, for the covariant cut-off, $\alpha = 1$, the Gupta-Bleuler value of the Krein premise. Reading, argued: the coefficient is fixed by the content only together with the regulator and the gauge. Transport-absent.
+
+(30 December 2026.) Which case of clause (iv) is the content's. By Leon Butler's decision of 30 December 2026 the stored reading of the rung doublets' curvature couplings is the conformal point, the coupling to the Hermitian norm equal to $\tfrac16$ and the three other invariant couplings zero (\claimref{synthesis.curvature-couplings-of-the-linear-rung-field-and-the-normal-pair-mixed-with-the-first-order-field}, clause (vii) and its paragraph on the stored reading; a reading adopted by decision, not a derivation). The forms of the three other couplings have trace zero on the eight components, so the single coupling $\xi_{R}$ of clause (iv) is the coupling to the Hermitian norm, and at the adopted reading $\xi_{R} = \tfrac16$: the induced coefficient of the series' content is $B = 0$ under the energy cut-off and under the heat-kernel cut-off at gauge parameter one, where at the reading stored from 9 November to 30 December 2026 ($\xi_{R} = 0$) it was $8$. Clause (iv) states both values and does not change.
 
 ## lay
 Sakharov's idea is that the strength of gravity could be induced by the quantum jitter of all the other fields. Each kind of field adds or subtracts a definite amount, and an earlier result showed that the series' force carriers and matter particles cancel exactly, at least for one way of cutting off the jitter at short distances. Force carriers come with extra bookkeeping modes that describe nothing physical and are removed in the end. This result checks, under the series' premise for these modes (an indefinite inner product), whether they really drop out of the count. With a cut-off on energy they do, level by level. With a cut-off that treats space and time alike, they do only for one particular choice of the bookkeeping, and otherwise each force carrier shifts the count. So the cancellation depends on the cut-off and the bookkeeping, not only on which particles exist. The series' own choice of bookkeeping is the one that keeps the cancellation, provided the Higgs fields couple to curvature in the special conformal way.

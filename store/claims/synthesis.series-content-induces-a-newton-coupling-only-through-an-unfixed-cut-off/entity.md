@@ -22,7 +22,7 @@ derivations:
 - name: main
   uses:
   - synthesis.imported-sakharov-induced-gravity-coefficients@2
-  - synthesis.attachment-modules-give-sakharov-weights-cancelling-at-three-separate-generations@4
+  - synthesis.attachment-modules-give-sakharov-weights-cancelling-at-three-separate-generations@5
   - standard-model.connection-forced@6
   - standard-model.chain@9
   - synthesis.linear-rung-field-has-a-neutral-normal-pair-in-the-scalon-sum@5
@@ -49,6 +49,10 @@ lineage:
   - programme.n-parameter-of-the-laws
   - synthesis.hadamard-condition-leaves-the-deposit-spectrum-free-on-bounded-bands
 extraction:
+  maintainer_pass_2026_12_30:
+    by: maintainer-2026-12-30
+    date: '2026-12-30'
+    note: 'Wording only, version kept: a dated paragraph at the technical level; the formal level, the proof and the checks are untouched. Leon Butler''s decision of 30 December 2026: the stored reading of the rung doublets'' curvature couplings is the conformal point (the four-couplings result, version 2), in place of the tree-level value 0. The result is stated for every value of the doublets'' coupling and does not change. At the adopted reading the weak-scale content has B = 0: its case is clause (iii)(a) (no quadratic term, 1/G_ind negative at this order, below 1e-31 M_P^2), and the matching of clause (iv), with its example B = 8 and Lambda^2 = (3 pi/2) M_P^2, belongs to the earlier reading. Two stored results use that matching: the bound-on-derivatives result (the cut-off in clause (b) of its Reading) and the result on the D-term level at fixed N (one item of its clause (iii)); they are not changed in this pass.'
   maintainer_pass:
     by: maintainer-2026-11-02
     date: '2026-11-02'
@@ -98,6 +102,8 @@ In Sakharov's induced gravity with a proper-time cut-off $\Lambda$, in the Feynm
 The quadratic coefficient $B$ counts every field lighter than the cut-off. If the cut-off lies above the chain's intermediate scale, under Hypothesis (S) the Pati-Salam content has twenty-one vectors, and $B = -36$ plus the scalars' weights: negative if the scalars are conformally coupled, $28$ to $152$ if they are minimally coupled. Nothing in the store fixes these couplings or the content above the unification scale.
 
 Where $B = 0$ and only the weak-scale content lies below the cut-off, the remainder is logarithmic and has the wrong sign: the top quark outweighs the $W$ and $Z$ bosons, and the Higgs doublets' classical curvature coupling adds a term of the same sign, so the induced $1/G$ is negative and far too small. Under (S), with a cut-off above the intermediate scale, the heavy vectors there pull the other way and the sign is not fixed by the store; the size stays far below $1/G$. Where $B > 0$, the observed $G$ fixes the cut-off, for instance $\Lambda^{2} = \tfrac{3\pi}{2}M_{P}^{2}$ at $B = 8$: a fit. Reading, argued: no stored datum supplies the cut-off in Planck units, so $G$ stays an input. Transport-absent.
+
+(30 December 2026.) Which clauses apply to the content. By Leon Butler's decision of 30 December 2026 the stored reading of the rung doublets' curvature couplings is the conformal point, the coupling to the Hermitian norm equal to $\tfrac16$ and the three other invariant couplings zero (\claimref{synthesis.curvature-couplings-of-the-linear-rung-field-and-the-normal-pair-mixed-with-the-first-order-field}, clause (vii) and its paragraph on the stored reading; a reading adopted by decision, not a derivation). At that reading the weak-scale content has $B = 0$, so its case is clause (iii)(a): no quadratic term is induced, the logarithmic remainder makes $1/G_{\mathrm{ind}}$ negative at this order for every cut-off above $10\,m_{t}$, and the doublets' tree term $-\tfrac{4\pi}{3}v^{2}$ has the same sign, both below $10^{-31}M_{P}^{2}$. The matching of clause (iv) needs $B > 0$ and is then not available to the weak-scale content: its example $B = 8$, $\Lambda^{2} = \tfrac{3\pi}{2}M_{P}^{2}$, is the case of the reading stored from 9 November to 30 December 2026. The Reading's conclusion, that the induced-gravity route does not supply $G$, is the stronger for it; stored results that used the matching cut-off as a scale took it from that example.
 
 ## lay
 Sakharov's idea is that gravity's strength could be produced by the quantum jitter of all other fields, up to some shortest length where the jitter is cut off. The result is the cut-off energy squared times a count of the fields, plus a much smaller term from the particle masses. If the series' larger unified symmetry is real at high energies, the count depends on how its many extra Higgs fields couple to curvature, which nothing in the series decides. If only the everyday particles lie below the cut-off and their count is zero, the small mass term is left, and it has the wrong sign: it would make gravity repulsive, and it is far too weak. With the series' unified symmetry, heavy force carriers pull the other way and the sign is undecided, but the term is still far too weak. Where the count is positive, gravity's observed strength can be matched, but only by choosing the cut-off to match it, a little above the Planck energy. The series has no number that would set that cut-off, so on this route the strength of gravity remains an input.

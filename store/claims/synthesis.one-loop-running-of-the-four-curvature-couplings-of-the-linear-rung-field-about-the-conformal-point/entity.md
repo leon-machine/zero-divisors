@@ -24,11 +24,11 @@ about:
 derivations:
 - name: main
   uses:
-  - synthesis.curvature-couplings-of-the-linear-rung-field-and-the-normal-pair-mixed-with-the-first-order-field@1
+  - synthesis.curvature-couplings-of-the-linear-rung-field-and-the-normal-pair-mixed-with-the-first-order-field@2
   - synthesis.one-loop-closure-of-the-rung-field-d-term-action-and-the-two-family-couplings@1
   - synthesis.rung-field-d-term-action-and-tree-masses-on-the-lift-locus@6
   - synthesis.linear-rung-field-has-a-neutral-normal-pair-in-the-scalon-sum@5
-  - synthesis.attachment-modules-give-sakharov-weights-cancelling-at-three-separate-generations@4
+  - synthesis.attachment-modules-give-sakharov-weights-cancelling-at-three-separate-generations@5
   - synthesis.krein-quartet-drops-from-the-induced-einstein-hilbert-coefficient-only-under-a-regulator-that-treats-it-alike@3
   - synthesis.imported-heat-kernel-coefficients-and-background-field-gauge@2
   - synthesis.one-loop-vacuum-polarisation-extends-without-a-regulator-and-ward-preserving-extensions-differ-only-by-the-renormalisation-constants@5
@@ -63,6 +63,10 @@ lineage:
   - synthesis.no-single-curvature-coupling-serves-the-sakharov-zero-and-the-kasner-tilt
 extraction:
   open_problem: op.curvature-coupling-across-subjects
+  maintainer_pass_2026_12_30:
+    by: maintainer-2026-12-30
+    date: '2026-12-30'
+    note: 'Wording only, version kept (formal level, proof and checks untouched). Leon Butler''s decisions of 30 December 2026 on this result: the open problem is settled by its last exit, at one loop and under (L), (A), (Z); and the stored reading of the four couplings is the conformal point, in place of the tree reading, which answers decision (1) of the note below (the tree reading is not given a scale; it is replaced). The adopted reading is stated in the four-couplings result, version 2. A dated paragraph at the technical level, a closing paragraph at the lay level and a closing sentence of the one-liner say so and say how the clauses read at the adopted reading. Where the formal level says "the stored tree reading" it means the reading stored from 9 November to 30 December 2026.'
   note: >-
     Filed against op.curvature-coupling-across-subjects, on the last exit of its success clause (a derivation of
     the curvature coupling of the rung field's doublets beyond tree level) and on its third attack item, which
@@ -180,6 +184,8 @@ The departure therefore obeys a linear system $\dot{X} = \mathbf{L}X$ with a sym
 
 The hypotheses are named: the stored flat one-loop formula, the gauge-fixed action at gauge parameter one, and the reading of the logarithm as a local term seen on the Einstein static field through the zero-point sum. Nothing beyond one loop is claimed, and the numbers of the last clause are a floating-point integration of the stored one-loop flow, not a certified enclosure.
 
+(30 December 2026.) By Leon Butler's decision of that date the stored reading of the four couplings is the conformal point, in place of the tree reading; the reading and what kind of statement it is are stated in the four-couplings result (\claimref{synthesis.curvature-couplings-of-the-linear-rung-field-and-the-normal-pair-mixed-with-the-first-order-field}, version 2). Where the formal level above says "the stored tree reading" it means the reading stored from 9 November to 30 December 2026. The decision rests on clause (v) of this result: the conformal point is the one point the flow keeps whatever the quartics, gauge couplings and family couplings are. It is a reading adopted by decision. This result does not derive the value of the couplings at any scale, and it holds at one loop under (L), (A), (Z). At the adopted reading the clauses read as follows. The departure is zero at every scale where the one-loop flow is defined, so the couplings to $\operatorname{Re}Q$ and $\operatorname{Im}Q$ are not generated, the induced coefficient $8(1 - 6\xi_{N})$ of the content is zero at every such scale, and the tilt window, which needs a departure near $+1.37$, is not reached; this needs neither the criterion of (vii) nor the numerical integration of (viii), and it is not restricted to one branch of the quartics. The figures that start from the tree reading (the slope $-4\bar{y}\tilde{y}$, $\xi_{N}$ within $0.035$ of zero, the induced coefficient between $7.1$ and $9.7$) describe a reading the store no longer holds; they stay as statements of what the flow does to that reading.
+
 ## lay
 How strongly a field feels the gravitational field's curvature is set by a number, and for the series' Higgs-type field there are four such numbers. The series had read all four as zero, at the simplest level of approximation, and had only recalled from the textbooks what the next level does. This result works that next level out for the series' own field.
 
@@ -189,5 +195,7 @@ An earlier result had asked whether this field could be the one needed to explai
 
 The method is ordinary quantum field theory, checked with exact arithmetic apart from that numerical step; it uses none of the series' special structure.
 
+After this result the series changed its reading of the four numbers (a decision of 30 December 2026): it now takes them at the special conformal setting, the one that stays put. With that reading the two numbers mentioned above stay switched off, and the number that would have to be about one and a half stays at one sixth. This is a choice supported by the calculation at this one level of approximation, not something the calculation proves about nature.
+
 ## one-liner
-Given the stored flat one-loop formula, the gauge-fixed action at gauge parameter one and the zero-point reading of the logarithm on the Einstein static field: the departure $X = (\xi_{N} - \tfrac16, \xi_{m}, \xi_{8}, \xi_{9})$ of the linear rung field's four curvature couplings obeys $16\pi^{2}\,dX/d\ln\mu = \mathbf{L}X$ with $\mathbf{L}$ symmetric and linear in the quartics, $g^{2}$, $g'^{2}$ and the family couplings (the running of a two-doublet mass matrix), so the conformal point is fixed at one loop, for the gauge and Weyl loops only when the static and kinetic logarithms are both taken; from the tree reading $\xi_{8} + I_{4}\xi_{9}$ runs with $-4\bar{y}\tilde{y}$; a sign criterion for the departure of $\xi_{N}$ is proved, and on the branch with the quartics at the D-term point at $m_{t}$ a numerical integration (not certified) from the tree reading imposed at $m_{t}$ or at the ceiling finds it met with a margin of a hundred, $\xi_{N}$ within $0.035$ of zero up to $6 \times 10^{14}$ GeV, so the tilt window near $1.5$ is not reached there; on the transmutation branch nothing is concluded above a few TeV.
+Given the stored flat one-loop formula, the gauge-fixed action at gauge parameter one and the zero-point reading of the logarithm on the Einstein static field: the departure $X = (\xi_{N} - \tfrac16, \xi_{m}, \xi_{8}, \xi_{9})$ of the linear rung field's four curvature couplings obeys $16\pi^{2}\,dX/d\ln\mu = \mathbf{L}X$ with $\mathbf{L}$ symmetric and linear in the quartics, $g^{2}$, $g'^{2}$ and the family couplings (the running of a two-doublet mass matrix), so the conformal point is fixed at one loop, for the gauge and Weyl loops only when the static and kinetic logarithms are both taken; from the tree reading $\xi_{8} + I_{4}\xi_{9}$ runs with $-4\bar{y}\tilde{y}$; a sign criterion for the departure of $\xi_{N}$ is proved, and on the branch with the quartics at the D-term point at $m_{t}$ a numerical integration (not certified) from the tree reading imposed at $m_{t}$ or at the ceiling finds it met with a margin of a hundred, $\xi_{N}$ within $0.035$ of zero up to $6 \times 10^{14}$ GeV, so the tilt window near $1.5$ is not reached there; on the transmutation branch nothing is concluded above a few TeV. By decision of 30 December 2026 the conformal point is the stored reading of the four couplings (a reading, not a derivation); at it the departure is zero at every scale at one loop.

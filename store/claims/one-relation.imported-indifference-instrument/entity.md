@@ -36,6 +36,10 @@ locators:
   label: fact:indifference
   line: 529
 extraction:
+  maintainer_pass_2026_12_30:
+    by: maintainer-2026-12-30
+    date: '2026-12-30'
+    note: 'Dated note at the technical level, the formal level and the version kept: Leon''s decision of 30 December 2026 on the wording of the indifference premise, pointing to scrambling.indifference-structural-premise-series. No clause is changed.'
   typing:
     by: ai-typing-pass
     note: 'All edges kept, since each supplies a clause of the stated instrument (the principle, the reading,
@@ -67,6 +71,8 @@ Indifference forbids uncaused structure: a construction may not carry distinctio
 Indifference is a structural premise of the series, not a theorem: a construction may not carry distinctions that nothing in the framework determines. This Fact imports it together with the families paper's reading of it as an instrument, which equates weights along exact symmetry orbits, $w(g \cdot c) = w(c)$ for an exact symmetry $g$, forbids uncaused selections, and never equates inequivalent irreducible components.
 
 Two clauses are attached here. The moduli clause says that genuine moduli are data, not something the instrument smooths away; it is the reading half of the weight-moduli Fact and holds at observation level there. The indexicality clause says that the question why ours is the visible sector has no dynamical answer; it is the dark-matter paper's premise form of indifference, scoped there to the reversal orbit. Every use of the instrument in this paper is flagged as resting on the premise.
+
+\emph{Note (30 December 2026), no clause changed.} By the decision of that day on the wording of the premise (the note in \claimref{scrambling.indifference-structural-premise-series}), the distinctions it forbids include data of a solution: an actual string of rung values, an allocation of rungs to events and an order of events, which nothing in the framework determines, are excluded, and the moduli clause does not admit them.
 
 ## lay
 The series assumes that nature does not make arbitrary choices: if nothing in the theory tells two things apart, the theory may not treat them differently. In use, this means giving equal weight to things related by an exact symmetry, while never forcing genuinely different things to match. Numbers the theory leaves free are treated as facts to be measured rather than averaged away (a reading held at observation level), and the question of why we find ourselves in our sector rather than its mirror is treated as a matter of where we stand rather than of dynamics. All of this is an assumption of the programme, not a result.

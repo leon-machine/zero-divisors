@@ -65,6 +65,10 @@ INST = {
                       (F(-13289, 500000), F(-3321, 62500), F(-13861, 500000)), F(-41659, 20)),
     "inverted": ((F(-27917, 500000), F(-514519, 10**6), F(-319117, 10**6)),
                  (F(-41939, 100000), F(47057, 100000), F(4617, 25000)), F(-22383, 1000)),
+    "h_stored_branch_wide": ((F(35821, 125000), F(-21127, 500000), F(-20587, 10**6)),
+                             (F(-1921469, 500000), F(390047, 500000), F(94019, 100000)), F(-3)),
+    "h_ratio_sixty_six": ((F(-252843, 10**6), F(-7087, 500000), F(769, 200000)),
+                          (F(-95441, 100000), F(18813, 50000), F(471707, 10**6)), F(66)),
 }
 
 ONE = [[F(int(i == j)) for j in range(3)] for i in range(3)]
@@ -502,6 +506,43 @@ def check_instances_without_the_hierarchy_and_on_the_stored_charged_branch():
     a, b, rho = INST["stored_branch"]
     ok = ok and a[0] == F(286223, 10 ** 6) and norm_bound(b) < F(73, 1000) and rho < -2082 and o["esigns"] == [-1, 1, 1]
     GA.check("without the hierarchy: lightest mass above 25.8 and 47.5 meV at two points, 2.8 meV on the stored branch", ok)
+    return ok
+
+
+def check_instances_at_most_a_tenth_of_a_millielectronvolt_beyond_norm_one():
+    """(vii): two instances with lightest mass at most 0.1 meV at every admissible scale and ||B|| above 1: one on
+    the stored charged-lepton branch (a0 = 0.286568, rho = -3, 4.27 < ||B|| < 4.28, inside both normal-ordering
+    analyses) and one at rho = 66, the ratio of the stored perturbative instance (1.32 < ||B|| < 1.33, inside the
+    first analysis)."""
+    premise(BREAKING)
+    premise(THETA23)
+    premise(NUFIT)
+    premise(RANK1)
+    ok = True
+    a, b, rho = INST["h_stored_branch_wide"]
+    o = observe("h_stored_branch_wide")
+    ok = ok and analyses_met(o, "normal") == ["normal_19", "normal_24"]
+    got = tuple(millionths(o[k]) for k in ("s12", "s23", "s13", "em", "mt"))
+    ok = ok and got == tuple((p, p) for p in (285500, 500091, 23241, 4838, 59570))
+    # lightest mass at most 0.07 meV at the largest admissible scale; the sum between 58.2 and 58.7 meV
+    ok = ok and o["light"].sq().hi * o["hi2"].hi <= F(7, 10 ** 5) ** 2
+    ok = ok and o["total"].sq().lo * o["lo2"].lo >= mev2(582) and o["total"].sq().hi * o["hi2"].hi <= mev2(587)
+    # the stored charged-lepton branch: a0 = 0.286568, the eigenvalue signs of the stored-branch instance of (v)
+    ok = ok and a[0] == F(35821, 125000) and F(286, 1000) < a[0] < F(287, 1000) and norm_bound(a) < F(29, 100)
+    ok = ok and o["esigns"] == [-1, 1, 1] and observe("stored_branch")["esigns"] == [-1, 1, 1]
+    ok = ok and rho == -3 and F(427, 100) < norm_floor(b) and norm_bound(b) < F(428, 100)
+    ok = ok and discriminant(b) != 0 and o["signs"] == [1, -1, 1]
+    a, b, rho = INST["h_ratio_sixty_six"]
+    o = observe("h_ratio_sixty_six")
+    ok = ok and analyses_met(o, "normal") == ["normal_19"]
+    got = tuple(millionths(o[k]) for k in ("s12", "s23", "s13", "em", "mt"))
+    ok = ok and got == tuple((p, p) for p in (276321, 430808, 23609, 4830, 59591))
+    # lightest mass at most 0.09 meV at the largest admissible scale; the sum between 58.9 and 59.2 meV
+    ok = ok and o["light"].sq().hi * o["hi2"].hi <= F(9, 10 ** 5) ** 2
+    ok = ok and o["total"].sq().lo * o["lo2"].lo >= mev2(589) and o["total"].sq().hi * o["hi2"].hi <= mev2(592)
+    ok = ok and rho == 66 and a[0] < 0 and F(132, 100) < norm_floor(b) and norm_bound(b) < F(133, 100)
+    ok = ok and discriminant(b) != 0 and o["signs"] == [1, 1, 1]
+    GA.check("beyond norm one: lightest mass at most 0.1 meV on the stored charged branch and at M3/alpha = 66", ok)
     return ok
 
 

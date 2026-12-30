@@ -32,6 +32,10 @@ locators:
   label: prin:indiff
   line: 867
 extraction:
+  maintainer_pass_2026_12_30:
+    by: maintainer-2026-12-30
+    date: '2026-12-30'
+    note: 'Dated note at the technical level, the formal level and the version kept: Leon''s decision of 30 December 2026 on the wording, that the parenthesis covers the data of a solution, so that an actual string of rung values, an allocation of rungs to events and an order of events are excluded. No clause of the premise is changed.'
   maintainer_pass:
     by: maintainer-2026-12-28
     date: '2026-12-28'
@@ -63,6 +67,8 @@ The principle of indifference forbids uncaused structure: a construction may not
 It is a premise, not a theorem, applied at the declared level and flagged wherever it is used. It is the principle used to order the family faces, and here it is the premise of the derivation that selects the principal embedding for the boundary modes.
 
 The stored uses apply three different principles under this name. Symmetry: weights are equal along the orbits of an unbroken symmetry and the invariant choice is taken (the family instrument and the democratic line; the dark-matter premise P2 is its registered form on the reversal orbit). Genericity: an unpreferred choice is the one that holds with probability one for the invariant measure class (the sphere theorem and what rests on it). Indexicality: where every sector is occupied, which is ours has no dynamical answer. They are not interchangeable: symmetry applied to the boundary modes' matrix algebra selects the zero map, not the sphere, and genericity applied to the family faces gives an anisotropic direction, not the democratic line. Each use is conditional on its own clause.
+
+\emph{Note (30 December 2026), no clause changed.} The parenthesis ``(partitions, assignments, orderings)'' of the first sentence covers the data of a solution and not only constructions. By that reading, a decision about the wording and not a theorem, three data that nothing in the framework determines are excluded: an actual string of rung values on the tower, an allocation of rungs to events, and an order of events. The selector of measurement outcomes that would read such a string is excluded with them (\claimref{synthesis.outcome-selector-as-data-beside-the-state-two-models-and-the-state-of-later-rungs}). The reading was decided for these data; what it means for data that the series holds by a premise of their own, such as the flag (\claimref{dark-matter.premise-flag-as-datum}), was not part of the question.
 
 ## lay
 This is an assumption, not a result: the theory may not build in distinctions that nothing in it explains. If the theory gives no reason to split things into groups, or to label one of them first, then no construction is allowed to do so. The series uses this rule repeatedly and marks each place where it does. The series in fact uses this rule in three different senses: take the symmetric option when a symmetry is unbroken; take the typical option when a choice is made with no preference; and do not ask why our sector is ours when all sectors are occupied. The three are different assumptions, and they can give different answers to the same question, so each place that uses the rule depends on the sense it uses.

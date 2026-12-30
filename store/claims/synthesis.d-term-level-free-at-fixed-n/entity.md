@@ -1,7 +1,7 @@
 ---
 id: synthesis.d-term-level-free-at-fixed-n
 kind: claim
-version: 1
+version: 2
 title: 'The D-term level is free at fixed N on the stored relations'
 status: proved
 region: synthesis
@@ -17,6 +17,17 @@ credit:
 - name: Claude Opus 5.5
   role: proposal and drafting
   source: run 2026-11-09-solvable
+- name: Leon Butler
+  role: 'direction and decision: the conformal point is the stored reading of the rung doublets'' curvature couplings (30 December 2026)'
+  version: 2
+- name: Claude Fable 5.2
+  role: 'drafting of version 2: the item of clause (iii) on the induced Newton coupling made conditional on a positive induced coefficient, in the statement and in the proof'
+  version: 2
+  source: 'maintainer pass of 2026-12-30 (run 2026-12-30-decidable)'
+amendments:
+- version: 2
+  kind: restatement
+  defect: 'clause (iii) said without condition that the induced Newton coupling matches G in each model through its own cut-off; that matching exists only where the induced coefficient B is positive, and at the stored reading of 30 December 2026 (the conformal point) the weak-scale content has B = 0, so the item was false as stated; the conclusion, that no stored premise or relation fixes the level in units of G, does not use it'
 review: draft
 derivations:
 - name: main
@@ -44,6 +55,10 @@ lineage:
   - synthesis.rung-unit-second-free-number
   - synthesis.constant-d-term-level-fixes-weak-scale-against-planck-under-promotion
 extraction:
+  maintainer_pass_2026_12_30:
+    by: maintainer-2026-12-30
+    date: '2026-12-30'
+    note: 'Version 1 -> 2, after Leon Butler''s decision of 30 December 2026 (the stored reading of the rung doublets'' curvature couplings is the conformal point; the four-couplings result, version 2). One item of clause (iii) said without condition that the induced Newton coupling matches G in each of the two models through its own cut-off. That is the leading matching of the induced-coupling result, which exists only for a positive induced coefficient B; at the adopted reading the weak-scale content has B = 0, no cut-off matches and that result asserts no relation there. The item now carries the condition, in the statement and in the proof, and a dated paragraph at the technical level says so. Nothing else changes: the two models, clauses (i) and (ii), the other items of (iii), the conclusion (no stored premise or relation fixes the level in units of G) and the checks are as they were; the conclusion does not use the item.'
   open_problem: op.rung-unit
   note: >-
     The independence item of op.rung-unit: show that no stored premise or relation fixes the constant of the laws
@@ -70,7 +85,7 @@ Take the D-term action of Theorem \claimref{synthesis.rung-field-d-term-action-a
 \begin{enumerate}
 \item[(i)] \emph{(A vacuum in every frame.)} For every $\lambda > 0$, $\lambda \neq H$, the level $\xi(\lambda) = m(\lambda)(g^{2} + g'^{2} + 8\kappa)/g'^{2}$ makes $c_{\lambda}$ a charge-preserving critical point of $V$ on $L$, with $\xi/m > 1$, $M_{W}^{2} = \tfrac12 g^{2}\mathsf{N}$, $M_{Z}^{2} = \tfrac12(g^{2} + g'^{2})\mathsf{N}$, $m_{h}^{2} = M_{Z}^{2} + 4\kappa\mathsf{N}$ and the charged pair at $m_{\pm}^{2} = M_{W}^{2} + 4\kappa\mathsf{N}$, all positive. Every tree mass squared is a fixed multiple of $\mathsf{N}(\lambda)$, so the dimensionless tree spectrum is the same in every frame.
 \item[(ii)] \emph{(Two models at equal $N$.)} Two frames $\lambda_{1} \neq \lambda_{2}$ with $\mathsf{N}(\lambda_{1}) \neq \mathsf{N}(\lambda_{2})$ give two models with the same $G$, $\Lambda$ and so $N$ ($G\Lambda = 3N^{-2}$), the same $g$, $g'$, $\kappa$, lift locus and dimensionless tree spectrum, and different $v^{2} = 2\mathsf{N}$, $(v/M_{P})^{2} = 2\mathsf{N}/(H^{2}N^{2})$ and $\xi G$. At $H^{2} = 1$, $G = \tfrac{1}{100}$ ($N = 10$), $g = \tfrac23$, $g' = \tfrac12$, $\kappa = \tfrac15$, the frames $\tfrac13$ and $\tfrac15$ give $\mathsf{N} = \tfrac{41}{9}$ and $\tfrac{313}{25}$, $\xi G = \tfrac{826}{2025}$ and $\tfrac{10738}{9375}$, $(v/M_{P})^{2} = \tfrac{41}{450}$ and $\tfrac{313}{1250}$; at $N = 10^{61}$ the frames $10^{-44}H$ and $2 \times 10^{-44}H$ give $(v/H)^{2} > 10^{87}$ and values of $(v/M_{P})^{2}$ in a ratio between $3$ and $5$.
-\item[(iii)] \emph{(What the stored relations say in both.)} In both models the stored relations that contain $G$ or $M_{P}$ together with a weak-sector quantity hold: $Gv^{2}N^{2} = (v/H)^{2}$ and, for each tree mass, $(m/M_{P})^{2}N^{2} = m^{2}/H^{2}$ (Theorem \claimref{synthesis.smallness-monomials-exact-hierarchy-casimir}), identities; on the boundary $V_{D} = \tfrac12\bigl(\tfrac14 g^{2}m^{2} + g'^{2}(\tfrac{m}{2} - \zeta)^{2}\bigr)$ contains no $H$ (Theorem \claimref{synthesis.constant-d-term-level-fixes-weak-scale-against-planck-under-promotion}); the level sits on the hypercharge, the centre (Fact \claimref{synthesis.imported-fayet-iliopoulos-level-only-for-abelian-factors}); the induced Newton coupling of Theorem \claimref{synthesis.series-content-induces-a-newton-coupling-only-through-an-unfixed-cut-off} matches $G$ in each through its own cut-off; and Premise (N) (\claimref{synthesis.number-n-registered-free-input}) and the rung-unit premise (\claimref{synthesis.rung-unit-second-free-number}) assert only that $N$ and $\xi G$ are inputs.
+\item[(iii)] \emph{(What the stored relations say in both.)} In both models the stored relations that contain $G$ or $M_{P}$ together with a weak-sector quantity hold: $Gv^{2}N^{2} = (v/H)^{2}$ and, for each tree mass, $(m/M_{P})^{2}N^{2} = m^{2}/H^{2}$ (Theorem \claimref{synthesis.smallness-monomials-exact-hierarchy-casimir}), identities; on the boundary $V_{D} = \tfrac12\bigl(\tfrac14 g^{2}m^{2} + g'^{2}(\tfrac{m}{2} - \zeta)^{2}\bigr)$ contains no $H$ (Theorem \claimref{synthesis.constant-d-term-level-fixes-weak-scale-against-planck-under-promotion}); the level sits on the hypercharge, the centre (Fact \claimref{synthesis.imported-fayet-iliopoulos-level-only-for-abelian-factors}); where the induced coefficient $B$ is positive, the induced Newton coupling of Theorem \claimref{synthesis.series-content-induces-a-newton-coupling-only-through-an-unfixed-cut-off} matches $G$ in each through its own cut-off (at the stored reading of 30 December 2026 the weak-scale content has $B = 0$ and that result asserts no relation); and Premise (N) (\claimref{synthesis.number-n-registered-free-input}) and the rung-unit premise (\claimref{synthesis.rung-unit-second-free-number}) assert only that $N$ and $\xi G$ are inputs.
 \end{enumerate}
 The models use the branch $W = \kappa\mathsf{N}^{2}$, whose charged pair the record excludes (\claimref{synthesis.rung-field-charged-scalar-sum-rule}); they are models of the premise set and the stored relations at their pinned versions, not of the record, which is what independence needs.
 So no stored premise or relation fixes $\xi G$, and it is not a function of $N$, of the gauge couplings or of $W$: a dynamics that derived it would have to supply a relation, not an identity, containing both $G$ (or $M_{P}$) and a weak-sector scale, and the store holds none.
@@ -79,6 +94,8 @@ So no stored premise or relation fixes $\xi G$, and it is not a function of $N$,
 The weak scale's constant of the laws, the D-term level in Planck units, is shown to be unconstrained by everything the store holds, at fixed $N = M_{P}/H$. On the null-lift locus the D-term potential plus the second invariant $\kappa\mathsf{N}^{2}$ has a charge-preserving vacuum in every frame of the lift family, at the level that frame needs; with this $W$ every tree mass squared is an exact multiple of the rung field's norm, so the dimensionless spectrum is the same in every frame, and only the overall size of the weak scale against the Planck mass moves. Two such vacua, at the same Newton constant and cosmological constant, are two models of the stored relations with different $\xi G$ and different $v/M_{P}$. The stored relations that mix the Planck and weak scales are identities, hold in both, or reach $G$ through a free cut-off. The check verifies the vacuum, the Hessian masses on the locus and the model values exactly in two frames, and the ratio of $v/M_{P}$ in two realistic frames at $N = 10^{61}$.
 
 Independence costs nothing the register has not already paid: $\xi G$, about $(2 \times 10^{-17})^{2}$ in $v/M_{P}$, is a recorded input of the laws, and every use of the weak scale in Planck or Hubble units ($v/H \approx 2 \times 10^{44}$ at the measured $N$) is a value taken from the record. Two routes to a derivation fail for a stated reason: a level left over from the Pati-Salam breaking is a relation without $G$, so it can relate the weak scale to the intermediate scale but not to the Planck scale; a level proportional to $\Lambda$ needs a new constant of order $10^{88}$.
+
+(30 December 2026.) One item of clause (iii) was restated after a later decision (version 2). It listed, among the stored relations that hold in both models, that the induced Newton coupling matches $G$ in each through its own cut-off; by the proof this is the leading matching $\Lambda_{c}^{2} = 12\pi M_{P}^{2}/B$, which needs $B > 0$. By Leon Butler's decision of 30 December 2026 the stored reading of the rung doublets' curvature couplings is the conformal point (\claimref{synthesis.curvature-couplings-of-the-linear-rung-field-and-the-normal-pair-mixed-with-the-first-order-field}, clause (vii) and its paragraph on the stored reading; a reading adopted by decision, not a derivation). At that reading the weak-scale content has $B = 0$: no cut-off matches at leading order and the induced-coupling result asserts no relation between $G$ and a weak-sector scale. The item therefore now holds where $B$ is positive, as it was at the reading stored from 9 November to 30 December 2026, and is empty at the stored reading. The conclusion of the result, that no stored premise or relation fixes $\xi G$, does not use the item and is not weakened.
 
 ## lay
 The theory has two numbers it does not explain: the ratio of the Planck mass to the Hubble rate, and the size of the weak scale (set by the Higgs field) against the Planck mass. The second is recorded as an input. This result checks that nothing the theory has stored secretly fixes it. It builds two exact versions of the theory's Higgs-like field, identical in gravity, in the cosmological constant and in every coupling, which differ only in one constant of the field's potential. Both satisfy every assumption and stored formula of the theory (the simple potential used is ruled out by collider data, which does not matter for this question, since it is about what the theory's own assumptions fix); in both every particle mass ratio is the same; only the weak scale in Planck units differs. Every stored formula that mentions both scales holds in both versions. So the weak scale against gravity is a free input, as recorded.

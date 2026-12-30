@@ -56,6 +56,10 @@ lineage:
   - dark-matter.seeding-gravity-floor-dark-towers-temperature
   - dark-matter.coefficients-floors-they-give-what-gravity
 extraction:
+  maintainer_pass_2026_12_30:
+    by: maintainer-2026-12-30
+    date: '2026-12-30'
+    note: 'Wording only, version kept: a dated paragraph at the technical level; the formal level, the proof and the checks are untouched. Leon Butler''s decision of 30 December 2026: the stored reading of the rung doublets'' curvature couplings is the conformal point (the four-couplings result, version 2), in place of the tree-level value 0. The coefficients of this result are stated at zero curvature couplings and are unchanged. At the adopted reading the summed coefficient for the Standard Model''s bath and a copy of its content is lower by 5120/4557741, about 0.11 percent (the heating-coefficients result, version 2, clause (ii)).'
   maintainer_pass_2026_11_18_leads:
     by: maintainer-2026-11-18
     date: '2026-11-18'
@@ -121,6 +125,8 @@ Assume (OS): at first order in $G$ the gauge field is the linearised solution of
 (vii) A mean-field source gives no production at this order in a bath of trace-free stress.
 
 Ledger: transport-absent. This is linearised gravity at tree level; the series contributes the reading (operator source, no quantum of the field needed at $Q(k) \neq 0$) and the normalisation by its own Newtonian coupling.
+
+(30 December 2026.) By Leon Butler's decision of 30 December 2026 the stored reading of the rung doublets' curvature couplings is the conformal point, the coupling to the Hermitian norm equal to $\tfrac16$ and the three other invariant couplings zero (\claimref{synthesis.curvature-couplings-of-the-linear-rung-field-and-the-normal-pair-mixed-with-the-first-order-field}, clause (vii) and its paragraph on the stored reading; a reading adopted by decision, not a derivation). The coefficients of this result for the Standard Model's content are stated at zero curvature couplings and are unchanged as such; the sentence that the scalar coefficients carry the datum of the stored reading $\xi = 0$ describes the store before that date. At the adopted reading the trace sums $\tau$ of the doublets' components vanish, and the summed coefficient for the Standard Model's bath and a copy of its content is lower by the fraction $5120/4557741$, about $0.11$ percent (\claimref{synthesis.heating-coefficients-across-curvature-couplings-and-on-the-chains-bath}, clause (ii)).
 
 ## lay
 The series treats gravity as a classical field and holds no graviton. One of its imported numbers, the rate at which hot ordinary matter creates particles of a hidden sector through gravity alone, came from a calculation that exchanges a graviton, so it was flagged as not belonging to the series.

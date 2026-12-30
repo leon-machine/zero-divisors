@@ -1,0 +1,3 @@
+synthesis.capacity-and-sakharov-readings-leave-the-generation-number-free
+synthesis.curvature-couplings-of-the-linear-rung-field-and-the-normal-pair-mixed-with-the-first-order-field
+synthesis.lightest-neutrino-mass-on-the-real-texture-with-no-120

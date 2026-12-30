@@ -21,7 +21,7 @@ review: draft
 derivations:
 - name: main
   uses:
-  - synthesis.d-term-level-free-at-fixed-n@1
+  - synthesis.d-term-level-free-at-fixed-n@2
   - synthesis.rung-field-d-term-action-and-tree-masses-on-the-lift-locus@6
   - synthesis.constant-d-term-level-fixes-weak-scale-against-planck-under-promotion@3
   - synthesis.smallness-monomials-exact-hierarchy-casimir@3

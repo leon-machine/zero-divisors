@@ -2767,7 +2767,7 @@
   "assumes": [
    "dark-matter.p1-single-frozen-point@3",
    "dark-matter.p2-indifference@2",
-   "dark-matter.premise-mirror-deposit-thermal-in-conserved-charges@1",
+   "dark-matter.premise-mirror-deposit-thermal-in-conserved-charges@2",
    "synthesis.common-ceiling-coupling-premise@1"
   ],
   "credit": [
@@ -2815,7 +2815,7 @@
  },
  "dark-matter.mirror-share-one-how-fragile": {
   "assumes": [
-   "dark-matter.premise-mirror-deposit-thermal-in-conserved-charges@1",
+   "dark-matter.premise-mirror-deposit-thermal-in-conserved-charges@2",
    "synthesis.common-ceiling-coupling-premise@1"
   ],
   "credit": [
@@ -2870,7 +2870,7 @@
   "assumes": [
    "dark-matter.p1-single-frozen-point@3",
    "dark-matter.p2-indifference@2",
-   "dark-matter.premise-mirror-deposit-thermal-in-conserved-charges@1",
+   "dark-matter.premise-mirror-deposit-thermal-in-conserved-charges@2",
    "synthesis.common-ceiling-coupling-premise@1"
   ],
   "credit": [
@@ -3435,18 +3435,28 @@
     "Claude Fable 5.2",
     "proposal and drafting",
     null
+   ],
+   [
+    "Leon Butler",
+    "direction and decision: the flavour convention of the sensitivities, and no claim below the scope",
+    2
+   ],
+   [
+    "Claude Fable 5.2",
+    "drafting: supporting paragraphs restated (stored source of the slopes, their flavour convention, the argued range in place of 1.7e-3, the sentence on no claim below the scope)",
+    2
    ]
   ],
-  "hash": "984b5d6f2b2e5712",
+  "hash": "adcd6d1b11130d4a",
   "ledger": null,
   "parts": {
    "checks": "c3f5c97be96adb97",
    "proofs": "2ced0a75ebab5a10",
    "rest": "5b63229ea6eed232",
-   "statement": "ea10cc12cf693c1b"
+   "statement": "7f73fbbef32b5233"
   },
   "status": "postulate",
-  "version": 1
+  "version": 2
  },
  "dark-matter.projection-every-towers-content-dilutes-ones": {
   "assumes": [
@@ -7146,7 +7156,7 @@
  },
  "hawking.greybody-inheritance-under-interface-premise": {
   "assumes": [
-   "hawking.premise-i-interface-identification@2"
+   "hawking.premise-i-interface-identification@3"
   ],
   "credit": [
    [
@@ -7779,18 +7789,28 @@
     "Claude Fable 5.2",
     "restatement at the maintainers decision: the clause on late ingoing quanta added",
     2
+   ],
+   [
+    "Leon Butler",
+    "direction and decision",
+    3
+   ],
+   [
+    "Claude Opus 5.6",
+    "drafting of the reworded Standing paragraph",
+    3
    ]
   ],
-  "hash": "60104e419f9f970f",
+  "hash": "1883d51f833abdb4",
   "ledger": null,
   "parts": {
    "checks": "c3f5c97be96adb97",
    "proofs": "2ced0a75ebab5a10",
    "rest": "5b63229ea6eed232",
-   "statement": "1c4b5abb36aa879b"
+   "statement": "74658a9d6f4cb77c"
   },
   "status": "postulate",
-  "version": 2
+  "version": 3
  },
  "interior.boosts-generate-exactly-levi-factor": {
   "assumes": [],
@@ -9585,18 +9605,28 @@
     "Claude Fable 5",
     "mathematics and drafting",
     null
+   ],
+   [
+    "Leon Butler",
+    "direction and decision: the premise restated as the choice of a region of the real texture with no 120, labelled computed",
+    2
+   ],
+   [
+    "Claude Fable 5.2",
+    "drafting of the restatement: the region, what is exact and what is computed in its description, what it commits the series to, and the refutation condition",
+    2
    ]
   ],
-  "hash": "8eef5a3d33c01011",
+  "hash": "9738f5f9c57152cd",
   "ledger": null,
   "parts": {
    "checks": "c3f5c97be96adb97",
    "proofs": "2ced0a75ebab5a10",
    "rest": "5b63229ea6eed232",
-   "statement": "070e1bef54da7afd"
+   "statement": "554a1ea8e9973fcb"
   },
   "status": "postulate",
-  "version": 1
+  "version": 2
  },
  "neutrino.imported-ceiling-under-hypothesis-u-arrow": {
   "assumes": [
@@ -9854,7 +9884,7 @@
  },
  "neutrino.rank-one-seesaw-ordering-sum-double": {
   "assumes": [
-   "neutrino.h-second-stage-hierarchical@1",
+   "neutrino.h-second-stage-hierarchical@2",
    "neutrino.m-framework-realises-majorana-term-scale@1"
   ],
   "credit": [
@@ -37302,7 +37332,7 @@
  },
  "pred.neutrino-mass-sum-floor": {
   "assumes": [
-   "neutrino.h-second-stage-hierarchical@1"
+   "neutrino.h-second-stage-hierarchical@2"
   ],
   "credit": [
    [
@@ -37324,18 +37354,28 @@
     "Claude Fable 5.2",
     "restatement at the maintainers decision: the kill condition names its prior and a statistic; one dated observation",
     4
+   ],
+   [
+    "Leon Butler",
+    "direction and decision: Premise (H) restated as the choice of a region of the real texture with no 120",
+    5
+   ],
+   [
+    "Claude Fable 5.2",
+    "drafting: what the prediction says under the restated premise, with the kill condition unchanged",
+    5
    ]
   ],
-  "hash": "0e648efd3bb8bc7c",
+  "hash": "ca30f9c9adba3c1e",
   "ledger": null,
   "parts": {
    "checks": "c3f5c97be96adb97",
    "proofs": "40e807f64f8bdb11",
    "rest": "02f49ec00e5d6f53",
-   "statement": "04e7165d59ceae0b"
+   "statement": "06d5e56012ff39ce"
   },
   "status": "live",
-  "version": 4
+  "version": 5
  },
  "pred.no-dark-radiation": {
   "assumes": [],
@@ -37434,7 +37474,7 @@
  },
  "pred.no-neutrinoless-double-beta": {
   "assumes": [
-   "neutrino.h-second-stage-hierarchical@1"
+   "neutrino.h-second-stage-hierarchical@2"
   ],
   "credit": [
    [
@@ -49709,18 +49749,28 @@
     "Claude Fable 5.2",
     "scope sentence: the cancellation is a property of the attachment modules, not of the content, whose rung doublets carry curvature coupling zero at tree level",
     4
+   ],
+   [
+    "Leon Butler",
+    "direction and decision: the conformal point is the stored reading of the rung doublets' curvature couplings (30 December 2026)",
+    5
+   ],
+   [
+    "Claude Fable 5.2",
+    "drafting of version 5: the scope paragraph restated, the cancellation holds on the content at the adopted reading, where the induced coefficient is 0 and not 8",
+    5
    ]
   ],
-  "hash": "4995e22d450f7b8c",
+  "hash": "1ce4473ff6e51765",
   "ledger": null,
   "parts": {
    "checks": "4e2d26d86f96c4f4",
    "proofs": "ad60c790bdfda175",
    "rest": "d3b65c89b700e77b",
-   "statement": "9fa64616130058bb"
+   "statement": "808f8ea51e4dc03e"
   },
   "status": "proved",
-  "version": 4
+  "version": 5
  },
  "synthesis.attachment-transport-is-flat-only-where-weyl-vanishes": {
   "assumes": [],
@@ -50108,18 +50158,28 @@
     "Claude Fable 5.2",
     "proposal, proof and drafting",
     null
+   ],
+   [
+    "Leon Butler",
+    "direction and decision: the conformal point is the stored reading of the rung doublets' curvature couplings (30 December 2026)",
+    2
+   ],
+   [
+    "Claude Fable 5.2",
+    "drafting of version 2: the figures of clause (b) of the Reading given at both readings of the doublets' coupling; at the conformal point the bound on c_R is 0 and the matching cut-off is not supplied by the content",
+    2
    ]
   ],
-  "hash": "34a2e0a91a51898a",
+  "hash": "dfc7d988dafb0627",
   "ledger": null,
   "parts": {
    "checks": "32e03f0c92ef22fc",
    "proofs": "4beb20ecbb23da62",
    "rest": "36880587349d3e5c",
-   "statement": "b69f1701f86bd886"
+   "statement": "d09d12cd1fba8926"
   },
   "status": "proved",
-  "version": 1
+  "version": 2
  },
  "synthesis.boundary-mode-first-law-of-entanglement": {
   "assumes": [],
@@ -50588,18 +50648,28 @@
     "Claude Fable 5.2",
     "clause (iv) restated: under clause (K1) of the Krein premise the gauge parameter is one, so the zeros reached by moving it are not admissible; the stored tree-level reading of the doublets' curvature coupling recorded",
     2
+   ],
+   [
+    "Leon Butler",
+    "direction and decision: the conformal point is the stored reading of the rung doublets' curvature couplings (30 December 2026)",
+    3
+   ],
+   [
+    "Claude Fable 5.2",
+    "drafting of version 3: clause (iv) and the summaries restated, at the adopted reading the quadratic coefficient of the recorded content is 16 (n_g - 3), zero exactly at three generations",
+    3
    ]
   ],
-  "hash": "b45f51d6f0593cfe",
+  "hash": "baa3db031ce63fc8",
   "ledger": null,
   "parts": {
-   "checks": "9ff3388e5d8df898",
-   "proofs": "0cc99a1b7e968ffa",
+   "checks": "87fe77f87f4d08d1",
+   "proofs": "e123aa9492688b48",
    "rest": "d3b65c89b700e77b",
-   "statement": "e8a8e19cb9f75cd9"
+   "statement": "fd1804f7bea53645"
   },
   "status": "proved",
-  "version": 2
+  "version": 3
  },
  "synthesis.capacity-per-mode-independent-of-helicity": {
   "assumes": [],
@@ -52298,18 +52368,28 @@
     "Claude Fable 5.2",
     "proposal, proof and drafting",
     null
+   ],
+   [
+    "Leon Butler",
+    "direction and decision: the conformal point is the stored reading of the four curvature couplings (30 December 2026)",
+    2
+   ],
+   [
+    "Claude Fable 5.2",
+    "drafting of version 2: clause (vii) on the conformal point with its check, the paragraph on the stored reading and what it does to the model",
+    2
    ]
   ],
-  "hash": "8067477ec10fe36d",
+  "hash": "7c4bab213cb9e217",
   "ledger": null,
   "parts": {
-   "checks": "6af0a31ca0534de3",
-   "proofs": "034f96b59721b7af",
+   "checks": "00b5968ee20bf725",
+   "proofs": "a8415b533517076c",
    "rest": "36880587349d3e5c",
-   "statement": "ed5f8b6d0cc586a4"
+   "statement": "9fb5a37d1eb17b60"
   },
   "status": "proved",
-  "version": 1
+  "version": 2
  },
  "synthesis.curvature-only-tractor-actions-are-macdowell-mansouri": {
   "assumes": [],
@@ -52423,18 +52503,28 @@
     "Claude Opus 5.5",
     "proposal and drafting",
     null
+   ],
+   [
+    "Leon Butler",
+    "direction and decision: the conformal point is the stored reading of the rung doublets' curvature couplings (30 December 2026)",
+    2
+   ],
+   [
+    "Claude Fable 5.2",
+    "drafting of version 2: the item of clause (iii) on the induced Newton coupling made conditional on a positive induced coefficient, in the statement and in the proof",
+    2
    ]
   ],
-  "hash": "0a34ac71214c14d5",
+  "hash": "3cdb6efb6ee16540",
   "ledger": null,
   "parts": {
    "checks": "74f2cc457b603671",
-   "proofs": "b8dba5208d9741a3",
+   "proofs": "8c684712779309e8",
    "rest": "d3b65c89b700e77b",
-   "statement": "47ccfa525bdc9f60"
+   "statement": "cfbf59a18dfdcda5"
   },
   "status": "proved",
-  "version": 1
+  "version": 2
  },
  "synthesis.dark-to-baryon-total-uses-r1-r2-and-d-only-as-mass-per-unit-ball": {
   "assumes": [
@@ -52619,18 +52709,28 @@
     "Claude Fable 5.2",
     "note at the maintainers decisions D1 and D2",
     2
+   ],
+   [
+    "Leon Butler",
+    "direction and decision: the conformal point is the stored reading of the rung doublets' curvature couplings (30 December 2026)",
+    3
+   ],
+   [
+    "Claude Fable 5.2",
+    "drafting of version 3: hypothesis (Min) is no longer the stored reading of the curvature coupling; a dated note says what stands and what is not computed",
+    3
    ]
   ],
-  "hash": "db5aefb8c8d0d57d",
+  "hash": "a008b70495cf332f",
   "ledger": null,
   "parts": {
    "checks": "18b6c0fa1438d58b",
-   "proofs": "38794099ecb349e9",
+   "proofs": "1d30fb7b422d1eb9",
    "rest": "36880587349d3e5c",
-   "statement": "f06297e331b58836"
+   "statement": "74468e53798296bf"
   },
   "status": "proved",
-  "version": 2
+  "version": 3
  },
  "synthesis.de-sitter-static-boost-frozen-point": {
   "assumes": [],
@@ -53500,18 +53600,28 @@
     "Claude Fable 5.2",
     "proposal, proof and drafting",
     null
+   ],
+   [
+    "Leon Butler",
+    "direction and decision: the conformal point is the stored reading of the rung doublets' curvature couplings (30 December 2026)",
+    2
+   ],
+   [
+    "Claude Fable 5.2",
+    "drafting of version 2: the case at the stored reading is clause (vi), not clauses (i) to (v); the conclusion against Premise (R) holds for the tree-level value only",
+    2
    ]
   ],
-  "hash": "586db3aba41a58bf",
+  "hash": "4ba8a56854f9b379",
   "ledger": null,
   "parts": {
    "checks": "81b3d2b63e0545b5",
    "proofs": "4ba9c11d4814d821",
    "rest": "2fb5ff3e36c13966",
-   "statement": "ed03ae5cd872a8f0"
+   "statement": "36c00fb86c757182"
   },
   "status": "conjectured",
-  "version": 1
+  "version": 2
  },
  "synthesis.euler-entropy-first-order-rate-on-local-patches": {
   "assumes": [],
@@ -55414,18 +55524,28 @@
     "Claude Opus 5.5",
     "proposal and drafting",
     null
+   ],
+   [
+    "Leon Butler",
+    "direction and decision: Premise (H) restated as a region of the real texture with no 120, which narrows what this result audits",
+    2
+   ],
+   [
+    "Claude Fable 5.2",
+    "drafting: the audit of Premise (H) restated to its inequality; the restated premise named as not covered",
+    2
    ]
   ],
-  "hash": "4953d95a251aa032",
+  "hash": "7189d04380f4e92b",
   "ledger": null,
   "parts": {
    "checks": "4665b275811efb15",
-   "proofs": "2222c2f7620c9972",
+   "proofs": "4f66e1c9db9dac94",
    "rest": "d3b65c89b700e77b",
-   "statement": "9f9b1f4388308c9f"
+   "statement": "466afc7c04a0d3ce"
   },
   "status": "proved",
-  "version": 1
+  "version": 2
  },
  "synthesis.ghost-quanta-are-unnecessary-for-free-gauge-fields-and-forced-with-odd-parity-at-second-order": {
   "assumes": [],
@@ -55819,18 +55939,28 @@
     "Claude Fable 5.2",
     "proposal and drafting",
     null
+   ],
+   [
+    "Leon Butler",
+    "direction and decision: the conformal point is the stored reading of the rung doublets' curvature couplings (30 December 2026)",
+    2
+   ],
+   [
+    "Claude Fable 5.2",
+    "drafting of version 2: which of the two computed values is at the stored reading; at the adopted reading the stored coefficient 0.5679 is high by 0.11 percent",
+    2
    ]
   ],
-  "hash": "98cb28d4b4d6345e",
+  "hash": "de4c3071ef5310d2",
   "ledger": null,
   "parts": {
    "checks": "60f22aa254aee96b",
-   "proofs": "07ddfc441cd15edf",
+   "proofs": "0d0bab5b822fdac1",
    "rest": "d3b65c89b700e77b",
-   "statement": "7d4ac60939f2bed4"
+   "statement": "0a74df843ef3e5d7"
   },
   "status": "proved",
-  "version": 1
+  "version": 2
  },
  "synthesis.helicity-one-pair-modes-on-a-null-generator-are-quasi-spins": {
   "assumes": [],
@@ -56928,13 +57058,13 @@
     null
    ]
   ],
-  "hash": "f91ac4b82f5b6803",
+  "hash": "ce1c93de63cd2af4",
   "ledger": null,
   "parts": {
    "checks": "c3f5c97be96adb97",
    "proofs": "2ced0a75ebab5a10",
    "rest": "009698d7e3e8c272",
-   "statement": "15a6d8e85374e816"
+   "statement": "ad61f0b0b4be066c"
   },
   "status": "imported",
   "version": 1
@@ -61272,13 +61402,13 @@
     null
    ]
   ],
-  "hash": "67ff897ef4326ea5",
+  "hash": "a92d2e8d5d85f3cd",
   "ledger": null,
   "parts": {
-   "checks": "6042844cb9dbb65e",
-   "proofs": "3e8f6e453ed158e0",
+   "checks": "46d0feabb47e32bf",
+   "proofs": "0c8c4beb2c7d0920",
    "rest": "d3b65c89b700e77b",
-   "statement": "e2341abff30fb313"
+   "statement": "9675a6e9842b98b6"
   },
   "status": "proved",
   "version": 1
@@ -62690,18 +62820,28 @@
     "Claude Fable 5.2",
     "proposal and drafting",
     null
+   ],
+   [
+    "Leon Butler",
+    "direction and decision: the conformal point is the stored reading of the rung doublets' curvature couplings (30 December 2026)",
+    2
+   ],
+   [
+    "Claude Fable 5.2",
+    "drafting of version 2: the Reading restated for the adopted reading (the content has the zero at three generations, not the matching and not the tilt)",
+    2
    ]
   ],
-  "hash": "39fe68517e28d749",
+  "hash": "04746ed6ad933c4b",
   "ledger": null,
   "parts": {
    "checks": "3f16989ab9365e9a",
    "proofs": "9a1b4a17cfc888b7",
    "rest": "d3b65c89b700e77b",
-   "statement": "1daaced8620c0d70"
+   "statement": "cade49b58401c0e5"
   },
   "status": "proved",
-  "version": 1
+  "version": 2
  },
  "synthesis.no-spin-independent-modulus-level-set-gives-the-area-law-exactly-on-slow-kerr": {
   "assumes": [],
@@ -63850,13 +63990,13 @@
     null
    ]
   ],
-  "hash": "648dc92aede38e90",
+  "hash": "7930ddf0f903b054",
   "ledger": null,
   "parts": {
    "checks": "a463e9bdd77065a9",
    "proofs": "07f4c2db449c92d6",
    "rest": "d3b65c89b700e77b",
-   "statement": "40b1990bd909ed8a"
+   "statement": "535411ccbbdd8bee"
   },
   "status": "proved",
   "version": 1
@@ -63875,13 +64015,13 @@
     null
    ]
   ],
-  "hash": "420d4880ebaf2155",
+  "hash": "88b5eb0bb900e765",
   "ledger": null,
   "parts": {
    "checks": "1cd158606c64d48a",
    "proofs": "0ded63b050460dee",
    "rest": "36880587349d3e5c",
-   "statement": "e04821c2574772f2"
+   "statement": "a5a67e7e43008401"
   },
   "status": "proved",
   "version": 1

@@ -179,3 +179,66 @@ single-ideal premise.
   restated (two-sided count, neutrino, two selector entities), none wrong; all sound or sound with wording
   fixes at the second pass. About 5.1 million subagent tokens (attackers 3.45M, referees 1.28M, maintainer
   0.35M).
+
+## Addendum: Leon's decisions of 30 December 2026, applied
+
+The nine decisions above were put to Leon as twelve questions and applied in one maintainer pass (three agents,
+then two blind referees on the two substantive parts, then a fix round). Work records: maintainer-M2.md,
+maintainer-M3.md, maintainer-M4.md; referee reports verify/RM2.md, verify/RM3.md.
+
+Decisions taken.
+- op.wall-class-invariant: settled (moved to the settled file). The Euler-class import was then read from the
+  book's own pages (pp. 95-103, 140, 141, 146, 147 of the scan) and matches Properties 9.2, 9.3, 9.5, 9.6, 9.7
+  and Theorem 12.5; one stray sign in the source wording corrected. The Kunneth formula is still read only
+  through a summary; the settled paragraph says so.
+- op.curvature-coupling-across-subjects: settled by its last exit, at one loop, under (L), (A), (Z).
+- The stored reading of the rung doublets' four curvature couplings is now the conformal point (1/6, 0, 0, 0),
+  adopted by decision, replacing the tree reading of 9 November and the decision of 20 December to leave the
+  tension unresolved. Chosen against the recommendation.
+- The indifference premise's parenthesis covers data of a solution: the selector's string, allocation and
+  order of events are excluded by it. op.outcome-selector-premises settled on that reading: by a postulate and
+  a ruling on its wording, not by a proof.
+- Premise (I): Haefner's theorem no longer listed as the candidate import (version 3). (H_E): the missing case
+  queued; no restatement.
+- Stokes' theorem and like standard calculus may be used in a proved result when the statement names it
+  (one sentence in the conventions).
+- Premise (H) restated as a region, labelled computed (version 2). Chosen against the recommendation.
+- Mirror: separately conserved lepton flavours is the convention; below the premise's scope no claim; the
+  stored 1.7e-3 replaced by the argued ranges (premise version 2).
+
+What the two decisions taken against the recommendation did.
+- Conformal reading. Recomputed exactly and confirmed by the referee: the induced coefficient B on the stored
+  content goes from 8 to 0 (gauge parameter one; -4 to -12 in Landau gauge), and as a function of the
+  generation number from 16 n_g - 40 to 16 (n_g - 3). The zero at three generations is arithmetic on a reading
+  adopted by decision, in one gauge and cut-off; it is not a prediction, and the stored sentence "the zero of B
+  misses every integer" is withdrawn. The matching of the cut-off to Newton's constant has no ground at B = 0
+  (the content gives 1/G_ind < 0 at this order): two results that used it are restated (d-term-level-free
+  version 2, "where B is positive"; bound-on-derivatives version 2, giving both readings: at 1/6 the bound is
+  0 and model C is excluded at every finite mass). The clash of the curvature-squared stage with Premise (R)
+  holds for the tree value only; at the new reading the reheating temperature is 0.27 to 0.62 of the cap, on a
+  rate bracket that is not derived. The counter-model of op.einstein-from-the-field-theory is absent at the
+  new reading, by decision and at one loop only. Heating coefficient 0.5679 to 0.5673; no dark-matter floor
+  moves at stated precision. Nine entities gained a version; about fifteen carry dated notes.
+- Premise (H) as a region. The first restatement was WRONG at review: the region has no limit on the norm of
+  the breaking, the sampling stopped at norm one, and the text dropped that limit. Two exact counterexamples
+  inside the region are now stored as certified points: one on the stored charged-lepton branch (+0.2866,
+  M3/alpha = -3, norm 4.27), one at M3/alpha = 66 (norm 1.32). So (H) as defined does NOT commit to the
+  negative charged-lepton branch and does not exclude M3/alpha = 66; both hold only at norm at most one and
+  only as computed. The mass-sum prediction and its kill condition are unchanged (the sum is within 0.1007 meV
+  of the floor; normal ordering is now part of (H)). One casualty restated (the Georgi-Jarlskog audit, version
+  2).
+
+Still for Leon.
+1. Put "norm of the breaking at most one" into the definition of (H) (then the exclusions hold as computed and
+   five certified points stay inside), or leave it unbounded (then (H) says nothing against the stored branch
+   or 66).
+2. The zero of B at three generations: leave as a coincidence of the adopted reading (recommended), or
+   register it as a test.
+3. Whether the mirror's stored heating coefficient should be the value at the new reading (two entities and
+   ten dependants would gain a version; no floor changes at stated precision).
+4. The title of the no-120 result, which without "at the lemma's order" reads as contradicting (H).
+5. The vote result's formal level still calls the selector "the open problem" (an outdated pointer, version
+   kept).
+
+Checks after the pass: layers 1, 2, 3, 5, 6: 0 errors, 8 warnings, the same 8 as on main; evidence gate clean on
+the three entities whose checks changed; unit tests 468 OK; build 2603 entities, 0 errors.
